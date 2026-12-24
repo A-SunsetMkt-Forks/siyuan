@@ -1,0 +1,1341 @@
+{
+	"ID": "20230429115206-ob8nl8t",
+	"Spec": "2",
+	"Type": "NodeDocument",
+	"Properties": {
+		"icon": "1f5c2",
+		"id": "20230429115206-ob8nl8t",
+		"title": "術語表",
+		"type": "doc",
+		"updated": "20261217152626"
+	},
+	"Children": [
+		{
+			"ID": "20230429115316-48ryx5o",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20230429115316-48ryx5o",
+				"updated": "20261211132203"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "概述"
+				}
+			]
+		},
+		{
+			"ID": "20230429115316-846m72w",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230429115316-846m72w",
+				"updated": "20261211132203"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "這裡解釋指南裡的常用詞。操作範例以桌面版為主。"
+				}
+			]
+		},
+		{
+			"ID": "20230429115345-lqayfnx",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20230429115345-lqayfnx",
+				"updated": "20261217152626"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "編輯器"
+				}
+			]
+		},
+		{
+			"ID": "20230429115345-gdsi5kp",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20230429115345-gdsi5kp",
+				"updated": "20261024161440"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "導覽路徑"
+				}
+			]
+		},
+		{
+			"ID": "20230429115345-9t42vsu",
+			"Type": "NodeBlockquote",
+			"Properties": {
+				"id": "20230429115345-9t42vsu",
+				"updated": "20261024161440"
+			},
+			"Children": [
+				{
+					"Type": "NodeBlockquoteMarker",
+					"Data": "\u003e"
+				}
+			]
+		},
+		{
+			"ID": "20230429115345-pwclyrj",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230429115345-pwclyrj",
+				"updated": "20260730184353"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "編輯器頂端以箭頭連接的路徑，顯示目前區塊和它的上層區塊。點選其中一層可回到對應位置，把滑鼠移到區塊標上可預覽內容。"
+				}
+			]
+		},
+		{
+			"ID": "20230429115345-c4656ol",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20230429115345-c4656ol",
+				"updated": "20261217152626"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "錨文字"
+				}
+			]
+		},
+		{
+			"ID": "20230429115345-ywgrvsd",
+			"Type": "NodeBlockquote",
+			"Properties": {
+				"id": "20230429115345-ywgrvsd",
+				"updated": "20261024161440"
+			},
+			"Children": [
+				{
+					"Type": "NodeBlockquoteMarker",
+					"Data": "\u003e"
+				}
+			]
+		},
+		{
+			"ID": "20230429115345-6ofc1rc",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230429115345-6ofc1rc",
+				"updated": "20261217152626"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "錨文字是連結上能看到的文字。超連結、區塊引用和 PDF 標註引用都有錨文字。區塊引用的文字可以固定，也可以隨原文更新。詳見"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20220623200754-u00gfsg",
+					"TextMarkBlockRefSubtype": "s",
+					"TextMarkTextContent": "引用內容區塊錨文字"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "。"
+				}
+			]
+		},
+		{
+			"ID": "20230429115509-rfzye0g",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20230429115509-rfzye0g",
+				"updated": "20260614111457"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "編輯器模式"
+				}
+			]
+		},
+		{
+			"ID": "20230429115509-ih62dmt",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20230429115509-ih62dmt",
+				"updated": "20230429115509"
+			},
+			"Children": [
+				{
+					"ID": "20230429115509-9a5p3c2",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20230429115509-9a5p3c2",
+						"updated": "20230429115509"
+					},
+					"Children": [
+						{
+							"ID": "20230429115509-imrnzqd",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230429115509-imrnzqd",
+								"updated": "20230429115509"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "所見即所得是平時寫筆記的模式，也可以切換為唯讀，避免誤改"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20230429115509-b96qupr",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20230429115509-b96qupr",
+						"updated": "20230429115509"
+					},
+					"Children": [
+						{
+							"ID": "20230429115509-iqe3mqw",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230429115509-iqe3mqw",
+								"updated": "20230429115509"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "匯出預覽顯示文件轉成標準 Markdown 後的排版"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20230429115509-rl1jlhc",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230429115509-rl1jlhc",
+				"updated": "20250115163209"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "從編輯器右上角的 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "︙"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 選單可以切換到匯出預覽，也可以從同一處切回所見即所得。編輯和唯讀的開關在頂欄右側。"
+				}
+			]
+		},
+		{
+			"ID": "20260614111457-7uftgv5",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20260614111457-7uftgv5",
+				"updated": "20261024163013"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "區塊引用"
+				}
+			]
+		},
+		{
+			"ID": "20260614111457-blivagz",
+			"Type": "NodeBlockquote",
+			"Properties": {
+				"id": "20260614111457-blivagz",
+				"updated": "20260614111457"
+			},
+			"Children": [
+				{
+					"Type": "NodeBlockquoteMarker",
+					"Data": "\u003e"
+				}
+			]
+		},
+		{
+			"ID": "20260614111457-el5qnm3",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260614111457-el5qnm3",
+				"updated": "20261024163013"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "區塊引用是指向某個內容區塊的連結。輸入 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "(("
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 就能查詢要引用的區塊。點選引用可以跳到原文，把滑鼠移到引用上可以預覽。"
+				}
+			]
+		},
+		{
+			"ID": "20260614111457-nf8wq3v",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20260614111457-nf8wq3v",
+				"updated": "20261024163013"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "反鏈"
+				}
+			]
+		},
+		{
+			"ID": "20260614111457-6dfbm0o",
+			"Type": "NodeBlockquote",
+			"Properties": {
+				"id": "20260614111457-6dfbm0o",
+				"updated": "20260614111457"
+			},
+			"Children": [
+				{
+					"Type": "NodeBlockquoteMarker",
+					"Data": "\u003e"
+				}
+			]
+		},
+		{
+			"ID": "20260614111457-rizqw9m",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260614111457-rizqw9m",
+				"updated": "20261024163013"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "如果專案計畫引用了會議紀錄中的決議，開啟這項決議的反向連結面板，就能看到專案計畫中引用它的那段話。面板也會列出可能相關的「提及」。"
+				}
+			]
+		},
+		{
+			"ID": "20260614111457-wh2unuw",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20260614111457-wh2unuw",
+				"updated": "20261024163013"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "提及"
+				}
+			]
+		},
+		{
+			"ID": "20260614111457-s49hyaw",
+			"Type": "NodeBlockquote",
+			"Properties": {
+				"id": "20260614111457-s49hyaw",
+				"updated": "20260614111457"
+			},
+			"Children": [
+				{
+					"Type": "NodeBlockquoteMarker",
+					"Data": "\u003e"
+				}
+			]
+		},
+		{
+			"ID": "20260614111457-6pg0dna",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260614111457-6pg0dna",
+				"updated": "20261024163013"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "其他筆記裡的文字如果和目前區塊的命名、別名或錨文字相符，就可能出現在「提及」中。確認指的是同一件事後，可以把提及轉成區塊引用。"
+				}
+			]
+		},
+		{
+			"ID": "20260614111457-xqubcvr",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20260614111457-xqubcvr",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "虛擬引用"
+				}
+			]
+		},
+		{
+			"ID": "20260614111457-8yf6tx8",
+			"Type": "NodeBlockquote",
+			"Properties": {
+				"id": "20260614111457-8yf6tx8",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeBlockquoteMarker",
+					"Data": "\u003e"
+				},
+				{
+					"ID": "20260614111457-javkesq",
+					"Type": "NodeParagraph",
+					"Properties": {
+						"id": "20260614111457-javkesq",
+						"updated": "20261201155052"
+					},
+					"Children": [
+						{
+							"Type": "NodeText",
+							"Data": "如果筆記裡某個詞和已有區塊的命名、別名或引用文字相符，思源可以用虛線標出這個詞，提示你還有相關筆記可看。"
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20260614111457-xntm6ad",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260614111457-xntm6ad",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "在桌面端，將滑鼠移到虛線上可預覽相符的區塊；在行動裝置上，點選即可開啟相符的區塊。設定方式請參閱"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20211226122814-r1rdpcx",
+					"TextMarkBlockRefSubtype": "d",
+					"TextMarkTextContent": "虛擬引用"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "。"
+				}
+			]
+		},
+		{
+			"ID": "20230429115527-wfbg55f",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20230429115527-wfbg55f",
+				"updated": "20261217152626"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "資料倉庫"
+				}
+			]
+		},
+		{
+			"ID": "20230429115527-yhcnfl4",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20230429115527-yhcnfl4",
+				"updated": "20261217152626"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "金鑰"
+				}
+			]
+		},
+		{
+			"ID": "20230429115527-mm605dn",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230429115527-mm605dn",
+				"updated": "20261217152626"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "資料倉庫金鑰用於加密快照。多台裝置同步時要用同一把金鑰，可以從另一台裝置匯入，也可以用相同的密碼短語生成。詳見"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20220722002508-jixu469",
+					"TextMarkBlockRefSubtype": "s",
+					"TextMarkTextContent": "初始化金鑰"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "。請把它和加密筆記本的主密碼分開保管。"
+				}
+			]
+		},
+		{
+			"ID": "20230429115527-iafj3ly",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20230429115527-iafj3ly",
+				"updated": "20230429115527"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "本地快照"
+				}
+			]
+		},
+		{
+			"ID": "20230429115527-gqi2gth",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230429115527-gqi2gth",
+				"updated": "20230429115527"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "儲存在本地裝置上的資料快照。"
+				}
+			]
+		},
+		{
+			"ID": "20230429115527-nmj9453",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20230429115527-nmj9453",
+				"updated": "20230429115527"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "本地標記的快照"
+				}
+			]
+		},
+		{
+			"ID": "20230429115527-jm8h91v",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230429115527-jm8h91v",
+				"updated": "20230429115527"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "給本機快照加一個便於辨認的標記，比如「整理筆記前」，以後就容易找到它。"
+				}
+			]
+		},
+		{
+			"ID": "20230429115527-ugeqhhb",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20230429115527-ugeqhhb",
+				"updated": "20230429115527"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "雲端快照"
+				}
+			]
+		},
+		{
+			"ID": "20230429115527-d5adyki",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230429115527-d5adyki",
+				"updated": "20230429115527"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "儲存在雲端儲存空間的資料快照。"
+				}
+			]
+		},
+		{
+			"ID": "20230429115527-42pg7df",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20230429115527-42pg7df",
+				"updated": "20230429115527"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "雲端標記的快照"
+				}
+			]
+		},
+		{
+			"ID": "20230429115527-guua5dg",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230429115527-guua5dg",
+				"updated": "20230429115527"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "把本機標記的快照上傳到雲端，就有了一份雲端備份。"
+				}
+			]
+		},
+		{
+			"ID": "20230429115527-imhpeay",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20230429115527-imhpeay",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "介面"
+				}
+			]
+		},
+		{
+			"ID": "20230429115527-sy9uq4j",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20230429115527-sy9uq4j",
+				"updated": "20230429115527"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "停靠欄"
+				}
+			]
+		},
+		{
+			"ID": "20230429115527-s4n5iji",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230429115527-s4n5iji",
+				"updated": "20230429115527"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "停靠欄位於主介面的左側、右側和底部，其中的圖示用來開啟或收起面板。"
+				}
+			]
+		},
+		{
+			"ID": "20230429115527-fcbx6ig",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20230429115527-fcbx6ig",
+				"updated": "20260426180217"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "面板"
+				}
+			]
+		},
+		{
+			"ID": "20230429115527-64gzr7x",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230429115527-64gzr7x",
+				"updated": "20260426180217"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "從停靠欄開啟的區域，比如文件樹、大綱和反向連結。"
+				}
+			]
+		},
+		{
+			"ID": "20230429115527-oih6gdv",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20230429115527-oih6gdv",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "分頁"
+				}
+			]
+		},
+		{
+			"ID": "20230429115527-52jwrkc",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230429115527-52jwrkc",
+				"updated": "20230429115527"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "在同一個視窗裡，可以用分頁切換文件、PDF、搜尋結果等。"
+				}
+			]
+		},
+		{
+			"ID": "20230429115527-xmzzd5f",
+			"Type": "NodeHeading",
+			"HeadingLevel": 4,
+			"Properties": {
+				"id": "20230429115527-xmzzd5f",
+				"updated": "20230429115527"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "編輯器分頁"
+				}
+			]
+		},
+		{
+			"ID": "20230429115527-p4hnfk8",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230429115527-p4hnfk8",
+				"updated": "20230429115527"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "在這裡閱讀和編輯文件。"
+				}
+			]
+		},
+		{
+			"ID": "20230429115527-4qzwtni",
+			"Type": "NodeHeading",
+			"HeadingLevel": 4,
+			"Properties": {
+				"id": "20230429115527-4qzwtni",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "PDF 分頁"
+				}
+			]
+		},
+		{
+			"ID": "20230429115527-0v1vlao",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230429115527-0v1vlao",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "在這裡閱讀 PDF、加上標註，或將標註引用複製到筆記中。"
+				}
+			]
+		},
+		{
+			"ID": "20230429115527-w2w1b9g",
+			"Type": "NodeHeading",
+			"HeadingLevel": 4,
+			"Properties": {
+				"id": "20230429115527-w2w1b9g",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "搜尋分頁"
+				}
+			]
+		},
+		{
+			"ID": "20230429115527-gkhm2ak",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230429115527-gkhm2ak",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "將搜尋結果留在一個分頁裡，切換到文件寫筆記，再切回來繼續尋找。"
+				}
+			]
+		},
+		{
+			"ID": "20230429115527-4jd4m98",
+			"Type": "NodeHeading",
+			"HeadingLevel": 4,
+			"Properties": {
+				"id": "20230429115527-4jd4m98",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "間隔重複分頁"
+				}
+			]
+		},
+		{
+			"ID": "20230429115527-aw8shk7",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230429115527-aw8shk7",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "在獨立分頁中複習閃卡。切到其他文件後，可以回到原來的複習進度。"
+				}
+			]
+		},
+		{
+			"ID": "20230429115527-fa5g1fg",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20230429115527-fa5g1fg",
+				"updated": "20260930224728"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "視窗"
+				}
+			]
+		},
+		{
+			"ID": "20230429115527-xozwhac",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230429115527-xozwhac",
+				"updated": "20230429115527"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "把分頁移到獨立視窗，可以對照兩篇文件。置頂後，這個視窗會一直顯示在其他視窗上方。"
+				}
+			]
+		},
+		{
+			"ID": "20230429115527-89940fz",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20230429115527-89940fz",
+				"updated": "20230429115527"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "佈局"
+				}
+			]
+		},
+		{
+			"ID": "20230429115527-a6wzl4m",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230429115527-a6wzl4m",
+				"updated": "20230429115527"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "停靠欄、分頁和面板的排列方式組成了版面配置。可以在左上角的工作空間選單中儲存和切換版面配置。"
+				}
+			]
+		},
+		{
+			"ID": "20230429115527-jjq4vik",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20230429115527-jjq4vik",
+				"updated": "20261024163828"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "區塊標"
+				}
+			]
+		},
+		{
+			"ID": "20230429115527-1ghs629",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230429115527-1ghs629",
+				"updated": "20261024163828"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "區塊標是內容區塊前方的圖示。在大綱、反向連結等面板裡，將滑鼠移到區塊標上可預覽對應的內容。"
+				}
+			]
+		},
+		{
+			"ID": "20230429115527-o2we8gd",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230429115527-o2we8gd",
+				"updated": "20260730184353"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "若要檢視上下文，按住 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Ctrl"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 點選區塊標，就能在分頁中開啟原文。macOS 上按住 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "⌘"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 點選。"
+				}
+			]
+		},
+		{
+			"ID": "20260614111508-hyrjbqs",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20260614111508-hyrjbqs",
+				"updated": "20261024161440"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "集市"
+				}
+			]
+		},
+		{
+			"ID": "20260614111508-fegr1zs",
+			"Type": "NodeBlockquote",
+			"Properties": {
+				"id": "20260614111508-fegr1zs",
+				"updated": "20261024161440"
+			},
+			"Children": [
+				{
+					"Type": "NodeBlockquoteMarker",
+					"Data": "\u003e"
+				}
+			]
+		},
+		{
+			"ID": "20260614111508-asmiekc",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260614111508-asmiekc",
+				"updated": "20260809232000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "在集市裡可以搜尋、安裝和更新社群提供的外掛、主題、圖示、範本和小工具。"
+				}
+			]
+		},
+		{
+			"ID": "20260614111508-h3us19q",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20260614111508-h3us19q",
+				"updated": "20260614111508"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "收集箱"
+				}
+			]
+		},
+		{
+			"ID": "20260614111508-5zfdv6g",
+			"Type": "NodeBlockquote",
+			"Properties": {
+				"id": "20260614111508-5zfdv6g",
+				"updated": "20260614111508"
+			},
+			"Children": [
+				{
+					"Type": "NodeBlockquoteMarker",
+					"Data": "\u003e"
+				}
+			]
+		},
+		{
+			"ID": "20260614111508-ygdjeul",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260614111508-ygdjeul",
+				"updated": "20260614111508"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "訂閱後，可以透過微信或 API 把資料暫存到雲端收件箱，再從收件箱面板轉入筆記。"
+				}
+			]
+		},
+		{
+			"ID": "20260614111508-7otqkx3",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20260614111508-7otqkx3",
+				"updated": "20261128162557"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "閃卡"
+				}
+			]
+		},
+		{
+			"ID": "20260614111508-zw53p6s",
+			"Type": "NodeBlockquote",
+			"Properties": {
+				"id": "20260614111508-zw53p6s",
+				"updated": "20260614111508"
+			},
+			"Children": [
+				{
+					"Type": "NodeBlockquoteMarker",
+					"Data": "\u003e"
+				}
+			]
+		},
+		{
+			"ID": "20260614111508-sef3t3q",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260614111508-sef3t3q",
+				"updated": "20261128162031"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "閃卡是用來複習的卡片。你可以直接用內容區塊製卡，也可以用卡片來源和範本生成不同題型。每次複習時的評分會影響下次複習時間。"
+				}
+			]
+		},
+		{
+			"ID": "20260614111508-gqxf0f5",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20260614111508-gqxf0f5",
+				"updated": "20261024161440"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "命令面板"
+				}
+			]
+		},
+		{
+			"ID": "20260614111508-u5rg5cf",
+			"Type": "NodeBlockquote",
+			"Properties": {
+				"id": "20260614111508-u5rg5cf",
+				"updated": "20260614111508"
+			},
+			"Children": [
+				{
+					"Type": "NodeBlockquoteMarker",
+					"Data": "\u003e"
+				}
+			]
+		},
+		{
+			"ID": "20260614111508-3gu2eju",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260614111508-3gu2eju",
+				"updated": "20261024161440"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "在命令面板中輸入關鍵詞，可以查詢並執行目前可用的命令。預設按 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Alt"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "+"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Shift"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "+"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "P"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 開啟，macOS 用 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Option"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "+"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Shift"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "+"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "P"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "。"
+				}
+			]
+		},
+		{
+			"ID": "20230429115527-roo52g3",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20230429115527-roo52g3",
+				"updated": "20261024161440"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "其他"
+				}
+			]
+		},
+		{
+			"ID": "20230429115527-zoaurau",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20230429115527-zoaurau",
+				"updated": "20260614111516"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "伺服"
+				}
+			]
+		},
+		{
+			"ID": "20230429115527-e4gh1tt",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230429115527-e4gh1tt",
+				"updated": "20230429115652"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "伺服是指思源核心提供的存取服務。啟用後，可以"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20211226122523-rl8356a",
+					"TextMarkBlockRefSubtype": "s",
+					"TextMarkTextContent": "在瀏覽器中開啟思源"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "。"
+				}
+			]
+		},
+		{
+			"ID": "20260614111516-8op2j24",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20260614111516-8op2j24",
+				"updated": "20261024161440"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "內核"
+				}
+			]
+		},
+		{
+			"ID": "20260614111516-ms7zh4q",
+			"Type": "NodeBlockquote",
+			"Properties": {
+				"id": "20260614111516-ms7zh4q",
+				"updated": "20261024161440"
+			},
+			"Children": [
+				{
+					"Type": "NodeBlockquoteMarker",
+					"Data": "\u003e"
+				}
+			]
+		},
+		{
+			"ID": "20260614111516-jaeybfl",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260614111516-jaeybfl",
+				"updated": "20260614111516"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "核心負責讀寫筆記、建立搜尋索引、同步和備份。桌面版和行動版都內建了核心。用 Docker 部署時，核心在容器裡執行。"
+				}
+			]
+		},
+		{
+			"ID": "20260614111516-xaresom",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20260614111516-xaresom",
+				"updated": "20260614111516"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "工作空間"
+				}
+			]
+		},
+		{
+			"ID": "20260614111516-264i0vw",
+			"Type": "NodeBlockquote",
+			"Properties": {
+				"id": "20260614111516-264i0vw",
+				"updated": "20260614111516"
+			},
+			"Children": [
+				{
+					"Type": "NodeBlockquoteMarker",
+					"Data": "\u003e"
+				}
+			]
+		},
+		{
+			"ID": "20260614111516-bb2sqqp",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260614111516-bb2sqqp",
+				"updated": "20260614111516"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "工作空間是存放筆記本、文件、資源檔案、設定和歷史記錄的資料夾。每個工作空間都有自己的資料夾，一次只能由一個核心開啟。"
+				}
+			]
+		}
+	]
+}

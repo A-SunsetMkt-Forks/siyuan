@@ -1,0 +1,941 @@
+{
+	"ID": "20230106101434-e6g4av3",
+	"Spec": "2",
+	"Type": "NodeDocument",
+	"Properties": {
+		"id": "20230106101434-e6g4av3",
+		"title": "工作空间",
+		"type": "doc",
+		"updated": "20261211132203"
+	},
+	"Children": [
+		{
+			"ID": "20230106101434-otjrwff",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20230106101434-otjrwff",
+				"updated": "20261211132203"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "概述"
+				}
+			]
+		},
+		{
+			"ID": "20230106102148-fhchfw0",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230106102148-fhchfw0",
+				"updated": "20261211132203"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "工作空间是思源用来保存笔记的文件夹。与这些笔记有关的附件、历史和设置也保存在这里。"
+				}
+			]
+		},
+		{
+			"ID": "20261128144423-ktjk8bk",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128144423-ktjk8bk",
+				"updated": "20261128144423"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "只想给笔记分类，用笔记本和文档就够了。如果希望工作笔记和个人笔记各有一套设置和历史，可以建两个工作空间。"
+				}
+			]
+		},
+		{
+			"ID": "20230106102403-hass9ht",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20230106102403-hass9ht",
+				"updated": "20230106102404"
+			},
+			"Children": [
+				{
+					"ID": "20230106102404-3sbp4dm",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20230106102404-3sbp4dm",
+						"updated": "20230106102404"
+					},
+					"Children": [
+						{
+							"ID": "20230106102404-herwk9b",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230106102404-herwk9b",
+								"updated": "20230106102404"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "每个工作空间都有独立的文件夹，切换时不会搬动笔记"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20230106102409-dkh9txo",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20230106102409-dkh9txo"
+					},
+					"Children": [
+						{
+							"ID": "20230106102409-rwz43qi",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230106102409-rwz43qi",
+								"updated": "20230106102430"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "同一个工作空间同一时间只能由一个内核使用"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20230109113547-eg7zbrh",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20230109113547-eg7zbrh",
+				"updated": "20261128144607"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "切换工作空间"
+				}
+			]
+		},
+		{
+			"ID": "20230106104300-j6nj9t2",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20230106104300-j6nj9t2",
+				"updated": "20261128144607"
+			},
+			"Children": [
+				{
+					"ID": "20230109113554-izjti9n",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20230109113554-izjti9n",
+						"updated": "20261128144607"
+					},
+					"Children": [
+						{
+							"ID": "20230109113554-4ie5f15",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230109113554-4ie5f15",
+								"updated": "20230109113624"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "桌面端可以在顶栏左侧下拉菜单中打开多个工作空间"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20230109113624-du5o3e3",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20230109113624-du5o3e3",
+						"updated": "20261016112115"
+					},
+					"Children": [
+						{
+							"ID": "20230109113624-zjqzh5l",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230109113624-zjqzh5l",
+								"updated": "20261016112115"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "移动端在 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "更多"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "工作空间"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " 中选择要切换的工作空间。要新建、打开或移除工作空间，选择 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "管理"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20261128144423-g15hm6g",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128144423-g15hm6g",
+				"updated": "20261128144423"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "移动端确认切换后，重新打开思源即可进入所选工作空间。"
+				}
+			]
+		},
+		{
+			"ID": "20261021005120-0xuqr9x",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20261021005120-0xuqr9x",
+				"updated": "20261021005205"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "重命名工作空间"
+				}
+			]
+		},
+		{
+			"ID": "20261021005120-1ud2lka",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261021005120-1ud2lka",
+				"updated": "20261021005205"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "桌面端用文件夹名称作为工作空间名称。要改名，请先找到对应的文件夹，退出思源后再修改。"
+				}
+			]
+		},
+		{
+			"ID": "20261021005120-ikv9o1k",
+			"Type": "NodeList",
+			"ListData": {
+				"Typ": 1,
+				"Tight": true,
+				"Start": 1,
+				"Delimiter": 46
+			},
+			"Properties": {
+				"id": "20261021005120-ikv9o1k",
+				"updated": "20261021005205"
+			},
+			"Children": [
+				{
+					"ID": "20261021005120-s32od39",
+					"Type": "NodeListItem",
+					"ListData": {
+						"Typ": 1,
+						"Tight": true,
+						"Start": 1,
+						"Delimiter": 46,
+						"Padding": 3,
+						"Marker": "MS4=",
+						"Num": 1
+					},
+					"Properties": {
+						"id": "20261021005120-s32od39",
+						"updated": "20261021005205"
+					},
+					"Children": [
+						{
+							"ID": "20261021005120-wsx1xif",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20261021005120-wsx1xif",
+								"updated": "20261021005205"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "在顶栏左侧菜单的 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "工作空间"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " 中找到目标工作空间，选择 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "打开文件位置"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " 定位文件夹"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20261021005120-0e41art",
+					"Type": "NodeListItem",
+					"ListData": {
+						"Typ": 1,
+						"Tight": true,
+						"Start": 1,
+						"Delimiter": 46,
+						"Padding": 3,
+						"Marker": "Mi4=",
+						"Num": 2
+					},
+					"Properties": {
+						"id": "20261021005120-0e41art",
+						"updated": "20261021005205"
+					},
+					"Children": [
+						{
+							"ID": "20261021005120-64xfsvm",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20261021005120-64xfsvm",
+								"updated": "20261021005205"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "通过顶栏左侧菜单的 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "退出应用"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " 安全退出思源，并等待对应内核进程退出"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20261021005120-qupvt7n",
+					"Type": "NodeListItem",
+					"ListData": {
+						"Typ": 1,
+						"Tight": true,
+						"Start": 1,
+						"Delimiter": 46,
+						"Padding": 3,
+						"Marker": "My4=",
+						"Num": 3
+					},
+					"Properties": {
+						"id": "20261021005120-qupvt7n",
+						"updated": "20261021005205"
+					},
+					"Children": [
+						{
+							"ID": "20261021005120-rkwidxb",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20261021005120-rkwidxb",
+								"updated": "20261021005205"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "在文件管理器中修改工作空间文件夹的名称，保留其中所有文件和子文件夹"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20261021005120-ej3b7z0",
+					"Type": "NodeListItem",
+					"ListData": {
+						"Typ": 1,
+						"Tight": true,
+						"Start": 1,
+						"Delimiter": 46,
+						"Padding": 3,
+						"Marker": "NC4=",
+						"Num": 4
+					},
+					"Properties": {
+						"id": "20261021005120-ej3b7z0",
+						"updated": "20261021005205"
+					},
+					"Children": [
+						{
+							"ID": "20261021005120-gq5txtx",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20261021005120-gq5txtx",
+								"updated": "20261021005205"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "重新启动思源，在工作空间选择窗口中选择改名后的文件夹；如果已进入其他工作空间，可通过顶栏左侧菜单的 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "工作空间"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "新建 / 打开"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " 选择该文件夹"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20261021005120-o2wlq3z",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261021005120-o2wlq3z",
+				"updated": "20261021005205"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "仅关闭窗口或打开另一个工作空间，不一定会退出原工作空间。如果使用 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "--workspace"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 参数指定了工作空间，请在重新启动前将启动命令或快捷方式中的路径更新为改名后的路径。"
+				}
+			]
+		},
+		{
+			"ID": "20261128144423-z7qb6oz",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128144423-z7qb6oz",
+				"updated": "20261128144423"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "退出无响应时"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20261105180144-xp0kbf6",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261105180144-xp0kbf6",
+				"updated": "20261128144423"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "桌面端退出时，如果窗口长时间无响应，可以继续等待或确认退出。确认退出可能丢失尚未发送到内核的修改。只有本机内核正常退出，窗口才会关闭。如果退出失败，可以重试。断开远程连接不会停止远程内核。"
+				}
+			]
+		},
+		{
+			"ID": "20261128144423-laadm6z",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128144423-laadm6z",
+				"updated": "20261128144423"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "参考：为工作空间设置启动入口"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20230109113909-5dp3vml",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230109113909-5dp3vml",
+				"updated": "20261128144607"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "经常切换工作空间时，可以给每个工作空间建一个快捷方式，分别加上 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "--workspace=&quot;工作空间绝对路径&quot;"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 或 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "--workspace &quot;工作空间绝对路径&quot;"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "。在 Windows 上，打开快捷方式的属性，在「目标」末尾加一个空格，再填入参数，例如 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "--workspace=&quot;F:\\SiYuan&quot;"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "。还可以用 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "--port=12345"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 指定内核端口。"
+				}
+			]
+		},
+		{
+			"ID": "20230106104118-wtvw42w",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20230106104118-wtvw42w",
+				"updated": "20261128144423"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "参考：工作空间目录"
+				}
+			]
+		},
+		{
+			"ID": "20230106103624-ueba648",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230106103624-ueba648",
+				"updated": "20230106103649"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "工作空间里主要有以下文件和文件夹。"
+				}
+			]
+		},
+		{
+			"ID": "20230106103650-61q8v8i",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20230106103650-61q8v8i",
+				"updated": "20230106104112"
+			},
+			"Children": [
+				{
+					"ID": "20230106103705-pkx4x41",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20230106103705-pkx4x41",
+						"updated": "20230106103705"
+					},
+					"Children": [
+						{
+							"ID": "20230106103705-00g0plf",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230106103705-00g0plf",
+								"updated": "20230106103718"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "conf"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​ 用于保存工作空间配置"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20230106103718-oib4hy1",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20230106103718-oib4hy1"
+					},
+					"Children": [
+						{
+							"ID": "20230106103718-0adtij4",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230106103718-0adtij4",
+								"updated": "20230106103744"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "corrupted"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​ 用于保存已经损坏的数据文件"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20230106103744-8u9ew8y",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20230106103744-8u9ew8y"
+					},
+					"Children": [
+						{
+							"ID": "20230106103744-93cbakm",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230106103744-93cbakm",
+								"updated": "20230106103930"
+							},
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "data"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " 保存笔记和附件，详见"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "block-ref",
+									"TextMarkBlockRefID": "20210428213927-rbcfx2y",
+									"TextMarkBlockRefSubtype": "s",
+									"TextMarkTextContent": "数据目录结构"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20230106103839-9csp7l8",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20230106103839-9csp7l8"
+					},
+					"Children": [
+						{
+							"ID": "20230106103839-0pp1p1g",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230106103839-0pp1p1g",
+								"updated": "20230106103951"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "history"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​ 用于保存文件历史"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20230106103948-9qgwhg5",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20230106103948-9qgwhg5"
+					},
+					"Children": [
+						{
+							"ID": "20230106103948-dp7uyzl",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230106103948-dp7uyzl",
+								"updated": "20230106104007"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "repo"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​ 用于保存数据仓库数据"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20230106104007-r35r46f",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20230106104007-r35r46f"
+					},
+					"Children": [
+						{
+							"ID": "20230106104007-y85brhy",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230106104007-y85brhy",
+								"updated": "20230106104035"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "temp"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​ 用于保存运行时所需的临时文件"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20230106104045-554cvut",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20230106104045-554cvut",
+						"updated": "20230106104112"
+					},
+					"Children": [
+						{
+							"ID": "20230106104045-in5r3ot",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230106104045-in5r3ot",
+								"updated": "20230106104112"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": ".lock"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​ 内核进程启动后会创建该文件，用于锁定工作空间"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20260917190844-hvlz04n",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260917190844-hvlz04n",
+				"updated": "20260918195936"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "第三方主题和图标包分别保存在 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "data/themes/"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 和 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "data/icons/"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "，会参与同步和快照。每台设备选用的外观只记录在本机的 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "conf/conf.json"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 中。内置主题和图标不参与同步。"
+				}
+			]
+		},
+		{
+			"ID": "20261030093418-iki0mer",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261030093418-iki0mer",
+				"updated": "20261030093418"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "如果上次操作意外中断，而你后来又改动、移动或删除了文件，思源启动时会保留文件的最新状态，已删除的文档也不会重新出现。恢复记录保存在 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "conf/document-source-recovery/"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "，无需手动清理。遇到文件无法访问、格式不受支持或认证失败时，思源会提示错误并保留原始数据。"
+				}
+			]
+		}
+	]
+}

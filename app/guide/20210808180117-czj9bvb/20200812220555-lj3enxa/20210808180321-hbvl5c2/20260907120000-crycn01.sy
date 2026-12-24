@@ -1,0 +1,2075 @@
+{
+	"ID": "20260907120000-crycn01",
+	"Spec": "2",
+	"Type": "NodeDocument",
+	"Properties": {
+		"id": "20260907120000-crycn01",
+		"title": "加密笔记本",
+		"type": "doc",
+		"updated": "20261217152626"
+	},
+	"Children": [
+		{
+			"ID": "20260907120000-cn00001",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20260907120000-cn00001",
+				"updated": "20261012014930"
+			},
+			"HeadingLevel": 2,
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "概述"
+				}
+			]
+		},
+		{
+			"ID": "20260907120000-cn00002",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260907120000-cn00002",
+				"updated": "20260907120000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "日记、客户资料等敏感内容可以放进加密笔记本。思源会加密保存文档、资源文件及其原始文件名、数据库定义和搜索索引。笔记本锁定后，需要输入主密码才能打开。"
+				}
+			]
+		},
+		{
+			"ID": "20260907120000-cn00003",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20260907120000-cn00003",
+				"updated": "20261128145920"
+			},
+			"HeadingLevel": 2,
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "使用前须知"
+				}
+			]
+		},
+		{
+			"ID": "20260907120000-cn00004",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20260907120000-cn00004",
+				"updated": "20261128145920"
+			},
+			"Children": [
+				{
+					"ID": "20260907120000-cn00005",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260907120000-cn00005",
+						"updated": "20260908100000"
+					},
+					"Children": [
+						{
+							"ID": "20260907120000-cn00006",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260907120000-cn00006",
+								"updated": "20260908100000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "主密码无法找回。忘记主密码后，任何人都无法恢复内容"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20260907120000-cn00007",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260907120000-cn00007",
+						"updated": "20260908100000"
+					},
+					"Children": [
+						{
+							"ID": "20260907120000-cn00008",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260907120000-cn00008",
+								"updated": "20260908100000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "恢复数据通常还需要与主密码匹配的密钥备份。请分开保管，两者不能互相替代"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20260907120000-cn00009",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260907120000-cn00009",
+						"updated": "20260908100000"
+					},
+					"Children": [
+						{
+							"ID": "20260907120000-cn00010",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260907120000-cn00010",
+								"updated": "20260908100000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "笔记本解锁后，已获授权的插件、API、MCP 工具和 AI 智能体都能读取其中的内容"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20260908150000-cnrev03",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260908150000-cnrev03",
+						"updated": "20260908150000"
+					},
+					"Children": [
+						{
+							"ID": "20260908150000-cnrev04",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260908150000-cnrev04",
+								"updated": "20260908150000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "即使已锁定，笔记本名称、目录结构、文件数量和大小、修改时间、资源文件扩展名等信息仍可能可见"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20260908150000-cnrev05",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260908150000-cnrev05",
+						"updated": "20260908150000"
+					},
+					"Children": [
+						{
+							"ID": "20260908150000-cnrev06",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260908150000-cnrev06",
+								"updated": "20260908150000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "锁定时，思源会尽量清除明文缓存和临时文件，但系统交换区、休眠文件、崩溃转储或磁盘快照中可能仍有副本。导出的文件、剪贴板内容、截图和打印件需要自行保管"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20260907120000-cn00011",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20260907120000-cn00011",
+				"updated": "20261128145920"
+			},
+			"HeadingLevel": 2,
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "启用并创建"
+				}
+			]
+		},
+		{
+			"ID": "20260907120000-cn00012",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260907120000-cn00012",
+				"updated": "20260908150000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "在 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "设置"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "鉴权"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "加密笔记本"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 中开启「启用加密笔记本」，设置主密码并确认风险提示。建议用密码管理器生成并保存至少 12 位的密码，混合使用大小写字母、数字和符号。"
+				}
+			]
+		},
+		{
+			"ID": "20260907120000-cn00013",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20260907120000-cn00013",
+				"updated": "20260908100000"
+			},
+			"Children": [
+				{
+					"ID": "20260907120000-cn00014",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260907120000-cn00014",
+						"updated": "20260908100000"
+					},
+					"Children": [
+						{
+							"ID": "20260907120000-cn00015",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260907120000-cn00015",
+								"updated": "20260908100000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "启用后立即导出密钥备份，并在工作空间之外保存一份独立副本"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20260907120000-cn00016",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260907120000-cn00016",
+						"updated": "20260908100000"
+					},
+					"Children": [
+						{
+							"ID": "20260907120000-cn00017",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260907120000-cn00017",
+								"updated": "20260908100000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "桌面端前往 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "文档"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "更多"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "新建加密笔记本"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20260907120000-cn00018",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260907120000-cn00018",
+						"updated": "20260908100000"
+					},
+					"Children": [
+						{
+							"ID": "20260907120000-cn00019",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260907120000-cn00019",
+								"updated": "20260908100000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "移动端前往 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "右侧栏"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "创建"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "新建加密笔记本"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20260907120000-cn00020",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260907120000-cn00020",
+						"updated": "20260908100000"
+					},
+					"Children": [
+						{
+							"ID": "20260907120000-cn00021",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260907120000-cn00021",
+								"updated": "20260908100000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "输入笔记本名称和主密码。创建后，笔记本会自动打开"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20261128145745-f9v05gv",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128145745-f9v05gv",
+				"updated": "20261128145745"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "存入敏感资料前，可以先写一条测试笔记，关闭笔记本，再用主密码打开，确认笔记还在。"
+				}
+			]
+		},
+		{
+			"ID": "20260907120000-cn00022",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20260907120000-cn00022",
+				"updated": "20261128145920"
+			},
+			"HeadingLevel": 2,
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "解锁和锁定"
+				}
+			]
+		},
+		{
+			"ID": "20260907120000-cn00023",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20260907120000-cn00023",
+				"updated": "20261128145920"
+			},
+			"Children": [
+				{
+					"ID": "20260907120000-cn00024",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260907120000-cn00024",
+						"updated": "20260908100000"
+					},
+					"Children": [
+						{
+							"ID": "20260907120000-cn00025",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260907120000-cn00025",
+								"updated": "20260908100000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "在「已关闭的笔记本」中选择要打开的笔记本，输入主密码即可解锁。想从文档树直接打开，可以在 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "设置"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "鉴权"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "加密笔记本"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " 中开启「锁定后仍在文档树显示」。锁定后，笔记本在树中的位置可能会变"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20260907120000-cn00026",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260907120000-cn00026",
+						"updated": "20261128145920"
+					},
+					"Children": [
+						{
+							"ID": "20260907120000-cn00027",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260907120000-cn00027",
+								"updated": "20261128145745"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "关闭笔记本就会锁定。思源会先保存编辑内容和文件历史，等待正在进行的任务结束或将其取消"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20261220202648-6wo2beo",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20261220202648-6wo2beo",
+						"updated": "20261220202648"
+					},
+					"Children": [
+						{
+							"ID": "20261220202648-h5n5ytw",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20261220202648-h5n5ytw",
+								"updated": "20261220202648"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "在 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "设置"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "快捷键"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "通用"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "锁定所有加密笔记本"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " 中绑定快捷键，即可同时锁定当前工作空间的所有加密笔记本，包括已展开或有文档打开的笔记本"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20260907120000-cn00028",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260907120000-cn00028",
+						"updated": "20260908100000"
+					},
+					"Children": [
+						{
+							"ID": "20260907120000-cn00029",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260907120000-cn00029",
+								"updated": "20260908100000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "应用重启后，所有加密笔记本均保持锁定，需要重新输入主密码"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20260907120000-cn00030",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260907120000-cn00030",
+				"updated": "20260908150000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "在 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "设置"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "鉴权"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "加密笔记本"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 中可以设置闲置多少分钟后自动锁定。只要在当前工作空间中操作，所有已解锁的笔记本都会重新计时。后台同步和索引不会影响计时。设为 0 可关闭自动锁定。"
+				}
+			]
+		},
+		{
+			"ID": "20261128145745-q89yj4l",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128145745-q89yj4l",
+				"updated": "20261217152626"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "如何恢复数据？"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20261128145745-t4gzcvo",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128145745-t4gzcvo",
+				"updated": "20261217152626"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "如果误改或误删了内容，先保留现有数据。解锁后，在"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20210615211733-v6rzowm",
+					"TextMarkBlockRefSubtype": "s",
+					"TextMarkTextContent": "数据历史"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "中查看文件历史或快照，确认恢复范围。要恢复整个已删除的笔记本，还需要匹配的密钥备份和主密码。"
+				}
+			]
+		},
+		{
+			"ID": "20261128145745-zu4f6gh",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128145745-zu4f6gh",
+				"updated": "20261217152626"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "如果本机丢失了密钥配置，请按"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20260907120000-cn00031",
+					"TextMarkBlockRefSubtype": "s",
+					"TextMarkTextContent": "主密码和密钥备份"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "中的说明导入密钥备份，再用对应的主密码解锁。"
+				}
+			]
+		},
+		{
+			"ID": "20261128145745-vywt45q",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128145745-vywt45q",
+				"updated": "20261128145745"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "暂时无法解锁时，可以先"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20260925180231-wqj5mq8",
+					"TextMarkBlockRefSubtype": "s",
+					"TextMarkTextContent": "归档锁定的笔记本"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "。移出笔记本会影响其他同步设备。找回原来的主密码和密钥后，再到独立的工作空间恢复。"
+				}
+			]
+		},
+		{
+			"ID": "20261217151738-ipt24p9",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261217151738-ipt24p9",
+				"updated": "20261217151804"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "忘记主密码怎么办？"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20261217151738-1ceh8el",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261217151738-1ceh8el",
+				"updated": "20261217151804"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "思源无法找回主密码。同一工作空间里的加密笔记本共用一个主密码，新建加密笔记本也需要输入这个密码。新密码无法解锁原来的笔记本。"
+				}
+			]
+		},
+		{
+			"ID": "20261217151738-v6uexxj",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20261217151738-v6uexxj",
+				"updated": "20261217151804"
+			},
+			"Children": [
+				{
+					"ID": "20261217151738-7y58vvy",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20261217151738-7y58vvy",
+						"updated": "20261217151804"
+					},
+					"Children": [
+						{
+							"ID": "20261217151738-og4vuod",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20261217151738-og4vuod",
+								"updated": "20261217151804"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "如果这个工作空间从未关联过同步，请先"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "block-ref",
+									"TextMarkBlockRefID": "20260925180231-wqj5mq8",
+									"TextMarkBlockRefSubtype": "s",
+									"TextMarkTextContent": "归档并移出"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "所有加密笔记本和相关恢复数据，这一步无需输入主密码。确认移出前，请把归档保存到工作空间外。移出后，停用再重新启用加密功能，就可以设置新主密码"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20261217151738-nxsuvk0",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20261217151738-nxsuvk0",
+						"updated": "20261217151804"
+					},
+					"Children": [
+						{
+							"ID": "20261217151738-4m7hn5v",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20261217151738-4m7hn5v",
+								"updated": "20261217151804"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "如果这个工作空间关联过同步，即使暂停同步或清除同步配置，也无法停用加密功能。请保留原工作空间，另建一个独立的工作空间，在那里启用加密功能并设置新主密码。如需同步，请使用另一个云端同步目录"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20260907120000-cn00031",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20260907120000-cn00031",
+				"updated": "20260908150000"
+			},
+			"HeadingLevel": 2,
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "主密码和密钥备份"
+				}
+			]
+		},
+		{
+			"ID": "20260907120000-cn00032",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20260907120000-cn00032",
+				"updated": "20260908150000"
+			},
+			"Children": [
+				{
+					"ID": "20260907120000-cn00033",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260907120000-cn00033",
+						"updated": "20260908100000"
+					},
+					"Children": [
+						{
+							"ID": "20260907120000-cn00034",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260907120000-cn00034",
+								"updated": "20260908100000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "所有加密笔记本共用一个主密码，但每个笔记本使用独立的数据密钥。解锁一个笔记本不会解锁其他笔记本"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20260907120000-cn00035",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260907120000-cn00035",
+						"updated": "20260908150000"
+					},
+					"Children": [
+						{
+							"ID": "20260907120000-cn00036",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260907120000-cn00036",
+								"updated": "20260908150000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "修改主密码前，请关闭所有加密笔记本。新密码用来保护原有的数据密钥，文档不会重新加密。思源会更新工作空间中的密钥备份，请立即另行导出一份"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20260908150000-cnrev09",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260908150000-cnrev09",
+						"updated": "20260908150000"
+					},
+					"Children": [
+						{
+							"ID": "20260908150000-cnrev10",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260908150000-cnrev10",
+								"updated": "20260908150000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "如果他人同时拿到旧密码和保留旧密钥信息的同步副本、备份或快照，仍可能读到使用同一数据密钥的内容。怀疑旧密码泄露时，请把内容导出为明文，导入新建的加密笔记本。确认迁移成功后，安全删除明文文件"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20260907120000-cn00037",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260907120000-cn00037",
+						"updated": "20260908100000"
+					},
+					"Children": [
+						{
+							"ID": "20260907120000-cn00038",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260907120000-cn00038",
+								"updated": "20260908100000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "如果思源提示需要恢复配置，请导入密钥备份并输入对应的主密码。备份中不含主密码"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20260908150000-cnrev11",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260908150000-cnrev11",
+						"updated": "20260908150000"
+					},
+					"Children": [
+						{
+							"ID": "20260908150000-cnrev12",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260908150000-cnrev12",
+								"updated": "20260908150000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "思源能检查备份是否完整，但无法判断哪份最新。请在工作空间外按日期保存各版密钥备份"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20260907120000-cn00039",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260907120000-cn00039",
+						"updated": "20260908100000"
+					},
+					"Children": [
+						{
+							"ID": "20260907120000-cn00040",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260907120000-cn00040",
+								"updated": "20260908100000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "只要还有加密笔记本，或恢复历史数据仍需当前密钥，就不能停用加密功能。关联过同步的工作空间也不能停用，即使暂停同步或清除同步配置也一样"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20260907120000-cn00041",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260907120000-cn00041",
+				"updated": "20260907120000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "在 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "设置"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "鉴权"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "加密笔记本"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 中可以修改主密码、导出或导入密钥备份。"
+				}
+			]
+		},
+		{
+			"ID": "20261012014537-7v78dj5",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261012014537-7v78dj5",
+				"updated": "20261017144106"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "附件"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20260928150000-41vn6sb",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260928150000-41vn6sb",
+				"updated": "20260928150000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "把普通笔记本中的内容粘贴到已解锁的加密笔记本时，思源会为本地附件创建加密副本，并更新粘贴内容里的链接。原附件保持不变。同一加密笔记本内的附件可以直接复用。如果复制失败，粘贴会中止。选择「打开文件位置」时，看到的是临时解密的副本。"
+				}
+			]
+		},
+		{
+			"ID": "20261017144106-76oanrr",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261017144106-76oanrr",
+				"updated": "20261128145920"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "清理未引用资源"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20261017144106-kp6get0",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261017144106-kp6get0",
+				"updated": "20261128145920"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "全局清理会跳过加密笔记本。单独清理时，思源只检查当前笔记本。只要有文档或数据库无法读取，清理就会停止。删除前，思源会加密备份资源文件。在历史保留期内，解锁后可从数据历史中的资源文件清理记录恢复。"
+				}
+			]
+		},
+		{
+			"ID": "20261017144106-eyzvkv2",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261017144106-eyzvkv2",
+				"updated": "20261017144106"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "解锁笔记本后，打开 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "文档面板"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "笔记本"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "更多"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "清理未引用资源"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "，删除前请先预览文件。要继续使用某个文件，可以复制它的地址，在同一笔记本中重新引用。"
+				}
+			]
+		},
+		{
+			"ID": "20260907120000-cn00042",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20260907120000-cn00042",
+				"updated": "20260908150000"
+			},
+			"HeadingLevel": 2,
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "同步、历史、导入和导出"
+				}
+			]
+		},
+		{
+			"ID": "20260907120000-cn00043",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20260907120000-cn00043",
+				"updated": "20260908150000"
+			},
+			"Children": [
+				{
+					"ID": "20260907120000-cn00044",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260907120000-cn00044",
+						"updated": "20260908150000"
+					},
+					"Children": [
+						{
+							"ID": "20260907120000-cn00045",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260907120000-cn00045",
+								"updated": "20260908150000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "新设备先完成同步，再用主密码解锁。加密数据和密钥备份会一起同步，无需在新设备上另行启用加密。遇到密钥冲突时，请保留每台设备上的工作空间和密钥备份"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20260907120000-cn00046",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260907120000-cn00046",
+						"updated": "20260908100000"
+					},
+					"Children": [
+						{
+							"ID": "20260907120000-cn00047",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260907120000-cn00047",
+								"updated": "20260908100000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "查看或恢复文档历史前，先解锁笔记本。恢复已删除的笔记本还需要匹配的密钥备份和主密码"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20260908150000-cnrev13",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260908150000-cnrev13",
+						"updated": "20260908150000"
+					},
+					"Children": [
+						{
+							"ID": "20260908150000-cnrev14",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260908150000-cnrev14",
+								"updated": "20260908150000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "解锁后可以导入 .sy.zip 和 Markdown 文件。思源会先加密再保存"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20260911103000-cnrev15",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260911103000-cnrev15",
+						"updated": "20260911103000"
+					},
+					"Children": [
+						{
+							"ID": "20260911103000-cnrev16",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260911103000-cnrev16",
+								"updated": "20260911103000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "导入包中只要有一篇文档包含闪卡，就无法导入。请在原笔记本中找到提示的文档，移除闪卡后重新导出，或改为导入普通笔记本"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20260911103000-cnrev17",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260911103000-cnrev17",
+						"updated": "20260911103000"
+					},
+					"Children": [
+						{
+							"ID": "20260911103000-cnrev18",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260911103000-cnrev18",
+								"updated": "20260911103000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "导入时，指向包外内容的块引用会变成纯文本，绑定到包外内容的数据库条目会变成非绑定条目"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20260907120000-cn00048",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260907120000-cn00048",
+						"updated": "20260908150000"
+					},
+					"Children": [
+						{
+							"ID": "20260907120000-cn00049",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260907120000-cn00049",
+								"updated": "20260908150000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "导出前需要解锁笔记本。导出的 .sy.zip、HTML、Word、PDF 和 Markdown 等文件都没有加密，请妥善保管或在用完后删除"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20260925180231-wqj5mq8",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20260925180231-wqj5mq8",
+				"updated": "20260925180231"
+			},
+			"HeadingLevel": 2,
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "归档和恢复无法解锁的笔记本"
+				}
+			]
+		},
+		{
+			"ID": "20260925180231-cw38cp8",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260925180231-cw38cp8",
+				"updated": "20260925180231"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "在 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "设置"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "鉴权"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "加密笔记本"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "打包移出"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 中选择要归档的笔记本，无需输入主密码。归档包含加密的原始数据、相关历史、本地数据仓库快照和现有的密钥恢复材料。"
+				}
+			]
+		},
+		{
+			"ID": "20260925180231-ipq0n2f",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260925180231-ipq0n2f",
+				"updated": "20260925180231"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "把归档保存到工作空间外，确认文件已保存再移出笔记本。取消保存会保留原数据。同步后，其他设备也会移出这些笔记本。数据仓库中的快照仍会保留。"
+				}
+			]
+		},
+		{
+			"ID": "20260925180231-3htujkf",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260925180231-3htujkf",
+				"updated": "20260925180231"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "只移出部分笔记本时，其他笔记本和原密钥配置都会保留。如果工作空间从未关联过同步，可以在归档并移出所有旧笔记本和相关恢复数据后，停用再重新启用加密功能，设置新主密码。即使思源保留了本地恢复副本，也请另存一份归档。"
+				}
+			]
+		},
+		{
+			"ID": "20260925180231-jsu1bwe",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260925180231-jsu1bwe",
+				"updated": "20260925180231"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "找回旧主密码和密钥后，请新建独立的工作空间，保持同步关闭，也不要设置加密密钥。在 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "设置"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "鉴权"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "加密笔记本"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "恢复加密归档"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 中选择归档并输入旧主密码。如果归档中没有可用的密钥备份，请另选一份匹配的备份。"
+				}
+			]
+		},
+		{
+			"ID": "20260925180231-7whxd48",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260925180231-7whxd48",
+				"updated": "20260925180231"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "思源会先验证密钥和加密数据。验证通过后，笔记本和相关历史会一起恢复，笔记本仍然锁定。归档中的仓库快照可以从笔记本删除历史中恢复。归档损坏、密码错误或版本不受支持时，不会覆盖现有数据。"
+				}
+			]
+		},
+		{
+			"ID": "20261130150444-21f3e1b",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261130150444-21f3e1b",
+				"updated": "20261130150444"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "恢复前，请在工作空间所在的磁盘上留出足够的空间。除了系统要求的预留空间，还要能存放两份解压后的数据。"
+				}
+			]
+		},
+		{
+			"ID": "20260907120000-cn00050",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20260907120000-cn00050",
+				"updated": "20260908162209"
+			},
+			"HeadingLevel": 2,
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "功能范围"
+				}
+			]
+		},
+		{
+			"ID": "20260907120000-cn00051",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20260907120000-cn00051",
+				"updated": "20260908150000"
+			},
+			"HeadingLevel": 3,
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "支持的功能"
+				}
+			]
+		},
+		{
+			"ID": "20260907120000-cn00052",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20260907120000-cn00052",
+				"updated": "20260908150000"
+			},
+			"Children": [
+				{
+					"ID": "20260907120000-cn00053",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260907120000-cn00053",
+						"updated": "20260908100000"
+					},
+					"Children": [
+						{
+							"ID": "20260907120000-cn00054",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260907120000-cn00054",
+								"updated": "20260908100000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "解锁后可在笔记本内正常编辑文档、使用内容块引用、反链、搜索、数据库、导入、历史和导出"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20260907120000-cn00055",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260907120000-cn00055",
+						"updated": "20260908150000"
+					},
+					"Children": [
+						{
+							"ID": "20260907120000-cn00056",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260907120000-cn00056",
+								"updated": "20260908150000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "解锁期间，插件、API、MCP 工具和 AI 智能体可以读取内容块、列出文档并使用笔记本内全文搜索"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20260907120000-cn00057",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20260907120000-cn00057",
+				"updated": "20260908162209"
+			},
+			"HeadingLevel": 3,
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "不支持的功能"
+				}
+			]
+		},
+		{
+			"ID": "20260907120000-cn00058",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20260907120000-cn00058",
+				"updated": "20260908162209"
+			},
+			"Children": [
+				{
+					"ID": "20260907120000-cn00059",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260907120000-cn00059",
+						"updated": "20260908150000"
+					},
+					"Children": [
+						{
+							"ID": "20260907120000-cn00060",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260907120000-cn00060",
+								"updated": "20260908150000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "加密内容不进入全局搜索、全局关系图、语义搜索和嵌入向量化"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20260907120000-cn00061",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260907120000-cn00061",
+						"updated": "20260908100000"
+					},
+					"Children": [
+						{
+							"ID": "20260907120000-cn00062",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260907120000-cn00062",
+								"updated": "20260908100000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "块引用、移动、文档转标题和数据库镜像都只能在同一个加密笔记本内使用"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20260907120000-cn00063",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260907120000-cn00063",
+						"updated": "20260908100000"
+					},
+					"Children": [
+						{
+							"ID": "20260907120000-cn00064",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260907120000-cn00064",
+								"updated": "20260908100000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "即使已解锁，也不能发布加密笔记本中的内容。加密笔记本还不支持闪卡、书签、标签、置顶文档、资源重命名、原始文件 API、WebDAV 和内核命令行操作"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20260908162209-r4tk6xx",
+					"Type": "NodeListItem",
+					"Properties": {
+						"id": "20260908162209-r4tk6xx",
+						"updated": "20260908162209"
+					},
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Children": [
+						{
+							"ID": "20260908162209-lcnpsdy",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260908162209-lcnpsdy",
+								"updated": "20260908162209"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "加密笔记本中的资源文件不支持文字识别"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20260908150000-cnrev15",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260908150000-cnrev15",
+						"updated": "20260908150000"
+					},
+					"Children": [
+						{
+							"ID": "20260908150000-cnrev16",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260908150000-cnrev16",
+								"updated": "20260908150000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "加密笔记本不参与全局未引用资源和未引用数据库清理"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20260907120000-cn00065",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20260907120000-cn00065",
+				"updated": "20260908150000"
+			},
+			"HeadingLevel": 2,
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "使用建议"
+				}
+			]
+		},
+		{
+			"ID": "20260907120000-cn00066",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20260907120000-cn00066",
+				"updated": "20260908150000"
+			},
+			"Children": [
+				{
+					"ID": "20260907120000-cn00067",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260907120000-cn00067",
+						"updated": "20260908100000"
+					},
+					"Children": [
+						{
+							"ID": "20260907120000-cn00068",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260907120000-cn00068",
+								"updated": "20260908100000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "不使用时请及时关闭笔记本。在 Windows 和 macOS 桌面端，还可以为本机工作空间开启「跟随系统锁屏」。即使自动锁定设为 0，锁屏也会锁定笔记本。系统解锁后仍需输入主密码"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20260907120000-cn00069",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260907120000-cn00069",
+						"updated": "20260908100000"
+					},
+					"Children": [
+						{
+							"ID": "20260907120000-cn00070",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260907120000-cn00070",
+								"updated": "20260908100000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "不要直接编辑工作空间中的加密文件，也不要在文件系统中重命名加密资源"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20260907120000-cn00071",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260907120000-cn00071",
+						"updated": "20260908150000"
+					},
+					"Children": [
+						{
+							"ID": "20260907120000-cn00072",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260907120000-cn00072",
+								"updated": "20260908150000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "修改主密码、迁移设备或调整同步配置后，确认工作空间之外保存有带版本记录的最新密钥备份"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20260908120000-cnuse01",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20260908120000-cnuse01",
+				"updated": "20261128145920"
+			},
+			"HeadingLevel": 2,
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "使用云端 AI 前"
+				}
+			]
+		},
+		{
+			"ID": "20260908120000-cnuse02",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20260908120000-cnuse02",
+				"updated": "20261128145920"
+			},
+			"Children": [
+				{
+					"ID": "20260908120000-cnuse07",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260908120000-cnuse07",
+						"updated": "20260908120000"
+					},
+					"Children": [
+						{
+							"ID": "20260908120000-cnuse08",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260908120000-cnuse08",
+								"updated": "20260908120000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "解锁后用 AI 总结或整理笔记时，相关内容可能会发送给模型服务商。请先确认这些资料能否交给所选服务处理"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20261128145745-iepei3f",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128145745-iepei3f",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "为什么解锁需要等待？"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20261128145745-hae8c09",
+			"Type": "NodeList",
+			"Properties": {
+				"id": "20261128145745-hae8c09",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"ID": "20260908150000-cnrev07",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260908150000-cnrev07",
+						"updated": "20261201155052"
+					},
+					"Children": [
+						{
+							"ID": "20260908150000-cnrev08",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260908150000-cnrev08",
+								"updated": "20261201155052"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "解锁后，思源需要准备好供搜索使用的索引。笔记越多，等待时间可能越长。打开附件时也需要解密，上传大文件会占用更多内存"
+								}
+							]
+						}
+					]
+				}
+			],
+			"ListData": {}
+		}
+	]
+}

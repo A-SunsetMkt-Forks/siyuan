@@ -1,20 +1,904 @@
 {
 	"ID": "20210808180320-gyngv2x",
+	"Spec": "2",
 	"Type": "NodeDocument",
 	"Properties": {
 		"icon": "1f50d",
 		"id": "20210808180320-gyngv2x",
 		"title": "搜索进阶",
-		"updated": "20210808180320"
+		"type": "doc",
+		"updated": "20261203143030"
 	},
 	"Children": [
 		{
-			"ID": "20210808180320-7qthcmd",
+			"ID": "20261128140431-kj7yc3f",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128140431-kj7yc3f",
+				"updated": "20261128140431"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "先找回一段笔记"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20261128140431-7wave7j",
 			"Type": "NodeParagraph",
 			"Properties": {
-				"id": "20210808180320-7qthcmd",
-				"updated": "20210808180320"
-			}
+				"id": "20261128140431-7wave7j",
+				"updated": "20261128140431"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "桌面端按 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Ctrl+P"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "（macOS 为 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Cmd+P"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "）打开全局搜索，移动端点搜索图标。"
+				}
+			]
+		},
+		{
+			"ID": "20261128140431-ye30aov",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128140431-ye30aov",
+				"updated": "20261128140431"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "只查当前文档，按 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Ctrl+F"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "（macOS 为 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Cmd+F"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "）。要查附件里的文字，选择「搜索资源文件内容」。"
+				}
+			]
+		},
+		{
+			"ID": "20261128140431-pva4gmm",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128140431-pva4gmm",
+				"updated": "20261128140431"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "「全部替换」会处理所有匹配项，包括其他页的结果。请先核对搜索范围。"
+				}
+			]
+		},
+		{
+			"ID": "20260613193351-207nxog",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20260613193351-207nxog",
+				"updated": "20261024161058"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "怎样选择搜索方式"
+				}
+			]
+		},
+		{
+			"ID": "20260613193351-96cq5gr",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260613193351-96cq5gr",
+				"updated": "20261024161058"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "记得原文里的几个词，直接用关键字搜索。要组合多个条件，可以用查询语法。要找符合某种格式的文字，用正则表达式。熟悉数据库查询的读者也可以用 SQL。只记得大意时，建好语义索引后就能用语义搜索。"
+				}
+			]
+		},
+		{
+			"ID": "20261130093000-avmshcn",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261130093000-avmshcn",
+				"updated": "20261130093000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "同一个数据库可能出现在多篇文档里。用单个关键字搜索且不分组时，同一数据库只列一次。点「其他镜像」可查看它还出现在哪些文档中。"
+				}
+			]
+		},
+		{
+			"ID": "20260929000700-huot6nw",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20260929000700-huot6nw",
+				"updated": "20260929000700"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "思维导图搜索"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20260929000700-kuhjj5g",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260929000700-kuhjj5g",
+				"updated": "20260929000700"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "想通过节点里的文字找到整张导图，在全局搜索的「搜索类型」中勾选「思维导图块」。插入引用或嵌入块时，这个选项在 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "设置"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "搜索"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 里。要单独查找分支，勾选「思维导图项块」。默认只搜索整张导图。"
+				}
+			]
+		},
+		{
+			"ID": "20260613193351-4der7qg",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20260613193351-4der7qg",
+				"updated": "20261203143030"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "区分大小写"
+				}
+			]
+		},
+		{
+			"ID": "20260613193351-wl9s0lb",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260613193351-wl9s0lb",
+				"updated": "20261203143030"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "默认情况下，搜索 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "Hello"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 和 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "hello"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 的结果相同。如需区分大小写，开启 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "设置"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "搜索"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "区分大小写"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "，等索引重建后再搜索。正则表达式可以单独控制大小写，例如 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "(?i)hello"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 能匹配 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "Hello"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "。"
+				}
+			]
+		},
+		{
+			"ID": "20260613193351-ficr182",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20260613193351-ficr182",
+				"updated": "20261024163013"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "区分简繁体"
+				}
+			]
+		},
+		{
+			"ID": "20260613193351-bmbm91y",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260613193351-bmbm91y",
+				"updated": "20261024163013"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "思源默认区分简体和繁体，搜索「经济」不会找到「經濟」。如果两种写法都要找，关闭 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "设置"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "搜索"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "区分中文简繁体"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "，等索引重建完成后再搜索。"
+				}
+			]
+		},
+		{
+			"ID": "20260613193351-plms286",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20260613193351-plms286",
+				"updated": "20261024163828"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "替换"
+				}
+			]
+		},
+		{
+			"ID": "20260613193351-k55b9x3",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260613193351-k55b9x3",
+				"updated": "20260613193351"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "比如项目改名后，可以一次找出笔记里的旧名称，再逐条或批量替换。"
+				}
+			]
+		},
+		{
+			"ID": "20260613193351-ucgzev5",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20260613193351-ucgzev5",
+				"updated": "20261010225402"
+			},
+			"Children": [
+				{
+					"ID": "20260613193351-o9uponf",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260613193351-o9uponf",
+						"updated": "20260809232000"
+					},
+					"Children": [
+						{
+							"ID": "20260613193351-0teytuj",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260613193351-0teytuj",
+								"updated": "20260809232000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "按 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "Ctrl"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "+"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "P"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " 搜索旧名称，再点替换图标，输入新名称"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20260613193351-rx5hsdr",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260613193351-rx5hsdr",
+						"updated": "20260613193351"
+					},
+					"Children": [
+						{
+							"ID": "20260613193351-e4th5pc",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260613193351-e4th5pc",
+								"updated": "20260613193351"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "核对搜索结果，选择要替换的内容"
+								}
+							]
+						},
+						{
+							"ID": "20260613193351-o8k0ubr",
+							"Type": "NodeList",
+							"ListData": {},
+							"Properties": {
+								"id": "20260613193351-o8k0ubr",
+								"updated": "20260613193351"
+							},
+							"Children": [
+								{
+									"ID": "20260613193351-4a2kn2o",
+									"Type": "NodeListItem",
+									"ListData": {
+										"BulletChar": 42,
+										"Marker": "Kg=="
+									},
+									"Properties": {
+										"id": "20260613193351-4a2kn2o",
+										"updated": "20260613193351"
+									},
+									"Children": [
+										{
+											"ID": "20260613193351-heazmez",
+											"Type": "NodeParagraph",
+											"Properties": {
+												"id": "20260613193351-heazmez",
+												"updated": "20260613193351"
+											},
+											"Children": [
+												{
+													"Type": "NodeText",
+													"Data": "只改一处，选中这条结果，点「↵ 替换」"
+												}
+											]
+										}
+									]
+								},
+								{
+									"ID": "20260613193351-ifyp99u",
+									"Type": "NodeListItem",
+									"ListData": {
+										"BulletChar": 42,
+										"Marker": "Kg=="
+									},
+									"Properties": {
+										"id": "20260613193351-ifyp99u",
+										"updated": "20260613193351"
+									},
+									"Children": [
+										{
+											"ID": "20260613193351-ewbnug8",
+											"Type": "NodeParagraph",
+											"Properties": {
+												"id": "20260613193351-ewbnug8",
+												"updated": "20260613193351"
+											},
+											"Children": [
+												{
+													"Type": "NodeText",
+													"Data": "「全部替换」会修改当前搜索结果中的所有匹配项"
+												}
+											]
+										}
+									]
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20260613193351-yr9aqlg",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260613193351-yr9aqlg",
+						"updated": "20260613193351"
+					},
+					"Children": [
+						{
+							"ID": "20260613193351-0ofm7tb",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260613193351-0ofm7tb",
+								"updated": "20260613193351"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "如果只想改正文，或者还要改块的命名、别名或备注，先在替换过滤器里选好范围"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20260613193351-2ykewgm",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260613193351-2ykewgm",
+						"updated": "20261010225402"
+					},
+					"Children": [
+						{
+							"ID": "20260613193351-0iq5ns5",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260613193351-0iq5ns5",
+								"updated": "20261010225402"
+							},
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "strong",
+									"TextMarkTextContent": "全局替换"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "不能用 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "Ctrl"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "+"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "Z"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " 撤销。要恢复替换前的内容，请从「数据历史」找回自动保存的版本。若有文档在保存前被修改或删除，替换会停止。该文档保留最新状态，之前保存的替换仍然有效。请核对结果后再试"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20240507235528-fs3ue7a",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20240507235528-fs3ue7a",
+				"updated": "20240507235528"
+			},
+			"Children": [
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20220415190432-r3xqn3r",
+					"TextMarkBlockRefSubtype": "d",
+					"TextMarkTextContent": "查询语法"
+				}
+			]
+		},
+		{
+			"ID": "20240507235528-oyyqh0l",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20240507235528-oyyqh0l",
+				"updated": "20261024163828"
+			},
+			"Children": [
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20201222093044-rx4zjoy",
+					"TextMarkBlockRefSubtype": "d",
+					"TextMarkTextContent": "SQL 索引表"
+				}
+			]
+		},
+		{
+			"ID": "20240507235528-mvec0bf",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20240507235528-mvec0bf",
+				"updated": "20240507235528"
+			},
+			"Children": [
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20201222095049-hghafhe",
+					"TextMarkBlockRefSubtype": "d",
+					"TextMarkTextContent": "类型过滤"
+				}
+			]
+		},
+		{
+			"ID": "20240507235528-ltl5jsc",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20240507235528-ltl5jsc",
+				"updated": "20240507235528"
+			},
+			"Children": [
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20240119205452-o8xp4ve",
+					"TextMarkBlockRefSubtype": "d",
+					"TextMarkTextContent": "忽略索引"
+				}
+			]
+		},
+		{
+			"ID": "20240507235528-tov8lr5",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20240507235528-tov8lr5",
+				"updated": "20240507235528"
+			},
+			"Children": [
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20240119205543-hknwwrl",
+					"TextMarkBlockRefSubtype": "d",
+					"TextMarkTextContent": "忽略搜索"
+				}
+			]
+		},
+		{
+			"ID": "20261128142554-buea8ec",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128142554-buea8ec",
+				"updated": "20261128142554"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "筛选、排序与分组"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20261009182324-ljls7op",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261009182324-ljls7op",
+				"updated": "20261128142554"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "各种搜索方式支持哪些操作"
+				}
+			],
+			"HeadingLevel": 3
+		},
+		{
+			"ID": "20261009182324-wscenpu",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261009182324-wscenpu",
+				"updated": "20261128144607"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "用关键字或查询语法搜索时，可以按块类型、笔记本和文档路径筛选，选择是否包含子文档，也能排序、分组或替换。直接搜块 ID 时，筛选和忽略规则仍然生效。用多个关键字搜索时，百分号、下划线和反斜杠都按原字符匹配。按文档分组只整理当前页的结果，同一篇文档的内容可能分布在多页。分组后才能按正文顺序排列。"
+				}
+			]
+		},
+		{
+			"ID": "20261114162405-1c3c4bf",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261114162405-1c3c4bf",
+				"updated": "20261128144607"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "按文档分组时，可在 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "更多"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "分组结果"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 中选择 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "默认展开"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 或 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "默认折叠"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "。"
+				}
+			]
+		},
+		{
+			"ID": "20261118224805-wwex1jx",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261118224805-wwex1jx",
+				"updated": "20261128144607"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "如果单行搜索结果中的首处高亮会被截掉，列表会省略部分前文，让命中内容出现在可见区域。"
+				}
+			]
+		},
+		{
+			"ID": "20261009182324-4yld8po",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261009182324-4yld8po",
+				"updated": "20261128144607"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "正则搜索支持相同的筛选、分组和替换，以及按类型、创建时间和更新时间排序。不支持按相关度排序；按内容顺序仅用于文档分组内的结果。"
+				}
+			]
+		},
+		{
+			"ID": "20261009182324-i0gjmmp",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261009182324-i0gjmmp",
+				"updated": "20261128144607"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "SQL 查询的范围和顺序由语句决定。面板里的块类型、路径、当前文档和子文档筛选都不起作用，也不能替换。按文档分组后，可以按类型、创建时间、更新时间或正文顺序排列，不能按相关度排序。"
+				}
+			]
+		},
+		{
+			"ID": "20261010113646-r0h5r0j",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261010113646-r0h5r0j",
+				"updated": "20261128144607"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "搜索窗口需要完整的块数据，例如 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "SELECT b.* FROM blocks b"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "。如果只想查几列或做统计，可用智能体的 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "sql.query"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "。SQL 模式下可以粘贴多行语句，按 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Enter"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 换行。请保留 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "--"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 注释后的换行，否则下一行也会被当作注释。切换到其他搜索方式后，换行会变成空格。"
+				}
+			]
+		},
+		{
+			"ID": "20261009182324-mayn7w7",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261009182324-mayn7w7",
+				"updated": "20261128144607"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "语义搜索支持块类型、笔记本和文档路径筛选，以及包含子文档。结果按语义相关性排列，不支持面板中的排序、分组和替换。"
+				}
+			]
+		},
+		{
+			"ID": "20261009182324-o78o1c9",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261009182324-o78o1c9",
+				"updated": "20261128144607"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "保存查询条件时会一并保存排序和分组方式。移动端的保存和重置入口在「更多」菜单里。"
+				}
+			]
 		}
 	]
 }

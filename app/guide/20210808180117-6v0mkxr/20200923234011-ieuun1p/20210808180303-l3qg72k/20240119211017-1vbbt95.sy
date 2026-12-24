@@ -1,0 +1,244 @@
+{
+	"ID": "20240119211017-1vbbt95",
+	"Spec": "2",
+	"Type": "NodeDocument",
+	"Properties": {
+		"id": "20240119211017-1vbbt95",
+		"title": "Ignore indexing",
+		"type": "doc",
+		"updated": "20261201155052"
+	},
+	"Children": [
+		{
+			"ID": "20240119211037-qomzc0b",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20240119211037-qomzc0b",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Overview"
+				}
+			]
+		},
+		{
+			"ID": "20240119211037-r5fn0e2",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20240119211037-r5fn0e2",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Exclude documents from the index if you want to keep them in the notebook and have no need to search them. If you only want to hide certain search results, see "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20240119212048-0huuevw",
+					"TextMarkBlockRefSubtype": "d",
+					"TextMarkTextContent": "Ignore search"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "."
+				}
+			]
+		},
+		{
+			"ID": "20240119211037-cjq7aer",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20240119211037-cjq7aer",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "How to use"
+				}
+			]
+		},
+		{
+			"ID": "20240119211037-3xkmy4c",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20240119211037-3xkmy4c",
+				"updated": "20240119211121"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Create or edit the text file "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "workspace/data/.siyuan/indexignore"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ". Enter one path per line using gitignore syntax. Replace the notebook and document IDs in the examples with your own."
+				}
+			]
+		},
+		{
+			"ID": "20241001010953-34lxthr",
+			"Type": "NodeCodeBlock",
+			"IsFencedCodeBlock": true,
+			"Properties": {
+				"id": "20241001010953-34lxthr",
+				"updated": "20241001010953"
+			},
+			"Children": [
+				{
+					"Type": "NodeCodeBlockFenceOpenMarker",
+					"Data": "```"
+				},
+				{
+					"Type": "NodeCodeBlockFenceInfoMarker"
+				},
+				{
+					"Type": "NodeCodeBlockCode",
+					"Data": "20210808180117-6v0mkxr/20200923234011-ieuun1p.sy\n20210808180117-6v0mkxr/**/*\n"
+				},
+				{
+					"Type": "NodeCodeBlockFenceCloseMarker",
+					"Data": "```"
+				}
+			]
+		},
+		{
+			"ID": "20240119211037-putkxu9",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20240119211037-putkxu9",
+				"updated": "20240119211442"
+			},
+			"Children": [
+				{
+					"ID": "20240119211037-s3rhrly",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20240119211037-s3rhrly",
+						"updated": "20240119211416"
+					},
+					"Children": [
+						{
+							"ID": "20240119211037-246r9a5",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20240119211037-246r9a5",
+								"updated": "20240119211416"
+							},
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "20210808180117-6v0mkxr/20200923234011-ieuun1p.sy"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " excludes one document"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20240119211037-uqdk9a1",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20240119211037-uqdk9a1",
+						"updated": "20240119211442"
+					},
+					"Children": [
+						{
+							"ID": "20240119211037-av6j2xj",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20240119211037-av6j2xj",
+								"updated": "20240119211442"
+							},
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "20210808180117-6v0mkxr/**/*"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " excludes every document in the notebook"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20240202105425-d8fq0vu",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20240202105425-d8fq0vu",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "After saving the file, choose "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Settings"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "App"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Maintenance"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Rebuild Index"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ". To include a document in searches again, remove its rule, save the file, and rebuild the index."
+				}
+			]
+		}
+	]
+}

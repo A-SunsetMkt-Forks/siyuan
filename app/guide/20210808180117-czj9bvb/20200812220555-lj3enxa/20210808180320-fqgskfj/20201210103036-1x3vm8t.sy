@@ -1,11 +1,12 @@
 {
 	"ID": "20201210103036-1x3vm8t",
+	"Spec": "2",
 	"Type": "NodeDocument",
 	"Properties": {
 		"id": "20201210103036-1x3vm8t",
 		"title": "文档块和标题块的转换",
 		"type": "doc",
-		"updated": "20211223192452"
+		"updated": "20261128144007"
 	},
 	"Children": [
 		{
@@ -13,16 +14,13 @@
 			"Type": "NodeHeading",
 			"HeadingLevel": 2,
 			"Properties": {
-				"id": "20210104090801-7whehbb"
+				"id": "20210104090801-7whehbb",
+				"updated": "20261128144007"
 			},
 			"Children": [
 				{
-					"Type": "NodeHeadingC8hMarker",
-					"Data": "## "
-				},
-				{
 					"Type": "NodeText",
-					"Data": "文档块和标题块的对应关系"
+					"Data": "合并或拆分文档"
 				}
 			]
 		},
@@ -31,12 +29,12 @@
 			"Type": "NodeParagraph",
 			"Properties": {
 				"id": "20210104090801-1dpx3hw",
-				"updated": "20210302223315"
+				"updated": "20261128144007"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "标题块和文档块具有天然的对应关系，因为："
+					"Data": "整理笔记时，可以把一篇文档并入另一篇，也可以把其中一节拆出来。以下拖动操作适用于桌面端。"
 				}
 			]
 		},
@@ -51,7 +49,8 @@
 				"Num": -1
 			},
 			"Properties": {
-				"id": "20210104090801-ixsk5op"
+				"id": "20210104090801-ixsk5op",
+				"updated": "20261128144607"
 			},
 			"Children": [
 				{
@@ -66,19 +65,21 @@
 						"Num": -1
 					},
 					"Properties": {
-						"id": "20210104090801-54u65x0"
+						"id": "20210104090801-54u65x0",
+						"updated": "20261128144607"
 					},
 					"Children": [
 						{
 							"ID": "20210302223313-sdi6o2t",
 							"Type": "NodeParagraph",
 							"Properties": {
-								"id": "20210302223313-sdi6o2t"
+								"id": "20210302223313-sdi6o2t",
+								"updated": "20261128144007"
 							},
 							"Children": [
 								{
 									"Type": "NodeText",
-									"Data": "每一个文档块都有一个名称"
+									"Data": "文档转标题：把整篇文档并入另一篇文档"
 								}
 							]
 						}
@@ -96,19 +97,21 @@
 						"Num": -1
 					},
 					"Properties": {
-						"id": "20210104090801-5lx1ywu"
+						"id": "20210104090801-5lx1ywu",
+						"updated": "20261128144607"
 					},
 					"Children": [
 						{
 							"ID": "20210302223313-bsreel3",
 							"Type": "NodeParagraph",
 							"Properties": {
-								"id": "20210302223313-bsreel3"
+								"id": "20210302223313-bsreel3",
+								"updated": "20261128144007"
 							},
 							"Children": [
 								{
 									"Type": "NodeText",
-									"Data": "每一个标题块也都有一个名称"
+									"Data": "标题或列表项转文档：把内容拆成独立文档"
 								}
 							]
 						}
@@ -125,7 +128,7 @@
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "所以我们可以在文档块和标题块之间进行相互转换。另外，因为内容块是根据 id 进行引用的，所以转换过程不会破坏已有的引用关系。"
+					"Data": "转换后，原有的引用仍然有效。"
 				}
 			]
 		},
@@ -134,7 +137,8 @@
 			"Type": "NodeHeading",
 			"HeadingLevel": 2,
 			"Properties": {
-				"id": "20210104090801-tojy8es"
+				"id": "20210104090801-tojy8es",
+				"updated": "20260426175446"
 			},
 			"Children": [
 				{
@@ -151,12 +155,22 @@
 			"ID": "20210104090801-q0rn7el",
 			"Type": "NodeParagraph",
 			"Properties": {
-				"id": "20210104090801-q0rn7el"
+				"id": "20210104090801-q0rn7el",
+				"updated": "20260426175446"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "在文档树上，选择需要转换为标题块的文档，然后将其拖拽到编辑器页签中需要插入的位置。这里有两种情况："
+					"Data": "在文档面板中按住 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Alt"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "，把文档拖到另一篇文档里。松开鼠标的位置决定了新标题的层级。"
 				}
 			]
 		},
@@ -202,7 +216,7 @@
 							"Children": [
 								{
 									"Type": "NodeText",
-									"Data": "将文档块放置到已有标题块上，此时文档块将作为该标题块的平级节点插入到下方"
+									"Data": "拖到标题上，新标题会插在它下面，与它同级"
 								}
 							]
 						}
@@ -234,7 +248,7 @@
 							"Children": [
 								{
 									"Type": "NodeText",
-									"Data": "将文档块放置到非标题块上，此时文档块将作为该块所属标题块的子节点插入"
+									"Data": "拖到标题下的正文上，新标题会比这个标题低一级"
 								}
 							]
 						}
@@ -321,7 +335,7 @@
 							"Children": [
 								{
 									"Type": "NodeText",
-									"Data": "逻辑上文档块是一级标题，会根据插入位置进行相对层级变更"
+									"Data": "调整层级时，思源把原文档名当作一级标题"
 								}
 							]
 						}
@@ -393,7 +407,7 @@
 											"Children": [
 												{
 													"Type": "NodeText",
-													"Data": "对于上述情况一：比如原文档内包含一、二、三级标题，插入位置是一个二级标题，则文档块转换后的标题块会是一个二级标题，原来内容中的一、二、三级标题会变为二、三、四级标题"
+													"Data": "例如，拖到二级标题上，文档名会变成二级标题，原文中的一至三级标题会变成二至四级"
 												}
 											]
 										}
@@ -423,7 +437,7 @@
 											"Children": [
 												{
 													"Type": "NodeText",
-													"Data": "对于上述情况二：比如原文档内包含一、二、三级标题，插入位置是一个二级标题下的段落块，则文档块转换后的标题块会是一个三级标题，原来内容中的 一、二、三级标题会变为三、四、五级标题"
+													"Data": "拖到这个标题下的段落上，文档名会变成三级标题，原文中的一至三级标题会变成三至五级"
 												}
 											]
 										}
@@ -440,7 +454,8 @@
 			"Type": "NodeHeading",
 			"HeadingLevel": 2,
 			"Properties": {
-				"id": "20210104090801-s48mpeu"
+				"id": "20210104090801-s48mpeu",
+				"updated": "20260426175456"
 			},
 			"Children": [
 				{
@@ -457,50 +472,31 @@
 			"ID": "20210104090801-9kyqggg",
 			"Type": "NodeParagraph",
 			"Properties": {
-				"id": "20210104090801-9kyqggg"
+				"id": "20210104090801-9kyqggg",
+				"updated": "20260426175456"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "在编辑器页签中选择需要转换的标题块，按住该标题块标识图标，然后将其拖拽到文档树需要放置的文件夹中。如果需要放置到笔记本根文件夹上，就将标题块标识图标拖动到顶层的笔记本图标这一行上。"
-				}
-			]
-		},
-		{
-			"ID": "20210104090801-z3yxgmt",
-			"Type": "NodeParagraph",
-			"Properties": {
-				"id": "20210104090801-z3yxgmt"
-			},
-			"Children": [
-				{
-					"Type": "NodeText",
-					"Data": "标题块转换为文档块后："
+					"Data": "把标题左侧的块标拖到文档面板，就能把这一节拆成独立文档。"
 				}
 			]
 		},
 		{
 			"ID": "20210104090801-2clqrmr",
 			"Type": "NodeList",
-			"ListData": {
-				"BulletChar": 42,
-				"Padding": 2,
-				"Marker": "Kg==",
-				"Num": -1
-			},
+			"ListData": {},
 			"Properties": {
-				"id": "20210104090801-2clqrmr"
+				"id": "20210104090801-2clqrmr",
+				"updated": "20240415092415"
 			},
 			"Children": [
 				{
 					"ID": "20210104090801-u88ud0z",
 					"Type": "NodeListItem",
-					"Data": "*",
 					"ListData": {
 						"BulletChar": 42,
-						"Padding": 2,
-						"Marker": "Kg==",
-						"Num": -1
+						"Marker": "Kg=="
 					},
 					"Properties": {
 						"id": "20210104090801-u88ud0z"
@@ -524,74 +520,150 @@
 				{
 					"ID": "20210104090801-yg8oign",
 					"Type": "NodeListItem",
-					"Data": "*",
 					"ListData": {
-						"Tight": true,
 						"BulletChar": 42,
-						"Padding": 2,
-						"Marker": "Kg==",
-						"Num": -1
+						"Marker": "Kg=="
 					},
 					"Properties": {
-						"id": "20210104090801-yg8oign"
+						"id": "20210104090801-yg8oign",
+						"updated": "20240415092415"
 					},
 					"Children": [
 						{
 							"ID": "20210302223313-g1q27b1",
 							"Type": "NodeParagraph",
 							"Properties": {
-								"id": "20210302223313-g1q27b1"
+								"id": "20210302223313-g1q27b1",
+								"updated": "20240415092415"
 							},
 							"Children": [
 								{
 									"Type": "NodeText",
-									"Data": "原标题块下如果有子标题，则会按照这些子标题中最大的层级作为新文档中一级标题，其余子标题会根据相对层级进行调整"
+									"Data": "新文档中，最外层的子标题变为二级标题，其余标题依次调整。例如，原来的三、四、五级标题会变成二、三、四级"
 								}
 							]
-						},
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20241018104519-pb6ln2k",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20241018104519-pb6ln2k",
+				"updated": "20260924013047"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "将列表项块转换为文档块"
+				}
+			]
+		},
+		{
+			"ID": "20241018104519-a4rvy3v",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20241018104519-a4rvy3v",
+				"updated": "20260426175505"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "拖动单个列表项的块标到文档面板，就能把该项和它的子项一起转成文档。"
+				}
+			]
+		},
+		{
+			"ID": "20241018104519-kr24kek",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20241018104519-kr24kek",
+				"updated": "20260924013047"
+			},
+			"Children": [
+				{
+					"ID": "20241018104519-1kegugk",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20241018104519-1kegugk",
+						"updated": "20241018104519"
+					},
+					"Children": [
 						{
-							"ID": "20210104090801-p8uc6ob",
-							"Type": "NodeList",
-							"ListData": {
-								"Tight": true,
-								"BulletChar": 42,
-								"Padding": 2,
-								"Marker": "Kg==",
-								"Num": -1
-							},
+							"ID": "20241018104519-cb7isjy",
+							"Type": "NodeParagraph",
 							"Properties": {
-								"id": "20210104090801-p8uc6ob"
+								"id": "20241018104519-cb7isjy",
+								"updated": "20241018104519"
 							},
 							"Children": [
 								{
-									"ID": "20210104090801-q88ezjk",
-									"Type": "NodeListItem",
-									"Data": "*",
-									"ListData": {
-										"Tight": true,
-										"BulletChar": 42,
-										"Padding": 2,
-										"Marker": "Kg==",
-										"Num": -1
-									},
-									"Properties": {
-										"id": "20210104090801-q88ezjk"
-									},
-									"Children": [
-										{
-											"ID": "20210302223313-6qh35f3",
-											"Type": "NodeParagraph",
-											"Properties": {
-												"id": "20210302223313-6qh35f3"
-											},
-											"Children": [
-												{
-													"Type": "NodeText",
-													"Data": "比如原标题块下包含了三、四、五级子标题，则转换为文档块后会将这些子标题转换为一、二、三级标题"
-												}
-											]
-										}
-									]
+									"Type": "NodeText",
+									"Data": "列表项块的首个子块的内容将变为文档名"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20241018104519-y2qhagm",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20241018104519-y2qhagm",
+						"updated": "20260924013047"
+					},
+					"Children": [
+						{
+							"ID": "20241018104519-nfdaro6",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20241018104519-nfdaro6",
+								"updated": "20260924013047"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "列表项和子项会完整保留，包括列表类型、编号、任务勾选状态、属性和折叠状态"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20260924013047-40tszo7",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260924013047-40tszo7",
+						"updated": "20260924013047"
+					},
+					"Children": [
+						{
+							"ID": "20260924013047-siq9va0",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260924013047-siq9va0",
+								"updated": "20260924013047"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "原来指向列表项的引用会打开新文档。列表项中的段落等内容块仍可通过原来的引用找到"
 								}
 							]
 						}

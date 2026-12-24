@@ -1,10 +1,12 @@
 {
 	"ID": "20201004194026-s8h2cog",
+	"Spec": "2",
 	"Type": "NodeDocument",
 	"Properties": {
 		"id": "20201004194026-s8h2cog",
 		"title": "Use on browser",
-		"type": "doc"
+		"type": "doc",
+		"updated": "20261128145745"
 	},
 	"Children": [
 		{
@@ -12,13 +14,10 @@
 			"Type": "NodeHeading",
 			"HeadingLevel": 2,
 			"Properties": {
-				"id": "20210104091447-8iiuxlt"
+				"id": "20210104091447-8iiuxlt",
+				"updated": "20261128145920"
 			},
 			"Children": [
-				{
-					"Type": "NodeHeadingC8hMarker",
-					"Data": "## "
-				},
 				{
 					"Type": "NodeText",
 					"Data": "Browser usage"
@@ -26,197 +25,300 @@
 			]
 		},
 		{
-			"ID": "20210104091447-3oeqhre",
-			"Type": "NodeParagraph",
+			"ID": "20261128145745-967rrgn",
+			"Type": "NodeHeading",
 			"Properties": {
-				"id": "20210104091447-3oeqhre",
-				"updated": "20210302223804"
+				"id": "20261128145745-967rrgn",
+				"updated": "20261128145745"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "SiYuan Desktop is an standalone application packaged based on "
+					"Data": "Open on this computer"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20221025092947-gd0wmbi",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20221025092947-gd0wmbi",
+				"updated": "20261016112115"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "In SiYuan, choose "
 				},
 				{
-					"Type": "NodeLink",
-					"Children": [
-						{
-							"Type": "NodeOpenBracket",
-							"Data": "["
-						},
-						{
-							"Type": "NodeLinkText",
-							"Data": "Electron"
-						},
-						{
-							"Type": "NodeCloseBracket",
-							"Data": "]"
-						},
-						{
-							"Type": "NodeOpenParen",
-							"Data": "("
-						},
-						{
-							"Type": "NodeLinkDest",
-							"Data": "https://www.electronjs.org"
-						},
-						{
-							"Type": "NodeCloseParen",
-							"Data": ")"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Settings"
 				},
 				{
 					"Type": "NodeText",
-					"Data": ", but this is not the only way to use it. As long as the kernel of SiYuan is started, it can be used directly on the browser, supporting mobile browsers."
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Authentication"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Server"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Use on browser"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Open browser"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ". Use the full address that opens in your browser, including the port."
 				}
 			]
 		},
 		{
-			"ID": "20210104091447-35vbebb",
-			"Type": "NodeList",
-			"ListData": {
-				"Tight": true,
-				"BulletChar": 42,
-				"Padding": 2,
-				"Marker": "Kg==",
-				"Num": -1
-			},
+			"ID": "20261128145745-q796htk",
+			"Type": "NodeParagraph",
 			"Properties": {
-				"id": "20210104091447-35vbebb"
+				"id": "20261128145745-q796htk",
+				"updated": "20261128145745"
 			},
 			"Children": [
 				{
-					"ID": "20210104091447-2cfema8",
-					"Type": "NodeListItem",
-					"Data": "*",
-					"ListData": {
-						"Tight": true,
-						"BulletChar": 42,
-						"Padding": 2,
-						"Marker": "Kg==",
-						"Num": -1
-					},
-					"Properties": {
-						"id": "20210104091447-2cfema8"
-					},
-					"Children": [
-						{
-							"ID": "20210302223802-g5brri7",
-							"Type": "NodeParagraph",
-							"Properties": {
-								"id": "20210302223802-g5brri7"
-							},
-							"Children": [
-								{
-									"Type": "NodeText",
-									"Data": "Desktop Web version: the experience is almost the same as the Electron standalone application"
-								}
-							]
-						}
-					]
-				},
-				{
-					"ID": "20210104091447-i60nkht",
-					"Type": "NodeListItem",
-					"Data": "*",
-					"ListData": {
-						"Tight": true,
-						"BulletChar": 42,
-						"Padding": 2,
-						"Marker": "Kg==",
-						"Num": -1
-					},
-					"Properties": {
-						"id": "20210104091447-i60nkht"
-					},
-					"Children": [
-						{
-							"ID": "20210302223802-ju54kjt",
-							"Type": "NodeParagraph",
-							"Properties": {
-								"id": "20210302223802-ju54kjt"
-							},
-							"Children": [
-								{
-									"Type": "NodeText",
-									"Data": "Mobile Web version: specially designed for mobile-end user experience"
-								}
-							]
-						}
-					]
+					"Type": "NodeText",
+					"Data": "The browser and the app share a workspace. Keep the kernel running while using the browser. Closing the page leaves the kernel running."
 				}
 			]
 		},
 		{
-			"ID": "20210104091447-3gpw4m6",
-			"Type": "NodeParagraph",
+			"ID": "20210104091447-dluat0m",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
 			"Properties": {
-				"id": "20210104091447-3gpw4m6"
+				"id": "20210104091447-dluat0m",
+				"updated": "20261128145920"
 			},
 			"Children": [
 				{
-					"Type": "NodeText",
-					"Data": "After visiting "
-				},
-				{
-					"Type": "NodeCodeSpan",
-					"CodeMarkerLen": 1,
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker",
-							"Data": "`"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "http://127.0.0.1:6806/"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker",
-							"Data": "`"
-						}
-					]
+					"Type": "NodeHeadingC8hMarker",
+					"Data": "### "
 				},
 				{
 					"Type": "NodeText",
-					"Data": ", the desktop or mobile version will be automatically switched according to the browser version."
+					"Data": "Lock screen password"
 				}
 			]
 		},
 		{
-			"ID": "20210104091447-ztky9z6",
+			"ID": "20210104091447-3vmymbk",
 			"Type": "NodeParagraph",
 			"Properties": {
-				"id": "20210104091447-ztky9z6"
+				"id": "20210104091447-3vmymbk",
+				"updated": "20261016112115"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "If you need to use it in a local area network, just replace "
+					"Data": "Configure the lock screen password in "
 				},
 				{
-					"Type": "NodeCodeSpan",
-					"CodeMarkerLen": 1,
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker",
-							"Data": "`"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "127.0.0.1"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker",
-							"Data": "`"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Settings"
 				},
 				{
 					"Type": "NodeText",
-					"Data": " with the local area network IP address. In addition to local LAN use, here are two self-service solutions for public network use:"
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Authentication"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Login and tokens"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Lock screen password"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ". Leaving it blank disables password login; normal nonlocal access still requires a password or valid OIDC configuration. Configure authentication before making the kernel accessible to other devices. Changing the password disconnects clients still using the previous password. Locking the screen or signing out ends the current login session, including any windows that share it."
 				}
 			]
+		},
+		{
+			"ID": "20261117222105-qa4te2k",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261117222105-qa4te2k",
+				"updated": "20261117222105"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "On desktop, "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Follow system lock screen"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " is supported only on Windows and macOS. On Linux, select "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Lock Screen"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " in the workspace menu to lock SiYuan manually before locking the system."
+				}
+			]
+		},
+		{
+			"ID": "20210117211053-tq2km4f",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20210117211053-tq2km4f"
+			}
+		},
+		{
+			"ID": "20261128145745-pc292z6",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128145745-pc292z6",
+				"updated": "20261128145745"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Open on another device on the same LAN"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20221025092947-5m97t0e",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20221025092947-5m97t0e",
+				"updated": "20261128145920"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "For another device on the same LAN, first configure a lock screen password or a valid configuration for "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20260804190002-oidcen1",
+					"TextMarkBlockRefSubtype": "s",
+					"TextMarkTextContent": "OIDC login"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ", enable "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Settings"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Authentication"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Server"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Network serving"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ", and reopen SiYuan after it exits. Then use the kernel computer’s LAN IP in place of "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "127.0.0.1"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ", keeping the displayed port. The firewall must allow that port."
+				}
+			]
+		},
+		{
+			"ID": "20261128145745-wkz58f3",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128145745-wkz58f3",
+				"updated": "20261128145745"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Public-network deployment and desktop access"
+				}
+			],
+			"HeadingLevel": 2
 		},
 		{
 			"ID": "20210104091447-6y4386v",
@@ -229,7 +331,8 @@
 				"Num": -1
 			},
 			"Properties": {
-				"id": "20210104091447-6y4386v"
+				"id": "20210104091447-6y4386v",
+				"updated": "20261128145920"
 			},
 			"Children": [
 				{
@@ -256,7 +359,7 @@
 							"Children": [
 								{
 									"Type": "NodeText",
-									"Data": "Publish local kernel services on the public network through the \"intranet penetration\" technology (more troublesome and unstable, not recommended)"
+									"Data": "A network tunnel can expose your local instance. The connection may be unreliable for long-term use"
 								}
 							]
 						}
@@ -274,19 +377,21 @@
 						"Num": -1
 					},
 					"Properties": {
-						"id": "20210104091447-oo5sodh"
+						"id": "20210104091447-oo5sodh",
+						"updated": "20221025093157"
 					},
 					"Children": [
 						{
 							"ID": "20210302223802-ghpurq7",
 							"Type": "NodeParagraph",
 							"Properties": {
-								"id": "20210302223802-ghpurq7"
+								"id": "20210302223802-ghpurq7",
+								"updated": "20221025093157"
 							},
 							"Children": [
 								{
 									"Type": "NodeText",
-									"Data": "Build your own SiYuanServer (recommended)"
+									"Data": "Build your own SiYuan Server (recommended)"
 								}
 							]
 						}
@@ -299,41 +404,33 @@
 			"Type": "NodeParagraph",
 			"Properties": {
 				"id": "20210104091447-br9zpri",
-				"updated": "20210522214311"
+				"updated": "20261128145920"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "Before embarking on these two solutions, please start with understanding "
+					"Data": "Before deploying, review SiYuan’s architecture in the siyuan-note/siyuan repository on GitHub."
+				}
+			]
+		},
+		{
+			"ID": "20260903150000-cr1ft15",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260903150000-cr1ft15",
+				"updated": "20261128145920"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "To connect to a remote kernel from the desktop app, see "
 				},
 				{
-					"Type": "NodeLink",
-					"Children": [
-						{
-							"Type": "NodeOpenBracket",
-							"Data": "["
-						},
-						{
-							"Type": "NodeLinkText",
-							"Data": "SiYuan Technical Architecture"
-						},
-						{
-							"Type": "NodeCloseBracket",
-							"Data": "]"
-						},
-						{
-							"Type": "NodeOpenParen",
-							"Data": "("
-						},
-						{
-							"Type": "NodeLinkDest",
-							"Data": "https://ld246.com/article/1619868273581#%E6%8A%80%E6%9C%AF%E6%9E%B6%E6%9E%84"
-						},
-						{
-							"Type": "NodeCloseParen",
-							"Data": ")"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20260903150000-s4hctea",
+					"TextMarkBlockRefSubtype": "s",
+					"TextMarkTextContent": "Connect to a Remote Kernel"
 				},
 				{
 					"Type": "NodeText",
@@ -342,29 +439,80 @@
 			]
 		},
 		{
-			"ID": "20210104091447-dluat0m",
+			"ID": "20260804120101-oidclog",
 			"Type": "NodeHeading",
 			"HeadingLevel": 3,
 			"Properties": {
-				"id": "20210104091447-dluat0m"
+				"id": "20260804120101-oidclog",
+				"updated": "20261128145920"
 			},
 			"Children": [
 				{
-					"Type": "NodeHeadingC8hMarker",
-					"Data": "### "
-				},
-				{
 					"Type": "NodeText",
-					"Data": "Access authentication"
+					"Data": "OIDC login"
 				}
 			]
 		},
 		{
-			"ID": "20210104091447-3vmymbk",
+			"ID": "20260804190502-oidcrf3",
 			"Type": "NodeParagraph",
 			"Properties": {
-				"id": "20210104091447-3vmymbk",
-				"updated": "20210522214406"
+				"id": "20260804190502-oidcrf3",
+				"updated": "20261128145920"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "For complete guidance on providers, callback URLs, claim rules, client sign-in, Docker configuration, and troubleshooting, see "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20260804190002-oidcen1",
+					"TextMarkBlockRefSubtype": "s",
+					"TextMarkTextContent": "OIDC login"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "."
+				}
+			]
+		},
+		{
+			"ID": "20261128145745-5ko83ba",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128145745-5ko83ba",
+				"updated": "20261128145745"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Reference: lock screen wallpaper"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20261022093855-vbzdq85",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261022093855-vbzdq85",
+				"updated": "20261128145920"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "The wallpaper belongs to the current workspace, is not synced with notes, and is not included in settings exports. Anyone who can access the authentication page can see it before login, so avoid images containing sensitive information."
+				}
+			]
+		},
+		{
+			"ID": "20261022093855-9vgq1sq",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261022093855-9vgq1sq",
+				"updated": "20261024161816"
 			},
 			"Children": [
 				{
@@ -372,51 +520,79 @@
 					"Data": "In "
 				},
 				{
-					"Type": "NodeKbd",
-					"Children": [
-						{
-							"Type": "NodeKbdOpenMarker"
-						},
-						{
-							"Type": "NodeText",
-							"Data": "Settings"
-						},
-						{
-							"Type": "NodeKbdCloseMarker"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Settings"
 				},
 				{
 					"Type": "NodeText",
 					"Data": " - "
 				},
 				{
-					"Type": "NodeKbd",
-					"Children": [
-						{
-							"Type": "NodeKbdOpenMarker"
-						},
-						{
-							"Type": "NodeText",
-							"Data": "About"
-						},
-						{
-							"Type": "NodeKbdCloseMarker"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Authentication"
 				},
 				{
 					"Type": "NodeText",
-					"Data": ", you can configure the browser access authentication password. Leaving it blank means that authentication is not enabled. This is more useful in open networks (such as office spaces and public networks), and only after authentication can you enter the work space."
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Login and tokens"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Lock screen wallpaper"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ", upload one JPEG, PNG or WebP image (up to 10 MiB and 16 megapixels) to customize the authentication page shown at startup and after locking. Click Built-in to choose a picture from the categorized document cover gallery."
 				}
 			]
 		},
 		{
-			"ID": "20210117211053-tq2km4f",
+			"ID": "20261024161816-v5madqo",
 			"Type": "NodeParagraph",
 			"Properties": {
-				"id": "20210117211053-tq2km4f"
-			}
+				"id": "20261024161816-v5madqo",
+				"updated": "20261024161816"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "The wallpaper setting is shown when a password is configured or OIDC sign-in is enabled."
+				}
+			]
+		},
+		{
+			"ID": "20261024161816-q3h5bbu",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261024161816-q3h5bbu",
+				"updated": "20261024161816"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Press "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Esc"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " to return from the login panel to the wallpaper and clock. Your password and captcha input are kept."
+				}
+			]
 		}
 	]
 }

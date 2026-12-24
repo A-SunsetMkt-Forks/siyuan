@@ -1,0 +1,990 @@
+{
+	"ID": "20261122113000-n1ghrlh",
+	"Spec": "2",
+	"Type": "NodeDocument",
+	"Properties": {
+		"id": "20261122113000-n1ghrlh",
+		"title": "Автономный редактор Markdown",
+		"type": "doc",
+		"updated": "20261211132203"
+	},
+	"Children": [
+		{
+			"ID": "20261122113000-tvp24av",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20261122113000-tvp24av",
+				"updated": "20261128140431"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Открытие и редактирование"
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-pfefi2z",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-pfefi2z",
+				"updated": "20261122113000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "На компьютере запустите SiYuan с параметром "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "--markdown"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ", чтобы редактировать Markdown без рабочего пространства. Для перехода по ссылке на блок сначала откройте рабочее пространство с этим блоком."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-bqubrqm",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-bqubrqm",
+				"updated": "20261122113000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "На мобильных устройствах Android, iOS и HarmonyOS можно выбрать SiYuan для открытия файлов Markdown из системного файлового менеджера."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-c8807ak",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-c8807ak",
+				"updated": "20261122113000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "В локальном рабочем пространстве выберите "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Открыть"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Открыть во встроенном редакторе Markdown"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " в меню ссылки на ресурс Markdown, чтобы изменить исходный файл. Для удалённых рабочих пространств, ресурсов шифрованных блокнотов и внешних ссылок на файлы этот пункт недоступен."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-jbm6n2n",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-jbm6n2n",
+				"updated": "20261128171300"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Редактор напрямую изменяет обычные файлы .md и .markdown в UTF-8. Он не импортирует их в блокнот, не преобразует в .sy и не включает в поиск, ссылки на блоки или синхронизацию рабочего пространства."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-ybfn3xm",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-ybfn3xm",
+				"updated": "20261125133044"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "В Windows выберите SiYuan в меню «Открыть с помощью». Установка не меняет приложение по умолчанию. На компьютере можно перетащить файл в редактор или открыть его с помощью "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "--markdown=\"путь.md\""
+				},
+				{
+					"Type": "NodeText",
+					"Data": "."
+				}
+			]
+		},
+		{
+			"ID": "20261128140431-66lvrie",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128140431-66lvrie",
+				"updated": "20261128140431"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Через "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Больше"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Режим редактирования"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " выберите мгновенный рендеринг, WYSIWYG или раздельный предпросмотр. Само переключение режима не сохраняет файл; редактирование может нормализовать форматирование Markdown. Оформление настраивается через "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Больше"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Внешний вид"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ". Источники настроек рабочего пространства, порядок шрифтов и различия платформ описаны в справке в конце главы."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-d4gtrww",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20261122113000-d4gtrww",
+				"updated": "20261126150544"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Поиск и замена"
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-at0dmmu",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-at0dmmu",
+				"updated": "20261126150544"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Пункт "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Больше"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Поиск"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " открывает панель поиска; также можно нажать "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Ctrl+F"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ", на macOS — "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Cmd+F"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-czyjxs3",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-czyjxs3",
+				"updated": "20261122113000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "В режимах мгновенного отображения и WYSIWYG поиск по тексту и коду ограничен одним абзацем или ячейкой. Для поиска разметки Markdown или адресов ссылок включите режим исходного кода."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-iqsqags",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-iqsqags",
+				"updated": "20261122113000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Замены сохраняются автоматически. Операцию «Заменить всё» можно отменить одним действием."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-nquyho3",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20261122113000-nquyho3",
+				"updated": "20261128171300"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Просмотр файлов Markdown"
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-fr234qb",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-fr234qb",
+				"updated": "20261122113000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "При открытии A.md его каталог по умолчанию становится корнем дерева файлов."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-338sbmw",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-338sbmw",
+				"updated": "20261128171300"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Открыть и скрыть дерево файлов можно клавишами "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Alt+1"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " (на macOS — "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Control+1"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ") или сочетанием из рабочего пространства. На телефоне доступа к одному файлу недостаточно. Для просмотра папки и изображений нужны отдельные разрешения."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-xmu7pub",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-xmu7pub",
+				"updated": "20261126150544"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Пункт "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Больше"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Открыть папку"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " меняет корневую папку дерева, оставляя документ открытым. На компьютере относительные ссылки вроде "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "docs/next.md"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " ведут от папки текущего файла. Цель должна находиться внутри дерева."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-1h8eoo0",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-1h8eoo0",
+				"updated": "20261122113000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Для переименования, перемещения и удаления файлов используйте системный файловый менеджер."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-ohq61eh",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20261122113000-ohq61eh",
+				"updated": "20261128140431"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Сохранение и разрешение конфликтов"
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-rzhtmvt",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-rzhtmvt",
+				"updated": "20261128171300"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Файлы с доступом на запись сохраняются автоматически в паузах между вводом текста. Для нового документа сначала укажите место сохранения через "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Больше"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Сохранить"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-yauxegl",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-yauxegl",
+				"updated": "20261128171300"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "На телефоне сохраните важные изменения перед переходом в другое приложение. Если система завершит работу SiYuan, восстановить можно только записанные на устройство данные. Файлы в облаке синхронизирует облачная служба."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-4k6w98c",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-4k6w98c",
+				"updated": "20261128171300"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Если во время правки файл изменит другое приложение, автосохранение приостановится. Сравните версии, прежде чем перечитать файл, перезаписать его или сохранить копию. Копию можно сохранить и при удалении файла или потере прав на запись."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-xcgsa8r",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-xcgsa8r",
+				"updated": "20261128140431"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "При сохранении в другую папку относительные ссылки остаются прежними, а ресурсы не копируются. Перенесите их или исправьте ссылки. Файл, открытый в другом окне редактора, перезаписать нельзя."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-vqg2r46",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-vqg2r46",
+				"updated": "20261122113000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Редактор сохраняет исходную метку UTF-8 BOM и выбранный тип перевода строк. Разные окончания строк могут стать одинаковыми после первой правки. Просмотр и смена режима файл не меняют."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-866fkfo",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20261122113000-866fkfo",
+				"updated": "20261211132203"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Изображения и предпросмотр"
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-a3nru7k",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-a3nru7k",
+				"updated": "20261128171300"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Сначала сохраните документ. В меню "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Больше"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Вставить изображение"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " выберите изображение и место для копии. Сохраните её под новым именем на том же диске, что и документ. На Android может потребоваться доступ к папке документа."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-lkmtv7e",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-lkmtv7e",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Если локальное изображение не видно в предпросмотре, откройте "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Больше"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Разрешить доступ к папке ресурсов"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ". На компьютере отметьте только те папки из списка, которые хотите разрешить для текущего сеанса редактирования. К пропущенным папкам можно вернуться через то же меню."
+				}
+			]
+		},
+		{
+			"ID": "20261201155052-mbk8f1e",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261201155052-mbk8f1e",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "На Android выберите папку, в которой лежит сам файл Markdown. В предпросмотре доступны поддерживаемые изображения из неё и её подпапок. Ссылки с переходом на уровень выше через "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": ".."
+				},
+				{
+					"Type": "NodeText",
+					"Data": " не подходят."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-cdabvjp",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-cdabvjp",
+				"updated": "20261211132203"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Редактор показывает изображения по ссылкам HTTP и HTTPS. Диаграммы Mermaid и Graphviz можно просматривать офлайн. Если диаграмму не удаётся построить, виден её исходный текст. Ссылки на сайты и почту открываются в системных приложениях по нажатию. Скрипты, внешние службы диаграмм, аудио, видео и встроенные страницы блокируются."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-ju4llgz",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20261122113000-ju4llgz",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Локальное восстановление и конфиденциальность"
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-j867f71",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-j867f71",
+				"updated": "20261128171300"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Если при закрытии документ не удаётся сохранить, оставьте черновик. Его можно восстановить через "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Больше"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Восстановить черновик"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " без перезаписи исходного файла."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-kx96ecb",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-kx96ecb",
+				"updated": "20261128171300"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Черновики хранятся на устройстве вне рабочего пространства в открытом виде. Шифрование блокнота и синхронизация SiYuan на них не распространяются. На компьютере они могут попасть в резервную копию, на телефоне исключены из системных копий. Резервным копированием и синхронизацией оригиналов управляет служба хранения файлов."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-avd51ur",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-avd51ur",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Автономный редактор открывает и сохраняет файлы UTF-8 размером до 8 МиБ. Файл больше 256 КиБ переходит в режим исходного текста без предпросмотра. Уменьшите его до 256 КиБ или меньше, чтобы снова использовать визуальный режим."
+				}
+			]
+		},
+		{
+			"ID": "20261201155052-fr3xrfg",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261201155052-fr3xrfg",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Для черновиков восстановления действуют отдельные пределы: 16 МиБ на черновик, 256 МиБ суммарно и не более 1024 черновиков. Если черновик превышает предел файла, скопируйте текст в другое место или сократите его до 8 МиБ перед сохранением. При достижении лимита появится ошибка. Невосстановленные черновики сохраняются без ограничения срока."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-ni3wlqb",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-ni3wlqb",
+				"updated": "20261122113000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Даже небольшой файл с множеством таблиц или сложным кодом может медленно открываться в предпросмотре, переключаться между режимами или сохраняться."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-marlec3",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261122113000-marlec3",
+				"updated": "20261128171300"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Быстрый просмотр на macOS"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20261122113000-d0vsxsl",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-d0vsxsl",
+				"updated": "20261122113000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Выберите файл Markdown в Finder и нажмите пробел для быстрого просмотра. Если установлено несколько расширений Quick Look, macOS может выбрать другое."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-ll0f63m",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-ll0f63m",
+				"updated": "20261128171300"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Quick Look поддерживает UTF-8 и UTF-16 с BOM, до 256 КиБ текста. Он показывает только доступные локальные изображения и не открывает внешние ссылки. Сложный код и формулы могут отображаться как обычный текст."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-wp3ikr2",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-wp3ikr2",
+				"updated": "20261128171300"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Quick Look использует шрифты автономного редактора. После смены шрифтов рабочего пространства откройте SiYuan и автономный редактор, чтобы обновить их."
+				}
+			]
+		},
+		{
+			"ID": "20261128140431-kfeu2fd",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128140431-kfeu2fd",
+				"updated": "20261128140431"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Справка по оформлению и шрифтам"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20261128141055-2a1oid0",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128141055-2a1oid0",
+				"updated": "20261128141055"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Выбор источника настроек"
+				}
+			],
+			"HeadingLevel": 3
+		},
+		{
+			"ID": "20261122113000-7yjkrue",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-7yjkrue",
+				"updated": "20261128141055"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Если в разделе "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Больше"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Внешний вид"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " доступен выбор источника, можно отдельно задать, брать ли тему, размер шрифта и шрифты из рабочего пространства. По умолчанию у редактора свои настройки."
+				}
+			]
+		},
+		{
+			"ID": "20261128141055-04nmbvt",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128141055-04nmbvt",
+				"updated": "20261128141055"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Если источник или шрифт недоступен"
+				}
+			],
+			"HeadingLevel": 3
+		},
+		{
+			"ID": "20261128141055-jd6r19i",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128141055-jd6r19i",
+				"updated": "20261128141055"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Если выбранное рабочее пространство отсутствует или недоступно, соответствующий параметр использует сохранённое независимое значение и запоминает этот выбор. При возвращении пространства обратного переключения не происходит; остальные параметры не меняются. Наследование поддерживает пользовательские шрифты пространства, но не загружает CSS темы или скрипты. Недоступный шрифт заменяется следующим в списке."
+				}
+			]
+		},
+		{
+			"ID": "20261128141055-iygx96k",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128141055-iygx96k",
+				"updated": "20261128141055"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Шрифты и различия платформ"
+				}
+			],
+			"HeadingLevel": 3
+		},
+		{
+			"ID": "20261128141055-psxo5yg",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128141055-psxo5yg",
+				"updated": "20261128141055"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Порядок предпочтения шрифтов можно задать отдельно для интерфейса, редактора и моноширинного текста. На телефоне доступные шрифты и начертания зависят от системы и WebView."
+				}
+			]
+		},
+		{
+			"ID": "20261128091613-u43bzi4",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20261128091613-u43bzi4",
+				"updated": "20261128091613"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Справка по редактированию и навигации"
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-y3kuyyn",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-y3kuyyn",
+				"updated": "20261128171615"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Команды для работы с файлами и параметры отображения находятся в меню "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Больше"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-edgpllt",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-edgpllt",
+				"updated": "20261128171615"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Текст, подтверждённый за один раз в редакторе метода ввода, можно отменить одним действием."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-rjqn0fz",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-rjqn0fz",
+				"updated": "20261128171615"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "В режимах мгновенного отображения и WYSIWYG подсветка синтаксиса видна и во время правки кода."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-3b3ha0k",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-3b3ha0k",
+				"updated": "20261128171615"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Структура документа доступна в режимах мгновенного отображения и WYSIWYG. По умолчанию она открывается сочетанием "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Alt+2"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " (на macOS — "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Control+2"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ")."
+				}
+			]
+		}
+	]
+}

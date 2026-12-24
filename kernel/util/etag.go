@@ -1,18 +1,6 @@
-// SiYuan - Build Your Eternal Digital Garden
+// SiYuan - https://github.com/siyuan-note/siyuan
 // Copyright (c) 2020-present, b3log.org
-//
-// This program is free software: you can redistribute it and/or modify
-// it under the terms of the GNU Affero General Public License as published by
-// the Free Software Foundation, either version 3 of the License, or
-// (at your option) any later version.
-//
-// This program is distributed in the hope that it will be useful,
-// but WITHOUT ANY WARRANTY; without even the implied warranty of
-// MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-// GNU Affero General Public License for more details.
-//
-// You should have received a copy of the GNU Affero General Public License
-// along with this program.  If not, see <https://www.gnu.org/licenses/>.
+// SPDX-License-Identifier: AGPL-3.0-or-later
 
 package util
 
@@ -22,6 +10,8 @@ import (
 	"encoding/base64"
 	"io"
 	"os"
+
+	"github.com/siyuan-note/filelock"
 )
 
 // 以下是七牛云 Hash 算法实现 https://github.com/qiniu/qetag/blob/master/qetag.go
@@ -39,7 +29,7 @@ func GetEtagByHandle(f io.Reader, size int64) (etag string, err error) {
 	} else { // file size > 4M
 		sha1Buf = append(sha1Buf, 0x96)
 		sha1BlockBuf := make([]byte, 0, blockCnt*20)
-		for i := 0; i < blockCnt; i++ {
+		for range blockCnt {
 			body := io.LimitReader(f, BLOCK_SIZE)
 			sha1BlockBuf, err = CalSha1(sha1BlockBuf, body)
 			if err != nil {
@@ -53,19 +43,35 @@ func GetEtagByHandle(f io.Reader, size int64) (etag string, err error) {
 }
 
 func GetEtag(filename string) (etag string, err error) {
+	f, err := filelock.OpenFile(filename, os.O_RDONLY, 0644)
+	if err != nil {
+		return
+	}
+	defer filelock.CloseFile(f)
+
+	return etagFromFile(f)
+}
+
+// 后台索引读取的资源可能正由外部程序独占，打开失败时由调用方跳过本次更新。
+func GetEtagWithoutFatal(filename string) (string, error) {
+	filelock.Lock(filename)
+	defer filelock.Unlock(filename)
+
 	f, err := os.Open(filename)
 	if err != nil {
-		return
+		return "", err
 	}
 	defer f.Close()
+	return etagFromFile(f)
+}
 
+func etagFromFile(f *os.File) (string, error) {
 	fi, err := f.Stat()
 	if err != nil {
-		return
+		return "", err
 	}
 
-	etag, err = GetEtagByHandle(f, fi.Size())
-	return
+	return GetEtagByHandle(f, fi.Size())
 }
 
 const (
@@ -78,7 +84,6 @@ func BlockCount(fsize int64) int {
 }
 
 func CalSha1(b []byte, r io.Reader) ([]byte, error) {
-
 	h := sha1.New()
 	_, err := io.Copy(h, r)
 	if err != nil {

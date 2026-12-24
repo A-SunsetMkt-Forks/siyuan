@@ -1,0 +1,1341 @@
+{
+	"ID": "20230429115711-ejbts4s",
+	"Spec": "2",
+	"Type": "NodeDocument",
+	"Properties": {
+		"icon": "1f5c2",
+		"id": "20230429115711-ejbts4s",
+		"title": "Glossary",
+		"type": "doc",
+		"updated": "20261211132203"
+	},
+	"Children": [
+		{
+			"ID": "20230429115740-9l80any",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20230429115740-9l80any",
+				"updated": "20261211132203"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Overview"
+				}
+			]
+		},
+		{
+			"ID": "20230429115740-yhr68al",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230429115740-yhr68al",
+				"updated": "20261211132203"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "This glossary explains terms used in the guide. Most examples use the desktop app."
+				}
+			]
+		},
+		{
+			"ID": "20230429115740-s72e6yy",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20230429115740-s72e6yy",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Editor"
+				}
+			]
+		},
+		{
+			"ID": "20230429115740-jegf4ou",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20230429115740-jegf4ou",
+				"updated": "20261024161440"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Breadcrumb"
+				}
+			]
+		},
+		{
+			"ID": "20230429115740-fnmy34z",
+			"Type": "NodeBlockquote",
+			"Properties": {
+				"id": "20230429115740-fnmy34z",
+				"updated": "20261024161440"
+			},
+			"Children": [
+				{
+					"Type": "NodeBlockquoteMarker",
+					"Data": "\u003e"
+				}
+			]
+		},
+		{
+			"ID": "20230429115740-u7ka7oi",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230429115740-u7ka7oi",
+				"updated": "20230429120405"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "The path at the top of the editor shows the current block and its parents. Choose a level to go there, or hover over a block icon to preview it."
+				}
+			]
+		},
+		{
+			"ID": "20230429115740-nprcl4k",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20230429115740-nprcl4k",
+				"updated": "20261128162557"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Anchor text"
+				}
+			]
+		},
+		{
+			"ID": "20230429115740-ewj59ik",
+			"Type": "NodeBlockquote",
+			"Properties": {
+				"id": "20230429115740-ewj59ik",
+				"updated": "20261024161440"
+			},
+			"Children": [
+				{
+					"Type": "NodeBlockquoteMarker",
+					"Data": "\u003e"
+				}
+			]
+		},
+		{
+			"ID": "20230429115740-5mp1ell",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230429115740-5mp1ell",
+				"updated": "20261128162557"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Anchor text is the text you see in a link, a block reference, or a reference to a PDF annotation. For a block reference, this text can stay fixed or follow the source. See "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20220623201008-is3nn7u",
+					"TextMarkBlockRefSubtype": "s",
+					"TextMarkTextContent": "Anchor text for block references"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "."
+				}
+			]
+		},
+		{
+			"ID": "20230429115912-b97gvan",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20230429115912-b97gvan",
+				"updated": "20260614111229"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Editor Mode"
+				}
+			]
+		},
+		{
+			"ID": "20230429115912-x1a373p",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20230429115912-x1a373p",
+				"updated": "20230429115912"
+			},
+			"Children": [
+				{
+					"ID": "20230429115912-8o8vxx5",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20230429115912-8o8vxx5",
+						"updated": "20230429115912"
+					},
+					"Children": [
+						{
+							"ID": "20230429115912-91dt06z",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230429115912-91dt06z",
+								"updated": "20230429115912"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "In WYSIWYG mode, you see the formatting as you write. Switch to read-only to prevent accidental edits"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20230429115912-evfoi3b",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20230429115912-evfoi3b",
+						"updated": "20230429115912"
+					},
+					"Children": [
+						{
+							"ID": "20230429115912-rr9nv27",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230429115912-rr9nv27",
+								"updated": "20230429115912"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "Export Preview shows how the document looks after conversion to standard Markdown"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20230429115912-zd5p7jl",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230429115912-zd5p7jl",
+				"updated": "20250115163213"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Use the "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "︙"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " menu at the top right of the editor to switch between WYSIWYG and Export Preview. The read-only toggle is on the right of the top bar."
+				}
+			]
+		},
+		{
+			"ID": "20260614111229-to99h4r",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20260614111229-to99h4r",
+				"updated": "20260614111229"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Block Reference"
+				}
+			]
+		},
+		{
+			"ID": "20260614111229-2ogahww",
+			"Type": "NodeBlockquote",
+			"Properties": {
+				"id": "20260614111229-2ogahww",
+				"updated": "20260614111229"
+			},
+			"Children": [
+				{
+					"Type": "NodeBlockquoteMarker",
+					"Data": "\u003e"
+				}
+			]
+		},
+		{
+			"ID": "20260614111229-pgtjgxi",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260614111229-pgtjgxi",
+				"updated": "20260614111229"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "A block reference links to a specific block. Type "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "(("
+				},
+				{
+					"Type": "NodeText",
+					"Data": " to find a block, then select it to insert the reference. Click the reference to jump to the source or hover to preview it."
+				}
+			]
+		},
+		{
+			"ID": "20260614111229-mp4whcc",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20260614111229-mp4whcc",
+				"updated": "20260614111229"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Backlink"
+				}
+			]
+		},
+		{
+			"ID": "20260614111229-9spl9ve",
+			"Type": "NodeBlockquote",
+			"Properties": {
+				"id": "20260614111229-9spl9ve",
+				"updated": "20260614111229"
+			},
+			"Children": [
+				{
+					"Type": "NodeBlockquoteMarker",
+					"Data": "\u003e"
+				}
+			]
+		},
+		{
+			"ID": "20260614111229-7mco34k",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260614111229-7mco34k",
+				"updated": "20260614111229"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "If a project plan refers to a decision in your meeting notes, the decision’s Backlinks panel shows the passage in the plan that refers to it. The panel also lists possible mentions."
+				}
+			]
+		},
+		{
+			"ID": "20260614111229-to1iuj1",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20260614111229-to1iuj1",
+				"updated": "20260614111229"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Mention"
+				}
+			]
+		},
+		{
+			"ID": "20260614111229-sfctxyi",
+			"Type": "NodeBlockquote",
+			"Properties": {
+				"id": "20260614111229-sfctxyi",
+				"updated": "20260614111229"
+			},
+			"Children": [
+				{
+					"Type": "NodeBlockquoteMarker",
+					"Data": "\u003e"
+				}
+			]
+		},
+		{
+			"ID": "20260614111229-71ipyls",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260614111229-71ipyls",
+				"updated": "20260614111229"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "A mention is text that matches a block’s name, alias, or anchor text. If it refers to the same thing, you can turn it into a block reference."
+				}
+			]
+		},
+		{
+			"ID": "20260614111229-xhhdmql",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20260614111229-xhhdmql",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Virtual Reference"
+				}
+			]
+		},
+		{
+			"ID": "20260614111229-4gfb4hy",
+			"Type": "NodeBlockquote",
+			"Properties": {
+				"id": "20260614111229-4gfb4hy",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeBlockquoteMarker",
+					"Data": "\u003e"
+				},
+				{
+					"ID": "20260614111229-pg7ejry",
+					"Type": "NodeParagraph",
+					"Properties": {
+						"id": "20260614111229-pg7ejry",
+						"updated": "20261201155052"
+					},
+					"Children": [
+						{
+							"Type": "NodeText",
+							"Data": "SiYuan can underline a word with a dashed line when it matches a block name, alias, or existing reference text. The underline is a hint that there are related notes to explore."
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20260614111229-2a1poix",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260614111229-2a1poix",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "On desktop, hover over the underlined text to preview matching blocks. On mobile, tap it to open a matching block. For settings, see "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20211010212318-3wx2kqb",
+					"TextMarkBlockRefSubtype": "d",
+					"TextMarkTextContent": "Virtual reference"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "."
+				}
+			]
+		},
+		{
+			"ID": "20230429115927-coz742f",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20230429115927-coz742f",
+				"updated": "20261128162557"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Data repository"
+				}
+			]
+		},
+		{
+			"ID": "20230429115927-bjmnazr",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20230429115927-bjmnazr",
+				"updated": "20261128162557"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Key"
+				}
+			]
+		},
+		{
+			"ID": "20230429115927-qaqpi8z",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230429115927-qaqpi8z",
+				"updated": "20261128162031"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "The repository key encrypts snapshots. Use the same key on every synced device. Import it from another device or generate it from the same passphrase. See "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20220722002536-oh6do47",
+					"TextMarkBlockRefSubtype": "s",
+					"TextMarkTextContent": "Initialize the key"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ". Keep this key separate from the master password for encrypted notebooks."
+				}
+			]
+		},
+		{
+			"ID": "20230429115927-rkshv1l",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20230429115927-rkshv1l",
+				"updated": "20230429120027"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Local snapshot"
+				}
+			]
+		},
+		{
+			"ID": "20230429115927-s5dasq2",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230429115927-s5dasq2",
+				"updated": "20230429115927"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Data snapshots saved locally on the device."
+				}
+			]
+		},
+		{
+			"ID": "20230429115927-vgz5oj0",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20230429115927-vgz5oj0",
+				"updated": "20230429120030"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Locally tagged snapshot"
+				}
+			]
+		},
+		{
+			"ID": "20230429115927-lhfhnvb",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230429115927-lhfhnvb",
+				"updated": "20230429115927"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "A local snapshot with a label you give it, such as “Before reorganizing my notes”, so you can find it later."
+				}
+			]
+		},
+		{
+			"ID": "20230429115927-4vr87gi",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20230429115927-4vr87gi",
+				"updated": "20230429115927"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Cloud snapshot"
+				}
+			]
+		},
+		{
+			"ID": "20230429115927-bb5x5s1",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230429115927-bb5x5s1",
+				"updated": "20230429115927"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Data snapshots saved on cloud storage."
+				}
+			]
+		},
+		{
+			"ID": "20230429115927-3oc93qe",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20230429115927-3oc93qe",
+				"updated": "20230429120032"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Cloud tagged snapshot"
+				}
+			]
+		},
+		{
+			"ID": "20230429115927-2wm6pxd",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230429115927-2wm6pxd",
+				"updated": "20230429115927"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "A copy of a tagged local snapshot that you uploaded to the cloud for backup."
+				}
+			]
+		},
+		{
+			"ID": "20230429120050-5xk88t9",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20230429120050-5xk88t9",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Interface"
+				}
+			]
+		},
+		{
+			"ID": "20230429120050-scwpy3r",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20230429120050-scwpy3r",
+				"updated": "20230429120050"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Dock"
+				}
+			]
+		},
+		{
+			"ID": "20230429120050-le0yzzw",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230429120050-le0yzzw",
+				"updated": "20230429120050"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Docks run along the left, right, and bottom edges of the main window. Use their icons to show or hide panels."
+				}
+			]
+		},
+		{
+			"ID": "20230429120050-09mig9d",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20230429120050-09mig9d",
+				"updated": "20260426180041"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Panel"
+				}
+			]
+		},
+		{
+			"ID": "20230429120050-c9xun18",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230429120050-c9xun18",
+				"updated": "20260426180041"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "A panel opens from a dock. The document tree, outline, and backlinks are examples."
+				}
+			]
+		},
+		{
+			"ID": "20230429120050-3mfr5fb",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20230429120050-3mfr5fb",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Tab"
+				}
+			]
+		},
+		{
+			"ID": "20230429120050-r9j15xs",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230429120050-r9j15xs",
+				"updated": "20230429120050"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Use tabs to switch between documents, PDFs, search results, and other views in one window."
+				}
+			]
+		},
+		{
+			"ID": "20230429120050-r51s7t7",
+			"Type": "NodeHeading",
+			"HeadingLevel": 4,
+			"Properties": {
+				"id": "20230429120050-r51s7t7",
+				"updated": "20230429120125"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Editor tab"
+				}
+			]
+		},
+		{
+			"ID": "20230429120050-mpeypp0",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230429120050-mpeypp0",
+				"updated": "20230429120050"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Read and edit a document here."
+				}
+			]
+		},
+		{
+			"ID": "20230429120050-5ehc5zq",
+			"Type": "NodeHeading",
+			"HeadingLevel": 4,
+			"Properties": {
+				"id": "20230429120050-5ehc5zq",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "PDF tab"
+				}
+			]
+		},
+		{
+			"ID": "20230429120050-gvsgq2n",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230429120050-gvsgq2n",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Read and annotate a PDF here, or copy a reference to an annotation into your notes."
+				}
+			]
+		},
+		{
+			"ID": "20230429120050-x2yrwdq",
+			"Type": "NodeHeading",
+			"HeadingLevel": 4,
+			"Properties": {
+				"id": "20230429120050-x2yrwdq",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Search tab"
+				}
+			]
+		},
+		{
+			"ID": "20230429120050-v2u9dy4",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230429120050-v2u9dy4",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Keep search results in their own tab. You can switch to a document to take notes, then return to the results."
+				}
+			]
+		},
+		{
+			"ID": "20230429120050-vzjnkvv",
+			"Type": "NodeHeading",
+			"HeadingLevel": 4,
+			"Properties": {
+				"id": "20230429120050-vzjnkvv",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Spaced Repetition tab"
+				}
+			]
+		},
+		{
+			"ID": "20230429120050-9az1982",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230429120050-9az1982",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Review flashcards in a dedicated tab. Switch to another document and come back to the review where you left it."
+				}
+			]
+		},
+		{
+			"ID": "20230429120050-mgddw1u",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20230429120050-mgddw1u",
+				"updated": "20260930224728"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Window"
+				}
+			]
+		},
+		{
+			"ID": "20230429120050-klzguje",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230429120050-klzguje",
+				"updated": "20230429120050"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Move a tab into its own window to read two documents side by side. Pin that window to keep it above other windows."
+				}
+			]
+		},
+		{
+			"ID": "20230429120050-36xz5r4",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20230429120050-36xz5r4",
+				"updated": "20230429120050"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Layout"
+				}
+			]
+		},
+		{
+			"ID": "20230429120050-vx2ae03",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230429120050-vx2ae03",
+				"updated": "20230429120050"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "A layout records how docks, tabs, and panels are arranged. Save or switch layouts in the workspace menu at the top left."
+				}
+			]
+		},
+		{
+			"ID": "20230429120050-i338ss7",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20230429120050-i338ss7",
+				"updated": "20261024163828"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Block icon"
+				}
+			]
+		},
+		{
+			"ID": "20230429120050-9yrwodu",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230429120050-9yrwodu",
+				"updated": "20261024163828"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "A block icon appears next to a block. In panels such as Outline and Backlinks, hover over the icon to preview the block."
+				}
+			]
+		},
+		{
+			"ID": "20230429120050-7kwyta0",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230429120050-7kwyta0",
+				"updated": "20261024163828"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "To see the block in context, hold "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Ctrl"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " and click the icon to open it in a tab. Use "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "⌘"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " on macOS."
+				}
+			]
+		},
+		{
+			"ID": "20260614111245-do79b2w",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20260614111245-do79b2w",
+				"updated": "20261024161440"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Bazaar"
+				}
+			]
+		},
+		{
+			"ID": "20260614111245-ne03z3w",
+			"Type": "NodeBlockquote",
+			"Properties": {
+				"id": "20260614111245-ne03z3w",
+				"updated": "20261024161440"
+			},
+			"Children": [
+				{
+					"Type": "NodeBlockquoteMarker",
+					"Data": "\u003e"
+				}
+			]
+		},
+		{
+			"ID": "20260614111245-ts4nqpv",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260614111245-ts4nqpv",
+				"updated": "20260809232000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Find, install, and update community plugins, themes, icons, templates, and widgets in the Bazaar."
+				}
+			]
+		},
+		{
+			"ID": "20260614111245-dorazkv",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20260614111245-dorazkv",
+				"updated": "20260614111245"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Inbox"
+				}
+			]
+		},
+		{
+			"ID": "20260614111245-mn05zjr",
+			"Type": "NodeBlockquote",
+			"Properties": {
+				"id": "20260614111245-mn05zjr",
+				"updated": "20260614111245"
+			},
+			"Children": [
+				{
+					"Type": "NodeBlockquoteMarker",
+					"Data": "\u003e"
+				}
+			]
+		},
+		{
+			"ID": "20260614111245-qeay9ky",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260614111245-qeay9ky",
+				"updated": "20260614111245"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Subscribers can send material to the cloud inbox through the API or, where supported, WeChat. Move it into notes later from the Inbox panel."
+				}
+			]
+		},
+		{
+			"ID": "20260614111245-qxb6qzw",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20260614111245-qxb6qzw",
+				"updated": "20261128162557"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Flashcard"
+				}
+			]
+		},
+		{
+			"ID": "20260614111245-2h7wety",
+			"Type": "NodeBlockquote",
+			"Properties": {
+				"id": "20260614111245-2h7wety",
+				"updated": "20260614111245"
+			},
+			"Children": [
+				{
+					"Type": "NodeBlockquoteMarker",
+					"Data": "\u003e"
+				}
+			]
+		},
+		{
+			"ID": "20260614111245-z9ld0j1",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260614111245-z9ld0j1",
+				"updated": "20261128162031"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "A flashcard helps you review what you have learned. Make one from a block or use card sources and templates to create different question types. Your rating after each review helps schedule the next one."
+				}
+			]
+		},
+		{
+			"ID": "20260614111245-ejrp4c3",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20260614111245-ejrp4c3",
+				"updated": "20261024161440"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Command Palette"
+				}
+			]
+		},
+		{
+			"ID": "20260614111245-fe0kgoy",
+			"Type": "NodeBlockquote",
+			"Properties": {
+				"id": "20260614111245-fe0kgoy",
+				"updated": "20260614111245"
+			},
+			"Children": [
+				{
+					"Type": "NodeBlockquoteMarker",
+					"Data": "\u003e"
+				}
+			]
+		},
+		{
+			"ID": "20260614111245-8viirmm",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260614111245-8viirmm",
+				"updated": "20261024161440"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Search for and run commands by name. The available commands depend on where you are working. Press "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Alt"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "+"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Shift"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "+"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "P"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " to open the palette, or "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Option"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "+"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Shift"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "+"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "P"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " on macOS."
+				}
+			]
+		},
+		{
+			"ID": "20230429120050-b0r6bh0",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20230429120050-b0r6bh0",
+				"updated": "20261024161440"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Other"
+				}
+			]
+		},
+		{
+			"ID": "20230429120050-s4dqqa7",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20230429120050-s4dqqa7",
+				"updated": "20260614111257"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Serving"
+				}
+			]
+		},
+		{
+			"ID": "20230429120050-xn4ri9u",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230429120050-xn4ri9u",
+				"updated": "20230429120213"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "The kernel can serve your workspace over the network so you can "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20201004194026-s8h2cog",
+					"TextMarkBlockRefSubtype": "s",
+					"TextMarkTextContent": "open SiYuan in a browser"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "."
+				}
+			]
+		},
+		{
+			"ID": "20260614111257-gh2a33v",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20260614111257-gh2a33v",
+				"updated": "20261024161440"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Kernel"
+				}
+			]
+		},
+		{
+			"ID": "20260614111257-erncw1g",
+			"Type": "NodeBlockquote",
+			"Properties": {
+				"id": "20260614111257-erncw1g",
+				"updated": "20261024161440"
+			},
+			"Children": [
+				{
+					"Type": "NodeBlockquoteMarker",
+					"Data": "\u003e"
+				}
+			]
+		},
+		{
+			"ID": "20260614111257-fuv5t0k",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260614111257-fuv5t0k",
+				"updated": "20260614111257"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "The kernel is the part of SiYuan that reads and writes notes, indexes them for search, and handles sync and backups. The desktop and mobile apps include it. In a Docker installation it runs in the container."
+				}
+			]
+		},
+		{
+			"ID": "20260614111257-dk8jq1u",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20260614111257-dk8jq1u",
+				"updated": "20260614111257"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Workspace"
+				}
+			]
+		},
+		{
+			"ID": "20260614111257-eik5zme",
+			"Type": "NodeBlockquote",
+			"Properties": {
+				"id": "20260614111257-eik5zme",
+				"updated": "20260614111257"
+			},
+			"Children": [
+				{
+					"Type": "NodeBlockquoteMarker",
+					"Data": "\u003e"
+				}
+			]
+		},
+		{
+			"ID": "20260614111257-xrvsdv3",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260614111257-xrvsdv3",
+				"updated": "20260614111257"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "A workspace is a folder containing your notebooks, documents, assets, settings, and history. Each workspace has its own folder. Only one kernel can open it at a time."
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,1099 @@
+{
+	"ID": "20261122113000-49pabw0",
+	"Spec": "2",
+	"Type": "NodeDocument",
+	"Properties": {
+		"id": "20261122113000-49pabw0",
+		"title": "Импорт и экспорт",
+		"type": "doc",
+		"updated": "20261201183747"
+	},
+	"Children": [
+		{
+			"ID": "20261122113000-esf9aa9",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20261122113000-esf9aa9",
+				"updated": "20261201183747"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Импорт"
+				}
+			]
+		},
+		{
+			"ID": "20261128144007-vs9ow7o",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128144007-vs9ow7o",
+				"updated": "20261128144007"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Выберите формат по задаче: Markdown — для обычных заметок, .sy.zip — для документов SiYuan с атрибутами блоков и ресурсами, Data — для загрузки ранее экспортированного архива Data в текущее рабочее пространство. Data может перезаписать совпадающие пути; сначала прочитайте меры предосторожности в этом разделе."
+				}
+			]
+		},
+		{
+			"ID": "20261201183305-hf7d7rz",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261201183305-hf7d7rz",
+				"updated": "20261201183305"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Чтобы перенести настройки, выберите импорт настроек. До подтверждения операцию можно отменить. Импорт перезапишет текущие настройки. Перенесите темы, значки, плагины, их настройки и фрагменты кода отдельно. После успешного импорта откройте приложение вручную."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-80jsnig",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20261122113000-80jsnig",
+				"updated": "20261128144608"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Markdown"
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-gf2s6kq",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-gf2s6kq",
+				"updated": "20261128144007"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Откройте меню целевого блокнота или документа в дереве документов и выберите пункт Markdown в разделе импорта. В настольном клиенте локальные пункты позволяют выбрать файл или папку; для архива используйте Markdown .zip. Сохраните относительное расположение изображений и других ресурсов: не переносите только текстовые файлы. Локальные ресурсы должны находиться в выбранной папке, а при импорте одного файла — в папке с этим файлом Markdown. После импорта откройте документы в целевом расположении и проверьте текст, изображения и ссылки, прежде чем удалять исходные материалы."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-4ijo8pt",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-4ijo8pt",
+				"updated": "20261126150544"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Например, для "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "![foo](images/bar.png)"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " SiYuan импортирует "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "images/bar.png"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " как "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20261122113000-mg7cuep",
+					"TextMarkBlockRefSubtype": "s",
+					"TextMarkTextContent": "ресурс"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ". Файл "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": ".images/bar.png"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " будет пропущен, поскольку имя папки начинается с "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "."
+				},
+				{
+					"Type": "NodeText",
+					"Data": " и папка считается скрытой."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-giszb8h",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-giszb8h",
+				"updated": "20261122113000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Чтобы импортировать верхние "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "^foo^"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " и нижние "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "~foo~"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " индексы, теги "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "#foo#"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " или встроенные формулы "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "$foo$"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ", сначала включите соответствующие параметры в разделе "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Настройки"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Редактор"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Встроенный синтаксис Markdown"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-gcojo87",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20261122113000-gcojo87",
+				"updated": "20261201183747"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Data"
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-es7ouq4",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-es7ouq4",
+				"updated": "20261128144007"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Сохраните резервную копию текущего рабочего пространства и исходный архив. Архив Data содержит только папку data. Настройки, история файлов и репозиторий данных хранятся отдельно. Импорт записывает файлы в текущее рабочее пространство."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-q5ibiwg",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-q5ibiwg",
+				"updated": "20261201183337"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "На компьютере или телефоне откройте "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Настройки"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Приложение"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Данные"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Импортировать Data"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " и выберите ZIP-архив, созданный при экспорте Data в SiYuan."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-8nm9ncj",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-8nm9ncj",
+				"updated": "20261201183747"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Команда "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Экспорт Data"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " на той же странице упакует папку "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "data/"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " целиком. Перед импортом проверьте, какие файлы будут заменены."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-tvazt92",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20261122113000-tvazt92",
+				"updated": "20261128144608"
+			},
+			"Children": [
+				{
+					"ID": "20261122113000-tql6obr",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20261122113000-tql6obr",
+						"updated": "20261122113000"
+					},
+					"Children": [
+						{
+							"ID": "20261122113000-c8mv8i2",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20261122113000-c8mv8i2",
+								"updated": "20261122113000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "При перезаписи файлы с одинаковыми путями заменяются версиями из архива"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20261122113000-exsrkh9",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20261122113000-exsrkh9",
+						"updated": "20261122113000"
+					},
+					"Children": [
+						{
+							"ID": "20261122113000-ve8blu6",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20261122113000-ve8blu6",
+								"updated": "20261122113000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "Файлы, которые есть только в архиве, добавляются в рабочее пространство"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20261122113000-l2agjj3",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20261122113000-l2agjj3",
+						"updated": "20261128144608"
+					},
+					"Children": [
+						{
+							"ID": "20261122113000-enxop8n",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20261122113000-enxop8n",
+								"updated": "20261128144007"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "Файлы, которые есть только в рабочем пространстве, сохраняются"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-r5826h2",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-r5826h2",
+				"updated": "20261122113000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Архив Data.zip позволяет напрямую обновить текущее рабочее пространство без создания нового. Перед импортом архив анализируется; при конфликте зашифрованных блокнотов можно выбрать вариант по умолчанию «Пропустить конфликты», «Перезаписать конфликты» или отменить операцию. Перед перезагрузкой интерфейса в результатах импорта отображаются ID пропущенных блокнотов. Операцию можно отменить до подтверждения; во время выполнения подтверждённого импорта отменить его или закрыть диалоговое окно импорта нельзя."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-6zdda63",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-6zdda63",
+				"updated": "20261122113000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Для импорта зашифрованного содержимого требуется ввести совместимый мастер-пароль. Резервные копии, созданные до смены пароля, можно прочитать с помощью совместимого предыдущего ключа без отката текущего пароля. Блокноты с разным состоянием шифрования или разными ключами данных нельзя объединить напрямую. Перезапись заменяет только файлы с совпадающими путями, сохраняет уникальные файлы в целевом расположении и не распространяет удаления; импортированные зашифрованные блокноты остаются заблокированными и требуют повторной разблокировки."
+				}
+			]
+		},
+		{
+			"ID": "20261201183337-0r1tqm2",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261201183337-0r1tqm2",
+				"updated": "20261201183337"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Когда интерфейс перезагрузится, откройте импортированный документ и одно из вложений, проверьте текст и изображения. Если вы пропустили конфликты, сверьтесь с результатами импорта, чтобы узнать, какие блокноты сохранили прежнее содержимое."
+				}
+			]
+		},
+		{
+			"ID": "20261201183337-5gfanu6",
+			"Type": "NodeHeading",
+			"HeadingLevel": 4,
+			"Properties": {
+				"id": "20261201183337-5gfanu6",
+				"updated": "20261201183337"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Что делать, если импорт Data прервался?"
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-b5au1mg",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-b5au1mg",
+				"updated": "20261122113000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "При импорте сначала проверяется выбранное содержимое, затем записываются данные; при сбое или прерывании возможен откат. Загруженный исходный архив, перезаписанные файлы и ключевые данные сохраняются в каталоге рабочего пространства conf/data-imports/; сохраняйте эти файлы восстановления до проверки импортированного содержимого и необходимой истории. При сбое восстановления запись и синхронизация приостанавливаются до успешного восстановления. Неподтверждённая предварительная проверка истекает через 30 минут и очищается при запуске или следующем импорте, при этом отменить её можно даже после истечения срока; файлы восстановления для подтверждённых пакетов сохраняются."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-5ixbhhx",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20261122113000-5ixbhhx",
+				"updated": "20261122113000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": ".sy.zip"
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-c28maf9",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-c28maf9",
+				"updated": "20261122113000"
+			},
+			"Children": [
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": ".sy.zip"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " — это собственный формат документов SiYuan. Выбрав целевой блокнот или документ в дереве документов, используйте "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Импортировать"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "SiYuan .sy.zip"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " для выбора архива. Импортированные документы сохраняют содержимое, указанные в настройках дочерние документы, файлы ресурсов и атрибуты блоков."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-s5qtepk",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20261122113000-s5qtepk",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeHeadingC8hMarker",
+					"Data": "## "
+				},
+				{
+					"Type": "NodeText",
+					"Data": "Экспорт"
+				}
+			]
+		},
+		{
+			"ID": "20261128144007-9vsi9yr",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128144007-9vsi9yr",
+				"updated": "20261128144007"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Для чтения выберите PDF, для дальнейшей работы в других редакторах — Markdown, HTML или Word, а для переноса документов SiYuan с атрибутами блоков — .sy.zip. Откройте полученный файл и проверьте содержимое и ресурсы. Если нужны дочерние или связанные документы, сначала проверьте параметры состава экспорта ниже."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-dqv2ag8",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20261122113000-dqv2ag8",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeHeadingC8hMarker",
+					"Data": "### "
+				},
+				{
+					"Type": "NodeText",
+					"Data": "Копирование части документа"
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-j9s9tcn",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-j9s9tcn",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "При вставке скопированного фрагмента в обычный текстовый редактор вы обычно получите Markdown. Редактор с поддержкой форматирования может сохранить оформление."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-r0fzg13",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-r0fzg13",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Чтобы скопировать фрагмент с оформлением для экспорта, выберите "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "︙"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Переключиться в режим предварительного просмотра экспорта"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " в правом верхнем углу редактора и скопируйте текст из предпросмотра."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-qean9cy",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20261122113000-qean9cy",
+				"updated": "20261128144608"
+			},
+			"Children": [
+				{
+					"Type": "NodeHeadingC8hMarker",
+					"Data": "### "
+				},
+				{
+					"Type": "NodeText",
+					"Data": "Экспорт всего документа"
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-15jx2ia",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-15jx2ia",
+				"updated": "20261126150544"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Щёлкните по документу в дереве правой кнопкой и выберите "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Экспорт"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " или откройте "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "︙"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Экспорт"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " в правом верхнем углу редактора. Затем выберите формат."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-6sei5wa",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20261122113000-6sei5wa",
+				"updated": "20261128144608"
+			},
+			"Children": [
+				{
+					"ID": "20261122113000-71ui5vz",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20261122113000-71ui5vz",
+						"updated": "20261128144608"
+					},
+					"Children": [
+						{
+							"ID": "20261122113000-gcx5vrr",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20261122113000-gcx5vrr",
+								"updated": "20261122113000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "Markdown"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20261122113000-276kcvu",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20261122113000-276kcvu",
+						"updated": "20261122113000"
+					},
+					"Children": [
+						{
+							"ID": "20261122113000-usua5yf",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20261122113000-usua5yf",
+								"updated": "20261122113000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "PDF"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20261122113000-zs7tr0f",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20261122113000-zs7tr0f",
+						"updated": "20261122113000"
+					},
+					"Children": [
+						{
+							"ID": "20261122113000-2me4rh8",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20261122113000-2me4rh8",
+								"updated": "20261122113000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "HTML"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20261122113000-w3qgc3b",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20261122113000-w3qgc3b",
+						"updated": "20261122113000"
+					},
+					"Children": [
+						{
+							"ID": "20261122113000-hf4qa34",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20261122113000-hf4qa34",
+								"updated": "20261122113000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "Word .docx"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20261122113000-1jf6tly",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20261122113000-1jf6tly",
+						"updated": "20261122113000"
+					},
+					"Children": [
+						{
+							"ID": "20261122113000-hm792nu",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20261122113000-hm792nu",
+								"updated": "20261122113000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": ".sy.zip"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-ipc52nh",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-ipc52nh",
+				"updated": "20261122113000"
+			},
+			"Children": [
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": ".sy.zip"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " сохраняет содержимое документа, файлы ресурсов и атрибуты блоков. Включать ли дочерние и связанные документы, настраивается в "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Настройки"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Экспорт"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " — с помощью соответствующих параметров."
+				}
+			]
+		},
+		{
+			"ID": "20261128144007-u5qrykb",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128144007-u5qrykb",
+				"updated": "20261128144007"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Справка: оформление экспорта"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20261122113000-ztx3dg5",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-ztx3dg5",
+				"updated": "20261128144608"
+			},
+			"Children": [
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Настройки"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Экспорт"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " параметр «Включать автонумерацию блоков заголовков при экспорте Markdown» по умолчанию отключён: при копировании и экспорте Markdown нумерация опускается без изменения документа или настроек редактора. Когда он включён, при наличии нумерации в документе вывод Markdown будет содержать номера. Копирование сразу использует эту сохранённую настройку без показа окна выбора нумерации; на другие форматы экспорта это не влияет."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-yk81a8i",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-yk81a8i",
+				"updated": "20261122113000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "При экспорте в изображение можно исключить обложку, сохранив картинки в тексте. Этот выбор действует и при копировании в PNG."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-c3uxkrb",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-c3uxkrb",
+				"updated": "20261122113000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Для PDF настройка обложки сохраняется отдельно. На компьютере она доступна в окне предпросмотра PDF, на телефоне — в настройках печати."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-9ypj0qr",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-9ypj0qr",
+				"updated": "20261122113000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "В предпросмотре экспорта PDF на настольных устройствах включите "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Разбивка на страницы"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ", а затем на панели "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Начинать заголовки с новой страницы"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " — выберите уровень заголовка. При включении "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Объединить поддокументы"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " заголовки дочерних документов, соответствующие выбранному уровню, будут начинаться с новой страницы, даже если предыдущий документ заканчивается заголовком. Внутри одного документа последовательные заголовки без основного текста между ними располагаются вместе."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-6mpahmk",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-6mpahmk",
+				"updated": "20261126195512"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "При каждом экспорте в PDF в окне предпросмотра на настольных устройствах или в настройках печати на мобильных устройствах можно выбрать способ экспорта «Ссылки на блоки и гиперссылки блоков» (изначально используется глобальная настройка экспорта). Выбор варианта «Только текст ссылки» сохраняет отображаемый текст ссылки без разворачивания содержимого целевого блока. Изменение действует только для текущего экспорта и не меняет глобальную настройку; на настольных устройствах после изменения предпросмотр обновляется."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-1umeiwt",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-1umeiwt",
+				"updated": "20261122113000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "При экспорте в PDF на компьютере сохраняется последний выбор для заголовка документа."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-12orwht",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-12orwht",
+				"updated": "20261126150544"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Другие параметры оформления находятся в разделе "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Настройки"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Экспорт"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ". Откройте экспортированный файл и проверьте текст, изображения и ссылки."
+				}
+			]
+		},
+		{
+			"ID": "20261128144007-q8dn3w4",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128144007-q8dn3w4",
+				"updated": "20261128144007"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Справка: правила преобразования Markdown"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20261122113000-ojob1id",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-ojob1id",
+				"updated": "20261128144608"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "При импорте Markdown определения сносок вида [^note]: преобразуются в отдельные элементы нумерованного списка, а [^note] в основном тексте — в надстрочные ссылки на блоки. Нажатие на ссылку открывает определение, а обратная ссылка в определении позволяет вернуться к ссылающемуся блоку текста. Несколько абзацев внутри сноски сохраняются в одном элементе списка. Для сносок без соответствующего определения ссылки на блоки не создаются, а примеры кода и экранированный синтаксис сносок сохраняются как буквальный текст."
+				}
+			]
+		}
+	]
+}

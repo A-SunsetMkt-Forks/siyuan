@@ -1,0 +1,672 @@
+{
+	"ID": "20230405172131-yb16aax",
+	"Spec": "2",
+	"Type": "NodeDocument",
+	"Properties": {
+		"icon": "1f680",
+		"id": "20230405172131-yb16aax",
+		"title": "效能最佳化",
+		"type": "doc",
+		"updated": "20261201155052"
+	},
+	"Children": [
+		{
+			"ID": "20230405172204-a2fpv2e",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20230405172204-a2fpv2e",
+				"updated": "20261128160511"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "概述"
+				}
+			]
+		},
+		{
+			"ID": "20230405172204-vw3kp1u",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230405172204-vw3kp1u",
+				"updated": "20261024161440"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "遇到卡頓時，先看看是整個應用都慢，還是只有搜尋、編輯某篇文件或遠端存取時才慢。"
+				}
+			]
+		},
+		{
+			"ID": "20261128160510-j1wdips",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128160510-j1wdips",
+				"updated": "20261128160510"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "每次只改一項設定，在同一篇文件裡重複剛才的操作。沒有改善就恢復原設定。"
+				}
+			]
+		},
+		{
+			"ID": "20230405172204-rp9750k",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20230405172204-rp9750k",
+				"updated": "20261128160511"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "啟動或搜尋慢"
+				}
+			]
+		},
+		{
+			"ID": "20230405172204-asqqhb3",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20230405172204-asqqhb3",
+				"updated": "20261024163429"
+			},
+			"Children": [
+				{
+					"ID": "20230405172204-rg13omn",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20230405172204-rg13omn",
+						"updated": "20230405172204"
+					},
+					"Children": [
+						{
+							"ID": "20230405172204-xq9f663",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230405172204-xq9f663",
+								"updated": "20230405172204"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "把很少用的文件和剪藏放在單獨的筆記本裡。不用時關閉這個筆記本，可以減少需要索引的內容"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20230405172204-emlf9x6",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20230405172204-emlf9x6",
+						"updated": "20230405172220"
+					},
+					"Children": [
+						{
+							"ID": "20230405172204-cm17y06",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230405172204-cm17y06",
+								"updated": "20230405172220"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "搜尋較慢時，可以調低 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "設定"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "搜尋"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "搜尋結果顯示數"
+								}
+							]
+						},
+						{
+							"ID": "20230405172204-jyz6cm1",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230405172204-jyz6cm1",
+								"updated": "20230405172204"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "搜尋超過 15 秒時，思源會提示減少顯示的結果。用環境變數 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "SIYUAN_PERFORMANCE_TIMING"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " 可以調整提示時間，單位為毫秒，預設值為 15000"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20230405172204-rch4cp1",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20230405172204-rch4cp1",
+						"updated": "20230630150049"
+					},
+					"Children": [
+						{
+							"ID": "20230405172204-rj69mn9",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230405172204-rj69mn9",
+								"updated": "20230630150049"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "如果開啟和儲存文件也很慢，可以把工作空間放在固態硬碟上"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20230405172204-kitngfu",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20230405172204-kitngfu",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "編輯或貼上時卡頓"
+				}
+			]
+		},
+		{
+			"ID": "20230405172204-ncmh788",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20230405172204-ncmh788",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"ID": "20230405172204-xnp4cms",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20230405172204-xnp4cms",
+						"updated": "20261201155052"
+					},
+					"Children": [
+						{
+							"ID": "20230405172204-hniz9rz",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230405172204-hniz9rz",
+								"updated": "20261201155052"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "編輯很長的段落時若出現卡頓，可在話題轉換處按 Enter 另起一段。Shift+Enter 只在原段內換行，整段仍屬於同一個區塊"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20230405172204-o16oek3",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20230405172204-o16oek3",
+						"updated": "20240420104915"
+					},
+					"Children": [
+						{
+							"ID": "20230405172204-hr76fx8",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230405172204-hr76fx8",
+								"updated": "20260730184353"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "文件中有大量公式、程式碼或圖表時，試著調低 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "設定"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "編輯器"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "行為"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "動態載入區塊數"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20230406155601-ze3ehvr",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20230406155601-ze3ehvr",
+						"updated": "20261024163429"
+					},
+					"Children": [
+						{
+							"ID": "20230406155601-v7govz2",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230406155601-v7govz2",
+								"updated": "20261024163429"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "只需要編輯其中一部分時，可以聚焦到相應的區塊"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20260916172814-rzr3jn3",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260916172814-rzr3jn3",
+						"updated": "20260916172814"
+					},
+					"Children": [
+						{
+							"ID": "20260916172814-j9sgol5",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260916172814-j9sgol5",
+								"updated": "20260916172814"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "桌面版的 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "設定"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "應用"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "一般"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "輔助功能支援"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " 預設關閉。使用讀屏軟體時請開啟。這個設定對本機所有工作空間生效，修改後需要完全結束並重新啟動思源。部分裝置開啟後，編輯或貼上長文字會變慢"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20250825114815-of1bnnd",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20250825114815-of1bnnd",
+				"updated": "20261024161440"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "優化索引"
+				}
+			]
+		},
+		{
+			"ID": "20250825114815-ck2ln4u",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20250825114815-ck2ln4u",
+				"updated": "20261016191102"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "可以定期在 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "設定"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "應用"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "維護"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "優化索引"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 中最佳化索引。"
+				}
+			]
+		},
+		{
+			"ID": "20261128160510-yi44ynq",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128160510-yi44ynq",
+				"updated": "20261128160510"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "怎樣判斷卡頓的原因？"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20261128160510-gvhdhtc",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128160510-gvhdhtc",
+				"updated": "20261128160510"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "多篇文件都慢"
+				}
+			],
+			"HeadingLevel": 3
+		},
+		{
+			"ID": "20230405172204-lnet9qc",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20230405172204-lnet9qc",
+				"updated": "20261128160511"
+			},
+			"Children": [
+				{
+					"ID": "20230405172204-vfsgcx7",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20230405172204-vfsgcx7",
+						"updated": "20261024161440"
+					},
+					"Children": [
+						{
+							"ID": "20230405172204-9h9726e",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230405172204-9h9726e",
+								"updated": "20261024161440"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "留意裝置的記憶體和處理器佔用情況。開啟、搜尋和儲存文件的速度還受區塊大小和內容結構影響，不能只看區塊的總數"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20230405172204-0muzhpd",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20230405172204-0muzhpd",
+						"updated": "20230630144321"
+					},
+					"Children": [
+						{
+							"ID": "20230405172204-2i19tk6",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230405172204-2i19tk6",
+								"updated": "20230630144321"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "透過 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "網路伺服"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " 存取時，可以在本機開啟同一篇文件比較。如果只有遠端存取較慢，先檢查網路連線"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20261128160510-azwbakm",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128160510-azwbakm",
+				"updated": "20261128160510"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "只有某篇文件慢"
+				}
+			],
+			"HeadingLevel": 3
+		},
+		{
+			"ID": "20230405172204-rwrw4h5",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20230405172204-rwrw4h5",
+				"updated": "20261128160511"
+			},
+			"Children": [
+				{
+					"ID": "20230405172204-y2kynd5",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20230405172204-y2kynd5",
+						"updated": "20231014100318"
+					},
+					"Children": [
+						{
+							"ID": "20230405172204-92zmfvs",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230405172204-92zmfvs",
+								"updated": "20260730184353"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "如果有很長的程式碼區塊，試著關閉行號顯示"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20230405172204-3o54nkp",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20230405172204-3o54nkp",
+						"updated": "20231014100319"
+					},
+					"Children": [
+						{
+							"ID": "20230405172204-klp5sm8",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230405172204-klp5sm8",
+								"updated": "20231014100319"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "公式、圖片和圖表很多時，試著摺疊暫時不看的章節，比較編輯是否更流暢"
+								}
+							]
+						}
+					]
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,310 @@
+{
+	"ID": "20230808120347-mw3qrwy",
+	"Spec": "2",
+	"Type": "NodeDocument",
+	"Properties": {
+		"id": "20230808120347-mw3qrwy",
+		"title": "资源文件图床",
+		"type": "doc",
+		"updated": "20261128154110"
+	},
+	"Children": [
+		{
+			"ID": "20230808120347-2713rg4",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230808120347-2713rg4",
+				"updated": "20210721154740"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "想把带图片的笔记发布到微信公众号、知乎或语雀，可以先把资源文件上传到图床。粘贴文档时，平台的编辑器会从图床获取这些文件。"
+				}
+			]
+		},
+		{
+			"ID": "20261128154110-skg51j8",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128154110-skg51j8",
+				"updated": "20261128154110"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "只上传可以对外分享的文件。图床不提供加密备份，删除图床上的文件也无法撤回其他平台已保存的副本。"
+				}
+			]
+		},
+		{
+			"ID": "20230808120347-54p3fg5",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20230808120347-54p3fg5",
+				"updated": "20261128154408"
+			},
+			"Children": [
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "tag",
+					"TextMarkTextContent": "注意"
+				}
+			]
+		},
+		{
+			"ID": "20230808120347-j8xikmg",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20230808120347-j8xikmg",
+				"updated": "20261128154408"
+			},
+			"Children": [
+				{
+					"ID": "20230808120347-0u9rmi0",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20230808120347-0u9rmi0",
+						"updated": "20211127232738"
+					},
+					"Children": [
+						{
+							"ID": "20230808120347-0x7k640",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230808120347-0x7k640",
+								"updated": "20211127232738"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "图床域名可能变更，请勿把图床地址直接用作长期外链"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20230808120347-6bsbk9l",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20230808120347-6bsbk9l",
+						"updated": "20211127232638"
+					},
+					"Children": [
+						{
+							"ID": "20230808120347-sv4tm4e",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230808120347-sv4tm4e",
+								"updated": "20211127232638"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "请勿上传违法违规或敏感文件。上传的文件会由第三方服务审核。违规上传会导致账号被永久封禁，上传者还需承担相应的法律责任"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20230808120347-soszgko",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20230808120347-soszgko",
+				"updated": "20250115151416"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "使用方式"
+				}
+			]
+		},
+		{
+			"ID": "20230808120347-7xqohup",
+			"Type": "NodeList",
+			"ListData": {
+				"Typ": 1
+			},
+			"Properties": {
+				"id": "20230808120347-7xqohup",
+				"updated": "20250115151416"
+			},
+			"Children": [
+				{
+					"ID": "20230808120347-x7ay8gk",
+					"Type": "NodeListItem",
+					"ListData": {
+						"Typ": 1,
+						"Delimiter": 46,
+						"Marker": "MS4=",
+						"Num": 1
+					},
+					"Properties": {
+						"id": "20230808120347-x7ay8gk",
+						"updated": "20250115151416"
+					},
+					"Children": [
+						{
+							"ID": "20230808120347-syf4oz0",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230808120347-syf4oz0",
+								"updated": "20250115151416"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "在文档右上角的 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "︙"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " 菜单中选择 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "上传资源文件到图床"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20230808120347-9p7ik6i",
+					"Type": "NodeListItem",
+					"ListData": {
+						"Typ": 1,
+						"Delimiter": 46,
+						"Marker": "Mi4=",
+						"Num": 2
+					},
+					"Properties": {
+						"id": "20230808120347-9p7ik6i"
+					},
+					"Children": [
+						{
+							"ID": "20230808120347-7k3hbxj",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230808120347-7k3hbxj",
+								"updated": "20210721154926"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "在同一个菜单中选择 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "切换为导出预览模式"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20230808120347-gjbpriz",
+					"Type": "NodeListItem",
+					"ListData": {
+						"Typ": 1,
+						"Delimiter": 46,
+						"Marker": "My4=",
+						"Num": 3
+					},
+					"Properties": {
+						"id": "20230808120347-gjbpriz"
+					},
+					"Children": [
+						{
+							"ID": "20230808120347-3falfpg",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230808120347-3falfpg",
+								"updated": "20210721155046"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "选择 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "复制到公众号"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "、"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "复制到知乎"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " 或 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "复制到语雀"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "，再粘贴到对应平台的编辑器里"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20230808120347-y2c62jx",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230808120347-y2c62jx",
+				"updated": "20220408192950"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "可以在"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "a",
+					"TextMarkAHref": "https://ld246.com/settings/file?type=3",
+					"TextMarkTextContent": "链滴 - 设置 - 文件 - 笔记端"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "删除文件。空间会立即释放，但原链接可能仍能访问，直到 CDN 缓存在 30 天后过期。"
+				}
+			]
+		}
+	]
+}

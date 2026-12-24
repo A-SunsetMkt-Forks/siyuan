@@ -1,0 +1,142 @@
+{
+	"ID": "20210721112159-9p645xm",
+	"Spec": "2",
+	"Type": "NodeDocument",
+	"Properties": {
+		"id": "20210721112159-9p645xm",
+		"title": "Storage",
+		"type": "doc",
+		"updated": "20261128154110"
+	},
+	"Children": [
+		{
+			"ID": "20210721112251-nlv1v47",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20210721112251-nlv1v47",
+				"updated": "20220703223420"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Synced data, cloud backups, and hosted assets share an initial 8 GB of cloud storage."
+				}
+			]
+		},
+		{
+			"ID": "20230912091521-5avsor2",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230912091521-5avsor2",
+				"updated": "20261024163013"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Check usage under "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Settings"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Account & Sync"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Sync"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "."
+				}
+			]
+		},
+		{
+			"ID": "20210721112229-fp97j3c",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20210721112229-fp97j3c",
+				"title": "End-to-end Encryption",
+				"updated": "20261128154408"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "End-to-end Encryption"
+				}
+			]
+		},
+		{
+			"ID": "20220703223157-9xwnaxy",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20220703223157-9xwnaxy",
+				"updated": "20261128154110"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "For sync and backup, SiYuan encrypts and decrypts your data on your device using AES-GCM. The repository key stays on your device. Assets uploaded for sharing through asset hosting do not have this protection."
+				}
+			]
+		},
+		{
+			"ID": "20230912091615-fx813ol",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20230912091615-fx813ol",
+				"updated": "20230912091621"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "FAQ"
+				}
+			]
+		},
+		{
+			"ID": "20230912091615-gzjc8vp",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20230912091615-gzjc8vp",
+				"updated": "20230912091615"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Can the developers decrypt my synced data or backups?"
+				}
+			]
+		},
+		{
+			"ID": "20230912091615-cexuk4h",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230912091615-cexuk4h",
+				"updated": "20230912091615"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "No. If you lose the repository key, even the developers cannot recover your data from the cloud."
+				}
+			]
+		}
+	]
+}

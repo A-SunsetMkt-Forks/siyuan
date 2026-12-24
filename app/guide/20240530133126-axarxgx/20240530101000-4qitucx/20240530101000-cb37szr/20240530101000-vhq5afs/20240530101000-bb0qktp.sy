@@ -1,0 +1,154 @@
+{
+	"ID": "20240530101000-bb0qktp",
+	"Spec": "2",
+	"Type": "NodeDocument",
+	"Properties": {
+		"ID": "20240530101000-d1ym1ae",
+		"id": "20240530101000-bb0qktp",
+		"title": "ストレージ",
+		"type": "doc",
+		"updated": "20261128154110"
+	},
+	"Children": [
+		{
+			"ID": "20240530101000-agajaei",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"ID": "20240530101000-ee4xkb4",
+				"id": "20240530101000-agajaei",
+				"updated": "20240530101000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "初期容量の 8 GB は、同期データ、クラウドバックアップ、アップロードしたリソースファイルで共有します。"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-l1ubjsw",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"ID": "20240530101000-pnw1vbg",
+				"id": "20240530101000-l1ubjsw",
+				"updated": "20261024163013"
+			},
+			"Children": [
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "設定"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "アカウントと同期"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "同期"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " で使用量を確認できます。"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-qtljhep",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"ID": "20240530101000-12nw50r",
+				"id": "20240530101000-qtljhep",
+				"updated": "20261128154408"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "エンドツーエンド暗号化"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-a9c9s6f",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"ID": "20240530101000-vwvt173",
+				"id": "20240530101000-a9c9s6f",
+				"updated": "20261128154110"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "同期とバックアップでは、端末上で AES-GCM を使ってデータを暗号化、復号します。リポジトリキーは端末にのみ保存され、クラウドには送信されません。外部への共有用にアップロードしたリソースファイルは、この暗号化の対象外です。"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-4z590r6",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"ID": "20240530101000-0udjd26",
+				"id": "20240530101000-4z590r6",
+				"updated": "20240530101000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "よくある質問"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-7tvg538",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"ID": "20240530101000-92mv76k",
+				"id": "20240530101000-7tvg538",
+				"updated": "20240530101000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "開発者は同期データやバックアップを復号できますか？"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-3lgbda9",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"ID": "20240530101000-bwnd7b5",
+				"id": "20240530101000-3lgbda9",
+				"updated": "20240530101000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "いいえ。リポジトリキーを紛失すると、開発者でもクラウドのデータを復元できません。"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-nd5ifgm",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"ID": "20240530101000-gvcka3i",
+				"id": "20240530101000-nd5ifgm",
+				"updated": "20240530101000"
+			}
+		}
+	]
+}

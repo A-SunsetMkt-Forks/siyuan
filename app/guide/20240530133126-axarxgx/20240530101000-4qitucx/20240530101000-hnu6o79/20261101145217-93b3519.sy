@@ -1,0 +1,978 @@
+{
+	"ID": "20261101145217-93b3519",
+	"Spec": "2",
+	"Type": "NodeDocument",
+	"Properties": {
+		"id": "20261101145217-93b3519",
+		"title": "独立した Markdown エディタ",
+		"type": "doc",
+		"updated": "20261211132203"
+	},
+	"Children": [
+		{
+			"ID": "20261101145217-50f3785",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20261101145217-50f3785",
+				"updated": "20261128140431"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "開いて編集する"
+				}
+			]
+		},
+		{
+			"ID": "20261101145217-4305c24",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261101145217-4305c24",
+				"updated": "20261103211019"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "デスクトップでは "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "--markdown"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " を付けて SiYuan を起動すると、ワークスペースを開かずに Markdown を編集できます。ブロックリンクを使うには、リンク先のワークスペースを先に開いてください。"
+				}
+			]
+		},
+		{
+			"ID": "20261101153939-adaf2b3",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261101153939-adaf2b3",
+				"updated": "20261101153939"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Android、iOS、HarmonyOS のモバイル版では、システムのファイル管理アプリに Markdown ファイルの「プログラムから開く」がある場合、思源を選択して独立した編集画面を開けます。文書へのアクセス権はシステムの選択画面から取得します。一時的な権限しか付与しないファイルプロバイダーでは、再起動後にファイルを選び直す必要があります。"
+				}
+			]
+		},
+		{
+			"ID": "20261102172700-0pi7ezr",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261102172700-0pi7ezr",
+				"updated": "20261102172700"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "ローカルのワークスペースでは Markdown アセットのリンクメニューから "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "開く"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "内蔵 Markdown エディターで開く"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " を選ぶと、元のファイルを編集できます。リモートのワークスペース、暗号化ノートブックのアセット、外部ファイルへのリンクでは使えません。"
+				}
+			]
+		},
+		{
+			"ID": "20261101145217-eb6880e",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261101145217-eb6880e",
+				"updated": "20261101145217"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "このエディタは通常の UTF-8 の .md と .markdown ファイルを直接編集します。ノートブックへのインポート、.sy 文書への変換、ワークスペースの検索・ブロック参照・同期への追加は行いません。"
+				}
+			]
+		},
+		{
+			"ID": "20261101145217-69a5cf7",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261101145217-69a5cf7",
+				"updated": "20261125133044"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Windows では「プログラムから開く」で SiYuan を選べます。インストールしても既定のアプリは変わりません。デスクトップではファイルをエディタにドラッグするか、"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "--markdown=\"パス.md\""
+				},
+				{
+					"Type": "NodeText",
+					"Data": " で開けます。"
+				}
+			]
+		},
+		{
+			"ID": "20261128140431-3aib1us",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128140431-3aib1us",
+				"updated": "20261128140431"
+			},
+			"Children": [
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "詳細"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "編集モード"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " で即時レンダリング、WYSIWYG、分割プレビューを選択します。モードの切り替えだけでは保存されません。編集により Markdown の書式が整理される場合があります。表示は "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "詳細"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "スタイル"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " で調整できます。ワークスペースの設定の参照元、フォント順序、プラットフォームの違いは、末尾の「外観とフォントの参照」を確認してください。"
+				}
+			]
+		},
+		{
+			"ID": "20261113111930-b8fe5b4",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20261113111930-b8fe5b4",
+				"updated": "20261113111930"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "検索と置換"
+				}
+			]
+		},
+		{
+			"ID": "20261113111930-c3b3dd6",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261113111930-c3b3dd6",
+				"updated": "20261113111930"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "文字列を検索するには "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "詳細"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "検索"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " を開くか、"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Ctrl+F"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "（macOS では "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Cmd+F"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "）を押します。"
+				}
+			]
+		},
+		{
+			"ID": "20261113111930-344b1c6",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261113111930-344b1c6",
+				"updated": "20261113111930"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "即時レンダリングと WYSIWYG では、同じ段落またはセル内の本文とコードを検索します。Markdown 記号やリンク先を探すにはソースモードに切り替えてください。"
+				}
+			]
+		},
+		{
+			"ID": "20261113111930-55bbbf6",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261113111930-55bbbf6",
+				"updated": "20261113111930"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "置換結果は自動保存されます。一括置換は一度に元に戻せます。"
+				}
+			]
+		},
+		{
+			"ID": "20261101171827-75ca5fd",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20261101171827-75ca5fd",
+				"updated": "20261128171300"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Markdown ファイルを参照する"
+				}
+			]
+		},
+		{
+			"ID": "20261101171827-98304f4",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261101171827-98304f4",
+				"updated": "20261128171300"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Markdown ファイルを開くと、そのフォルダーをファイルツリーのルートにします。"
+				}
+			]
+		},
+		{
+			"ID": "20261101171827-ef6d43b",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261101171827-ef6d43b",
+				"updated": "20261105091714"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "ファイルツリーは "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Alt+1"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "（macOS は "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Control+1"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "）で切り替えます。ワークスペースから開いた場合はそのショートカットが優先されます。モバイルでファイル単体にアクセスを許可した場合は、フォルダーの閲覧と画像のプレビューにそれぞれ許可が必要です。"
+				}
+			]
+		},
+		{
+			"ID": "20261101171827-efa0c2b",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261101171827-efa0c2b",
+				"updated": "20261120092311"
+			},
+			"Children": [
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "詳細"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "フォルダーを開く"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " で編集中の文書を開いたままツリーのルートを変更できます。デスクトップで "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "docs/next.md"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " などの相対リンクを開く場合、起点は現在のファイルがあるフォルダーです。リンク先はツリー内に限られます。"
+				}
+			]
+		},
+		{
+			"ID": "20261101171827-7e0e1ef",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261101171827-7e0e1ef",
+				"updated": "20261101171827"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "ファイル名の変更、移動、削除にはシステムのファイルマネージャーを使います。"
+				}
+			]
+		},
+		{
+			"ID": "20261101145217-6ef3118",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20261101145217-6ef3118",
+				"updated": "20261103224054"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "保存と競合の解決"
+				}
+			]
+		},
+		{
+			"ID": "20261101145217-2eb1090",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261101145217-2eb1090",
+				"updated": "20261103224054"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "入力が途切れると、書き込み可能なファイルは自動保存されます。新規文書はまず "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "詳細"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "保存"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " で保存先を指定します。"
+				}
+			]
+		},
+		{
+			"ID": "20261101153939-f0b0125",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261101153939-f0b0125",
+				"updated": "20261101174206"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "モバイルでは他のアプリに切り替える前に重要な変更を保存してください。強制終了後に復元できるのは端末に書き込まれた内容だけです。クラウド上のファイルは各サービスが同期します。"
+				}
+			]
+		},
+		{
+			"ID": "20261101145217-cfb63ed",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261101145217-cfb63ed",
+				"updated": "20261101145217"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "編集中のファイルを別のアプリが変更すると、自動保存が止まります。両方の内容を確認してから、再読み込み、上書き、別名保存を選んでください。ファイルが削除された場合や書き込み権限を失った場合も別名で保存できます。"
+				}
+			]
+		},
+		{
+			"ID": "20261101145217-2b87ec2",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261101145217-2b87ec2",
+				"updated": "20261101145217"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "別のフォルダーに保存しても相対リンクは変わらず、画像などはコピーされません。画像も移動するかリンクを修正してください。別のウィンドウで編集中のファイルには上書きできません。"
+				}
+			]
+		},
+		{
+			"ID": "20261101145217-4901f26",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261101145217-4901f26",
+				"updated": "20261101175356"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "保存時は元の UTF-8 BOM と選択された改行方式を維持します。複数の改行方式が混在するファイルは、最初の実際の編集で統一される場合があります。開く、表示する、モードを切り替える操作だけでは原本を書き換えません。"
+				}
+			]
+		},
+		{
+			"ID": "20261101145217-93451cb",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20261101145217-93451cb",
+				"updated": "20261211132203"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "画像とプレビュー"
+				}
+			]
+		},
+		{
+			"ID": "20261101145217-506dee6",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261101145217-506dee6",
+				"updated": "20261101145217"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "文書を保存してから "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "詳細"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "画像を挿入"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " で画像とコピー先を選びます。文書と同じドライブに既存のファイルと重複しない名前で保存してください。Android では文書のあるフォルダーへのアクセス許可を求められる場合があります。"
+				}
+			]
+		},
+		{
+			"ID": "20261101145217-18724c4",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261101145217-18724c4",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "ローカル画像がプレビューに出ないときは、"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "詳細"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "リソースフォルダーへのアクセスを許可"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " を開きます。デスクトップでは、表示されたフォルダーのうち今回の編集で画像を表示したいものだけを許可してください。見送ったフォルダーは、後からここで選び直せます。"
+				}
+			]
+		},
+		{
+			"ID": "20261201155052-kh2xo3m",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261201155052-kh2xo3m",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Android では、Markdown ファイルが入っているフォルダーを選択します。そのフォルダーと配下のフォルダーにある対応画像が表示できます。"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": ".."
+				},
+				{
+					"Type": "NodeText",
+					"Data": " で上の階層を参照する画像はプレビューできません。"
+				}
+			]
+		},
+		{
+			"ID": "20261101145217-0744eab",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261101145217-0744eab",
+				"updated": "20261211132203"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "HTTP または HTTPS の画像はエディター内に表示できます。Mermaid と Graphviz はオフラインでプレビューでき、表示できない場合はソースが表示されます。ウェブやメールのリンクを押すと、システムのアプリで開きます。スクリプト、外部の図表サービス、音声、動画、埋め込みページはブロックされます。"
+				}
+			]
+		},
+		{
+			"ID": "20261101145217-3c74ec0",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20261101145217-3c74ec0",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "ローカル復元とプライバシー"
+				}
+			]
+		},
+		{
+			"ID": "20261101145217-04fadf3",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261101145217-04fadf3",
+				"updated": "20261101162448"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "閉じるときに保存できない場合は、下書きを残せます。"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "詳細"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "下書きを復元"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " から復元しても元のファイルは上書きされません。"
+				}
+			]
+		},
+		{
+			"ID": "20261101145217-c2b7b8f",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261101145217-c2b7b8f",
+				"updated": "20261103213209"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "下書きは端末のワークスペース外に平文で保存され、ノートブックの暗号化や SiYuan の同期の対象外です。デスクトップではバックアップに含まれることがありますが、モバイルのシステムバックアップからは除外されます。元ファイルの同期とバックアップは保存先のサービスが管理します。"
+				}
+			]
+		},
+		{
+			"ID": "20261101145217-071daa3",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261101145217-071daa3",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "独立エディターで開いて保存できるのは 8 MiB 以下の UTF-8 ファイルです。256 KiB を超えるファイルはプレビューのないソースモードに切り替わります。256 KiB 以下に減らすと、再びリッチテキストモードを使えます。"
+				}
+			]
+		},
+		{
+			"ID": "20261201155052-c1v4qir",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261201155052-c1v4qir",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "復元用下書きの上限は 1 件あたり 16 MiB、合計 256 MiB、最大 1,024 件です。ファイルの上限を超えた下書きは内容を別の場所にコピーするか、8 MiB 以下に減らしてから保存してください。下書きの上限に達した場合はエラーが表示されます。未復元の下書きは残り、自動では期限切れになりません。"
+				}
+			]
+		},
+		{
+			"ID": "20261101154840-d0fba0b",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261101154840-d0fba0b",
+				"updated": "20261101154840"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "小さなファイルでも、表やコードが多いとプレビューやモード切り替え、保存に時間がかかることがあります。"
+				}
+			]
+		},
+		{
+			"ID": "20261110151447-0sas99f",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261110151447-0sas99f",
+				"updated": "20261110151447"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "macOS クイックルック"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20261110151447-ihsrr5j",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261110151447-ihsrr5j",
+				"updated": "20261110151447"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Finder で Markdown ファイルを選び、スペースキーを押すとプレビューできます。拡張機能が複数ある場合は macOS が別のものを使うことがあります。"
+				}
+			]
+		},
+		{
+			"ID": "20261110151447-rl448v3",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261110151447-rl448v3",
+				"updated": "20261110151447"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "クイックルックは UTF-8 と BOM 付き UTF-16 に対応し、本文の上限は 256 KiB です。許可されたローカル画像だけを表示し、外部リンクは開きません。複雑なコードや数式はプレーンテキストで表示される場合があります。"
+				}
+			]
+		},
+		{
+			"ID": "20261111120000-qlfja01",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261111120000-qlfja01",
+				"updated": "20261111120000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "クイックルックは独立したエディタのフォントを使います。ワークスペースのフォントを変更したら、SiYuan と独立したエディタを開いて反映してください。"
+				}
+			]
+		},
+		{
+			"ID": "20261128140431-5pcvmhj",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128140431-5pcvmhj",
+				"updated": "20261128140431"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "外観とフォントの参照"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20261128141055-ep3vyba",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128141055-ep3vyba",
+				"updated": "20261128141055"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "設定の継承元を選ぶ"
+				}
+			],
+			"HeadingLevel": 3
+		},
+		{
+			"ID": "20261101145217-a6f4517",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261101145217-a6f4517",
+				"updated": "20261128141055"
+			},
+			"Children": [
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "詳細"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "スタイル"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " で設定元を選べる場合は、外観モード、文字サイズ、フォントを個別にワークスペースと連動させられます。既定ではすべて独立した設定です。"
+				}
+			]
+		},
+		{
+			"ID": "20261128141055-oqtoprw",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128141055-oqtoprw",
+				"updated": "20261128141055"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "継承元やフォントが利用できない場合"
+				}
+			],
+			"HeadingLevel": 3
+		},
+		{
+			"ID": "20261128141055-smyda3j",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128141055-smyda3j",
+				"updated": "20261128141055"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "選択したワークスペースが見つからない、またはアクセスできない場合、該当項目は保存済みの独立した値を使い、その選択を記憶します。ワークスペースが利用可能になっても自動的には戻らず、他の項目には影響しません。継承ではカスタムフォントも使えますが、テーマ CSS やスクリプトは読み込みません。フォントが見つからない場合や読み込めない場合は、一覧の順に次のフォントへ切り替わります。"
+				}
+			]
+		},
+		{
+			"ID": "20261128141055-nq9lkl2",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128141055-nq9lkl2",
+				"updated": "20261128141055"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "フォントとプラットフォームの違い"
+				}
+			],
+			"HeadingLevel": 3
+		},
+		{
+			"ID": "20261128141055-8rceogi",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128141055-8rceogi",
+				"updated": "20261128141055"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "画面全体、エディター、等幅テキストのフォントは、それぞれ優先順位を指定できます。モバイルで使えるフォントや太さはシステムと WebView によって異なります。"
+				}
+			]
+		},
+		{
+			"ID": "20261128091613-urwxtxw",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20261128091613-urwxtxw",
+				"updated": "20261128091613"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "編集とナビゲーションの参考"
+				}
+			]
+		},
+		{
+			"ID": "20261101154840-d38034b",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261101154840-d38034b",
+				"updated": "20261128171615"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "ファイル操作と表示設定は "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "詳細"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " メニューにあります。"
+				}
+			]
+		},
+		{
+			"ID": "20261106121818-de01131",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261106121818-de01131",
+				"updated": "20261128171615"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "入力メソッドで一度に確定した文字はまとめて元に戻せます。"
+				}
+			]
+		},
+		{
+			"ID": "20261106132257-c704600",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261106132257-c704600",
+				"updated": "20261128171615"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "即時レンダリングモードと WYSIWYG モードでは、コードブロックの編集中も構文がハイライトされます。"
+				}
+			]
+		},
+		{
+			"ID": "20261105055849-d489e26",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261105055849-d489e26",
+				"updated": "20261128171615"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "アウトラインは即時レンダリングと WYSIWYG で使えます。既定のショートカットは "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Alt+2"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "（macOS は "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Control+2"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "）です。"
+				}
+			]
+		}
+	]
+}

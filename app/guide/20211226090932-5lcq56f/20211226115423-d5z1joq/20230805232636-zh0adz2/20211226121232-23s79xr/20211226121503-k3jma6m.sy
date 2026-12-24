@@ -1,0 +1,142 @@
+{
+	"ID": "20211226121503-k3jma6m",
+	"Spec": "2",
+	"Type": "NodeDocument",
+	"Properties": {
+		"id": "20211226121503-k3jma6m",
+		"title": "儲存空間",
+		"type": "doc",
+		"updated": "20261128154110"
+	},
+	"Children": [
+		{
+			"ID": "20211226121514-9r4k5e3",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20211226121514-9r4k5e3",
+				"updated": "20220703223401"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "同步資料、雲端備份和圖床上的資源檔案共用 8 GB 初始雲端空間。"
+				}
+			]
+		},
+		{
+			"ID": "20230912091715-21sakbc",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230912091715-21sakbc",
+				"updated": "20261024163013"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "在 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "設定"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "帳號與同步"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "同步"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 中可以檢視各項用量。"
+				}
+			]
+		},
+		{
+			"ID": "20211227210109-0f92zh2",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20211227210109-0f92zh2",
+				"title": "端到端加密",
+				"updated": "20261128154408"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "端到端加密"
+				}
+			]
+		},
+		{
+			"ID": "20220703223050-c15s118",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20220703223050-c15s118",
+				"updated": "20261128154110"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "同步和備份時，思源在你的裝置上用 AES-GCM 加密資料，解密也在本機完成。資料倉庫金鑰只儲存在本機，不會上傳到雲端。圖床用於分發資源檔案，不提供這種加密保護。"
+				}
+			]
+		},
+		{
+			"ID": "20230912091703-1zitmba",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20230912091703-1zitmba",
+				"updated": "20230912091703"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "常見問題"
+				}
+			]
+		},
+		{
+			"ID": "20230912091703-w5ikrgk",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20230912091703-w5ikrgk",
+				"updated": "20230912091703"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "開發者能解密我同步或備份的資料嗎？"
+				}
+			]
+		},
+		{
+			"ID": "20230912091703-yno8j38",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230912091703-yno8j38",
+				"updated": "20230912091703"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "不能。如果遺失了資料倉庫金鑰，開發者也無法幫你恢復雲端資料。"
+				}
+			]
+		}
+	]
+}

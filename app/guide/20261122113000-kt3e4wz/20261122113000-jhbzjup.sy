@@ -1,0 +1,60 @@
+{
+	"ID": "20261122113000-jhbzjup",
+	"Spec": "2",
+	"Type": "NodeDocument",
+	"Properties": {
+		"icon": "1f64f",
+		"id": "20261122113000-jhbzjup",
+		"title": "Благодарности",
+		"type": "doc",
+		"updated": "20261122113000"
+	},
+	"Children": [
+		{
+			"ID": "20261122113000-5rsh6sg",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-5rsh6sg",
+				"updated": "20261122113000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Спасибо участникам проекта SiYuan и авторам открытых проектов, которые мы используем. Подробнее о них можно узнать на странице проекта и в файлах "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "kernel/go.mod"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " и "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "app/package.json"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-gq0nyde",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-gq0nyde",
+				"updated": "20261122113000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Спасибо всем, кто предлагает улучшения, сообщает о проблемах и рекомендует SiYuan друзьям. ❤️"
+				}
+			]
+		}
+	]
+}

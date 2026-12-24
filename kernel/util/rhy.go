@@ -1,153 +1,124 @@
-// SiYuan - Build Your Eternal Digital Garden
+// SiYuan - https://github.com/siyuan-note/siyuan
 // Copyright (c) 2020-present, b3log.org
-//
-// This program is free software: you can redistribute it and/or modify
-// it under the terms of the GNU Affero General Public License as published by
-// the Free Software Foundation, either version 3 of the License, or
-// (at your option) any later version.
-//
-// This program is distributed in the hope that it will be useful,
-// but WITHOUT ANY WARRANTY; without even the implied warranty of
-// MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-// GNU Affero General Public License for more details.
-//
-// You should have received a copy of the GNU Affero General Public License
-// along with this program.  If not, see <https://www.gnu.org/licenses/>.
+// SPDX-License-Identifier: AGPL-3.0-or-later
 
 package util
 
 import (
-	"net/http"
+	"context"
+	"fmt"
 	"sync"
 	"time"
 
-	"github.com/imroc/req/v3"
+	"github.com/siyuan-note/httpclient"
+	"github.com/siyuan-note/logging"
+	"golang.org/x/sync/singleflight"
 )
-
-var cachedRhyResult = map[string]interface{}{}
-var rhyResultCacheTime int64
-var rhyResultLock = sync.Mutex{}
-
-func GetRhyResult(force bool, proxyURL string) (map[string]interface{}, error) {
-	rhyResultLock.Lock()
-	defer rhyResultLock.Unlock()
-
-	now := time.Now().Unix()
-	if 3600 >= now-rhyResultCacheTime && !force {
-		return cachedRhyResult, nil
-	}
-
-	request := NewCloudRequest(proxyURL)
-	_, err := request.SetResult(&cachedRhyResult).Get(AliyunServer + "/apis/siyuan/version?ver=" + Ver)
-	if nil != err {
-		LogErrorf("get version meta info failed: %s", err)
-		return nil, err
-	}
-	rhyResultCacheTime = now
-	return cachedRhyResult, nil
-}
 
 var (
-	browserClient, browserDownloadClient, cloudAPIClient, cloudFileClientTimeout2Min, cloudFileClientTimeout15s *req.Client
+	RhyCacheDuration = int64(3600 * 6)
 
-	browserUserAgent = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.71 Safari/537.36"
+	cachedRhyResult    = map[string]any{}
+	rhyResultCacheTime int64
+	rhyResultLock      = sync.RWMutex{}
+	rhyResultFlight    singleflight.Group
+
+	rhyBazaarHash     string
+	rhyBazaarHashLock sync.RWMutex
 )
 
-func NewBrowserRequest(proxyURL string) (ret *req.Request) {
-	if nil == browserClient {
-		browserClient = req.C().
-			SetUserAgent(browserUserAgent).
-			SetTimeout(7 * time.Second).
-			DisableInsecureSkipVerify()
-	}
-	if "" != proxyURL {
-		browserClient.SetProxyURL(proxyURL)
-	}
-	ret = browserClient.R()
-	ret.SetRetryCount(1).SetRetryFixedInterval(3 * time.Second)
-	return
-}
-
-func NewBrowserDownloadRequest(proxyURL string) *req.Request {
-	if nil == browserDownloadClient {
-		browserDownloadClient = req.C().
-			SetUserAgent(browserUserAgent).
-			SetTimeout(2 * time.Minute).
-			SetCommonRetryCount(1).
-			SetCommonRetryFixedInterval(3 * time.Second).
-			SetCommonRetryCondition(retryCondition).
-			DisableInsecureSkipVerify()
-	}
-	if "" != proxyURL {
-		browserDownloadClient.SetProxyURL(proxyURL)
-	}
-	return browserDownloadClient.R()
-}
-
-func NewCloudRequest(proxyURL string) *req.Request {
-	if nil == cloudAPIClient {
-		cloudAPIClient = req.C().
-			SetUserAgent(UserAgent).
-			SetTimeout(7 * time.Second).
-			SetCommonRetryCount(1).
-			SetCommonRetryFixedInterval(3 * time.Second).
-			SetCommonRetryCondition(retryCondition).
-			DisableInsecureSkipVerify()
-	}
-	if "" != proxyURL {
-		cloudAPIClient.SetProxyURL(proxyURL)
-	}
-	return cloudAPIClient.R()
-}
-
-func NewCloudFileRequest2m(proxyURL string) *req.Request {
-	if nil == cloudFileClientTimeout2Min {
-		cloudFileClientTimeout2Min = req.C().
-			SetUserAgent(UserAgent).
-			SetTimeout(2 * time.Minute).
-			SetCommonRetryCount(1).
-			SetCommonRetryFixedInterval(3 * time.Second).
-			SetCommonRetryCondition(retryCondition).
-			DisableInsecureSkipVerify()
-		setTransport(cloudFileClientTimeout2Min.GetClient())
-	}
-	if "" != proxyURL {
-		cloudFileClientTimeout2Min.SetProxyURL(proxyURL)
-	}
-	return cloudFileClientTimeout2Min.R()
-}
-
-func NewCloudFileRequest15s(proxyURL string) *req.Request {
-	if nil == cloudFileClientTimeout15s {
-		cloudFileClientTimeout15s = req.C().
-			SetUserAgent(UserAgent).
-			SetTimeout(15 * time.Second).
-			SetCommonRetryCount(1).
-			SetCommonRetryFixedInterval(3 * time.Second).
-			SetCommonRetryCondition(retryCondition).
-			DisableInsecureSkipVerify()
-		setTransport(cloudFileClientTimeout15s.GetClient())
-	}
-	if "" != proxyURL {
-		cloudFileClientTimeout15s.SetProxyURL(proxyURL)
-	}
-	return cloudFileClientTimeout15s.R()
-}
-
-func retryCondition(resp *req.Response, err error) bool {
+func RefreshRhyResultJob() {
+	_, err := GetRhyResult(context.TODO(), true)
 	if nil != err {
-		return true
+		// 系统唤醒后可能还没有网络连接，这里等待后再重试
+		go func() {
+			time.Sleep(7 * time.Second)
+			GetRhyResult(context.TODO(), true)
+		}()
 	}
-	if 503 == resp.StatusCode { // 负载均衡会返回 503，需要重试
-		return true
-	}
-	return false
 }
 
-func setTransport(client *http.Client) {
-	// 改进同步下载数据稳定性 https://github.com/siyuan-note/siyuan/issues/4994
-	transport := client.Transport.(*req.Transport)
-	transport.MaxIdleConns = 10
-	transport.MaxIdleConnsPerHost = 2
-	transport.MaxConnsPerHost = 2
+func CachedRhyResult() map[string]any {
+	rhyResultLock.RLock()
+	defer rhyResultLock.RUnlock()
+	return cachedRhyResult
+}
+
+func GetRhyResult(ctx context.Context, force bool) (map[string]any, error) {
+	cacheDuration := RhyCacheDuration
+	if ContainerDocker == Container {
+		cacheDuration = int64(3600 * 24)
+	}
+
+	rhyResultLock.RLock()
+	cached := cachedRhyResult
+	valid := cacheDuration >= time.Now().Unix()-rhyResultCacheTime && len(cached) > 0
+	rhyResultLock.RUnlock()
+	if !force && valid {
+		return cached, nil
+	}
+
+	// 并发调用只执行一次实际请求
+	v, err, _ := rhyResultFlight.Do("rhyResult", func() (any, error) {
+		return getRhyResult0(ctx, GetCloudServer())
+	})
+	if err != nil {
+		return nil, err
+	}
+	ret := v.(map[string]any)
+	syncRhyBazaarHashFromResult(ret)
+	return ret, nil
+}
+
+func getRhyResult0(ctx context.Context, serverURL string) (map[string]any, error) {
+	// 响应使用独立对象解析，已发布的缓存只读，刷新不会改写调用方正在使用的结果。
+	var result map[string]any
+	request := httpclient.NewCloudRequest30s()
+	resp, err := request.SetContext(ctx).SetSuccessResult(&result).Get(serverURL + "/apis/siyuan/version?ver=" + Ver)
+	if err != nil {
+		logging.LogErrorf("get version info failed: %s", err)
+		return nil, err
+	}
+	if 200 != resp.StatusCode {
+		logging.LogErrorf("get rhy result failed: %d", resp.StatusCode)
+		return nil, fmt.Errorf("get rhy result failed: %d", resp.StatusCode)
+	}
+	rhyResultLock.Lock()
+	cachedRhyResult = result
+	rhyResultCacheTime = time.Now().Unix()
+	rhyResultLock.Unlock()
+	return result, nil
+}
+
+func syncRhyBazaarHashFromResult(m map[string]any) {
+	rhyBazaarHashLock.Lock()
+	defer rhyBazaarHashLock.Unlock()
+	if nil == m {
+		rhyBazaarHash = ""
+		return
+	}
+	v, ok := m["bazaar"]
+	if !ok || nil == v {
+		rhyBazaarHash = ""
+		return
+	}
+	s, ok := v.(string)
+	if !ok || "" == s {
+		rhyBazaarHash = ""
+		return
+	}
+	rhyBazaarHash = s
+}
+
+func GetRhyBazaarHash(ctx context.Context) string {
+	rhyBazaarHashLock.RLock()
+	h := rhyBazaarHash
+	rhyBazaarHashLock.RUnlock()
+	if "" != h {
+		return h
+	}
+	_, _ = GetRhyResult(ctx, false)
+	rhyBazaarHashLock.RLock()
+	defer rhyBazaarHashLock.RUnlock()
+	return rhyBazaarHash
 }

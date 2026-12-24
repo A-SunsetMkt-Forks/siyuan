@@ -1,0 +1,260 @@
+{
+	"ID": "20261122113000-1wdonhz",
+	"Spec": "2",
+	"Type": "NodeDocument",
+	"Properties": {
+		"id": "20261122113000-1wdonhz",
+		"title": "Выбор и операции с блоками содержимого",
+		"type": "doc",
+		"updated": "20261128153026"
+	},
+	"Children": [
+		{
+			"Type": "NodeParagraph",
+			"ID": "20261122113000-8lfugt3",
+			"Properties": {
+				"id": "20261122113000-8lfugt3",
+				"updated": "20261122113000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "В режиме выбора блоков с клавиатуры можно выделять, перемещать и удалять целые блоки подряд. Светлая рамка указывает на текущий блок. Отметьте блоки, с которыми хотите работать вместе."
+				}
+			]
+		},
+		{
+			"Type": "NodeHeading",
+			"ID": "20261122113000-vznjesb",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20261122113000-vznjesb",
+				"updated": "20261128153038"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Вход и выход из режима выбора блоков"
+				}
+			]
+		},
+		{
+			"Type": "NodeParagraph",
+			"ID": "20261122113000-7wgsjna",
+			"Properties": {
+				"id": "20261122113000-7wgsjna",
+				"updated": "20261122113000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Поставьте курсор в блок и нажмите "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Esc"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ", чтобы перейти в режим выделения блоков. Если выделен текст в нескольких блоках, клавиша "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Esc"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " выделит эти блоки даже в режиме чтения. Перемещайтесь между блоками клавишами "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "↑"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " и "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "↓"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ". Нажмите "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Esc"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " ещё раз или выберите заголовок документа, чтобы выйти и снять отметки."
+				}
+			]
+		},
+		{
+			"Type": "NodeParagraph",
+			"ID": "20261122113000-1qi87f9",
+			"Properties": {
+				"id": "20261122113000-1qi87f9",
+				"updated": "20261128153026"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Для редактируемого блока Enter завершает режим и ставит курсор в конец текущего блока. Ввод обычного текста также завершает режим и редактирует текущий блок. Однако A вставляет блок после текущего, а B — перед ним; чтобы ввести эти буквы как текст, сначала выйдите из режима выбора."
+				}
+			]
+		},
+		{
+			"Type": "NodeHeading",
+			"ID": "20261122113000-owqwxft",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20261122113000-owqwxft",
+				"updated": "20261128153038"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Отметка блоков и определение цели операций"
+				}
+			]
+		},
+		{
+			"Type": "NodeParagraph",
+			"ID": "20261122113000-1ijsc6h",
+			"Properties": {
+				"id": "20261122113000-1ijsc6h",
+				"updated": "20261128153026"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Пробел отмечает или снимает отметку с текущего блока, не переключая текущий блок. Перемещайтесь стрелками и повторяйте отметку, чтобы выбрать несколько блоков, в том числе несмежных. Shift+↑ или Shift+↓ создаёт непрерывный диапазон."
+				}
+			]
+		},
+		{
+			"Type": "NodeParagraph",
+			"ID": "20261122113000-d7hcuwk",
+			"Properties": {
+				"id": "20261122113000-d7hcuwk",
+				"updated": "20261128153026"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "При наличии отмеченных блоков копирование, удаление, вырезание и перемещение применяются только к ним; неотмеченный текущий блок автоматически не добавляется. Если отметок нет, цель операции — текущий блок."
+				}
+			]
+		},
+		{
+			"Type": "NodeHeading",
+			"ID": "20261122113000-vxz7ri3",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20261122113000-vxz7ri3",
+				"updated": "20261128153038"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Удаление и перемещение блоков"
+				}
+			]
+		},
+		{
+			"Type": "NodeParagraph",
+			"ID": "20261122113000-phqb2m2",
+			"Properties": {
+				"id": "20261122113000-phqb2m2",
+				"updated": "20261128153026"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Клавиши "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Delete"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " и "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Backspace"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " удаляют отмеченные блоки, а если отметок нет — текущий блок. После удаления текущего блока "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Delete"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " по возможности выбирает следующий, а "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Backspace"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " — предыдущий."
+				}
+			]
+		},
+		{
+			"Type": "NodeParagraph",
+			"ID": "20261122113000-yotyund",
+			"Properties": {
+				"id": "20261122113000-yotyund",
+				"updated": "20261122113000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Отдельный блок или непрерывный диапазон можно перемещать вверх и вниз соответствующими командами. Несмежные отмеченные блоки нельзя переупорядочить напрямую, но можно использовать "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Переместить"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ", чтобы перенести их вместе в другой документ."
+				}
+			]
+		},
+		{
+			"Type": "NodeParagraph",
+			"ID": "20261122113000-58op15x",
+			"Properties": {
+				"id": "20261122113000-58op15x",
+				"updated": "20261122113000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "После удаления, вырезания или перемещения блоков режим выбора блоков остаётся активным."
+				}
+			]
+		}
+	]
+}

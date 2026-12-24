@@ -1,0 +1,516 @@
+{
+	"ID": "20240530101000-96n5y9v",
+	"Spec": "2",
+	"Type": "NodeDocument",
+	"Properties": {
+		"ID": "20240530101000-h59t8rn",
+		"id": "20240530101000-96n5y9v",
+		"title": "コンテンツブロックの紹介",
+		"type": "doc",
+		"updated": "20261201155052"
+	},
+	"Children": [
+		{
+			"ID": "20240530101000-6twvrmm",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"ID": "20240530101000-dtkix1p",
+				"id": "20240530101000-6twvrmm",
+				"updated": "20261128144608"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "コンテンツブロックの定義"
+				}
+			]
+		},
+		{
+			"ID": "20261128142011-a5adnxo",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128142011-a5adnxo",
+				"updated": "20261128142011"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "SiYuan では、段落、見出し、リストがそれぞれ一つのブロックです。ブロックごとに移動したり、属性を付けたり、別のノートから参照したりできます。"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-abjdtfa",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"ID": "20240530101000-at8899i",
+				"id": "20240530101000-abjdtfa",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "コンテンツブロックの種類"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-r951ojk",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"ID": "20240530101000-yvxmi71",
+				"id": "20240530101000-r951ojk",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "本文で新しい段落を始めると、段落ブロックができます。たとえば議事録では、議題ごとに段落を分けられます。"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-zacsv9a",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"ID": "20240530101000-tgz6wto",
+				"id": "20240530101000-zacsv9a",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "見出しで章を分け、箇条書きで要点を並べ、番号付きリストで手順を示せます。値を比較するには表、原文を引用するには引用ブロックが向いています。"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-oo64kii",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"ID": "20240530101000-ny42ldg",
+				"id": "20240530101000-oo64kii",
+				"updated": "20261024160716"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "各種類の特徴と包含規則は、"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20240530101000-35bbvcx",
+					"TextMarkBlockRefSubtype": "s",
+					"TextMarkTextContent": "コンテンツブロックの種類"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "を参照してください。"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-qqf6y4r",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"ID": "20240530101000-7b4udkk",
+				"id": "20240530101000-qqf6y4r",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "コンテンツブロックの組み合わせ"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-m226k80",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"ID": "20240530101000-wu8n3rj",
+				"id": "20240530101000-m226k80",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "ほかのブロックをまとめるブロックをコンテナブロックと呼びます。たとえば引用ブロックには複数の段落を、リストには複数の項目を入れられます。"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-m8ovgeq",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"ID": "20240530101000-zb3qw5d",
+				"id": "20240530101000-m8ovgeq",
+				"updated": "20261024160716"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "文書全体も一つのブロックです。"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20240530101000-uxno1yp",
+					"TextMarkBlockRefSubtype": "s",
+					"TextMarkTextContent": "ブロック参照"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " なら、文書全体にも、切り出さずに特定の段落だけにもリンクできます。"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-48s3dyy",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"ID": "20240530101000-8pqai5f",
+				"id": "20240530101000-48s3dyy",
+				"updated": "20261128144608"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "名前、エイリアス、メモ"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-387o7xk",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"ID": "20240530101000-5va6t1x",
+				"id": "20240530101000-387o7xk",
+				"memo": "メモは通常短い一文です",
+				"updated": "20261024160716"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "ブロックには名前、エイリアス、メモを設定できます。名前とエイリアスは"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20240530101000-b39286y",
+					"TextMarkBlockRefSubtype": "s",
+					"TextMarkTextContent": "バックリンクのメンション"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "検索に使われ、メモには本文に表示しない補足情報を記録できます。"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-m064mpu",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"ID": "20240530101000-vh9kuvt",
+				"id": "20240530101000-m064mpu",
+				"updated": "20261016013311"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": ""
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "設定"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "エディタ"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "動作"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "コンテンツブロックのコーナーアイコン"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " を有効にすると、名前、エイリアス、メモがエディタに表示されます。ドキュメントブロックに名前またはメモを設定すると、ドキュメントツリーでそのドキュメントにマウスカーソルを合わせて確認できます。"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-194ws7l",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"ID": "20240530101000-ffge784",
+				"id": "20240530101000-194ws7l",
+				"updated": "20240530101000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "​"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "tag",
+					"TextMarkTextContent": "注意事項"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "​:"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-6xacxly",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"ID": "20240530101000-4e1plog",
+				"id": "20240530101000-6xacxly",
+				"updated": "20261024160716"
+			},
+			"Children": [
+				{
+					"ID": "20240530101000-5eqvybv",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"ID": "20240530101000-mcgoqs4",
+						"id": "20240530101000-5eqvybv",
+						"updated": "20261024160716"
+					},
+					"Children": [
+						{
+							"ID": "20240530101000-0cuivn4",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"ID": "20240530101000-yuv23zx",
+								"id": "20240530101000-0cuivn4",
+								"updated": "20261024160716"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "各ブロックに設定できる名前はひとつです。異なるブロックに同じ名前を付けることもできます"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20240530101000-blszy2x",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"ID": "20240530101000-0m88d44",
+						"id": "20240530101000-blszy2x",
+						"updated": "20240530101000"
+					},
+					"Children": [
+						{
+							"ID": "20240530101000-iox7lpz",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"ID": "20240530101000-xdbty7d",
+								"id": "20240530101000-iox7lpz",
+								"updated": "20240530101000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "エイリアスは複数設定でき、それぞれをカンマ ("
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": ","
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​) で区切ります"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20240530101000-7lsjxoq",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"ID": "20240530101000-gzfrbze",
+						"id": "20240530101000-7lsjxoq",
+						"updated": "20240530101000"
+					},
+					"Children": [
+						{
+							"ID": "20240530101000-v1vmapo",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"ID": "20240530101000-8817po3",
+								"id": "20240530101000-v1vmapo",
+								"updated": "20240530101000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "メモはプレーンテキストのみがサポートされます"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-2i0daz8",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"ID": "20240530101000-wvedwub",
+				"id": "20240530101000-2i0daz8"
+			}
+		},
+		{
+			"ID": "20261128142011-ze850mw",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128142011-ze850mw",
+				"updated": "20261128142011"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "ブロック ID とクエリの参照"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20240530101000-jysl0s6",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"ID": "20240530101000-8hhg459",
+				"id": "20240530101000-jysl0s6",
+				"updated": "20261128144608"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "各ブロックには "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "20200825000000-a1b2c3d"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " のような固有の ID が付きます。14 桁の日時（"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "YYYYMMDDHHMMSS"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "）、ハイフン、ランダムな英小文字または数字 7 文字の順に並びます。"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-gnopzk9",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"ID": "20240530101000-qvn6ih2",
+				"id": "20240530101000-gnopzk9",
+				"updated": "20261128144608"
+			},
+			"Children": [
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20240530101000-1vvnhju",
+					"TextMarkBlockRefSubtype": "s",
+					"TextMarkTextContent": "埋め込みコンテンツブロック"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "を使用すると、名前とメモを検索して要約できます。以下は、"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "短い"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "​ というキーワードを含むメモを持つコンテンツブロックをリストする例です:"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-jpeddkv",
+			"Type": "NodeBlockQueryEmbed",
+			"Properties": {
+				"id": "20240530101000-jpeddkv",
+				"style": "height: 64px;",
+				"updated": "20261128144608"
+			},
+			"Children": [
+				{
+					"Type": "NodeOpenBrace"
+				},
+				{
+					"Type": "NodeOpenBrace"
+				},
+				{
+					"Type": "NodeBlockQueryEmbedScript",
+					"Data": "SELECT * FROM blocks WHERE memo LIKE '%短い%'"
+				},
+				{
+					"Type": "NodeCloseBrace"
+				},
+				{
+					"Type": "NodeCloseBrace"
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,341 @@
+{
+	"ID": "20260830213256-ye4cos4",
+	"Spec": "2",
+	"Type": "NodeDocument",
+	"Properties": {
+		"id": "20260830213256-ye4cos4",
+		"title": "选择和操作内容块",
+		"type": "doc",
+		"updated": "20260903165745"
+	},
+	"Children": [
+		{
+			"Type": "NodeParagraph",
+			"ID": "20260830213256-05q4uos",
+			"Properties": {
+				"id": "20260830213256-05q4uos",
+				"updated": "20260830213256"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "在块选择模式下，可以用键盘连续选择、移动或删除整块内容。浅色边框表示当前块。要一起操作几个块，需要先标记它们。"
+				}
+			]
+		},
+		{
+			"Type": "NodeHeading",
+			"ID": "20260830213256-ub9wfgv",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20260830213256-ub9wfgv",
+				"updated": "20260903165745"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "进入和退出块选择模式"
+				}
+			]
+		},
+		{
+			"Type": "NodeParagraph",
+			"ID": "20260830213256-2bk3bwx",
+			"Properties": {
+				"id": "20260830213256-2bk3bwx",
+				"updated": "20260903165745"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "把光标放在块里，按 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Esc"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 进入块选择模式。跨块选中文字后按 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Esc"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "，可以一次选中这些块，只读模式下也能用。用 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "↑"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 和 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "↓"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 切换当前块。再按 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Esc"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 或点击文档标题即可退出并清除标记。"
+				}
+			]
+		},
+		{
+			"Type": "NodeParagraph",
+			"ID": "20260830213256-pnwuo8h",
+			"Properties": {
+				"id": "20260830213256-pnwuo8h",
+				"updated": "20260830213256"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "按 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Enter"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 回到当前块末尾继续写。注意，块选择模式下按 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "A"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 会在当前块后插入新块，按 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "B"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 则插在前面。要输入这两个字母，请先退出块选择模式。其他文字可以直接输入。"
+				}
+			]
+		},
+		{
+			"Type": "NodeHeading",
+			"ID": "20260830213256-6elx6xx",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20260830213256-6elx6xx",
+				"updated": "20260830213256"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "标记块并确定操作对象"
+				}
+			]
+		},
+		{
+			"Type": "NodeParagraph",
+			"ID": "20260830213256-ggq55pk",
+			"Properties": {
+				"id": "20260830213256-ggq55pk",
+				"updated": "20260830213256"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "按 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "空格"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 可以标记当前块，再按一次就取消。要选不相邻的块，用方向键移动到下一个目标，再按 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "空格"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "。要连续选择，用 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Shift"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "+"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "↑"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 或 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Shift"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "+"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "↓"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "。"
+				}
+			]
+		},
+		{
+			"Type": "NodeParagraph",
+			"ID": "20260830213256-kx3rlyp",
+			"Properties": {
+				"id": "20260830213256-kx3rlyp",
+				"updated": "20260830213256"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "标记了块以后，复制、剪切、删除和移动都只针对这些块。没有标记时，操作的是浅色边框里的当前块。"
+				}
+			]
+		},
+		{
+			"Type": "NodeHeading",
+			"ID": "20260830213256-sqt2kmg",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20260830213256-sqt2kmg",
+				"updated": "20260830213256"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "删除和移动块"
+				}
+			]
+		},
+		{
+			"Type": "NodeParagraph",
+			"ID": "20260830213256-lm5qtwk",
+			"Properties": {
+				"id": "20260830213256-lm5qtwk",
+				"updated": "20260830213256"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "用 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Delete"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 或 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Backspace"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 删除已标记的块。没有标记时删除当前块。当前块被删除后，"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Delete"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 优先选中下一块，"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Backspace"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 优先选中上一块。"
+				}
+			]
+		},
+		{
+			"Type": "NodeParagraph",
+			"ID": "20260830213256-3ml574k",
+			"Properties": {
+				"id": "20260830213256-3ml574k",
+				"updated": "20260830213256"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "单个块或连续选择的块可以使用相应的块命令向上或向下移动。不连续的标记块不能直接上下重新排序，但可以使用 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "移动"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 功能将它们一起移到另一个文档。"
+				}
+			]
+		},
+		{
+			"Type": "NodeParagraph",
+			"ID": "20260830213256-fe67bww",
+			"Properties": {
+				"id": "20260830213256-fe67bww",
+				"updated": "20260830213256"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "删除、剪切或移动块后，块选择模式会保持开启，可以继续选择和操作内容块。"
+				}
+			]
+		}
+	]
+}

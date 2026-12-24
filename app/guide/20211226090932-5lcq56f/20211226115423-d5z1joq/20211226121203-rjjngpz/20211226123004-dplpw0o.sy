@@ -1,10 +1,12 @@
 {
 	"ID": "20211226123004-dplpw0o",
+	"Spec": "2",
 	"Type": "NodeDocument",
 	"Properties": {
 		"id": "20211226123004-dplpw0o",
 		"title": "範本片段",
-		"updated": "20211226123024"
+		"type": "doc",
+		"updated": "20261201155052"
 	},
 	"Children": [
 		{
@@ -13,7 +15,7 @@
 			"HeadingLevel": 2,
 			"Properties": {
 				"id": "20211226123024-6aiti1c",
-				"updated": "20211225221841"
+				"updated": "20261024161058"
 			},
 			"Children": [
 				{
@@ -27,34 +29,535 @@
 			"Type": "NodeParagraph",
 			"Properties": {
 				"id": "20211226123024-sv70lot",
-				"updated": "20211228135113"
+				"updated": "20261024161058"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "範本片段用於在游標插入符位置快速插入之前設置好的文本內容，支援變量。範本片段使用 "
+					"Data": "範本片段用於在游標位置插入可重複使用的內容，支援變數和計算。範本以 "
 				},
 				{
-					"Type": "NodeCodeSpan",
-					"Data": "code",
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": ".md"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": ".md"
 				},
 				{
 					"Type": "NodeText",
-					"Data": " 後綴文件，存放在工作空間 data/templates 文件夾下。"
+					"Data": " 檔案儲存在工作空間的 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "data/templates/"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 資料夾中。"
 				}
 			]
+		},
+		{
+			"ID": "20261024161058-f1zrm53",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261024161058-f1zrm53",
+				"updated": "20261128144607"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "建立範本"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20261128144007-k844p6v",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128144007-k844p6v",
+				"updated": "20261128144007"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "可以先做一個會議紀錄範本。在普通文件裡寫下「議題」「討論」「待辦」三個小標題，下面留出記錄的位置。"
+				}
+			]
+		},
+		{
+			"ID": "20261024161058-jn3vt2e",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261024161058-jn3vt2e",
+				"updated": "20261024161058"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "從文件選單選擇 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "匯出"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "範本"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "，為範本命名並選擇儲存位置。以後可以在範本管理中修改和預覽，也可以修改原文件後重新匯出。"
+				}
+			]
+		},
+		{
+			"ID": "20211226123024-3wiifft",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20211226123024-3wiifft",
+				"updated": "20261128144607"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "插入範本"
+				}
+			]
+		},
+		{
+			"ID": "20211226123024-wtjurrr",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20211226123024-wtjurrr",
+				"updated": "20250115153115"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "在要插入範本的位置輸入 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "/"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "，選擇「範本」並搜尋範本名稱。"
+				}
+			]
+		},
+		{
+			"ID": "20261128144007-um92nks",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128144007-um92nks",
+				"updated": "20261128144007"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "若範本包含資料庫，請先閱讀下面的副本模式；連網範本的授權說明在本章參考部分。"
+				}
+			]
+		},
+		{
+			"ID": "20260922175505-mj0agjm",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20260922175505-mj0agjm",
+				"updated": "20261128144607"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "範本管理"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20260922175505-vs8l1r3",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260922175505-vs8l1r3",
+				"updated": "20260922175505"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "點擊範本或資料夾旁的更多按鈕，可以重新命名、移動或刪除該項目。桌面端也可以按右鍵開啟同一選單。行動端編輯頁提供目前範本的更多按鈕。"
+				}
+			]
+		},
+		{
+			"ID": "20260922175505-qt76rpk",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260922175505-qt76rpk",
+				"updated": "20261128144007"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "預覽時可以指定一篇文件，看看範本會怎樣使用它的標題、日期等資訊。預覽不會改動文件。"
+				}
+			]
+		},
+		{
+			"ID": "20260922175505-ekb7fu9",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260922175505-ekb7fu9",
+				"updated": "20260922175505"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "要回到原文件，點預覽按鈕旁或項目選單中的「開啟匯出範本的文件」。範本需保留原文件 ID，且目前工作空間仍能存取這篇文件。修改並重新匯出後，再開啟範本管理即可看到新版本。"
+				}
+			]
+		},
+		{
+			"ID": "20260922175505-lpm1s5w",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260922175505-lpm1s5w",
+				"updated": "20260922175505"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "行動端從編輯頁返回時顯示範本清單，再次返回退出範本管理。離開有未儲存修改的編輯頁時需要確認，取消後保留目前內容。"
+				}
+			]
+		},
+		{
+			"ID": "20260904022100-yzmze6l",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20260904022100-yzmze6l",
+				"updated": "20261128144607"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "儲存範本中的資料庫"
+				}
+			]
+		},
+		{
+			"ID": "20260904022100-hk0s7f1",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260904022100-hk0s7f1",
+				"updated": "20261128144607"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "如果每次開會都要一份獨立的任務表，保留預設的「建立完整副本」即可。新表會移除區塊級情境篩選，之後和原表互不影響。要讓多個專案共用一張任務表，選「建立鏡像副本」，新舊表會共享資料和檢視設定，並保留情境篩選。比如，把「專案」關聯欄位的篩選條件設為「包含任一項 - 目前文件」，每篇專案文件就只顯示自己的任務。這個選擇適用於範本裡的所有資料庫。使用鏡像副本時，目標文件必須能存取來源資料庫，不能跨加密範圍插入。"
+				}
+			]
+		},
+		{
+			"ID": "20260830143000-tpltw01",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20260830143000-tpltw01",
+				"updated": "20261128144607"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "建立子文件樹"
+				}
+			]
+		},
+		{
+			"ID": "20260830143000-tpltw02",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260830143000-tpltw02",
+				"updated": "20261128144607"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "手動插入含 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "createDocTree"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 的範本時，思源會先列出要建立的子文件。確認後才會插入內容並新增文件。同名文件也會單獨建立，原文件不會被覆蓋。撤銷一次就能同時移除本次插入的內容和新增的子文件。一次最多建立 128 篇，範本中最多巢狀 16 層。實際深度還受「允許建立深度大於 7 層的子文件」限制。"
+				}
+			]
+		},
+		{
+			"ID": "20260830143000-tpltw03",
+			"Type": "NodeCodeBlock",
+			"IsFencedCodeBlock": true,
+			"Properties": {
+				"id": "20260830143000-tpltw03",
+				"updated": "20261128144607"
+			},
+			"Children": [
+				{
+					"Type": "NodeCodeBlockFenceOpenMarker",
+					"Data": "```"
+				},
+				{
+					"Type": "NodeCodeBlockFenceInfoMarker",
+					"CodeBlockInfo": "dGVtcGxhdGU="
+				},
+				{
+					"Type": "NodeCodeBlockCode",
+					"Data": ".action{define \"child-review\"}\n## 複盤\n.action{end}\n\n.action{createDocTree (list\n  (dict \"title\" \"資料\" \"template\" \"children/material.md\"\n    \"children\" (list (dict \"title\" \"摘錄\")))\n  (dict \"title\" \"複盤\" \"define\" \"child-review\")\n)}\n\n.action{range $doc := renderDocRef \"children\" .id}\n- ((.action{$doc.RootID} \".action{$doc.HPath}\"))\n.action{end}\n"
+				},
+				{
+					"Type": "NodeCodeBlockFenceCloseMarker",
+					"Data": "```"
+				}
+			]
+		},
+		{
+			"ID": "20261024161058-wcmkzp7",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261024161058-wcmkzp7",
+				"updated": "20261128144607"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "範例會新增「資料」和「複盤」，並在「資料」下建立「摘錄」。試用前，請先在目前範本套件中建立 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "children/material.md"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "，或將程式碼中的路徑改為現有的範本路徑。"
+				}
+			]
+		},
+		{
+			"ID": "20260830143000-tpltw04",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260830143000-tpltw04",
+				"updated": "20261128144607"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "每個子文件內容範本都以該子文件為上下文，可使用 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": ".title"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "、"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": ".id"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "、"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": ".parentID"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "、"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": ".rootID"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 和 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": ".hPath"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "。"
+				}
+			]
+		},
+		{
+			"ID": "20260830143000-tpltw07",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260830143000-tpltw07",
+				"updated": "20261128144607"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "用 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "renderDocRef \"children\" <id>"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 列出預計建立的子文件。要引用其中一篇文件，用 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "renderDocRef \"id\" <id>"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 依 ID 產生靜態區塊引用。按路徑查詢時，仍可使用 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "renderDocRef \"path\" <hPath>"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "。"
+				}
+			]
+		},
+		{
+			"ID": "20260830143000-tpltw05",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260830143000-tpltw05",
+				"updated": "20261128144607"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "每個節點可透過 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "define"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 使用目前範本檔案中的命名範本，或透過 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "template"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 引用相對於目前範本套件的外部範本。任一外部範本缺失或無法解析時，整個操作都會取消，不會插入內容或建立部分子文件。"
+				}
+			]
+		},
+		{
+			"ID": "20260830143000-tpltw06",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260830143000-tpltw06",
+				"updated": "20261128144607"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "新增文件、日記或資料庫項目時自動套用的範本不會執行 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "createDocTree"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "。這個函式也不能打包資料庫和資源檔案，或把整棵文件樹匯出為範本。"
+				}
+			]
+		},
+		{
+			"ID": "20211226123024-4ihq4sa",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20211226123024-4ihq4sa",
+				"updated": "20261128144607"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "上架社區集市"
+				}
+			]
+		},
+		{
+			"ID": "20221114173549-5ie5uaj",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20221114173549-5ie5uaj",
+				"updated": "20261128144607"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "請參考"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "a",
+					"TextMarkAHref": "https://github.com/siyuan-note/bazaar",
+					"TextMarkTextContent": "社區集市倉庫"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "。"
+				}
+			]
+		},
+		{
+			"ID": "20211226123024-c71b8tn",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20211226123024-c71b8tn",
+				"updated": "20261128144607"
+			}
 		},
 		{
 			"ID": "20211226123024-eyagqur",
@@ -62,12 +565,12 @@
 			"HeadingLevel": 2,
 			"Properties": {
 				"id": "20211226123024-eyagqur",
-				"updated": "20211228104228"
+				"updated": "20261201155052"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "編寫範本"
+					"Data": "參考：變數、函數與連網範本"
 				}
 			]
 		},
@@ -81,77 +584,35 @@
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "範本使用的是 "
+					"Data": "思源使用 "
 				},
 				{
-					"Type": "NodeLink",
-					"Data": "span",
-					"Children": [
-						{
-							"Type": "NodeOpenBracket"
-						},
-						{
-							"Type": "NodeLinkText",
-							"Data": "Go 編程語言的文本範本"
-						},
-						{
-							"Type": "NodeCloseBracket"
-						},
-						{
-							"Type": "NodeOpenParen"
-						},
-						{
-							"Type": "NodeLinkDest",
-							"Data": "https://golang.org/pkg/text/template/"
-						},
-						{
-							"Type": "NodeCloseParen"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "a",
+					"TextMarkAHref": "https://golang.org/pkg/text/template/",
+					"TextMarkTextContent": "Go 編程語言的文字範本"
 				},
 				{
 					"Type": "NodeText",
-					"Data": "進行實作，如果你對此有了解的話，可以實作一些程式邏輯在裡面，比如比較邏輯、叠代邏輯等。另外，為了避免語法沖突，範本語法使用 "
+					"Data": "，可以在範本中寫條件判斷和迴圈。為避免語法衝突，請把 Go 範例中的 "
 				},
 				{
-					"Type": "NodeCodeSpan",
-					"Data": "code",
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": ".action{action}"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "{{action}}"
 				},
 				{
 					"Type": "NodeText",
-					"Data": "（而不是 "
+					"Data": " 改寫成 "
 				},
 				{
-					"Type": "NodeCodeSpan",
-					"Data": "code",
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "{{action}}"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": ".action{action}"
 				},
 				{
 					"Type": "NodeText",
-					"Data": "）。"
+					"Data": "。"
 				}
 			]
 		},
@@ -160,88 +621,27 @@
 			"Type": "NodeParagraph",
 			"Properties": {
 				"id": "20211226123024-eurqp4g",
-				"updated": "20211228124240"
+				"updated": "20241008201617"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "我們通過開原專案 "
+					"Data": "例如，插入 "
 				},
 				{
-					"Type": "NodeLink",
-					"Data": "span",
-					"Children": [
-						{
-							"Type": "NodeOpenBracket"
-						},
-						{
-							"Type": "NodeLinkText",
-							"Data": "Sprig"
-						},
-						{
-							"Type": "NodeCloseBracket"
-						},
-						{
-							"Type": "NodeOpenParen"
-						},
-						{
-							"Type": "NodeLinkDest",
-							"Data": "https://github.com/Masterminds/sprig"
-						},
-						{
-							"Type": "NodeCloseParen"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": ".action{now | date &quot;2006-01-02 15:04:05&quot;}"
 				},
 				{
 					"Type": "NodeText",
-					"Data": " 內置了一些變量和函數來豐富範本。比如可通過 "
+					"Data": " 可以顯示目前時間。更多函式見 "
 				},
 				{
-					"Type": "NodeCodeSpan",
-					"Data": "code",
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": ".action{now | date \"2006-01-02 15:04:05\"}"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker"
-						}
-					]
-				},
-				{
-					"Type": "NodeText",
-					"Data": " 來渲染當前時間，更多用法請參考 "
-				},
-				{
-					"Type": "NodeLink",
-					"Data": "span",
-					"Children": [
-						{
-							"Type": "NodeOpenBracket"
-						},
-						{
-							"Type": "NodeLinkText",
-							"Data": "Sprig 幫助文檔"
-						},
-						{
-							"Type": "NodeCloseBracket"
-						},
-						{
-							"Type": "NodeOpenParen"
-						},
-						{
-							"Type": "NodeLinkDest",
-							"Data": "http://masterminds.github.io/sprig/"
-						},
-						{
-							"Type": "NodeCloseParen"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "a",
+					"TextMarkAHref": "http://masterminds.github.io/sprig/",
+					"TextMarkTextContent": "Sprig 幫助文件"
 				},
 				{
 					"Type": "NodeText",
@@ -259,97 +659,44 @@
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "關於日期時間格式化有個細節需要"
+					"Data": "請"
 				},
 				{
-					"Type": "NodeTag",
-					"Data": "span",
-					"Children": [
-						{
-							"Type": "NodeTagOpenMarker"
-						},
-						{
-							"Type": "NodeText",
-							"Data": "注意"
-						},
-						{
-							"Type": "NodeTagCloseMarker"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "tag",
+					"TextMarkTextContent": "注意"
 				},
 				{
 					"Type": "NodeText",
-					"Data": "：Go 程式語言的格式化比較特殊：不是使用 "
+					"Data": "，Go 用固定的範例時間來表示日期格式。要得到 "
 				},
 				{
-					"Type": "NodeCodeSpan",
-					"Data": "code",
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "yyyy-MM-dd HH:mm:ss"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "yyyy-MM-dd HH:mm:ss"
 				},
 				{
 					"Type": "NodeText",
-					"Data": "，而是使用 "
+					"Data": " 這樣的年月日和時間，範本中應寫 "
 				},
 				{
-					"Type": "NodeCodeSpan",
-					"Data": "code",
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "2006-01-02 15:04:05"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "2006-01-02 15:04:05"
 				},
 				{
 					"Type": "NodeText",
-					"Data": " 這個固定時間格式（"
+					"Data": "。原理見"
 				},
 				{
-					"Type": "NodeLink",
-					"Data": "span",
-					"Children": [
-						{
-							"Type": "NodeOpenBracket"
-						},
-						{
-							"Type": "NodeLinkText",
-							"Data": "知乎討論"
-						},
-						{
-							"Type": "NodeCloseBracket"
-						},
-						{
-							"Type": "NodeOpenParen"
-						},
-						{
-							"Type": "NodeLinkDest",
-							"Data": "https://www.zhihu.com/question/366830553"
-						},
-						{
-							"Type": "NodeCloseParen"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "a",
+					"TextMarkAHref": "https://www.zhihu.com/question/366830553",
+					"TextMarkTextContent": "知乎討論"
 				},
 				{
 					"Type": "NodeText",
-					"Data": "）。"
+					"Data": "。"
 				}
 			]
 		},
@@ -363,7 +710,7 @@
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "除了 Sprig 內置的變量和函數，還支援如下變量和函數："
+					"Data": "思源還提供以下變數和函式。"
 				}
 			]
 		},
@@ -373,7 +720,7 @@
 			"ListData": {},
 			"Properties": {
 				"id": "20211226123024-pjvw31z",
-				"updated": "20211228141606"
+				"updated": "20261030031540"
 			},
 			"Children": [
 				{
@@ -397,44 +744,22 @@
 							},
 							"Children": [
 								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "title"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "title"
 								},
 								{
 									"Type": "NodeText",
-									"Data": "：該變量用於插入當前文檔名。比如範本內容為 "
+									"Data": " 插入目前文件的標題。例如，"
 								},
 								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "# .action{.title}"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "# .action{.title}"
 								},
 								{
 									"Type": "NodeText",
-									"Data": "，則調用後會以一級標題語法插入到當前文檔內容中"
+									"Data": " 會把文件標題插入為一級標題"
 								}
 							]
 						}
@@ -448,35 +773,26 @@
 						"Marker": "Kg=="
 					},
 					"Properties": {
-						"id": "20211226123024-7oozkfr"
+						"id": "20211226123024-7oozkfr",
+						"updated": "20211226123024"
 					},
 					"Children": [
 						{
 							"ID": "20211226123024-vy2z5oq",
 							"Type": "NodeParagraph",
 							"Properties": {
-								"id": "20211226123024-vy2z5oq"
+								"id": "20211226123024-vy2z5oq",
+								"updated": "20211226123024"
 							},
 							"Children": [
 								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "id"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "id"
 								},
 								{
 									"Type": "NodeText",
-									"Data": "：該變量用於插入當前文檔 ID"
+									"Data": " 插入目前文件的 ID"
 								}
 							]
 						}
@@ -490,35 +806,35 @@
 						"Marker": "Kg=="
 					},
 					"Properties": {
-						"id": "20211226123024-l1jz2w8"
+						"id": "20211226123024-l1jz2w8",
+						"updated": "20261024161058"
 					},
 					"Children": [
 						{
 							"ID": "20211226123024-xx9l8ku",
 							"Type": "NodeParagraph",
 							"Properties": {
-								"id": "20211226123024-xx9l8ku"
+								"id": "20211226123024-xx9l8ku",
+								"updated": "20261024161058"
 							},
 							"Children": [
 								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "name"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "name"
 								},
 								{
 									"Type": "NodeText",
-									"Data": "：該變量用於插入當前文檔命名"
+									"Data": "：插入目前文件區塊的命名屬性，與文件標題 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "title"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " 不同"
 								}
 							]
 						}
@@ -532,35 +848,59 @@
 						"Marker": "Kg=="
 					},
 					"Properties": {
-						"id": "20211226123024-jdmxqwy"
+						"id": "20211226123024-jdmxqwy",
+						"updated": "20220605170337"
 					},
 					"Children": [
 						{
 							"ID": "20211226123024-yfk0zfn",
 							"Type": "NodeParagraph",
 							"Properties": {
-								"id": "20211226123024-yfk0zfn"
+								"id": "20211226123024-yfk0zfn",
+								"updated": "20220605170337"
 							},
 							"Children": [
 								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "alias"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "alias"
 								},
 								{
 									"Type": "NodeText",
-									"Data": "：該變量用於插入但前文檔別名"
+									"Data": " 插入目前文件的別名"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20240921122413-50618fj",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20240921122413-50618fj",
+						"updated": "20240921122732"
+					},
+					"Children": [
+						{
+							"ID": "20240921122413-hrexuif",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20240921122413-hrexuif",
+								"updated": "20260730184353"
+							},
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "getHPathByID"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " 根據區塊 ID 返回可讀路徑"
 								}
 							]
 						}
@@ -575,7 +915,7 @@
 					},
 					"Properties": {
 						"id": "20211226123024-e42d7xq",
-						"updated": "20211228141606"
+						"updated": "20250801152535"
 					},
 					"Children": [
 						{
@@ -583,44 +923,105 @@
 							"Type": "NodeParagraph",
 							"Properties": {
 								"id": "20211226123024-vxjdsno",
-								"updated": "20211228141606"
+								"updated": "20241213215430"
 							},
 							"Children": [
 								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "queryBlocks"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "queryBlocks"
 								},
 								{
 									"Type": "NodeText",
-									"Data": "：該函數用於查詢資料庫，返回值為 blocks 列表，參數為 SQL 語句："
+									"Data": " 傳回符合條件的區塊清單。下面的例子列出今天更新過、含有 foo 的段落，按更新時間從新到舊取前 3 條"
+								}
+							]
+						},
+						{
+							"ID": "20241213215519-mfgruqs",
+							"Type": "NodeCodeBlock",
+							"IsFencedCodeBlock": true,
+							"Properties": {
+								"id": "20241213215519-mfgruqs",
+								"style": "line-height: 22px;",
+								"updated": "20250801152535"
+							},
+							"Children": [
+								{
+									"Type": "NodeCodeBlockFenceOpenMarker",
+									"Data": "```"
 								},
 								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": ".action{sql \"SELECT * FROM blocks LIMIT 7\"}"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
+									"Type": "NodeCodeBlockFenceInfoMarker",
+									"CodeBlockInfo": "dGVtcGxhdGU="
+								},
+								{
+									"Type": "NodeCodeBlockCode",
+									"Data": ".action{ $today := now | date \"20060102\" }\n.action{ $blocks := queryBlocks \"SELECT * FROM blocks WHERE type = 'p' AND content LIKE '?' AND substr(updated, 1, 8) = '?' ORDER BY updated DESC LIMIT ?\" \"%foo%\" $today \"3\" }\n.action{range $blocks}\n- .action{.Content}\n.action{end}\n"
+								},
+								{
+									"Type": "NodeCodeBlockFenceCloseMarker",
+									"Data": "```"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20250331163425-s5u08ng",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20250331163425-s5u08ng",
+						"updated": "20250801152542"
+					},
+					"Children": [
+						{
+							"ID": "20250331163425-6fe2kvm",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20250331163425-6fe2kvm",
+								"updated": "20260730184353"
+							},
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "getBlock"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " 根據 ID 查詢一個區塊"
+								}
+							]
+						},
+						{
+							"ID": "20250331163435-irjmxt9",
+							"Type": "NodeCodeBlock",
+							"IsFencedCodeBlock": true,
+							"Properties": {
+								"id": "20250331163435-irjmxt9",
+								"updated": "20250801152542"
+							},
+							"Children": [
+								{
+									"Type": "NodeCodeBlockFenceOpenMarker",
+									"Data": "```"
+								},
+								{
+									"Type": "NodeCodeBlockFenceInfoMarker",
+									"CodeBlockInfo": "dGVtcGxhdGU="
+								},
+								{
+									"Type": "NodeCodeBlockCode",
+									"Data": ".action{ getBlock \"20250331163425-s5u08ng\" }\n"
+								},
+								{
+									"Type": "NodeCodeBlockFenceCloseMarker",
+									"Data": "```"
 								}
 							]
 						}
@@ -635,7 +1036,7 @@
 					},
 					"Properties": {
 						"id": "20211226123024-69kddle",
-						"updated": "20211228141602"
+						"updated": "20250801152548"
 					},
 					"Children": [
 						{
@@ -643,44 +1044,442 @@
 							"Type": "NodeParagraph",
 							"Properties": {
 								"id": "20211226123024-4qwyf3w",
-								"updated": "20211228141602"
+								"updated": "20241213215431"
 							},
 							"Children": [
 								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "querySpans"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "querySpans"
 								},
 								{
 									"Type": "NodeText",
-									"Data": "：該函數用於查詢資料庫，返回值為 spans 列表，參數為 SQL 語句："
+									"Data": " 傳回符合條件的行內元素清單"
+								}
+							]
+						},
+						{
+							"ID": "20241213215524-9an3khb",
+							"Type": "NodeCodeBlock",
+							"IsFencedCodeBlock": true,
+							"Properties": {
+								"id": "20241213215524-9an3khb",
+								"style": "line-height: 22px;",
+								"updated": "20250801152548"
+							},
+							"Children": [
+								{
+									"Type": "NodeCodeBlockFenceOpenMarker",
+									"Data": "```"
 								},
 								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
+									"Type": "NodeCodeBlockFenceInfoMarker",
+									"CodeBlockInfo": "dGVtcGxhdGU="
+								},
+								{
+									"Type": "NodeCodeBlockCode",
+									"Data": ".action{ querySpans \"SELECT * FROM spans LIMIT ?\" \"3\" }\n"
+								},
+								{
+									"Type": "NodeCodeBlockFenceCloseMarker",
+									"Data": "```"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20241213214930-4votv1n",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20241213214930-4votv1n",
+						"updated": "20250801152554"
+					},
+					"Children": [
+						{
+							"ID": "20241213214930-dogaks1",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20241213214930-dogaks1",
+								"updated": "20241213215433"
+							},
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "querySQL"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " 執行唯讀 SQL 查詢並傳回結果"
+								}
+							]
+						},
+						{
+							"ID": "20241213215530-f2iwrjz",
+							"Type": "NodeCodeBlock",
+							"IsFencedCodeBlock": true,
+							"Properties": {
+								"id": "20241213215530-f2iwrjz",
+								"style": "line-height: 22px;",
+								"updated": "20250801152554"
+							},
+							"Children": [
+								{
+									"Type": "NodeCodeBlockFenceOpenMarker",
+									"Data": "```"
+								},
+								{
+									"Type": "NodeCodeBlockFenceInfoMarker",
+									"CodeBlockInfo": "dGVtcGxhdGU="
+								},
+								{
+									"Type": "NodeCodeBlockCode",
+									"Data": ".action{ querySQL \"SELECT * FROM refs LIMIT 3\" }\n"
+								},
+								{
+									"Type": "NodeCodeBlockFenceCloseMarker",
+									"Data": "```"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20241212102019-gassjqt",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20241212102019-gassjqt",
+						"updated": "20250801152602"
+					},
+					"Children": [
+						{
+							"ID": "20241212102021-54wv84h",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20241212102021-54wv84h",
+								"updated": "20260730184353"
+							},
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "statBlock"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " 傳回區塊的統計資訊，可按欄位取值"
+								}
+							]
+						},
+						{
+							"ID": "20241213215707-lxpmd6b",
+							"Type": "NodeCodeBlock",
+							"IsFencedCodeBlock": true,
+							"Properties": {
+								"id": "20241213215707-lxpmd6b",
+								"style": "line-height: 22px;",
+								"updated": "20250801152602"
+							},
+							"Children": [
+								{
+									"Type": "NodeCodeBlockFenceOpenMarker",
+									"Data": "```"
+								},
+								{
+									"Type": "NodeCodeBlockFenceInfoMarker",
+									"CodeBlockInfo": "dGVtcGxhdGU="
+								},
+								{
+									"Type": "NodeCodeBlockCode",
+									"Data": ".action{ (statBlock .id).RuneCount }\n.action{ (statBlock .id).WordCount }\n"
+								},
+								{
+									"Type": "NodeCodeBlockFenceCloseMarker",
+									"Data": "```"
+								}
+							]
+						},
+						{
+							"ID": "20241212102021-vj2zyyl",
+							"Type": "NodeList",
+							"ListData": {},
+							"Properties": {
+								"id": "20241212102021-vj2zyyl",
+								"updated": "20241212102021"
+							},
+							"Children": [
+								{
+									"ID": "20241212102021-92gy6t3",
+									"Type": "NodeListItem",
+									"ListData": {
+										"BulletChar": 42,
+										"Marker": "Kg=="
+									},
+									"Properties": {
+										"id": "20241212102021-92gy6t3",
+										"updated": "20241212102021"
+									},
 									"Children": [
 										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": ".action{sql \"SELECT * FROM spans LIMIT 7\"}"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
+											"ID": "20241212102021-d3lo8xu",
+											"Type": "NodeParagraph",
+											"Properties": {
+												"id": "20241212102021-d3lo8xu",
+												"updated": "20241212102021"
+											},
+											"Children": [
+												{
+													"Type": "NodeTextMark",
+													"TextMarkType": "code",
+													"TextMarkTextContent": "RuneCount"
+												},
+												{
+													"Type": "NodeText",
+													"Data": " 字元數"
+												}
+											]
 										}
 									]
+								},
+								{
+									"ID": "20241212102021-n8ufevw",
+									"Type": "NodeListItem",
+									"ListData": {
+										"BulletChar": 42,
+										"Marker": "Kg=="
+									},
+									"Properties": {
+										"id": "20241212102021-n8ufevw",
+										"updated": "20241212102021"
+									},
+									"Children": [
+										{
+											"ID": "20241212102021-omvwh9v",
+											"Type": "NodeParagraph",
+											"Properties": {
+												"id": "20241212102021-omvwh9v",
+												"updated": "20241212102021"
+											},
+											"Children": [
+												{
+													"Type": "NodeTextMark",
+													"TextMarkType": "code",
+													"TextMarkTextContent": "WordCount"
+												},
+												{
+													"Type": "NodeText",
+													"Data": " 字數"
+												}
+											]
+										}
+									]
+								},
+								{
+									"ID": "20241212102021-s12eoe7",
+									"Type": "NodeListItem",
+									"ListData": {
+										"BulletChar": 42,
+										"Marker": "Kg=="
+									},
+									"Properties": {
+										"id": "20241212102021-s12eoe7",
+										"updated": "20241212102021"
+									},
+									"Children": [
+										{
+											"ID": "20241212102021-518qvnd",
+											"Type": "NodeParagraph",
+											"Properties": {
+												"id": "20241212102021-518qvnd",
+												"updated": "20241212102021"
+											},
+											"Children": [
+												{
+													"Type": "NodeTextMark",
+													"TextMarkType": "code",
+													"TextMarkTextContent": "LinkCount"
+												},
+												{
+													"Type": "NodeText",
+													"Data": " 超連結數"
+												}
+											]
+										}
+									]
+								},
+								{
+									"ID": "20241212102021-dolb6ct",
+									"Type": "NodeListItem",
+									"ListData": {
+										"BulletChar": 42,
+										"Marker": "Kg=="
+									},
+									"Properties": {
+										"id": "20241212102021-dolb6ct",
+										"updated": "20241212102021"
+									},
+									"Children": [
+										{
+											"ID": "20241212102021-dx5rhed",
+											"Type": "NodeParagraph",
+											"Properties": {
+												"id": "20241212102021-dx5rhed",
+												"updated": "20241212102021"
+											},
+											"Children": [
+												{
+													"Type": "NodeTextMark",
+													"TextMarkType": "code",
+													"TextMarkTextContent": "ImageCount"
+												},
+												{
+													"Type": "NodeText",
+													"Data": " 圖片數"
+												}
+											]
+										}
+									]
+								},
+								{
+									"ID": "20241212102021-yt0q53w",
+									"Type": "NodeListItem",
+									"ListData": {
+										"BulletChar": 42,
+										"Marker": "Kg=="
+									},
+									"Properties": {
+										"id": "20241212102021-yt0q53w",
+										"updated": "20241212102021"
+									},
+									"Children": [
+										{
+											"ID": "20241212102021-z97tnzw",
+											"Type": "NodeParagraph",
+											"Properties": {
+												"id": "20241212102021-z97tnzw",
+												"updated": "20241212102021"
+											},
+											"Children": [
+												{
+													"Type": "NodeTextMark",
+													"TextMarkType": "code",
+													"TextMarkTextContent": "RefCount"
+												},
+												{
+													"Type": "NodeText",
+													"Data": " 區塊引用數"
+												}
+											]
+										}
+									]
+								},
+								{
+									"ID": "20241212102021-npgihna",
+									"Type": "NodeListItem",
+									"ListData": {
+										"BulletChar": 42,
+										"Marker": "Kg=="
+									},
+									"Properties": {
+										"id": "20241212102021-npgihna",
+										"updated": "20241212102021"
+									},
+									"Children": [
+										{
+											"ID": "20241212102021-80qheu7",
+											"Type": "NodeParagraph",
+											"Properties": {
+												"id": "20241212102021-80qheu7",
+												"updated": "20241212102021"
+											},
+											"Children": [
+												{
+													"Type": "NodeTextMark",
+													"TextMarkType": "code",
+													"TextMarkTextContent": "BlockCount"
+												},
+												{
+													"Type": "NodeText",
+													"Data": " 區塊數"
+												}
+											]
+										}
+									]
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20241212164016-nxteno5",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20241212164016-nxteno5",
+						"updated": "20241225192757"
+					},
+					"Children": [
+						{
+							"ID": "20241212164016-ot8vo9l",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20241212164016-ot8vo9l",
+								"updated": "20241225192757"
+							},
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "runeCount"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " 返回字串中的字元數"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20241225192712-lunq7os",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20241225192712-lunq7os",
+						"updated": "20241225192723"
+					},
+					"Children": [
+						{
+							"ID": "20241225192712-sk60mxv",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20241225192712-sk60mxv",
+								"updated": "20241225192723"
+							},
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "wordCount"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " 返回字串中的字數"
 								}
 							]
 						}
@@ -694,203 +1493,701 @@
 						"Marker": "Kg=="
 					},
 					"Properties": {
-						"id": "20211226123024-kca62r8"
+						"id": "20211226123024-kca62r8",
+						"updated": "20211226123024"
 					},
 					"Children": [
 						{
 							"ID": "20211226123024-8esfka7",
 							"Type": "NodeParagraph",
 							"Properties": {
-								"id": "20211226123024-8esfka7"
+								"id": "20211226123024-8esfka7",
+								"updated": "20211226123024"
 							},
 							"Children": [
 								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "parseTime"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "parseTime"
 								},
 								{
 									"Type": "NodeText",
-									"Data": "：該函數用於將時間格式的字符串解析為 "
+									"Data": " 將日期或時間字串轉為 "
 								},
 								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "time.Time"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "time.Time"
 								},
 								{
 									"Type": "NodeText",
-									"Data": " 類型，以便使用更多格式化方法渲染該時間"
+									"Data": "，方便按需要調整顯示格式"
 								}
 							]
 						}
 					]
-				}
-			]
-		},
-		{
-			"ID": "20211226123024-5rk6w30",
-			"Type": "NodeParagraph",
-			"Properties": {
-				"id": "20211226123024-5rk6w30",
-				"updated": "20211228134953"
-			},
-			"Children": [
-				{
-					"Type": "NodeCodeSpan",
-					"Data": "code",
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "queryBlocks"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker"
-						}
-					]
 				},
 				{
-					"Type": "NodeText",
-					"Data": " 和 "
-				},
-				{
-					"Type": "NodeCodeSpan",
-					"Data": "code",
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "querySpans"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker"
-						}
-					]
-				},
-				{
-					"Type": "NodeText",
-					"Data": " 支援類似 SQL 預編譯語句的變參列表，方便傳入參數："
-				}
-			]
-		},
-		{
-			"ID": "20211226123024-sw1k190",
-			"Type": "NodeCodeBlock",
-			"IsFencedCodeBlock": true,
-			"Properties": {
-				"id": "20211226123024-sw1k190",
-				"updated": "20211225221841"
-			},
-			"Children": [
-				{
-					"Type": "NodeCodeBlockFenceOpenMarker",
-					"Data": "```"
-				},
-				{
-					"Type": "NodeCodeBlockFenceInfoMarker"
-				},
-				{
-					"ID": "20220307092237-mawslux",
-					"Type": "NodeCodeBlockCode",
-					"Data": ".action{$today := now | date \"20060102150405\"}\n.action{$blocks :=queryBlocks \"SELECT * FROM blocks WHERE content LIKE '?' AND updated \u003e '?' LIMIT ?\" \"%foo%\" $today \"3\"}\n",
+					"ID": "20240308162753-8almw0o",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
 					"Properties": {
-						"id": "20220307092237-mawslux"
-					}
-				},
-				{
-					"Type": "NodeCodeBlockFenceCloseMarker",
-					"Data": "```"
-				}
-			]
-		},
-		{
-			"ID": "20211226123024-3wiifft",
-			"Type": "NodeHeading",
-			"HeadingLevel": 2,
-			"Properties": {
-				"id": "20211226123024-3wiifft",
-				"updated": "20211228104256"
-			},
-			"Children": [
-				{
-					"Type": "NodeText",
-					"Data": "調用範本"
-				}
-			]
-		},
-		{
-			"ID": "20211226123024-wtjurrr",
-			"Type": "NodeParagraph",
-			"Properties": {
-				"id": "20211226123024-wtjurrr",
-				"updated": "20211228104309"
-			},
-			"Children": [
-				{
-					"Type": "NodeText",
-					"Data": "在游標插入符位置，通過 "
-				},
-				{
-					"Type": "NodeCodeSpan",
-					"Data": "code",
+						"id": "20240308162753-8almw0o",
+						"updated": "20240308162753"
+					},
 					"Children": [
 						{
-							"Type": "NodeCodeSpanOpenMarker"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "/"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker"
+							"ID": "20240308162753-l18r65o",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20240308162753-l18r65o",
+								"updated": "20240308162753"
+							},
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "Weekday"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " 用數字表示星期幾（"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "Sunday=0, Monday=1, ..., Saturday=6"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "）"
+								}
+							]
 						}
 					]
 				},
 				{
-					"Type": "NodeText",
-					"Data": " 選擇範本來觸發範本搜索，找到需要插入的範本後Enter即可。"
+					"ID": "20240308162753-2qy7ko8",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20240308162753-2qy7ko8",
+						"updated": "20240308162753"
+					},
+					"Children": [
+						{
+							"ID": "20240308162753-6u90ynh",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20240308162753-6u90ynh",
+								"updated": "20240308162753"
+							},
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "WeekdayCN"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " 用中文表示星期幾，星期日寫作「日」（"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "Sunday=日, Monday=一, ..., Saturday=六"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "）"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20240308162753-a8vapod",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20240308162753-a8vapod",
+						"updated": "20240308162753"
+					},
+					"Children": [
+						{
+							"ID": "20240308162753-a18gx3m",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20240308162753-a18gx3m",
+								"updated": "20240308162753"
+							},
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "WeekdayCN2"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " 用中文表示星期幾，星期日寫作「天」（"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "Sunday=天, Monday=一, ..., Saturday=六"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "）"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20240308162753-qs51tmz",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20240308162753-qs51tmz",
+						"updated": "20261016111305"
+					},
+					"Children": [
+						{
+							"ID": "20240308162753-tde2ifs",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20240308162753-tde2ifs",
+								"updated": "20261016111305"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "ISOWeek"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​：傳回輸入日期所屬的 ISO 8601 週數（1–53），例如 2021-01-01 屬於第 53 週"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20250828154909-wxnydc5",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20250828154909-wxnydc5",
+						"updated": "20261016111305"
+					},
+					"Children": [
+						{
+							"ID": "20250828154909-3grwety",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20250828154909-3grwety",
+								"updated": "20261016111305"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "ISOMonth"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​：傳回輸入日期所屬 ISO 週的星期四所在的曆月，例如 2021-01-01 傳回 12。需要曆月時使用 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "date \"01\""
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20250828154911-8n67tvc",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20250828154911-8n67tvc",
+						"updated": "20261016111305"
+					},
+					"Children": [
+						{
+							"ID": "20250828154911-bb7z59o",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20250828154911-bb7z59o",
+								"updated": "20261016111305"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "ISOYear"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​：傳回輸入日期所屬的 ISO 週年，例如 2021-01-01 傳回 2020。需要曆年時使用 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "date \"2006\""
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20250828154949-xhbwn4e",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20250828154949-xhbwn4e",
+						"updated": "20250828155154"
+					},
+					"Children": [
+						{
+							"ID": "20250828154949-5lcfpbs",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20250828154949-5lcfpbs",
+								"updated": "20250828155154"
+							},
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "ISOWeekDate"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " 返回指定星期幾的日期，類型為 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "time.Time"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "。例如，"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": ".action{ now | ISOWeekDate 4 | date \"2006-01-02\" }"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " 返回本週四的日期"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20240308162753-zazpf8n",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20240308162753-zazpf8n",
+						"updated": "20240308162753"
+					},
+					"Children": [
+						{
+							"ID": "20240308162753-zp3uf3c",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20240308162753-zp3uf3c",
+								"updated": "20240308162753"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "pow"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​：指數計算，傳回整數"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20240308162753-623n608",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20240308162753-623n608",
+						"updated": "20240308162753"
+					},
+					"Children": [
+						{
+							"ID": "20240308162753-y7455e1",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20240308162753-y7455e1",
+								"updated": "20240308162753"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "powf"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​：指數計算，傳回浮點數"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20240308162753-bilwjys",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20240308162753-bilwjys",
+						"updated": "20240308162753"
+					},
+					"Children": [
+						{
+							"ID": "20240308162753-m1h6rni",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20240308162753-m1h6rni",
+								"updated": "20240308162753"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "log"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​：對數計算，傳回整數"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20240308162753-m9aebtw",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20240308162753-m9aebtw",
+						"updated": "20240308162753"
+					},
+					"Children": [
+						{
+							"ID": "20240308162753-ly9t8ym",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20240308162753-ly9t8ym",
+								"updated": "20240308162753"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "logf"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​：對數計算，傳回浮點數"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20260612205426-dbc97z6",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260612205426-dbc97z6",
+						"updated": "20260612205426"
+					},
+					"Children": [
+						{
+							"ID": "20260612205426-y2vkb8u",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260612205426-y2vkb8u",
+								"updated": "20260612205426"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "markdown2text"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​ 將 Markdown 格式的欄位值轉為純文字（捨棄程式碼、公式等，不插入換行）"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20260612205426-hr03i3u",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260612205426-hr03i3u",
+						"updated": "20260612205426"
+					},
+					"Children": [
+						{
+							"ID": "20260612205426-mqjochz",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260612205426-mqjochz",
+								"updated": "20260730184353"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "markdown2content"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​ 將 Markdown 格式的欄位值轉為內容文字（保留程式碼、公式等，區塊級節點間插入換行）"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20260619110430-74fvgix",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260619110430-74fvgix",
+						"updated": "20260619110430"
+					},
+					"Children": [
+						{
+							"ID": "20260619110430-gcgcbkm",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260619110430-gcgcbkm",
+								"updated": "20260619110430"
+							},
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "countif"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " 統計符合條件的數字有多少個。依次傳入數字清單、比較符（"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "gt"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "、"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "lt"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "、"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "eq"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "、"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "ge"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " 或 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "le"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "）和比較值。例如，"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "countif .values \"gt\" 0"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " 統計大於 0 的數字有多少個"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20261030030559-uq8bfw9",
+					"Type": "NodeListItem",
+					"Properties": {
+						"id": "20261030030559-uq8bfw9",
+						"updated": "20261030031540"
+					},
+					"Children": [
+						{
+							"ID": "20261030030559-xuvnvna",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20261030030559-xuvnvna",
+								"updated": "20261030031540"
+							},
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "httpGet"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "：讀取公網介面資料，詳見"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "block-ref",
+									"TextMarkBlockRefID": "20261030003500-hjsgtsl",
+									"TextMarkBlockRefSubtype": "s",
+									"TextMarkTextContent": "讀取外部介面資料"
+								}
+							]
+						}
+					],
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					}
 				}
 			]
 		},
 		{
 			"ID": "20211226123024-yrgnp4o",
 			"Type": "NodeHeading",
-			"HeadingLevel": 2,
+			"HeadingLevel": 3,
 			"Properties": {
 				"id": "20211226123024-yrgnp4o",
-				"updated": "20211225221841"
+				"updated": "20261128144715"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "一個示例"
+					"Data": "計算相隔的天數"
 				}
 			]
 		},
@@ -900,7 +2197,7 @@
 			"IsFencedCodeBlock": true,
 			"Properties": {
 				"id": "20211226123024-s56q5uh",
-				"updated": "20211225221841"
+				"updated": "20261128144607"
 			},
 			"Children": [
 				{
@@ -909,15 +2206,11 @@
 				},
 				{
 					"Type": "NodeCodeBlockFenceInfoMarker",
-					"CodeBlockInfo": "cGxhaW50ZXh0"
+					"CodeBlockInfo": "dGVtcGxhdGU="
 				},
 				{
-					"ID": "20220307092237-cf60m2o",
 					"Type": "NodeCodeBlockCode",
-					"Data": ".action{$before := (div (now.Sub (toDate \"2006-01-02\" \"2020-02-19\")).Hours 24)}\n\n.action{$after := (div ((toDate \"2006-01-02\" \"2048-02-19\").Sub now).Hours 24)}\n今天是 `.action{now | date \"2006-01-02\"}`。\n\n* 距離 `2020-02-19` 已經過去 `.action{$before}` 天\n* 距離 `2048-02-19` 還剩 `.action{$after}` 天\n",
-					"Properties": {
-						"id": "20220307092237-cf60m2o"
-					}
+					"Data": ".action{ $before := (div (now.Sub (toDate \"2006-01-02\" \"2020-02-19\")).Hours 24) }\n.action{ $after := (div ((toDate \"2006-01-02\" \"2048-02-19\").Sub now).Hours 24) }\n今天是 `.action{ now | date \"2006-01-02\" }`。\n\n* 距離 `2020-02-19` 已經過去 `.action{ $before }` 天\n* 距離 `2048-02-19` 還剩 `.action{ $after }` 天\n"
 				},
 				{
 					"Type": "NodeCodeBlockFenceCloseMarker",
@@ -930,280 +2223,86 @@
 			"Type": "NodeParagraph",
 			"Properties": {
 				"id": "20211226123024-ddwrf29",
-				"updated": "20211225221841"
+				"updated": "20261128144607"
 			},
 			"Children": [
 				{
-					"Type": "NodeCodeSpan",
-					"Data": "code",
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "$before"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "$before"
 				},
 				{
 					"Type": "NodeText",
-					"Data": " 和 "
+					"Data": " 是從 2020 年 2 月 19 日到現在已過去的整天數，"
 				},
 				{
-					"Type": "NodeCodeSpan",
-					"Data": "code",
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "$after"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "$after"
 				},
 				{
 					"Type": "NodeText",
-					"Data": " 定義了兩個變量，分別記錄當前日期距離 2020 年和 2048 年的天數。"
+					"Data": " 是到 2048 年 2 月 19 日還剩的整天數。"
 				}
 			]
 		},
 		{
-			"ID": "20211226123024-4ihq4sa",
+			"ID": "20261030003500-hjsgtsl",
 			"Type": "NodeHeading",
-			"HeadingLevel": 2,
 			"Properties": {
-				"id": "20211226123024-4ihq4sa",
-				"updated": "20211228104315"
+				"id": "20261030003500-hjsgtsl",
+				"updated": "20261201155052"
 			},
 			"Children": [
 				{
+					"Type": "NodeHeadingC8hMarker",
+					"Data": "### "
+				},
+				{
 					"Type": "NodeText",
-					"Data": "上架範本集市"
+					"Data": "讀取外部介面資料"
 				}
-			]
+			],
+			"HeadingLevel": 3
 		},
 		{
-			"ID": "20211226123024-t62ja68",
+			"ID": "20261030003500-yu8u5h7",
 			"Type": "NodeParagraph",
 			"Properties": {
-				"id": "20211226123024-t62ja68",
-				"updated": "20211228104319"
+				"id": "20261030003500-yu8u5h7",
+				"updated": "20261030031540"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "上架前請確認你的範本倉庫根路徑下至少包含以下文件（"
+					"Data": "插入或預覽範本時，可以用 "
 				},
 				{
-					"Type": "NodeLink",
-					"Data": "span",
-					"Children": [
-						{
-							"Type": "NodeOpenBracket"
-						},
-						{
-							"Type": "NodeLinkText",
-							"Data": "倉庫示例"
-						},
-						{
-							"Type": "NodeCloseBracket"
-						},
-						{
-							"Type": "NodeOpenParen"
-						},
-						{
-							"Type": "NodeLinkDest",
-							"Data": "https://github.com/88250/November-Rain"
-						},
-						{
-							"Type": "NodeCloseParen"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "httpGet"
 				},
 				{
 					"Type": "NodeText",
-					"Data": "）："
+					"Data": " 讀取公網 HTTP 或 HTTPS 介面，再用 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "fromJson"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 解析 JSON。日記內文範本和資料庫範本欄位也能使用。傳回結果包含 ok、status、body 和 error。思源不會把傳回的內文當作範本執行。試用時，請把下方網址換成自己的介面。"
 				}
 			]
 		},
 		{
-			"ID": "20211226123024-iu7cvxf",
-			"Type": "NodeList",
-			"ListData": {},
-			"Properties": {
-				"id": "20211226123024-iu7cvxf",
-				"updated": "20211225221841"
-			},
-			"Children": [
-				{
-					"ID": "20211226123024-ht51lop",
-					"Type": "NodeListItem",
-					"ListData": {
-						"BulletChar": 42,
-						"Marker": "Kg=="
-					},
-					"Properties": {
-						"id": "20211226123024-ht51lop"
-					},
-					"Children": [
-						{
-							"ID": "20211226123024-r169utl",
-							"Type": "NodeParagraph",
-							"Properties": {
-								"id": "20211226123024-r169utl"
-							},
-							"Children": [
-								{
-									"Type": "NodeText",
-									"Data": "template.json（請確保 JSON 格式正確）"
-								}
-							]
-						}
-					]
-				},
-				{
-					"ID": "20211226123024-77e02iu",
-					"Type": "NodeListItem",
-					"ListData": {
-						"BulletChar": 42,
-						"Marker": "Kg=="
-					},
-					"Properties": {
-						"id": "20211226123024-77e02iu"
-					},
-					"Children": [
-						{
-							"ID": "20211226123024-i6k1j25",
-							"Type": "NodeParagraph",
-							"Properties": {
-								"id": "20211226123024-i6k1j25"
-							},
-							"Children": [
-								{
-									"Type": "NodeText",
-									"Data": "preview.png（請壓縮圖片大小在 512 KB 以內）"
-								}
-							]
-						}
-					]
-				},
-				{
-					"ID": "20211226123024-801s8wj",
-					"Type": "NodeListItem",
-					"ListData": {
-						"BulletChar": 42,
-						"Marker": "Kg=="
-					},
-					"Properties": {
-						"id": "20211226123024-801s8wj"
-					},
-					"Children": [
-						{
-							"ID": "20211226123024-awl8aa8",
-							"Type": "NodeParagraph",
-							"Properties": {
-								"id": "20211226123024-awl8aa8"
-							},
-							"Children": [
-								{
-									"Type": "NodeText",
-									"Data": "README.md（請註意大小寫）"
-								}
-							]
-						}
-					]
-				}
-			]
-		},
-		{
-			"ID": "20211226123024-797l7qe",
-			"Type": "NodeParagraph",
-			"Properties": {
-				"id": "20211226123024-797l7qe",
-				"updated": "20211228104324"
-			},
-			"Children": [
-				{
-					"Type": "NodeText",
-					"Data": "確認無誤以後請通過對"
-				},
-				{
-					"Type": "NodeLink",
-					"Data": "span",
-					"Children": [
-						{
-							"Type": "NodeOpenBracket"
-						},
-						{
-							"Type": "NodeLinkText",
-							"Data": "社區集市"
-						},
-						{
-							"Type": "NodeCloseBracket"
-						},
-						{
-							"Type": "NodeOpenParen"
-						},
-						{
-							"Type": "NodeLinkDest",
-							"Data": "https://github.com/siyuan-note/bazaar"
-						},
-						{
-							"Type": "NodeCloseParen"
-						}
-					]
-				},
-				{
-					"Type": "NodeText",
-					"Data": "倉庫"
-				},
-				{
-					"Type": "NodeLink",
-					"Data": "span",
-					"Children": [
-						{
-							"Type": "NodeOpenBracket"
-						},
-						{
-							"Type": "NodeLinkText",
-							"Data": "發起 pull request"
-						},
-						{
-							"Type": "NodeCloseBracket"
-						},
-						{
-							"Type": "NodeOpenParen"
-						},
-						{
-							"Type": "NodeLinkDest",
-							"Data": "https://docs.github.com/cn/free-pro-team@latest/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request"
-						},
-						{
-							"Type": "NodeCloseParen"
-						}
-					]
-				},
-				{
-					"Type": "NodeText",
-					"Data": "，修改 templates.json 文件。該文件是所有社區範本倉庫的索引，格式為："
-				}
-			]
-		},
-		{
-			"ID": "20211226123024-ur9iklm",
+			"ID": "20261030003500-bo0yets",
 			"Type": "NodeCodeBlock",
-			"IsFencedCodeBlock": true,
 			"Properties": {
-				"id": "20211226123024-ur9iklm",
-				"updated": "20211225221841"
+				"id": "20261030003500-bo0yets",
+				"updated": "20261030003500"
 			},
 			"Children": [
 				{
@@ -1212,157 +2311,171 @@
 				},
 				{
 					"Type": "NodeCodeBlockFenceInfoMarker",
-					"CodeBlockInfo": "anNvbg=="
+					"CodeBlockInfo": "dGVtcGxhdGU="
 				},
 				{
-					"ID": "20220307092237-6fol5pi",
 					"Type": "NodeCodeBlockCode",
-					"Data": "{\n  \"repos\": [\n    \"username/reponame@commithash\"\n  ]\n}\n",
-					"Properties": {
-						"id": "20220307092237-6fol5pi"
-					}
+					"Data": ".action{$r := httpGet \"https://example.com/weather.json\" (dict \"timeout\" 5)}\n.action{if $r.ok}\n.action{$data := fromJson $r.body}\n.action{$data}\n.action{else}\n.action{$r.error}\n.action{end}\n"
 				},
 				{
 					"Type": "NodeCodeBlockFenceCloseMarker",
 					"Data": "```"
 				}
-			]
+			],
+			"IsFencedCodeBlock": true
 		},
 		{
-			"ID": "20211226123024-ro1xgos",
+			"ID": "20261030003500-tte3ct7",
 			"Type": "NodeParagraph",
 			"Properties": {
-				"id": "20211226123024-ro1xgos",
-				"updated": "20211228104333"
+				"id": "20261030003500-tte3ct7",
+				"updated": "20261030031540"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "其中 "
+					"Data": "選用參數範例為 "
 				},
 				{
-					"Type": "NodeCodeSpan",
-					"Data": "code",
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "commithash"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "dict \"headers\" (dict \"Authorization\" \"Bearer ...\") \"timeout\" 5"
 				},
 				{
 					"Type": "NodeText",
-					"Data": " 請填寫你的範本倉庫上最近一次發布版本的 Git 提交hash values，請使用完整hash values，不要使用 7 位短值。"
+					"Data": "。逾時時間以秒為單位，最長 10 秒。只支援存取公網的 GET 請求，不支援內網和代理。如果使用 Fake-IP，請讓介面網域解析到真實的公網地址。跨來源重新導向會清空自訂請求標頭，請求也不會自動攜帶思源的登入憑據。範本可能被同步或分享，請勿在其中寫入真實金鑰。"
 				}
 			]
 		},
 		{
-			"ID": "20211226123024-61bchs9",
-			"Type": "NodeHeading",
-			"HeadingLevel": 3,
-			"Properties": {
-				"id": "20211226123024-61bchs9",
-				"updated": "20211226123024"
-			},
-			"Children": [
-				{
-					"Type": "NodeText",
-					"Data": "更新"
-				}
-			]
-		},
-		{
-			"ID": "20211226123024-3eplx3b",
+			"ID": "20261030003500-ev5og9n",
 			"Type": "NodeParagraph",
 			"Properties": {
-				"id": "20211226123024-3eplx3b",
-				"updated": "20211228104336"
+				"id": "20261030003500-ev5og9n",
+				"updated": "20261030043635"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "如果你開發的範本更新了版本，請記得："
+					"Data": "允許連網前，請檢查範本。它能把自己有權讀取的筆記內容發給外部服務。確認視窗會顯示範本來源和請求目標，隱藏查詢參數值和請求標頭的值。「本次允許」對本次執行中同一版本的範本有效，包括後續請求、其他目標和重新導向。拒絕後不會傳送請求。切換預覽、關閉視窗或鎖定筆記本會停止等待並丟棄結果。背景執行、發布頁面、筆記本已鎖定或沒有可確認的視窗時，都不會自動放行。"
 				}
 			]
 		},
 		{
-			"ID": "20211226123024-w130hhf",
-			"Type": "NodeList",
-			"ListData": {},
+			"ID": "20261030042412-neflkkp",
+			"Type": "NodeParagraph",
 			"Properties": {
-				"id": "20211226123024-w130hhf",
-				"updated": "20211228134333"
+				"id": "20261030042412-neflkkp",
+				"updated": "20261030043305"
 			},
 			"Children": [
 				{
-					"ID": "20211226123024-idtac4t",
-					"Type": "NodeListItem",
-					"ListData": {
-						"BulletChar": 42,
-						"Marker": "Kg=="
-					},
-					"Properties": {
-						"id": "20211226123024-idtac4t",
-						"updated": "20211228134333"
-					},
-					"Children": [
-						{
-							"ID": "20211226123024-i8k7z0o",
-							"Type": "NodeParagraph",
-							"Properties": {
-								"id": "20211226123024-i8k7z0o",
-								"updated": "20211228134333"
-							},
-							"Children": [
-								{
-									"Type": "NodeText",
-									"Data": "更新你的範本配置 template.json 中的 version 欄位"
-								}
-							]
-						}
-					]
+					"Type": "NodeText",
+					"Data": "已儲存且來源可驗證的檔案範本和資料庫欄位範本，可以選擇「一律允許此範本聯網」。授權只儲存在本機目前工作空間，適用於該版本的範本能存取的所有文件，不隨同步或匯出傳遞。範本被修改、複製或匯入後要重新確認，子範本也要單獨授權。在範本管理的更多選單中可撤銷單一授權。頂部的「撤銷所有範本聯網許可」也會撤銷資料庫範本的授權。使用 httpGet 的資料庫範本還可以在欄位設定中檢視和撤銷授權。"
+				}
+			]
+		},
+		{
+			"ID": "20261030042412-fygjtxl",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261030042412-fygjtxl",
+				"updated": "20261030042412"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "只選「本次允許」時，預覽成功後 30 秒內在同一視窗插入一次，通常無需再次確認，但會重新取得資料。範本及其引用內容、文件、筆記本或請求發生變化，或者關閉或切換預覽、鎖定筆記本、斷開連線後，都需要重新確認。此規則只適用於預覽後手動插入範本。"
+				}
+			]
+		},
+		{
+			"ID": "20261030003500-vl7i08h",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261030003500-vl7i08h",
+				"updated": "20261103231923"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "同一次執行中，資料範圍和憑據都相同的重複請求會複用結果。普通範本最多發出 32 個請求，資料庫範本最多 1024 個，重新導向也計入次數。每次執行最多呼叫函式 1024 次。單一回應最多 1 MiB，所有回應合計最多 8 MiB，範本輸出也不能超過 8 MiB。連網總時長上限為 30 秒，執行上限為 2 分鐘，等待確認最多 1 分鐘。請避免長時間沒有連網或輸出的迴圈。"
+				}
+			]
+		},
+		{
+			"ID": "20261103231923-onck6yv",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261103231923-onck6yv",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "若拒絕某個資料庫範本欄位連線，本次執行中該欄位的其他列也會略過連線。下次執行仍可重新選擇。"
+				}
+			]
+		},
+		{
+			"ID": "20261201155052-it9412f",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261201155052-it9412f",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "範本欄位不會定時更新。修改它用到的資料、手動重新整理或再次開啟資料庫時，思源會重新計算。通常只修改無關欄位會沿用已有結果；讀取整列、其他區塊或 SQL 查詢的範本可能需要重新計算。"
+				}
+			]
+		},
+		{
+			"ID": "20261201155052-eudcz44",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261201155052-eudcz44",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "開啟資料庫時，範本欄位可能先顯示為載入中。若篩選、分組、統計或排序取決於範本，請等計算完成後再核對結果。"
+				}
+			]
+		},
+		{
+			"ID": "20261030003500-mrfx5z4",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261030003500-mrfx5z4",
+				"updated": "20261030031540"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "網路故障、拒絕存取或 HTTP 請求失敗時，範本可以根據 "
 				},
 				{
-					"ID": "20211226123024-1vql9lq",
-					"Type": "NodeListItem",
-					"ListData": {
-						"BulletChar": 42,
-						"Marker": "Kg=="
-					},
-					"Properties": {
-						"id": "20211226123024-1vql9lq"
-					},
-					"Children": [
-						{
-							"ID": "20211226123024-gfidpz3",
-							"Type": "NodeParagraph",
-							"Properties": {
-								"id": "20211226123024-gfidpz3"
-							},
-							"Children": [
-								{
-									"Type": "NodeText",
-									"Data": "再次對社區集市發起 Pull Request"
-								}
-							]
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "ok"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 顯示備用內容，用 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "error"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 檢視原因。超出限額或執行中斷時，不會插入結果。新增的日記仍會保留，但不會自動重試正文範本。資料庫屬性面板沿用同樣的連網許可，開啟欄位編輯器時不會取數，儲存後才會重新計算。單一欄位出錯時，其他欄位仍能正常顯示。取消執行或鎖定筆記本後，結果會被丟棄。"
 				}
 			]
-		},
-		{
-			"ID": "20211226123024-c71b8tn",
-			"Type": "NodeParagraph",
-			"Properties": {
-				"id": "20211226123024-c71b8tn",
-				"updated": "20211226123024"
-			}
 		}
 	]
 }

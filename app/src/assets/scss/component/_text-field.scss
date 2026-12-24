@@ -1,0 +1,65 @@
+@use "../util/mixin";
+
+.b3-text-field__mask,
+.av__mask {
+  position: fixed;
+  inset: 0;
+}
+
+.b3-text-field__mask > .b3-text-field {
+  position: absolute;
+  resize: none;
+}
+
+.b3-text-field {
+  &--touch {
+    min-height: 44px;
+  }
+  border: 0;
+  border-radius: var(--b3-border-radius);
+  outline: 1px solid var(--b3-border-color);
+  outline-offset: -1px;
+  box-shadow: none;
+  padding: 4px 8px;
+  line-height: 20px;
+  box-sizing: border-box;
+  color: var(--b3-theme-on-background);
+  @include mixin.control-transition(outline-color, box-shadow);
+  background-color: var(--b3-theme-background);
+  -webkit-appearance: none;
+  font-variant-ligatures: none;
+  font-size: 14px;
+
+  &:not(.b3-text-field--text, :disabled, [aria-disabled="true"]):hover {
+    outline-color: mixin.$field-hover-border;
+  }
+
+  &:not(.b3-text-field--text):focus-within {
+    outline-color: mixin.$focus-color;
+    box-shadow: mixin.$field-focus-shadow;
+  }
+
+  &[type="color"] {
+    padding: 0;
+  }
+
+  &--small {
+    font-size: 12px;
+    padding: 0 4px;
+  }
+
+  &--editor-font {
+    font-size: var(--b3-font-size-editor);
+    line-height: 1.5;
+  }
+
+  &--size {
+    padding: 2px 8px;
+    width: 64px;
+  }
+
+  &--text {
+    outline: none;
+    box-shadow: 0 0 0;
+  }
+}

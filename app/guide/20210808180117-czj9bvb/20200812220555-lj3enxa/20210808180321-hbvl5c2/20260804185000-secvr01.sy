@@ -1,0 +1,367 @@
+{
+	"ID": "20260804185000-secvr01",
+	"Spec": "2",
+	"Type": "NodeDocument",
+	"Properties": {
+		"id": "20260804185000-secvr01",
+		"title": "密钥和变量",
+		"type": "doc",
+		"updated": "20261217152626"
+	},
+	"Children": [
+		{
+			"ID": "20260804224001-seccn01",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20260804224001-seccn01",
+				"updated": "20260804230000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "概述"
+				}
+			]
+		},
+		{
+			"ID": "20260804224002-seccn02",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260804224002-seccn02",
+				"updated": "20260804230000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "需要在技能、MCP 服务、智能体工具或插件中反复使用同一个值时，可以把它保存为密钥或变量。密码和 API token 请存为密钥，思源会加密保存，AI 对话里不会显示密钥的值。地址、名称等可以存为变量。变量以明文保存，内容可能会发给 AI。"
+				}
+			]
+		},
+		{
+			"ID": "20260804224013-seccn13",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20260804224013-seccn13",
+				"updated": "20261217152626"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "安全建议"
+				}
+			]
+		},
+		{
+			"ID": "20260804224014-seccn14",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260804224014-seccn14",
+				"updated": "20261217152626"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "不要把密码、令牌或私钥写进变量、对话、技能正文或普通配置。删除或更换密钥后，请检查用到它的技能、MCP 服务和插件。智能体如何使用这些设置，见"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20260804171000-aiagt01",
+					"TextMarkBlockRefSubtype": "s",
+					"TextMarkTextContent": "AI 智能体"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "。"
+				}
+			]
+		},
+		{
+			"ID": "20260804224003-seccn03",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20260804224003-seccn03",
+				"updated": "20261016112115"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "配置"
+				}
+			]
+		},
+		{
+			"ID": "20260804224004-seccn04",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260804224004-seccn04",
+				"updated": "20261016112115"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "在 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "设置"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "密钥和变量"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 中填写名称和值。名称建议只用英文字母、数字和下划线，首字符不要用数字。密钥还要指定允许的主机，例如 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "api.example.com"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "。只填完整主机名，省略协议和端口。多个主机名用逗号、空格或分号分隔。匹配不区分大小写，子域名需单独列出。名单留空时，思源不会在 HTTP 请求中填入这个密钥。变量没有主机限制。"
+				}
+			]
+		},
+		{
+			"ID": "20260804224008-seccn08",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20260804224008-seccn08",
+				"updated": "20261024164212"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "使用示例"
+				}
+			]
+		},
+		{
+			"ID": "20260804224009-seccn09",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260804224009-seccn09",
+				"updated": "20261016112115"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "假设 HTTP MCP 服务地址是 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "https://api.example.com"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "。添加密钥 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "API_TOKEN"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "，把 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "api.example.com"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 列为允许的主机，再添加变量 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "WORKSPACE"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "。下面的请求头同时用了这两项设置。"
+				}
+			]
+		},
+		{
+			"ID": "20260804224010-seccn10",
+			"Type": "NodeCodeBlock",
+			"IsFencedCodeBlock": true,
+			"CodeBlockFenceChar": 96,
+			"CodeBlockFenceLen": 3,
+			"CodeBlockOpenFence": "YGBg",
+			"CodeBlockInfo": "anNvbg==",
+			"CodeBlockCloseFence": "YGBg",
+			"Properties": {
+				"id": "20260804224010-seccn10",
+				"updated": "20260804230000"
+			},
+			"Children": [
+				{
+					"Type": "NodeCodeBlockFenceOpenMarker",
+					"Data": "```",
+					"CodeBlockFenceLen": 3
+				},
+				{
+					"Type": "NodeCodeBlockFenceInfoMarker",
+					"CodeBlockInfo": "anNvbg=="
+				},
+				{
+					"Type": "NodeCodeBlockCode",
+					"Data": "{\n  \"Authorization\": \"Bearer {{secrets.API_TOKEN}}\",\n  \"X-Workspace\": \"{{vars.WORKSPACE}}\"\n}\n"
+				},
+				{
+					"Type": "NodeCodeBlockFenceCloseMarker",
+					"Data": "```",
+					"CodeBlockFenceLen": 3
+				}
+			]
+		},
+		{
+			"ID": "20260804224011-seccn11",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260804224011-seccn11",
+				"updated": "20261024164212"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "内置 HTTP 请求工具的网址中只能用变量，例如 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "{{vars.API_BASE}}/v1/items"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "。在请求头、请求正文或 HTTP MCP 服务的请求头中使用密钥时，只有目标主机在允许名单中，思源才会填入密钥的值。否则会保留占位符。"
+				}
+			]
+		},
+		{
+			"ID": "20261024164212-gmq03ft",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261024164212-gmq03ft",
+				"updated": "20261024164212"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "stdio MCP 服务只会继承你勾选的内核环境变量。手动为它配置环境变量时，可以引用密钥和变量。这里不受 HTTP 主机名单限制，程序和它的子进程都能读到密钥明文，请只给可信程序配置。技能正文和对话消息可以引用变量，AI 对话里的密钥占位符会原样保留。"
+				}
+			]
+		},
+		{
+			"ID": "20260804224012-seccn12",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260804224012-seccn12",
+				"updated": "20260804230000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "有权访问密钥的插件能通过接口读到密钥明文。安装前请核对插件的来源和权限。"
+				}
+			]
+		},
+		{
+			"ID": "20260804224005-seccn05",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20260804224005-seccn05",
+				"updated": "20261128162557"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "引用方式"
+				}
+			]
+		},
+		{
+			"ID": "20260804224006-seccn06",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260804224006-seccn06",
+				"updated": "20261128162557"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "可以简写成 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "$NAME"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 或 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "${NAME}"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "。在共享配置和技能里，建议用 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "{{secrets.NAME}}"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 指定密钥，用 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "{{vars.NAME}}"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 指定变量。"
+				}
+			]
+		},
+		{
+			"ID": "20260804224007-seccn07",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260804224007-seccn07",
+				"updated": "20261128162557"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "同名的密钥和变量都能使用时，简写会优先取密钥。找不到名称时，思源会原样保留占位符，方便你检查配置。"
+				}
+			]
+		}
+	]
+}

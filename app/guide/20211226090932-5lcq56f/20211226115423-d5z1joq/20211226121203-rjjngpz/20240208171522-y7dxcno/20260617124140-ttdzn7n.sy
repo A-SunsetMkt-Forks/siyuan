@@ -1,0 +1,1119 @@
+{
+	"ID": "20260617124140-ttdzn7n",
+	"Spec": "2",
+	"Type": "NodeDocument",
+	"Properties": {
+		"id": "20260617124140-ttdzn7n",
+		"title": "表格計算",
+		"type": "doc",
+		"updated": "20261217152626"
+	},
+	"Children": [
+		{
+			"ID": "20260617124141-b8k4gak",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20260617124141-b8k4gak",
+				"updated": "20261211132203"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "概述"
+				}
+			]
+		},
+		{
+			"ID": "20260617124141-sjf98uc",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260617124141-sjf98uc",
+				"updated": "20261211132203"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "要計算一列數字的合計，在資料庫表格底部點這一列的計算欄，選擇「求和」。行號列沒有計算欄。"
+				}
+			]
+		},
+		{
+			"ID": "20260617124141-iywqevk",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20260617124141-iywqevk",
+				"updated": "20260617124141"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "內建計算方式"
+				}
+			]
+		},
+		{
+			"ID": "20260617124141-jq0549i",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260617124141-jq0549i",
+				"updated": "20260617124141"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "欄位類型決定了可以選哪些計算方式。"
+				}
+			]
+		},
+		{
+			"ID": "20260617124141-5ve3zwz",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20260617124141-5ve3zwz",
+				"updated": "20260617124141"
+			},
+			"Children": [
+				{
+					"ID": "20260617124141-22el9s7",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260617124141-22el9s7",
+						"updated": "20260617124141"
+					},
+					"Children": [
+						{
+							"ID": "20260617124141-emrxa22",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260617124141-emrxa22",
+								"updated": "20260617124141"
+							},
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "strong",
+									"TextMarkTextContent": "計數"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "：總數、非空、去重"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20260617124141-loy2gif",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260617124141-loy2gif",
+						"updated": "20260617124141"
+					},
+					"Children": [
+						{
+							"ID": "20260617124141-tnrte9b",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260617124141-tnrte9b",
+								"updated": "20260617124141"
+							},
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "strong",
+									"TextMarkTextContent": "百分比"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "：空值佔比、非空佔比"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20260617124141-5gs6yjj",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260617124141-5gs6yjj",
+						"updated": "20260617124141"
+					},
+					"Children": [
+						{
+							"ID": "20260617124141-8qdvyzl",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260617124141-8qdvyzl",
+								"updated": "20260617124141"
+							},
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "strong",
+									"TextMarkTextContent": "數值統計"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "：總和、平均值、中位數、最小值、最大值、極差"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20260617124141-z8i81c0",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260617124141-z8i81c0",
+						"updated": "20260617124141"
+					},
+					"Children": [
+						{
+							"ID": "20260617124141-hemdisy",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260617124141-hemdisy",
+								"updated": "20260617124141"
+							},
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "strong",
+									"TextMarkTextContent": "勾選框"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "：勾選數、未勾選數及對應佔比"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20260617124141-ysi2ooc",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260617124141-ysi2ooc",
+						"updated": "20260617124141"
+					},
+					"Children": [
+						{
+							"ID": "20260617124141-v00wm12",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260617124141-v00wm12",
+								"updated": "20260617124141"
+							},
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "strong",
+									"TextMarkTextContent": "日期"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "：最早值、最晚值"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20260617124141-j20wwkz",
+			"Type": "NodeBlockquote",
+			"Properties": {
+				"id": "20260617124141-j20wwkz",
+				"updated": "20260617124141"
+			},
+			"Children": [
+				{
+					"Type": "NodeBlockquoteMarker",
+					"Data": ">"
+				},
+				{
+					"ID": "20260617124141-rgedyx5",
+					"Type": "NodeParagraph",
+					"Properties": {
+						"id": "20260617124141-rgedyx5",
+						"updated": "20260617124141"
+					},
+					"Children": [
+						{
+							"Type": "NodeText",
+							"Data": "如果匯總欄位的結果是數字，例如每個專案的任務數，還能在欄底求和，算出所有專案的任務總數。"
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20260617124141-vlyd6cy",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20260617124141-vlyd6cy",
+				"updated": "20261217152626"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "範本計算"
+				}
+			]
+		},
+		{
+			"ID": "20260617124141-l3gp9a2",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260617124141-l3gp9a2",
+				"updated": "20261128162557"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "要統計一欄中有多少個數字大於 100，可以在計算欄選擇「範本」，輸入自己的公式。"
+				}
+			]
+		},
+		{
+			"ID": "20260617124141-oy77y5o",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260617124141-oy77y5o",
+				"updated": "20261128162557"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "如果結果是數字，思源會按這一列的數字格式顯示。其他結果按文字顯示。"
+				}
+			]
+		},
+		{
+			"ID": "20260617124141-w29q59c",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20260617124141-w29q59c",
+				"updated": "20261128162557"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "可用變數"
+				}
+			]
+		},
+		{
+			"ID": "20260617124141-7h74zer",
+			"Type": "NodeTable",
+			"TableAligns": [
+				0,
+				0
+			],
+			"Properties": {
+				"colgroup": "|",
+				"id": "20260617124141-7h74zer",
+				"updated": "20261128162557"
+			},
+			"Children": [
+				{
+					"Type": "NodeTableHead",
+					"Data": "thead",
+					"Children": [
+						{
+							"Type": "NodeTableRow",
+							"Data": "tr",
+							"Children": [
+								{
+									"Type": "NodeTableCell",
+									"Data": "th",
+									"Children": [
+										{
+											"Type": "NodeText",
+											"Data": "變數"
+										}
+									]
+								},
+								{
+									"Type": "NodeTableCell",
+									"Data": "th",
+									"Children": [
+										{
+											"Type": "NodeText",
+											"Data": "含義"
+										}
+									]
+								}
+							]
+						}
+					]
+				},
+				{
+					"Type": "NodeTableRow",
+					"Data": "tr",
+					"Children": [
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": ".values"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "整欄解析出的數字陣列"
+								}
+							]
+						}
+					]
+				},
+				{
+					"Type": "NodeTableRow",
+					"Data": "tr",
+					"Children": [
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": ".strings"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "整欄各值的文字形式陣列"
+								}
+							]
+						}
+					]
+				},
+				{
+					"Type": "NodeTableRow",
+					"Data": "tr",
+					"Children": [
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": ".raw"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "整欄原始值陣列"
+								}
+							]
+						}
+					]
+				},
+				{
+					"Type": "NodeTableRow",
+					"Data": "tr",
+					"Children": [
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": ".count"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "值的總數"
+								}
+							]
+						}
+					]
+				},
+				{
+					"Type": "NodeTableRow",
+					"Data": "tr",
+					"Children": [
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": ".sum"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "數字總和"
+								}
+							]
+						}
+					]
+				},
+				{
+					"Type": "NodeTableRow",
+					"Data": "tr",
+					"Children": [
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": ".avg"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "數字平均值"
+								}
+							]
+						}
+					]
+				},
+				{
+					"Type": "NodeTableRow",
+					"Data": "tr",
+					"Children": [
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": ".min"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "最小值"
+								}
+							]
+						}
+					]
+				},
+				{
+					"Type": "NodeTableRow",
+					"Data": "tr",
+					"Children": [
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": ".max"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "最大值"
+								}
+							]
+						}
+					]
+				},
+				{
+					"Type": "NodeTableRow",
+					"Data": "tr",
+					"Children": [
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": ".median"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "中位數"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20260617124141-dvkk167",
+			"Type": "NodeBlockquote",
+			"Properties": {
+				"id": "20260617124141-dvkk167",
+				"updated": "20261128162557"
+			},
+			"Children": [
+				{
+					"Type": "NodeBlockquoteMarker",
+					"Data": ">"
+				},
+				{
+					"ID": "20260617124141-45mapoo",
+					"Type": "NodeParagraph",
+					"Properties": {
+						"id": "20260617124141-45mapoo",
+						"updated": "20261128162557"
+					},
+					"Children": [
+						{
+							"Type": "NodeTextMark",
+							"TextMarkType": "code",
+							"TextMarkTextContent": ".values"
+						},
+						{
+							"Type": "NodeText",
+							"Data": " 跳過空儲存格。數字、文字等單值列中，每個非空儲存格算一個值。多選、資源等多值列中，每個選項或檔案單獨計數。例如，一個儲存格選了三個標籤，就算三個值。"
+						}
+					]
+				},
+				{
+					"ID": "20261024161816-0pnr0vm",
+					"Type": "NodeParagraph",
+					"Properties": {
+						"id": "20261024161816-0pnr0vm",
+						"updated": "20261024161816"
+					},
+					"Children": [
+						{
+							"Type": "NodeTextMark",
+							"TextMarkType": "code",
+							"TextMarkTextContent": ".values"
+						},
+						{
+							"Type": "NodeText",
+							"Data": " 會把內容轉換為數字。無法轉換的非空文字可能按 0 計算，請在數字列中使用下面比較大小的公式。比較原文或判斷選項時，請用 "
+						},
+						{
+							"Type": "NodeTextMark",
+							"TextMarkType": "code",
+							"TextMarkTextContent": ".strings"
+						},
+						{
+							"Type": "NodeText",
+							"Data": " 或 "
+						},
+						{
+							"Type": "NodeTextMark",
+							"TextMarkType": "code",
+							"TextMarkTextContent": ".raw"
+						},
+						{
+							"Type": "NodeText",
+							"Data": "。佔比結果在 0 到 1 之間，可按百分比顯示。"
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20260617124141-km5jdne",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20260617124141-km5jdne",
+				"updated": "20261217152626"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "語法"
+				}
+			]
+		},
+		{
+			"ID": "20260617124141-yk8u7ym",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260617124141-yk8u7ym",
+				"updated": "20261217152626"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "計算公式沿用"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20211226123004-dplpw0o",
+					"TextMarkBlockRefSubtype": "d",
+					"TextMarkTextContent": "範本片段"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "的 Go 範本語法，寫在 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": ".action{"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 和 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "}"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 之間，可使用 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "a",
+					"TextMarkAHref": "http://masterminds.github.io/sprig/",
+					"TextMarkTextContent": "Sprig"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 函式。"
+				}
+			]
+		},
+		{
+			"ID": "20260617124141-e5l4lrp",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20260617124141-e5l4lrp",
+				"updated": "20261016191345"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "範例"
+				}
+			]
+		},
+		{
+			"ID": "20260617124141-omb45s3",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260617124141-omb45s3",
+				"updated": "20260617124141"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "把對應的公式填入計算欄的範本中即可。"
+				}
+			]
+		},
+		{
+			"ID": "20260617124141-a0i47hb",
+			"Type": "NodeTable",
+			"TableAligns": [
+				0,
+				0
+			],
+			"Properties": {
+				"colgroup": "|",
+				"id": "20260617124141-a0i47hb",
+				"updated": "20261016191345"
+			},
+			"Children": [
+				{
+					"Type": "NodeTableHead",
+					"Data": "thead",
+					"Children": [
+						{
+							"Type": "NodeTableRow",
+							"Data": "tr",
+							"Children": [
+								{
+									"Type": "NodeTableCell",
+									"Data": "th",
+									"Children": [
+										{
+											"Type": "NodeText",
+											"Data": "場景"
+										}
+									]
+								},
+								{
+									"Type": "NodeTableCell",
+									"Data": "th",
+									"Children": [
+										{
+											"Type": "NodeText",
+											"Data": "範本"
+										}
+									]
+								}
+							]
+						}
+					]
+				},
+				{
+					"Type": "NodeTableRow",
+					"Data": "tr",
+					"Children": [
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "大於 100 的個數"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": ".action{countif .values \"gt\" 100}"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								}
+							]
+						}
+					]
+				},
+				{
+					"Type": "NodeTableRow",
+					"Data": "tr",
+					"Children": [
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "大於 0 的佔比"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": ".action{divf (countif .values \"gt\" 0) (len .values)}"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								}
+							]
+						}
+					]
+				},
+				{
+					"Type": "NodeTableRow",
+					"Data": "tr",
+					"Children": [
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "等於 0 的佔比"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": ".action{divf (countif .values \"eq\" 0) (len .values)}"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								}
+							]
+						}
+					]
+				},
+				{
+					"Type": "NodeTableRow",
+					"Data": "tr",
+					"Children": [
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "高於平均值的個數"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": ".action{countif .values \"gt\" .avg}"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								}
+							]
+						}
+					]
+				},
+				{
+					"Type": "NodeTableRow",
+					"Data": "tr",
+					"Children": [
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "不及格率（小於 60 的佔比）"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": ".action{divf (countif .values \"lt\" 60) (len .values)}"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								}
+							]
+						}
+					]
+				},
+				{
+					"Type": "NodeTableRow",
+					"Data": "tr",
+					"Children": [
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "不重複選項數（多選欄）"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": ".action{len (uniq .strings)}"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								}
+							]
+						}
+					]
+				}
+			]
+		}
+	]
+}

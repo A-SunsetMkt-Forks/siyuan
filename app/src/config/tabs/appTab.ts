@@ -1,0 +1,432 @@
+import {importConfiguration, requestMobileWorkspaceSelection} from "../util/resourceConfig";
+import {config as configApi} from "../util/configApi";
+/// #if !BROWSER
+import {ipcRenderer} from "electron";
+import * as path from "path";
+/// #endif
+import type {SettingTabBuilder} from "../setting/builder";
+import {confirmResetSettings} from "../setting/reset";
+import {Constants} from "../../constants";
+import {fetchPost} from "../../util/fetch";
+import {exportSystemLog} from "../../util/exportSystemLog";
+/// #if !MOBILE
+import {reloadUI} from "../../layout/util";
+/// #endif
+import {showMessage} from "../../dialog/message";
+import {isMac, saveExportFile} from "../../protyle/util/compatibility";
+import {escapeHtmlTextAndAttr} from "../../util/escape";
+/// #if MOBILE
+import {canManageMobileWorkspaces, mountMobileWorkspaceManager, renderMobileWorkspaceManager} from "../../mobile/menu/workspaceManager";
+/// #endif
+/// #if !BROWSER
+import {afterExport} from "../../protyle/export/util";
+/// #endif
+import {genConfigItemMainHtml, genConfigItemName} from "../render/fragments";
+import {sendAppSetting} from "./appRuntime";
+import {getHostCapabilities} from "../../util/hostCapabilities";
+import {genWorkspaceStorageHtml, mountWorkspaceStorage} from "./workspaceStorage";
+import {importDataFile} from "../../menus/importData";
+
+/// #if MOBILE
+const registerAppWorkspaceGroup = (tab: SettingTabBuilder) => {
+    if (!canManageMobileWorkspaces()) {
+        return;
+    }
+    const group = tab.group("workspace", window.siyuan.languages.workspaceList);
+    group.slot(startupSwitch("workspaceSelection", requestMobileWorkspaceSelection));
+
+    group.slot({
+        key: "workspaceList",
+        keywords: [
+            window.siyuan.languages.openBy,
+            window.siyuan.languages.new,
+            window.siyuan.languages.removeWorkspacePhysically,
+        ],
+        html: renderMobileWorkspaceManager,
+        afterMount: mountMobileWorkspaceManager,
+    });
+};
+/// #endif
+
+const genImportUploadButtonHtml = (inputId: string, label: string): string =>
+    `<button class="b3-button b3-button--outline fn__flex-center fn__size200" style="position: relative">
+    <input id="${inputId}" class="b3-form__upload" type="file">
+    <svg><use xlink:href="#iconUpload"></use></svg>
+    ${label}
+</button>`;
+
+const registerAppGeneralGroup = (tab: SettingTabBuilder) => {
+    const group = tab.group("general", window.siyuan.languages.configGroupGeneral);
+
+    /// #if !BROWSER && !MOBILE
+    group.switch("system.settingsWindow", {
+        title: window.siyuan.languages.settingsWindowMode,
+        desc: window.siyuan.languages.settingsWindowModeTip,
+        save: (value) => sendAppSetting("system.settingsWindow", value),
+    });
+    /// #endif
+    /// #if !BROWSER
+    if (!window.siyuan.config.system.isMicrosoftStore && window.siyuan.config.system.container === "std" && window.siyuan.config.system.os !== "linux") {
+        group.select("system.autoLaunch2", {
+            title: window.siyuan.languages.autoLaunch,
+            desc: window.siyuan.languages.autoLaunchTip,
+            options: [
+                {value: 0, label: window.siyuan.languages.autoLaunchMode0},
+                {value: 1, label: window.siyuan.languages.autoLaunchMode1},
+                ...(!isMac() ? [{value: 2, label: window.siyuan.languages.autoLaunchMode2}] : []),
+            ],
+            save: (value) => sendAppSetting("system.autoLaunch2", value),
+        });
+    }
+    /// #endif
+    /// #if !BROWSER && !MOBILE
+    if (getHostCapabilities().workspaces) {
+        group.slot(desktopSwitch("workspaceSelection", "WorkspaceSelection"));
+    }
+    /// #endif
+    group.slot({
+        key: "networkProxy",
+        keywords: [
+            window.siyuan.languages.networkProxy,
+            window.siyuan.languages.about17,
+            window.siyuan.languages.directConnection,
+            window.siyuan.languages.useSystemProxy,
+            "SOCKS5",
+            "HTTPS",
+            "HTTP",
+            "user:pass@IP",
+            "Port",
+            window.siyuan.languages.confirm,
+        ],
+        html: genNetworkProxyHtml,
+        afterMount: mountNetworkProxy,
+    });
+    /// #if !BROWSER
+    group.slot(desktopSwitch("accessibilitySupport", "AccessibilitySetting"));
+    if (process.platform === "linux") {
+        group.slot(desktopSwitch("linuxInputMethod", "LinuxInputMethodSetting"));
+    }
+    /// #endif
+};
+
+/// #if !BROWSER
+const desktopSwitch = (key: StartupSettingKey, command: string) => startupSwitch(key, enabled =>
+    ipcRenderer.invoke(Constants.SIYUAN_GET, enabled === undefined ? {cmd: "get" + command} : {cmd: "set" + command, enabled}));
+/// #endif
+
+/// #if !BROWSER || MOBILE
+type StartupSettingKey = "workspaceSelection" | "accessibilitySupport" | "linuxInputMethod";
+type StartupSetting = {enabled: boolean; override?: boolean | null};
+
+// 启动选项对本机所有工作空间生效，桌面端和移动端共用开关及读写失败处理。
+const startupSwitch = (key: StartupSettingKey, request: (enabled?: boolean) => Promise<StartupSetting>) => {
+    const languages = window.siyuan.languages;
+    return {
+        key,
+        keywords: [languages[key], languages[key + "Tip"]],
+        html: () => `<label class="fn__flex b3-label config-item">
+    <div class="fn__flex-1 config-item__main">
+        ${genConfigItemName(languages[key])}
+        <div class="b3-label__text">${languages[key + "Tip"]}</div>
+        <div id="${key}Status" class="b3-label__text fn__none" role="status"></div>
+    </div>
+    <span class="fn__space"></span>
+    <input id="${key}" class="b3-switch fn__flex-center" type="checkbox" disabled>
+</label>`,
+        afterMount: async (root: HTMLElement) => {
+            const input = root.querySelector<HTMLInputElement>("#" + key);
+            const status = root.querySelector<HTMLElement>("#" + key + "Status");
+            let enabled = false;
+            const showStatus = (text: string) => {
+                status.textContent = text;
+                status.classList.toggle("fn__none", !text);
+            };
+            try {
+                const setting = await request();
+                enabled = setting.enabled;
+                input.checked = setting.override ?? enabled;
+                if (typeof setting.override === "boolean") {
+                    showStatus(languages[key + "OverrideTip"]);
+                    return;
+                }
+                input.disabled = false;
+            } catch (error) {
+                console.warn("read " + key + " setting failed", error);
+                showStatus(languages[key + "Error"]);
+                return;
+            }
+            input.addEventListener("change", async () => {
+                input.disabled = true;
+                showStatus("");
+                try {
+                    const setting = await request(input.checked);
+                    enabled = setting.enabled;
+                } catch (error) {
+                    console.warn("save " + key + " setting failed", error);
+                    showStatus(languages[key + "Error"]);
+                } finally {
+                    input.checked = enabled;
+                    input.disabled = false;
+                }
+            });
+        },
+    };
+};
+/// #endif
+
+const isManualProxyScheme = (scheme: string) => "" !== scheme && "system" !== scheme;
+
+const genNetworkProxyHtml = (): string => {
+    const proxy = window.siyuan.config.system.networkProxy;
+    const inputClass = `b3-text-field fn__flex-1${isManualProxyScheme(proxy.scheme || "") ? "" : " fn__none"}`;
+    return `<div class="b3-label config-item">
+    ${genConfigItemName(window.siyuan.languages.networkProxy)}
+    <div class="b3-label__text">
+        ${window.siyuan.languages.about17}
+    </div>
+    <div class="b3-label__text fn__flex" style="overflow: visible !important;">
+        <select id="networkProxyScheme" class="b3-select">
+            <option value="" ${proxy.scheme === "" ? "selected" : ""}>${window.siyuan.languages.directConnection}</option>
+            <option value="system" ${proxy.scheme === "system" ? "selected" : ""}>${window.siyuan.languages.useSystemProxy}</option>
+            <option value="socks5" ${proxy.scheme === "socks5" ? "selected" : ""}>SOCKS5</option>
+            <option value="https" ${proxy.scheme === "https" ? "selected" : ""}>HTTPS</option>
+            <option value="http" ${proxy.scheme === "http" ? "selected" : ""}>HTTP</option>
+        </select>
+        <span class="fn__space"></span>
+        <div id="networkProxyManual" class="fn__flex fn__flex-1">
+            <input spellcheck="false" id="networkProxyHost" placeholder="user:pass@IP" class="${inputClass}" value="${escapeHtmlTextAndAttr(proxy.host)}"/>
+            <span class="fn__space"></span>
+            <input id="networkProxyPort" placeholder="Port" class="${inputClass}" value="${escapeHtmlTextAndAttr(proxy.port)}" type="number"/>
+        </div>
+        <span class="fn__space"></span>
+        <button id="networkProxyConfirm" class="b3-button fn__size200 b3-button--outline">${window.siyuan.languages.confirm}</button>
+    </div>
+</div>`;
+};
+
+const mountNetworkProxy = (root: HTMLElement) => {
+    const schemeElement = root.querySelector("#networkProxyScheme") as HTMLSelectElement;
+    const hostElement = root.querySelector("#networkProxyHost") as HTMLInputElement;
+    const portElement = root.querySelector("#networkProxyPort") as HTMLInputElement;
+    // 容器始终占据剩余空间，隐藏输入框后确定按钮仍保持右对齐
+    const updateManualVisibility = () => {
+        const hidden = !isManualProxyScheme(schemeElement.value);
+        hostElement.classList.toggle("fn__none", hidden);
+        portElement.classList.toggle("fn__none", hidden);
+    };
+    schemeElement.addEventListener("change", updateManualVisibility);
+    updateManualVisibility();
+    root.querySelector("#networkProxyConfirm")?.addEventListener("click", () => {
+        const scheme = schemeElement.value as Config.TSystemNetworkProxyScheme;
+        const host = hostElement.value;
+        const port = portElement.value;
+        configApi.set("system.networkProxy", {scheme, host, port}, async () => {
+            Object.assign(window.siyuan.config.system.networkProxy, {scheme, host, port});
+            /// #if !BROWSER
+            ipcRenderer.invoke(Constants.SIYUAN_GET, {
+                cmd: "setProxy",
+                proxyMode: scheme === "system" ? "system" : scheme === "" ? "direct" : "fixed_servers",
+                proxyURL: scheme === "system" ? "://" : `${scheme}://${host}:${port}`,
+            }).then(() => {
+                void reloadUI();
+            });
+            /// #endif
+        });
+    });
+};
+
+const registerAppDataGroup = (tab: SettingTabBuilder) => {
+    if (!getHostCapabilities().importExport) {
+        return;
+    }
+    const group = tab.group("data", window.siyuan.languages.configGroupData);
+
+    group.button({
+        id: "exportData",
+        title: `${window.siyuan.languages.export} Data`,
+        desc: window.siyuan.languages.exportDataTip,
+        label: window.siyuan.languages.export,
+        icon: "iconDownload",
+        afterMount: mountExportData,
+    });
+    group.slot({
+        key: "importData",
+        keywords: [window.siyuan.languages.import, window.siyuan.languages.importDataTip],
+        html: () => `<div class="fn__flex b3-label config-item">
+    ${genConfigItemMainHtml(`${window.siyuan.languages.import} Data`, window.siyuan.languages.importDataTip)}
+    <span class="fn__space"></span>
+    ${genImportUploadButtonHtml("importData", window.siyuan.languages.import)}
+</div>`,
+        afterMount: (root) => {
+            root.querySelector("#importData")?.addEventListener("change", (event: Event) => {
+                const target = event.target as HTMLInputElement;
+                const file = target.files?.[0];
+                target.value = "";
+                if (file) {
+                    void importDataFile(file);
+                }
+            });
+        },
+    });
+    group.button({
+        id: "exportConf",
+        title: window.siyuan.languages.exportConf,
+        desc: window.siyuan.languages.exportConfTip,
+        label: window.siyuan.languages.export,
+        icon: "iconDownload",
+        afterMount: (root) => {
+            root.querySelector("#exportConf")?.addEventListener("click", () => {
+                fetchPost("/api/system/exportConf", {}, (response) => {
+                    void saveExportFile(response.data.zip);
+                });
+            });
+        },
+    });
+    group.slot({
+        key: "importConf",
+        keywords: [window.siyuan.languages.importConf, window.siyuan.languages.importConfTip],
+        html: () => `<div class="fn__flex b3-label config-item">
+    ${genConfigItemMainHtml(window.siyuan.languages.importConf, window.siyuan.languages.importConfTip)}
+    <span class="fn__space"></span>
+    ${genImportUploadButtonHtml("importConf", window.siyuan.languages.import)}
+</div>`,
+        afterMount: (root) => {
+            root.querySelector("#importConf")?.addEventListener("change", (event: Event) => {
+                const target = event.target as HTMLInputElement;
+                const file = target.files?.[0];
+                target.value = "";
+                if (file) {
+                    importConfiguration(file, true);
+                }
+            });
+        },
+    });
+};
+
+const mountExportData = (root: HTMLElement) => {
+    if (!getHostCapabilities().importExport) {
+        return;
+    }
+    root.querySelector("#exportData")?.addEventListener("click", async () => {
+        /// #if BROWSER
+        fetchPost("/api/export/exportData", {}, (response) => {
+            if (response.code === 0) {
+                saveExportFile(response.data.zip);
+            }
+        });
+        /// #else
+        const result = await ipcRenderer.invoke(Constants.SIYUAN_GET, {
+            cmd: "showOpenDialog",
+            title: window.siyuan.languages.export + " " + "Data",
+            properties: ["createDirectory", "openDirectory"],
+        });
+        if (result.canceled || result.filePaths.length === 0) {
+            return;
+        }
+        const msgId = showMessage(window.siyuan.languages.exporting, -1);
+        fetchPost("/api/export/exportDataInFolder", {
+            folder: result.filePaths[0],
+        }, (response) => {
+            afterExport(path.join(result.filePaths[0], response.data.name), msgId);
+        });
+        /// #endif
+    });
+};
+
+const registerAppMaintenanceGroup = (tab: SettingTabBuilder) => {
+    const group = tab.group("maintenance", window.siyuan.languages.configGroupMaintenance);
+
+    group.slot({
+        key: "workspaceStorage",
+        keywords: [window.siyuan.languages.workspaceStorage, window.siyuan.languages.workspaceStorageTip,
+            window.siyuan.languages.assets, "data", "repo", "history", "temp", "conf"],
+        html: genWorkspaceStorageHtml,
+        afterMount: mountWorkspaceStorage,
+    });
+    group.button({
+        id: "reloadUI",
+        title: window.siyuan.languages.reloadUI,
+        desc: window.siyuan.languages.reloadUITip,
+        label: window.siyuan.languages.reloadUI,
+        icon: "iconRefresh",
+        afterMount: (root) => {
+            root.querySelector("#reloadUI")?.addEventListener("click", () => {
+                fetchPost("/api/ui/reloadUI", {});
+            });
+        },
+    });
+    group.button({
+        id: "vacuumDataIndex",
+        title: window.siyuan.languages.vacuumDataIndex,
+        desc: window.siyuan.languages.vacuumDataIndexTip,
+        label: window.siyuan.languages.vacuumDataIndex,
+        icon: "iconRefresh",
+        afterMount: (root) => {
+            root.querySelector("#vacuumDataIndex")?.addEventListener("click", () => {
+                fetchPost("/api/system/vacuumDataIndex", {});
+            });
+        },
+    });
+    group.button({
+        id: "rebuildDataIndex",
+        title: window.siyuan.languages.rebuildDataIndex,
+        desc: window.siyuan.languages.rebuildDataIndexTip,
+        label: window.siyuan.languages.rebuildDataIndex,
+        icon: "iconRefresh",
+        afterMount: (root) => {
+            root.querySelector("#rebuildDataIndex")?.addEventListener("click", () => {
+                fetchPost("/api/system/rebuildDataIndex", {});
+            });
+        },
+    });
+    group.button({
+        id: "clearTempFiles",
+        title: window.siyuan.languages.clearTempFiles,
+        desc: window.siyuan.languages.clearTempFilesTip,
+        label: window.siyuan.languages.purge,
+        icon: "iconTrashcan",
+        afterMount: (root) => {
+            root.querySelector("#clearTempFiles")?.addEventListener("click", () => {
+                fetchPost("/api/system/clearTempFiles", {});
+            });
+        },
+    });
+    group.button({
+        id: "resetSettings",
+        title: window.siyuan.languages.resetSettings,
+        desc: window.siyuan.languages.resetSettingsTip,
+        label: window.siyuan.languages.reset,
+        icon: "iconUndo",
+        afterMount: root => {
+            const button = root.querySelector<HTMLButtonElement>("#resetSettings");
+            if (button) {
+                button.disabled = window.siyuan.config.readonly || window.siyuan.isPublish;
+                button.addEventListener("click", confirmResetSettings);
+            }
+        },
+    });
+    if (getHostCapabilities().importExport) {
+        group.button({
+            id: "exportLog",
+            title: window.siyuan.languages.systemLog,
+            desc: window.siyuan.languages.systemLogTip,
+            label: window.siyuan.languages.export,
+            icon: "iconDownload",
+            afterMount: (root) => {
+                const button = root.querySelector<HTMLButtonElement>("#exportLog");
+                button?.addEventListener("click", () => exportSystemLog(button));
+            },
+        });
+    }
+};
+
+export const registerAppTab = (tab: SettingTabBuilder) => {
+    /// #if MOBILE
+    registerAppWorkspaceGroup(tab);
+    /// #endif
+    registerAppGeneralGroup(tab);
+    if (getHostCapabilities().importExport) {
+        registerAppDataGroup(tab);
+    }
+    registerAppMaintenanceGroup(tab);
+};

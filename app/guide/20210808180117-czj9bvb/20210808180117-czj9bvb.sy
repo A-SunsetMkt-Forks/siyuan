@@ -1,0 +1,40 @@
+{
+	"ID": "20210808180117-czj9bvb",
+	"Spec": "2",
+	"Type": "NodeDocument",
+	"Properties": {
+		"custom-hidden": "true",
+		"icon": "1f4d4",
+		"id": "20210808180117-czj9bvb",
+		"title": "思源笔记用户指南",
+		"type": "doc",
+		"updated": "20261217152626"
+	},
+	"Children": [
+		{
+			"ID": "20260722113904-24g72fp",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260722113904-24g72fp",
+				"updated": "20261217152626"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "打开"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20200812220555-lj3enxa",
+					"TextMarkBlockRefSubtype": "s",
+					"TextMarkTextContent": "请从这里开始"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "，试着写下第一条笔记，或按主题查找用法。"
+				}
+			]
+		}
+	]
+}

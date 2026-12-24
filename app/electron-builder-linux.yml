@@ -1,41 +1,80 @@
+extends: "./electron-builder-common.yml"
 productName: "SiYuan"
 appId: "org.b3log.siyuan"
+publish: null
 asar: false
 compression: "normal"
-copyright: "© 2021 Yunnan Liandi Technology Co., Ltd."
+toolsets:
+  # 静态运行时无需目标系统安装 libfuse2。
+  appimage: "1.0.3"
+copyright: "© 2020-present Yunnan Liandi Technology Co., Ltd."
 artifactName: "siyuan-${version}-${os}.${ext}"
 extraMetadata:
-  main: "electron/main.js"
+  main: "electron-dist/main.js"
 directories:
   output: "build"
 files:
-  - "electron"
+  - "electron-dist"
+afterPack: "./scripts/afterPack.js"
+beforePack: "./scripts/beforePack.js"
+artifactBuildCompleted: "./scripts/appImage.js"
 extraFiles:
   - from: "../LICENSE"
     to: "LICENSE"
+  - from: "../THIRD_PARTY_NOTICES.md"
+    to: "THIRD_PARTY_NOTICES.md"
 
 linux:
-  icon: "stage/icon.png"
+  icon: "src/assets/icon/"
   category: "Utility"
+  syncDesktopName: true
+  executableName: "siyuan"
+  desktop: {
+    entry: {
+      Name: "SiYuan",
+      Comment: "From thought to insight, with agents",
+      Type: "Application",
+      Categories: "Utility;"
+    }
+  }
   extraResources:
     - from: "kernel-linux"
       to: "kernel"
   target:
     - target: "tar.gz"
     - target: "AppImage"
+    - target: "deb"
+    - target: "rpm"
+
+appImage:
+  # 保留现有压缩格式，兼容安装包检查工具。
+  compression: "gzip"
+  # 保留桌面入口的既有启动参数。
+  executableArgs: ["--no-sandbox"]
 
 extraResources:
-  - from: "appearance/boot"
-    to: "appearance/boot"
-    filter: "!**/{.DS_Store}"
+  - from: "changelogs"
+    to: "changelogs"
+    filter: ["v${version}/**"]
   - from: "stage"
     to: "stage"
+    filter: ["**/*", "!ocr/runtime/**/*"]
+  - from: "stage/ocr/runtime/linux-amd64"
+    to: "stage/ocr/runtime/linux-amd64"
   - from: "guide"
     to: "guide"
     filter: "!**/{.DS_Store,.git,.gitignore,.idea}"
+  - from: "appearance/boot"
+    to: "appearance/boot"
+    filter: "!**/{.DS_Store}"
+  - from: "appearance/covers"
+    to: "appearance/covers"
+    filter: "!**/{.DS_Store}"
   - from: "appearance/icons"
     to: "appearance/icons"
-    filter: "!**/{.DS_Store}"
+    filter:
+      - "index.html"
+      - "litheness/**/*"
   - from: "appearance/langs"
     to: "appearance/langs"
     filter: "!**/{.DS_Store}"
@@ -48,3 +87,11 @@ extraResources:
   - from: "appearance/themes/daylight"
     to: "appearance/themes/daylight"
     filter: "!**/{.DS_Store,custom.css}"
+  - from: "appearance/fonts"
+    to: "appearance/fonts"
+    filter: "!**/{.DS_Store}"
+  - from: "pandoc/pandoc-linux-amd64.zip"
+    to: "pandoc.zip"
+  - from: "pandoc/pandoc-resources"
+    to: "pandoc-resources"
+    filter: "!**/{.DS_Store}"

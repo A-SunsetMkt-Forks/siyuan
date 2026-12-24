@@ -1,0 +1,655 @@
+{
+	"ID": "20240317202444-5txwumu",
+	"Spec": "2",
+	"Type": "NodeDocument",
+	"Properties": {
+		"icon": "1f9d1-200d-1f4bb",
+		"id": "20240317202444-5txwumu",
+		"title": "Extension development",
+		"type": "doc",
+		"updated": "20261201155052"
+	},
+	"Children": [
+		{
+			"ID": "20240317202544-xj5ch3g",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20240317202544-xj5ch3g",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"ID": "20240317202544-c5z54x1",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20240317202544-c5z54x1",
+						"updated": "20261201155052"
+					},
+					"Children": [
+						{
+							"ID": "20240317202544-0hekcrm",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20240317202544-0hekcrm",
+								"updated": "20261201155052"
+							},
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "block-ref",
+									"TextMarkBlockRefID": "20200924095938-a9p5450",
+									"TextMarkBlockRefSubtype": "s",
+									"TextMarkTextContent": "Theme"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " sample project: "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "a",
+									"TextMarkAHref": "https://github.com/siyuan-note/theme-sample",
+									"TextMarkTextContent": "siyuan-note/theme-sample"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20240317202544-b8jcmff",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20240317202544-b8jcmff",
+						"updated": "20261201155052"
+					},
+					"Children": [
+						{
+							"ID": "20240317202544-v0hh22d",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20240317202544-v0hh22d",
+								"updated": "20261201155052"
+							},
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "block-ref",
+									"TextMarkBlockRefID": "20200924100110-vcg96wy",
+									"TextMarkBlockRefSubtype": "s",
+									"TextMarkTextContent": "Icon"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " sample project: "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "a",
+									"TextMarkAHref": "https://github.com/siyuan-note/icon-sample",
+									"TextMarkTextContent": "siyuan-note/icon-sample"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20240317202544-umh6dog",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20240317202544-umh6dog",
+						"updated": "20261201155052"
+					},
+					"Children": [
+						{
+							"ID": "20240317202544-8f0b1zo",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20240317202544-8f0b1zo",
+								"updated": "20261201155052"
+							},
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "block-ref",
+									"TextMarkBlockRefID": "20210824202056-udkf7wg",
+									"TextMarkBlockRefSubtype": "s",
+									"TextMarkTextContent": "Widget"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " sample project: "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "a",
+									"TextMarkAHref": "https://github.com/siyuan-note/widget-sample",
+									"TextMarkTextContent": "siyuan-note/widget-sample"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20240317202544-avlrd3r",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20240317202544-avlrd3r",
+						"updated": "20261201155052"
+					},
+					"Children": [
+						{
+							"ID": "20240317202544-w7tf3lc",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20240317202544-w7tf3lc",
+								"updated": "20261201155052"
+							},
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "block-ref",
+									"TextMarkBlockRefID": "20230506205948-yah52eb",
+									"TextMarkBlockRefSubtype": "s",
+									"TextMarkTextContent": "Plugin"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " sample project: "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "a",
+									"TextMarkAHref": "https://github.com/siyuan-note/plugin-sample",
+									"TextMarkTextContent": "siyuan-note/plugin-sample"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20240317202544-fcp6rlc",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20240317202544-fcp6rlc",
+						"updated": "20261201155052"
+					},
+					"Children": [
+						{
+							"ID": "20240317202544-5enqxgk",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20240317202544-5enqxgk",
+								"updated": "20261201155052"
+							},
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "block-ref",
+									"TextMarkBlockRefID": "20201204184532-3qm9l8n",
+									"TextMarkBlockRefSubtype": "s",
+									"TextMarkTextContent": "Template"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " sample project: "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "a",
+									"TextMarkAHref": "https://github.com/siyuan-note/template-sample",
+									"TextMarkTextContent": "siyuan-note/template-sample"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20240317202544-g1fapz8",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20240317202544-g1fapz8",
+						"updated": "20261201155052"
+					},
+					"Children": [
+						{
+							"ID": "20240317202544-eztxfoj",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20240317202544-eztxfoj",
+								"updated": "20261201155052"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "Marketplace repository: "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "a",
+									"TextMarkAHref": "https://github.com/siyuan-note/bazaar",
+									"TextMarkTextContent": "siyuan-note/bazaar"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20240317202653-yk5we0e",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20240317202653-yk5we0e",
+				"updated": "20240317202701"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "​"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "tag",
+					"TextMarkTextContent": "Note"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "​:"
+				}
+			]
+		},
+		{
+			"ID": "20240317202702-wczm3on",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20240317202702-wczm3on",
+				"updated": "20261016202856"
+			},
+			"Children": [
+				{
+					"ID": "20240317202705-o9fbjsh",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20240317202705-o9fbjsh",
+						"updated": "20261016191102"
+					},
+					"Children": [
+						{
+							"ID": "20240317202745-905fln5",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20240317202745-905fln5",
+								"updated": "20261016191102"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "Use the kernel’s "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "/api/file/*"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " APIs, such as "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "/api/file/getFile"
+								},
+								{
+									"Type": "NodeText",
+									"Data": ", for files under "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "data"
+								},
+								{
+									"Type": "NodeText",
+									"Data": ". "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "strong",
+									"TextMarkTextContent": "Do not use"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "strong code",
+									"TextMarkTextContent": "fs"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " or other Electron or Node.js file APIs directly. Doing so can lose data during sync and corrupt the cloud copy. Raw file APIs cannot access encrypted notebooks. Unlock the notebook and use the document, block or asset APIs. See "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "block-ref",
+									"TextMarkBlockRefID": "20260907120000-cryen01",
+									"TextMarkBlockRefSubtype": "d",
+									"TextMarkTextContent": "Encrypted Notebook"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20240317202755-i4ttgax",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20240317202755-i4ttgax",
+						"updated": "20261016202856"
+					},
+					"Children": [
+						{
+							"ID": "20240317202837-vjq99pf",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20240317202837-vjq99pf",
+								"updated": "20261016202856"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "SiYuan identifies daily notes by the document attribute "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "custom-dailynote-yyyymmdd"
+								}
+							]
+						},
+						{
+							"ID": "20240317202837-ahu56j5",
+							"Type": "NodeBlockquote",
+							"Properties": {
+								"id": "20240317202837-ahu56j5",
+								"updated": "20261016202856"
+							},
+							"Children": [
+								{
+									"Type": "NodeBlockquoteMarker",
+									"Data": ">"
+								}
+							]
+						},
+						{
+							"ID": "20240317202837-p15b4he",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20240317202837-p15b4he",
+								"updated": "20240317202837"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "For example, a daily note for May 4, 2026 uses "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "custom-dailynote-20260504"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " with the value "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "20260504"
+								}
+							]
+						},
+						{
+							"ID": "20240317202837-fhu7g1g",
+							"Type": "NodeList",
+							"ListData": {},
+							"Properties": {
+								"id": "20240317202837-fhu7g1g",
+								"updated": "20240317202837"
+							},
+							"Children": [
+								{
+									"ID": "20240317202837-qqhlmxo",
+									"Type": "NodeListItem",
+									"ListData": {
+										"BulletChar": 42,
+										"Marker": "Kg=="
+									},
+									"Properties": {
+										"id": "20240317202837-qqhlmxo",
+										"updated": "20240317202837"
+									},
+									"Children": [
+										{
+											"ID": "20240317202837-wrlpddy",
+											"Type": "NodeParagraph",
+											"Properties": {
+												"id": "20240317202837-wrlpddy",
+												"updated": "20240317202837"
+											},
+											"Children": [
+												{
+													"Type": "NodeTextMark",
+													"TextMarkType": "code",
+													"TextMarkTextContent": "/api/filetree/createDailyNote"
+												},
+												{
+													"Type": "NodeText",
+													"Data": " adds this attribute automatically"
+												}
+											]
+										}
+									]
+								},
+								{
+									"ID": "20240317202837-tv1v9sd",
+									"Type": "NodeListItem",
+									"ListData": {
+										"BulletChar": 42,
+										"Marker": "Kg=="
+									},
+									"Properties": {
+										"id": "20240317202837-tv1v9sd",
+										"updated": "20240317202837"
+									},
+									"Children": [
+										{
+											"ID": "20240317202837-kimmeqd",
+											"Type": "NodeParagraph",
+											"Properties": {
+												"id": "20240317202837-kimmeqd",
+												"updated": "20240317202837"
+											},
+											"Children": [
+												{
+													"Type": "NodeText",
+													"Data": "If you use a general document API such as "
+												},
+												{
+													"Type": "NodeTextMark",
+													"TextMarkType": "code",
+													"TextMarkTextContent": "createDocWithMd"
+												},
+												{
+													"Type": "NodeText",
+													"Data": ", set the attribute yourself"
+												}
+											]
+										}
+									]
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20261209090000-sh2190h",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261209090000-sh2190h",
+				"updated": "20261209090000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Mobile bottom sheets for plugins"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20261209090000-sh2190p",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261209090000-sh2190p",
+				"updated": "20261209090000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Import "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "openMobileSheetDialog"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " from "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "siyuan"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " to display custom content in a mobile bottom sheet. For confirmation and input dialogs, pass "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "mobileSheet: true"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " to "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "confirm"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " or "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "openInputDialog"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ". Desktop apps still show a regular dialog. Calling "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "new Dialog(...)"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " alone does not open a sheet."
+				}
+			]
+		},
+		{
+			"ID": "20261128154354-531rrqx",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128154354-531rrqx",
+				"updated": "20261128154354"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Mobile theme reference"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20261107234500-fnmilo5",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261107234500-fnmilo5",
+				"updated": "20261128154408"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Use "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "#keyboardToolbar.keyboard--sheet-open"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " to style the keyboard toolbar when it is visible alongside a bottom menu or dialog sheet. SiYuan removes the class when it hides the toolbar or closes the last sheet. Theme rules using this class do not change how SiYuan determines toolbar visibility."
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,278 @@
+@use "../util/mixin";
+
+// 不增加状态选择器的优先级，保留主题和组合控件的覆盖能力。
+@mixin feedback($hover, $active, $shadow: none, $active-shadow: $shadow) {
+  &:where(:not(:disabled, [aria-disabled="true"])) {
+    &:hover,
+    &:focus-visible {
+      background-color: $hover;
+      box-shadow: $shadow;
+    }
+
+    &:active {
+      background-color: $active;
+      box-shadow: $active-shadow;
+    }
+  }
+}
+
+$fill: var(--b3-button-background, var(--b3-theme-primary, ButtonFace));
+$hover: var(--b3-button-hover, var(--b3-theme-primary-lightest));
+$active: var(--b3-button-active, var(--b3-theme-primary-lighter));
+
+.b3-button {
+  cursor: pointer;
+  color: var(--b3-theme-on-primary, ButtonText);
+  border-radius: var(--b3-border-radius, 4px);
+  line-height: 20px;
+  padding: 4px 8px;
+  background-color: $fill;
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  @include mixin.control-transition(background-color, box-shadow);
+  border: 0;
+  box-sizing: border-box;
+  text-align: center;
+
+  svg {
+    height: 16px;
+    width: 16px;
+    margin-right: 4px;
+    flex-shrink: 0;
+  }
+
+  .b3-loading {
+    color: var(--b3-loading-color, inherit);
+  }
+
+  @include feedback(null, null, var(--b3-button-shadow), var(--b3-button-active-shadow));
+
+  @media (prefers-reduced-motion: no-preference) {
+    &:active {
+      transition-duration: 70ms;
+    }
+  }
+
+  &:hover,
+  &:focus-visible {
+    text-decoration: none;
+  }
+
+  &:focus-visible {
+    @include mixin.focus-ring(2px, 2px);
+  }
+
+  &--progress {
+    position: relative;
+    box-shadow: var(--b3-button-shadow);
+    background-color: transparent;
+    height: 28px;
+
+    & > span {
+      position: absolute;
+      content: " ";
+      height: 100%;
+      left: 0;
+      top: 0;
+      width: 50%;
+      background-color: var(--b3-theme-primary);
+      border-radius: var(--b3-border-radius);
+    }
+  }
+
+  &--progress-text {
+    position: relative;
+
+    &::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      width: var(--b3-progress, 0%);
+      border-radius: inherit;
+      background-color: var(--b3-theme-on-primary);
+      opacity: .2;
+      pointer-events: none;
+    }
+  }
+
+  &--mid {
+    padding: 2px 8px;
+  }
+
+  &--wrap {
+    white-space: normal;
+    overflow-wrap: anywhere;
+    line-height: max(20px, 1.4em);
+  }
+
+  &--big {
+    min-width: 214px;
+    background: var(--b3-theme-secondary);
+    color: var(--b3-theme-on-secondary);
+    padding: 24px 16px;
+    font-size: 16px;
+  }
+
+  &--touch {
+    min-height: 48px;
+    padding: 12px 16px;
+    font-size: 16px;
+  }
+
+  &--text {
+    color: var(--b3-button-text-color, var(--b3-theme-primary-text, var(--b3-theme-primary)));
+    background-color: transparent;
+    @include feedback($hover, $active);
+  }
+
+  &--primary {
+    color: var(--b3-theme-on-primary, ButtonText);
+    background-color: $fill;
+    @include feedback($fill, $fill, var(--b3-button-shadow), var(--b3-button-active-shadow));
+  }
+
+  &--neutral,
+  &--cancel,
+  &--secondary {
+    color: var(--b3-theme-on-surface);
+    background-color: transparent;
+
+    @include feedback(var(--b3-list-hover), var(--b3-list-icon-hover));
+  }
+
+  &--secondary {
+    background-color: var(--b3-theme-surface-lighter);
+  }
+
+  &--outline {
+    color: var(--b3-button-outline-color, var(--b3-theme-primary-text, var(--b3-theme-primary, ButtonText)));
+    box-shadow: var(--b3-button-outline-shadow, inset 0 0 0 .6px currentColor);
+    background-color: transparent;
+    text-decoration: none;
+
+    @include feedback($hover, $active, var(--b3-button-outline-hover-shadow, inset 0 0 0 1px currentColor));
+  }
+
+  &--remove {
+    color: var(--b3-theme-error-text, var(--b3-theme-error));
+    box-shadow: inset 0 0 0 .6px currentColor;
+    background-color: transparent;
+
+    @include feedback(var(--b3-card-error-background), var(--b3-card-error-background), inset 0 0 0 1px currentColor);
+  }
+
+  &--secondary.b3-button--overlay {
+    --b3-button-overlay-surface: var(--b3-theme-surface-lighter);
+    --b3-button-overlay-hover: var(--b3-list-hover);
+    --b3-button-overlay-active: var(--b3-list-icon-hover);
+  }
+
+  &--outline.b3-button--overlay {
+    --b3-button-overlay-hover: #{$hover};
+    --b3-button-overlay-active: #{$active};
+  }
+
+  &--remove.b3-button--overlay {
+    --b3-button-overlay-hover: var(--b3-card-error-background);
+    --b3-button-overlay-active: var(--b3-card-error-background);
+  }
+
+  &--secondary.b3-button--overlay,
+  &--outline.b3-button--overlay,
+  &--remove.b3-button--overlay {
+    --b3-button-overlay-tint: transparent;
+    // 浮动按钮靠上层渐变反馈状态，底色应始终遮住下方内容。
+    transition-property: box-shadow;
+    background-color: var(--b3-theme-background, Canvas);
+    background-image: linear-gradient(var(--b3-button-overlay-tint), var(--b3-button-overlay-tint)),
+      linear-gradient(var(--b3-button-overlay-surface, transparent), var(--b3-button-overlay-surface, transparent));
+
+    &:enabled:not([aria-disabled="true"]) {
+      &:hover,
+      &:focus-visible {
+        --b3-button-overlay-tint: var(--b3-button-overlay-hover);
+      }
+
+      &:active {
+        --b3-button-overlay-tint: var(--b3-button-overlay-active);
+      }
+    }
+  }
+
+  &--white {
+    padding: 4px 8px;
+    font-size: 12px;
+    background-color: #fafbfc;
+    color: var(--b3-button-white-color, var(--b3-theme-primary));
+
+    @include feedback(#f3f4f6, #f3f4f6, var(--b3-button-shadow), var(--b3-button-active-shadow));
+  }
+
+  &--snackbar,
+  :where(.b3-snackbar__content) &--white {
+    color: inherit;
+    font-size: inherit;
+    background-color: transparent;
+    @include feedback(color-mix(in srgb, currentColor 18%, transparent), color-mix(in srgb, currentColor 24%, transparent));
+
+    @media (pointer: coarse) {
+      min-height: 44px;
+    }
+  }
+
+  &--snackbar-emphasis,
+  :where(.b3-snackbar__content) &--white {
+    background-color: color-mix(in srgb, currentColor 12%, transparent);
+  }
+
+  &--error {
+    color: var(--b3-card-error-color);
+    background-color: var(--b3-card-error-background);
+  }
+
+  &--warning {
+    color: var(--b3-card-warning-color);
+    background-color: var(--b3-card-warning-background);
+  }
+
+  &--info {
+    color: var(--b3-card-info-color);
+    background-color: var(--b3-card-info-background);
+  }
+
+  &--success {
+    color: var(--b3-card-success-color);
+    background-color: var(--b3-card-success-background);
+  }
+
+  &--pink {
+    color: var(--b3-theme-on-secondary);
+    background-color: #ea4aaa;
+  }
+
+  &--small {
+    padding: 0 4px;
+    font-size: 12px;
+  }
+
+  &--icon {
+    padding: 4px 6px;
+
+    svg {
+      margin-right: 0;
+    }
+  }
+
+  &:disabled,
+  &[aria-disabled="true"] {
+    opacity: .38;
+    cursor: not-allowed;
+
+    &[aria-busy="true"] {
+      opacity: 1;
+      cursor: progress;
+    }
+  }
+}

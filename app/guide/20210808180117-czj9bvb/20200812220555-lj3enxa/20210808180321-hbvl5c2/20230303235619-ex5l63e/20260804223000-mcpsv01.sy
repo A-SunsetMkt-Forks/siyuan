@@ -1,0 +1,531 @@
+{
+	"ID": "20260804223000-mcpsv01",
+	"Spec": "2",
+	"Type": "NodeDocument",
+	"Properties": {
+		"id": "20260804223000-mcpsv01",
+		"title": "MCP 服务",
+		"type": "doc",
+		"updated": "20261217152626"
+	},
+	"Children": [
+		{
+			"ID": "20260804223001-mcpcn01",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20260804223001-mcpcn01",
+				"updated": "20260804230000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "概述"
+				}
+			]
+		},
+		{
+			"ID": "20260804223002-mcpcn02",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260804223002-mcpcn02",
+				"updated": "20260804230000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "要在其他应用中查找、阅读或修改思源笔记，可以让应用作为 MCP 客户端连接思源内置的 MCP 服务。要让思源智能体调用其他应用的工具，请在智能体中添加外部 MCP 服务。"
+				}
+			]
+		},
+		{
+			"ID": "20261211172001-4l1syqf",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261211172001-4l1syqf",
+				"updated": "20261211172000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "例如，你可以让客户端查找闪卡、查看复习集和统计，或向已有复习集添加闪卡。问答以纯文本块保存在 AI Flashcards 笔记本中，修改时请编辑源块。工具会逐张返回结果，向同一复习集重复添加完全相同的问答只会生成一张正向卡。重试请沿用原操作 ID 和参数。删除卡片会保留源块和复习记录。"
+				}
+			]
+		},
+		{
+			"ID": "20260804223010-mcpcn10",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20260804223010-mcpcn10",
+				"updated": "20261128151248"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "权限和安全"
+				}
+			]
+		},
+		{
+			"ID": "20260804223011-mcpcn11",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260804223011-mcpcn11",
+				"updated": "20261128151248"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "只有通过管理员身份验证的客户端才能连接。API token 赋予客户端工作空间的管理员权限。它可以读写和删除数据、访问工作空间文件、执行 SQL 或触发同步。请只连接可信的客户端。"
+				}
+			]
+		},
+		{
+			"ID": "20260804223012-mcpcn12",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260804223012-mcpcn12",
+				"updated": "20261128151248"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "只读模式会拒绝 MCP 的 POST 和 DELETE 请求，因而无法正常调用工具。不要直接将思源服务端口暴露到不可信网络；远程使用时应配置 HTTPS、反向代理或防火墙，并在 token 泄露后立即更换。"
+				}
+			]
+		},
+		{
+			"ID": "20261128151227-afu7x4z",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128151227-afu7x4z",
+				"updated": "20261128151227"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "根据客户端支持的方式，选择 API token 或 OAuth。两种方式都能调用管理工具。"
+				}
+			]
+		},
+		{
+			"ID": "20260804223003-mcpcn03",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20260804223003-mcpcn03",
+				"updated": "20261128151227"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "使用 API token 连接"
+				}
+			]
+		},
+		{
+			"ID": "20260804223004-mcpcn04",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260804223004-mcpcn04",
+				"updated": "20260804230000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "保持思源运行，在客户端选择 Streamable HTTP。连接本机时，默认地址是 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "http://127.0.0.1:6806/mcp"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "。远程连接时，换成客户端能访问的主机和端口，保留末尾的 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "/mcp"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "。"
+				}
+			]
+		},
+		{
+			"ID": "20260804223005-mcpcn05",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260804223005-mcpcn05",
+				"updated": "20261024163013"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "在 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "设置"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "鉴权"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "登录与令牌"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "API token"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 中查看或设置 API token，然后在客户端请求头中设置 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "Authorization: Token {Your API Token}"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "。"
+				}
+			]
+		},
+		{
+			"ID": "20260804223006-mcpcn06",
+			"Type": "NodeCodeBlock",
+			"IsFencedCodeBlock": true,
+			"CodeBlockFenceChar": 96,
+			"CodeBlockFenceLen": 3,
+			"CodeBlockOpenFence": "YGBg",
+			"CodeBlockInfo": "anNvbg==",
+			"CodeBlockCloseFence": "YGBg",
+			"Properties": {
+				"id": "20260804223006-mcpcn06",
+				"updated": "20260804230000"
+			},
+			"Children": [
+				{
+					"Type": "NodeCodeBlockFenceOpenMarker",
+					"Data": "```",
+					"CodeBlockFenceLen": 3
+				},
+				{
+					"Type": "NodeCodeBlockFenceInfoMarker",
+					"CodeBlockInfo": "anNvbg=="
+				},
+				{
+					"Type": "NodeCodeBlockCode",
+					"Data": "{\n  \"mcpServers\": {\n    \"siyuan\": {\n      \"url\": \"http://127.0.0.1:6806/mcp\",\n      \"headers\": {\n        \"Authorization\": \"Token {Your API Token}\"\n      }\n    }\n  }\n}\n"
+				},
+				{
+					"Type": "NodeCodeBlockFenceCloseMarker",
+					"Data": "```",
+					"CodeBlockFenceLen": 3
+				}
+			]
+		},
+		{
+			"ID": "20260804223007-mcpcn07",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260804223007-mcpcn07",
+				"updated": "20260804230000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "不同客户端的字段名和配置文件位置可能不同。对照客户端说明，填好 Streamable HTTP 地址和鉴权请求头。"
+				}
+			]
+		},
+		{
+			"ID": "20261128151227-tbpv9kw",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128151227-tbpv9kw",
+				"updated": "20261128151227"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "首次连接时，先查看工具列表，再请客户端读取一篇熟悉的笔记，确认连到了正确的工作空间。避免用删除或批量写入来测试。"
+				}
+			]
+		},
+		{
+			"ID": "20260804223008-mcpcn08",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20260804223008-mcpcn08",
+				"updated": "20261102193936"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "工具能力"
+				}
+			]
+		},
+		{
+			"ID": "20260804223009-mcpcn09",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260804223009-mcpcn09",
+				"updated": "20261102193936"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "在客户端查看可用的工具。它们可以搜索笔记，处理文档、块、笔记本、数据库和资源文件，查看历史，导入、导出或同步数据。具体有哪些工具取决于思源版本和运行环境。使用 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "file"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 时，路径要相对于工作空间，例如 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "temp/siyuan.log"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "。不能使用绝对路径、带盘符的路径或指向工作空间外的路径。复制和重命名时，源路径和目标路径都要遵守这一限制。"
+				}
+			]
+		},
+		{
+			"ID": "20261210151500-mde1k8p",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261210151500-mde1k8p",
+				"updated": "20261210151500"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "通过 export 工具的 md 操作导出 Markdown 时，可设置 refMode 为 3，仅保留块引用的锚文本。embedMode 可设为 1，将嵌入块导出为引述块。将 yfm 设为 false 可省略 YAML 前置元数据。省略这些参数时，默认使用文档内锚点和跨文档脚注、保留嵌入块的原始内容，并添加 YAML 前置元数据。"
+				}
+			]
+		},
+		{
+			"ID": "20261206093000-az5n3p0",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261206093000-az5n3p0",
+				"updated": "20261206093000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "数据库工具支持父子项。使用条目 ID 指定父项，可以直接添加子项、移动已有条目或移回根层级。开启树形显示后，读取表格或列表时可展开指定的父项。"
+				}
+			]
+		},
+		{
+			"ID": "20260926135700-06e5wr2",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20260926135700-06e5wr2",
+				"updated": "20261217152626"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "使用 OAuth 连接"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20260926135700-wyl79ns",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260926135700-wyl79ns",
+				"updated": "20261128151248"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "授权后，客户端可以使用当前工作空间开放的全部 MCP 工具，包括写入、删除和管理工具。OAuth 令牌只对 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "/mcp"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 有效。只读模式和加密笔记本的锁定状态仍然有效，已有的 API token 连接可以继续使用。"
+				}
+			]
+		},
+		{
+			"ID": "20260926135700-oegwoa6",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260926135700-oegwoa6",
+				"updated": "20261024164212"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "OAuth 默认关闭。先设置锁屏密码或 OIDC 登录，再打开 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "设置"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "人工智能"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "MCP 服务端 OAuth"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "。填写对外提供服务的 HTTPS 地址，例如 https://note.example.com，地址中不要带路径。"
+				}
+			]
+		},
+		{
+			"ID": "20261024164212-z1a8x90",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261024164212-z1a8x90",
+				"updated": "20261024164212"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "MCP 地址为 https://note.example.com/mcp；反向代理需要保留公开的 Host，同时转发 /.well-known/、/oauth/mcp/、/mcp 和登录页面。"
+				}
+			]
+		},
+		{
+			"ID": "20260926135700-4s5iwp4",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260926135700-4s5iwp4",
+				"updated": "20260926135700"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "注册时，填写客户端名称，原样复制 MCP 客户端显示的完整回调地址。请立即保存客户端 ID 和密钥，密钥只显示一次。在客户端的 OAuth 设置中填入这两项，连接 MCP 地址，登录思源并授权。思源不支持动态注册客户端。"
+				}
+			]
+		},
+		{
+			"ID": "20260926135700-tpszwn3",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260926135700-tpszwn3",
+				"updated": "20260926135700"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "访问令牌一小时后过期。申请 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "offline_access"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 的客户端还会获得每次使用后更换的刷新令牌，最长可用到授权后 30 天。移除客户端会撤销它的令牌。撤销全部授权会保留客户端注册。关闭 OAuth、更改公开地址或管理员认证设置，都会撤销现有授权。请妥善保管本机的 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "conf/mcp-oauth.json"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "，不要在工作空间之间共用。"
+				}
+			]
+		},
+		{
+			"ID": "20260804223013-mcpcn13",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260804223013-mcpcn13",
+				"updated": "20261217152626"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "要直接发送 HTTP 请求，请参阅"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20201227194925-7ipoiv6",
+					"TextMarkBlockRefSubtype": "s",
+					"TextMarkTextContent": "内核 API"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "。要让思源连接外部 MCP 服务，请参阅"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20260804171000-aiagt01",
+					"TextMarkBlockRefSubtype": "s",
+					"TextMarkTextContent": "AI 智能体"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "。"
+				}
+			]
+		}
+	]
+}

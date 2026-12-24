@@ -1,10 +1,12 @@
 {
 	"ID": "20220415232231-pqcizol",
+	"Spec": "2",
 	"Type": "NodeDocument",
 	"Properties": {
 		"id": "20220415232231-pqcizol",
 		"title": "Query syntax",
-		"updated": "20220502163630"
+		"type": "doc",
+		"updated": "20261201183337"
 	},
 	"Children": [
 		{
@@ -13,7 +15,7 @@
 			"HeadingLevel": 2,
 			"Properties": {
 				"id": "20220415232239-abvrkg2",
-				"updated": "20220415232239"
+				"updated": "20261201183337"
 			},
 			"Children": [
 				{
@@ -27,88 +29,82 @@
 			"Type": "NodeParagraph",
 			"Properties": {
 				"id": "20220415232239-xvsiw7v",
-				"updated": "20220415232347"
+				"updated": "20261201183337"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "Global search  "
+					"Data": "Choose "
 				},
 				{
-					"Type": "NodeKbd",
-					"Data": "kbd",
-					"Children": [
-						{
-							"Type": "NodeKbdOpenMarker"
-						},
-						{
-							"Type": "NodeText",
-							"Data": "Ctrl+P"
-						},
-						{
-							"Type": "NodeKbdCloseMarker"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Query Syntax"
 				},
 				{
 					"Type": "NodeText",
-					"Data": " supports advanced search through query syntax, in order to implement some logical operations, such as the query syntax that contains the keyword "
+					"Data": " in global search. For example, "
 				},
 				{
-					"Type": "NodeCodeSpan",
-					"Data": "code",
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "foo"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "minutes NOT draft"
 				},
 				{
 					"Type": "NodeText",
-					"Data": " and does not contain the keyword "
+					"Data": " finds blocks containing “minutes” and excludes those containing “draft”."
+				}
+			]
+		},
+		{
+			"ID": "20220415232239-rrjlw3p",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20220415232239-rrjlw3p",
+				"updated": "20261128162556"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Queries"
+				}
+			]
+		},
+		{
+			"ID": "20220415232239-37vz7jx",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20220415232239-37vz7jx",
+				"updated": "20261128162556"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "A query consists of multiple phrases, which can be combined into a new query by the operators "
 				},
 				{
-					"Type": "NodeCodeSpan",
-					"Data": "code",
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "bar"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "AND"
 				},
 				{
 					"Type": "NodeText",
-					"Data": " is "
+					"Data": ", "
 				},
 				{
-					"Type": "NodeCodeSpan",
-					"Data": "code",
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "foo NOT bar"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "OR"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ", and "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "NOT"
 				},
 				{
 					"Type": "NodeText",
@@ -117,16 +113,259 @@
 			]
 		},
 		{
-			"ID": "20220415232239-bf83mru",
+			"ID": "20220415232838-yxo6xjb",
+			"Type": "NodeTable",
+			"TableAligns": [
+				0,
+				0
+			],
+			"Properties": {
+				"colgroup": "|",
+				"id": "20220415232838-yxo6xjb",
+				"updated": "20261128162556"
+			},
+			"Children": [
+				{
+					"Type": "NodeTableHead",
+					"Data": "thead",
+					"Children": [
+						{
+							"Type": "NodeTableRow",
+							"Data": "tr",
+							"Children": [
+								{
+									"Type": "NodeTableCell",
+									"Data": "th",
+									"Children": [
+										{
+											"Type": "NodeText",
+											"Data": "Operator"
+										}
+									]
+								},
+								{
+									"Type": "NodeTableCell",
+									"Data": "th",
+									"Children": [
+										{
+											"Type": "NodeText",
+											"Data": "Function"
+										}
+									]
+								}
+							]
+						}
+					]
+				},
+				{
+					"Type": "NodeTableRow",
+					"Data": "tr",
+					"Children": [
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "<query1> AND <query2>"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "Matches if both query1 and query2 match"
+								}
+							]
+						}
+					]
+				},
+				{
+					"Type": "NodeTableRow",
+					"Data": "tr",
+					"Children": [
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "<query1> OR <query2>"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "Matches if either query1 or query2 match"
+								}
+							]
+						}
+					]
+				},
+				{
+					"Type": "NodeTableRow",
+					"Data": "tr",
+					"Children": [
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "<query1> NOT <query2>"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "Matches if query1 matches and query2 does not match"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20220415232239-muzrygb",
 			"Type": "NodeParagraph",
 			"Properties": {
-				"id": "20220415232239-bf83mru",
-				"updated": "20220415232239"
+				"id": "20220415232239-muzrygb",
+				"updated": "20261128162556"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "Before using the query syntax, let's have a general understanding of its composition:"
+					"Data": "Use parentheses "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "()"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " to group conditions. Compare the two examples below to see how the grouping changes the results."
+				}
+			]
+		},
+		{
+			"ID": "20220415232239-3z0w5v1",
+			"Type": "NodeCodeBlock",
+			"IsFencedCodeBlock": true,
+			"Properties": {
+				"id": "20220415232239-3z0w5v1",
+				"updated": "20261128162556"
+			},
+			"Children": [
+				{
+					"Type": "NodeCodeBlockFenceOpenMarker",
+					"Data": "```"
+				},
+				{
+					"Type": "NodeCodeBlockFenceInfoMarker",
+					"CodeBlockInfo": "c3Fs"
+				},
+				{
+					"Type": "NodeCodeBlockCode",
+					"Data": "-- NOT takes precedence over OR; use parentheses to make grouping explicit.\n-- Matches documents that contain at least one instance of either \"one\" or \"two\", but do not contain any instances of token \"three\".\n'(one OR two) NOT three'\n\n-- Match all documents that contain the token \"two\" but not \"three\", or contain the token \"one\".\n'one OR (two NOT three)'\n"
+				},
+				{
+					"Type": "NodeCodeBlockFenceCloseMarker",
+					"Data": "```"
+				}
+			]
+		},
+		{
+			"ID": "20220415232239-sjz7nbl",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20220415232239-sjz7nbl",
+				"updated": "20261128162556"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Multiple phrases separated by spaces use "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "AND"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " by default, for example:"
+				}
+			]
+		},
+		{
+			"ID": "20220415232239-axj842d",
+			"Type": "NodeCodeBlock",
+			"IsFencedCodeBlock": true,
+			"Properties": {
+				"id": "20220415232239-axj842d",
+				"updated": "20261128162556"
+			},
+			"Children": [
+				{
+					"Type": "NodeCodeBlockFenceOpenMarker",
+					"Data": "```"
+				},
+				{
+					"Type": "NodeCodeBlockFenceInfoMarker",
+					"CodeBlockInfo": "c3Fs"
+				},
+				{
+					"Type": "NodeCodeBlockCode",
+					"Data": "'one two three'         -- 'one AND two AND three'\n'three \"one two\"'       -- 'three AND \"one two\"'\n'NEAR(one two) three'   -- 'NEAR(one two) AND three'\n'one OR two three'      -- 'one OR two AND three'\n\n'(one OR two) three'    -- Syntax error!\n'func(one two)'         -- Syntax error!\n"
+				},
+				{
+					"Type": "NodeCodeBlockFenceCloseMarker",
+					"Data": "```"
+				}
+			]
+		},
+		{
+			"ID": "20261128161308-8w27cu2",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128161308-8w27cu2",
+				"updated": "20261128161308"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Reference: string and phrase rules"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20220415232239-bf83mru",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20220415232239-bf83mru",
+				"updated": "20261024161058"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Query syntax has three building blocks:"
 				}
 			]
 		},
@@ -136,7 +375,7 @@
 			"ListData": {},
 			"Properties": {
 				"id": "20220415232239-2eww0wd",
-				"updated": "20220415232402"
+				"updated": "20261024163429"
 			},
 			"Children": [
 				{
@@ -148,7 +387,7 @@
 					},
 					"Properties": {
 						"id": "20220415232239-pt2gqk2",
-						"updated": "20220415232402"
+						"updated": "20261024163429"
 					},
 					"Children": [
 						{
@@ -156,12 +395,12 @@
 							"Type": "NodeParagraph",
 							"Properties": {
 								"id": "20220415232239-o9y45xb",
-								"updated": "20220415232402"
+								"updated": "20261024163429"
 							},
 							"Children": [
 								{
 									"Type": "NodeText",
-									"Data": "String: composed of letters, numbers, etc."
+									"Data": "String: composed of letters, numbers, etc"
 								}
 							]
 						}
@@ -220,60 +459,27 @@
 									"Data": "Query: composed of phrases, multiple queries can be combined into a new query through "
 								},
 								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "AND"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "AND"
 								},
 								{
 									"Type": "NodeText",
 									"Data": ", "
 								},
 								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "OR"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "OR"
 								},
 								{
 									"Type": "NodeText",
 									"Data": " and "
 								},
 								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "NOT"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "NOT"
 								}
 							]
 						}
@@ -286,12 +492,12 @@
 			"Type": "NodeParagraph",
 			"Properties": {
 				"id": "20220415232239-91we456",
-				"updated": "20220415232239"
+				"updated": "20261128161308"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "Below we introduce their details respectively."
+					"Data": "Use the following string and phrase rules when you need quotes, special characters or adjacent-word matching."
 				}
 			]
 		},
@@ -301,7 +507,7 @@
 			"HeadingLevel": 2,
 			"Properties": {
 				"id": "20220415232239-9x4gcsx",
-				"updated": "20220415232431"
+				"updated": "20261024163828"
 			},
 			"Children": [
 				{
@@ -315,12 +521,12 @@
 			"Type": "NodeParagraph",
 			"Properties": {
 				"id": "20220415232239-iffq145",
-				"updated": "20220415232239"
+				"updated": "20261024161058"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "Strings can be specified in two ways:"
+					"Data": "Strings can be written in two ways:"
 				}
 			]
 		},
@@ -330,7 +536,7 @@
 			"ListData": {},
 			"Properties": {
 				"id": "20220415232239-bf52gq4",
-				"updated": "20220415232616"
+				"updated": "20261024163828"
 			},
 			"Children": [
 				{
@@ -342,7 +548,7 @@
 					},
 					"Properties": {
 						"id": "20220415232239-9obi3e2",
-						"updated": "20220415232500"
+						"updated": "20261024161058"
 					},
 					"Children": [
 						{
@@ -350,108 +556,35 @@
 							"Type": "NodeParagraph",
 							"Properties": {
 								"id": "20220415232239-o7glmzf",
-								"updated": "20220415232500"
+								"updated": "20261024161058"
 							},
 							"Children": [
 								{
 									"Type": "NodeText",
-									"Data": "Characters enclosed in English double quotes "
+									"Data": "Enclose a string in double quotes ("
 								},
 								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "\""
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "\""
 								},
 								{
 									"Type": "NodeText",
-									"Data": ". If "
+									"Data": "). Write a double quote inside the string twice. For example, "
 								},
 								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "\""
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "\"foo\"\"bar\"\"\""
 								},
 								{
 									"Type": "NodeText",
-									"Data": " itself needs to be used, it can be escaped by SQL-style (plus a "
+									"Data": " represents "
 								},
 								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "\""
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
-								},
-								{
-									"Type": "NodeText",
-									"Data": "), for example "
-								},
-								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "\"foo\"\"bar\"\"\""
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
-								},
-								{
-									"Type": "NodeText",
-									"Data": " will hits "
-								},
-								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "foo \"bar\""
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "foo\"bar\""
 								}
 							]
 						}
@@ -466,7 +599,7 @@
 					},
 					"Properties": {
 						"id": "20220415232239-7znuuq7",
-						"updated": "20220415232616"
+						"updated": "20261024163828"
 					},
 					"Children": [
 						{
@@ -474,72 +607,39 @@
 							"Type": "NodeParagraph",
 							"Properties": {
 								"id": "20220415232239-21ckvvg",
-								"updated": "20220415232537"
+								"updated": "20261024163828"
 							},
 							"Children": [
 								{
 									"Type": "NodeText",
-									"Data": "Consists of non "
+									"Data": "An unquoted string must not be a reserved word ("
 								},
 								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "AND"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "AND"
 								},
 								{
 									"Type": "NodeText",
 									"Data": ", "
 								},
 								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "OR"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "OR"
 								},
 								{
 									"Type": "NodeText",
-									"Data": " and "
+									"Data": ", or "
 								},
 								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "NOT"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "NOT"
 								},
 								{
 									"Type": "NodeText",
-									"Data": " characters, and these characters must be:"
+									"Data": ") and may contain only the following characters:"
 								}
 							]
 						},
@@ -549,7 +649,7 @@
 							"ListData": {},
 							"Properties": {
 								"id": "20220415232239-yrossym",
-								"updated": "20220415232616"
+								"updated": "20261024163828"
 							},
 							"Children": [
 								{
@@ -574,7 +674,7 @@
 											"Children": [
 												{
 													"Type": "NodeText",
-													"Data": "All non-ASCII characters, or"
+													"Data": "Any non-ASCII character, including Chinese characters"
 												}
 											]
 										}
@@ -602,27 +702,16 @@
 											"Children": [
 												{
 													"Type": "NodeText",
-													"Data": "Belongs to 52 uppercase and lowercase English characters ("
+													"Data": "Uppercase and lowercase English letters ("
 												},
 												{
-													"Type": "NodeCodeSpan",
-													"Data": "code",
-													"Children": [
-														{
-															"Type": "NodeCodeSpanOpenMarker"
-														},
-														{
-															"Type": "NodeCodeSpanContent",
-															"Data": "A-Za-z"
-														},
-														{
-															"Type": "NodeCodeSpanCloseMarker"
-														}
-													]
+													"Type": "NodeTextMark",
+													"TextMarkType": "code",
+													"TextMarkTextContent": "A-Za-z"
 												},
 												{
 													"Type": "NodeText",
-													"Data": "), or"
+													"Data": ")"
 												}
 											]
 										}
@@ -650,27 +739,16 @@
 											"Children": [
 												{
 													"Type": "NodeText",
-													"Data": "Belongs to 10 ASCII numeric characters ("
+													"Data": "Digits ("
 												},
 												{
-													"Type": "NodeCodeSpan",
-													"Data": "code",
-													"Children": [
-														{
-															"Type": "NodeCodeSpanOpenMarker"
-														},
-														{
-															"Type": "NodeCodeSpanContent",
-															"Data": "0-9"
-														},
-														{
-															"Type": "NodeCodeSpanCloseMarker"
-														}
-													]
+													"Type": "NodeTextMark",
+													"TextMarkType": "code",
+													"TextMarkTextContent": "0-9"
 												},
 												{
 													"Type": "NodeText",
-													"Data": "), or"
+													"Data": ")"
 												}
 											]
 										}
@@ -698,27 +776,12 @@
 											"Children": [
 												{
 													"Type": "NodeText",
-													"Data": "Is an underscore "
+													"Data": "An underscore "
 												},
 												{
-													"Type": "NodeCodeSpan",
-													"Data": "code",
-													"Children": [
-														{
-															"Type": "NodeCodeSpanOpenMarker"
-														},
-														{
-															"Type": "NodeCodeSpanContent",
-															"Data": "_"
-														},
-														{
-															"Type": "NodeCodeSpanCloseMarker"
-														}
-													]
-												},
-												{
-													"Type": "NodeText",
-													"Data": ", or"
+													"Type": "NodeTextMark",
+													"TextMarkType": "code",
+													"TextMarkTextContent": "_"
 												}
 											]
 										}
@@ -733,7 +796,7 @@
 									},
 									"Properties": {
 										"id": "20220415232239-gtmvftf",
-										"updated": "20220415232616"
+										"updated": "20261024163828"
 									},
 									"Children": [
 										{
@@ -741,12 +804,12 @@
 											"Type": "NodeParagraph",
 											"Properties": {
 												"id": "20220415232239-lalwhj7",
-												"updated": "20220415232616"
+												"updated": "20261024163828"
 											},
 											"Children": [
 												{
 													"Type": "NodeText",
-													"Data": "Is the replacement character (ASCII 26)"
+													"Data": "The control character U+001A (SUB)"
 												}
 											]
 										}
@@ -763,72 +826,30 @@
 			"Type": "NodeParagraph",
 			"Properties": {
 				"id": "20220415232239-3nnn6m9",
-				"updated": "20220415232239"
+				"updated": "20261024163828"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "For strings that are not composed of other characters mentioned above, they must be wrapped with "
+					"Data": "Enclose strings containing spaces, "
 				},
 				{
-					"Type": "NodeCodeSpan",
-					"Data": "code",
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "\""
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "-"
 				},
 				{
 					"Type": "NodeText",
-					"Data": ", such as strings containing "
+					"Data": ", or other characters outside this set in double quotes. Symbols such as "
 				},
 				{
-					"Type": "NodeCodeSpan",
-					"Data": "code",
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "-"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "*"
 				},
 				{
 					"Type": "NodeText",
-					"Data": ", "
-				},
-				{
-					"Type": "NodeCodeSpan",
-					"Data": "code",
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "*"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker"
-						}
-					]
-				},
-				{
-					"Type": "NodeText",
-					"Data": " and other symbols."
+					"Data": " can also be query operators, so distinguish literal strings from query syntax."
 				}
 			]
 		},
@@ -838,7 +859,7 @@
 			"HeadingLevel": 2,
 			"Properties": {
 				"id": "20220415232239-nln4l9x",
-				"updated": "20220415232239"
+				"updated": "20261024161816"
 			},
 			"Children": [
 				{
@@ -852,474 +873,30 @@
 			"Type": "NodeParagraph",
 			"Properties": {
 				"id": "20220415232239-eewj58z",
-				"updated": "20220415232750"
+				"updated": "20261024161816"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "Phrases consist of strings, which can be concatenated by "
+					"Data": "Use "
 				},
 				{
-					"Type": "NodeCodeSpan",
-					"Data": "code",
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "+"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "+"
 				},
 				{
 					"Type": "NodeText",
-					"Data": ". A phrase is composed of some tokens in order, and these tokens are processed by the user's input text through the tokenizer. The tokenizer used by SiYuan is to make Chinese search easy to use (supports single-word search), so the implementation is based on word segmentation ("
+					"Data": " to join terms into a phrase that must appear together in that order. Use "
 				},
 				{
-					"Type": "NodeLink",
-					"Data": "span",
-					"Children": [
-						{
-							"Type": "NodeOpenBracket"
-						},
-						{
-							"Type": "NodeLinkText",
-							"Data": "Tokenizer code"
-						},
-						{
-							"Type": "NodeCloseBracket"
-						},
-						{
-							"Type": "NodeOpenParen"
-						},
-						{
-							"Type": "NodeLinkDest",
-							"Data": "https://github.com/siyuan-note/sqlite-fts5-siyuan-tokenizer"
-						},
-						{
-							"Type": "NodeCloseParen"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "AND"
 				},
 				{
 					"Type": "NodeText",
-					"Data": "), which means that each Chinese character or English letter will be split into a token. This has some effect on "
-				},
-				{
-					"Type": "NodeCodeSpan",
-					"Data": "code",
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "+"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker"
-						}
-					]
-				},
-				{
-					"Type": "NodeText",
-					"Data": " concatenation, so it is recommended not to use "
-				},
-				{
-					"Type": "NodeCodeSpan",
-					"Data": "code",
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "+"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker"
-						}
-					]
-				},
-				{
-					"Type": "NodeText",
-					"Data": " to combine multiple phrases if unsure."
-				}
-			]
-		},
-		{
-			"ID": "20220415232239-rrjlw3p",
-			"Type": "NodeHeading",
-			"HeadingLevel": 2,
-			"Properties": {
-				"id": "20220415232239-rrjlw3p",
-				"updated": "20220415232435"
-			},
-			"Children": [
-				{
-					"Type": "NodeText",
-					"Data": "Queries"
-				}
-			]
-		},
-		{
-			"ID": "20220415232239-37vz7jx",
-			"Type": "NodeParagraph",
-			"Properties": {
-				"id": "20220415232239-37vz7jx",
-				"updated": "20220415232239"
-			},
-			"Children": [
-				{
-					"Type": "NodeText",
-					"Data": "A query consists of multiple phrases, which can be combined into a new query by the operators "
-				},
-				{
-					"Type": "NodeCodeSpan",
-					"Data": "code",
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "AND"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker"
-						}
-					]
-				},
-				{
-					"Type": "NodeText",
-					"Data": ", "
-				},
-				{
-					"Type": "NodeCodeSpan",
-					"Data": "code",
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "OR"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker"
-						}
-					]
-				},
-				{
-					"Type": "NodeText",
-					"Data": ", and "
-				},
-				{
-					"Type": "NodeCodeSpan",
-					"Data": "code",
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "NOT"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker"
-						}
-					]
-				},
-				{
-					"Type": "NodeText",
-					"Data": "."
-				}
-			]
-		},
-		{
-			"ID": "20220415232838-yxo6xjb",
-			"Type": "NodeTable",
-			"TableAligns": [
-				0,
-				0
-			],
-			"Properties": {
-				"colgroup": "|",
-				"id": "20220415232838-yxo6xjb",
-				"updated": "20220415233221"
-			},
-			"Children": [
-				{
-					"Type": "NodeTableHead",
-					"Data": "thead",
-					"Children": [
-						{
-							"Type": "NodeTableRow",
-							"Data": "tr",
-							"Children": [
-								{
-									"Type": "NodeTableCell",
-									"Data": "th",
-									"Children": [
-										{
-											"Type": "NodeText",
-											"Data": "Operator"
-										}
-									]
-								},
-								{
-									"Type": "NodeTableCell",
-									"Data": "th",
-									"Children": [
-										{
-											"Type": "NodeText",
-											"Data": "Function"
-										}
-									]
-								}
-							]
-						}
-					]
-				},
-				{
-					"Type": "NodeTableRow",
-					"Data": "tr",
-					"Children": [
-						{
-							"Type": "NodeTableCell",
-							"Data": "td",
-							"Children": [
-								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "\u003cquery1\u003e AND \u003cquery2\u003e"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
-								}
-							]
-						},
-						{
-							"Type": "NodeTableCell",
-							"Data": "td",
-							"Children": [
-								{
-									"Type": "NodeText",
-									"Data": "Matches if both query1 and query2 match"
-								}
-							]
-						}
-					]
-				},
-				{
-					"Type": "NodeTableRow",
-					"Data": "tr",
-					"Children": [
-						{
-							"Type": "NodeTableCell",
-							"Data": "td",
-							"Children": [
-								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "\u003cquery1\u003e OR \u003cquery2\u003e"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
-								}
-							]
-						},
-						{
-							"Type": "NodeTableCell",
-							"Data": "td",
-							"Children": [
-								{
-									"Type": "NodeText",
-									"Data": "Matches if either query1 or query2 match"
-								}
-							]
-						}
-					]
-				},
-				{
-					"Type": "NodeTableRow",
-					"Data": "tr",
-					"Children": [
-						{
-							"Type": "NodeTableCell",
-							"Data": "td",
-							"Children": [
-								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "\u003cquery1\u003e NOT \u003cquery2\u003e"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
-								}
-							]
-						},
-						{
-							"Type": "NodeTableCell",
-							"Data": "td",
-							"Children": [
-								{
-									"Type": "NodeText",
-									"Data": "Matches if query1 matches and query2 does not match"
-								}
-							]
-						}
-					]
-				}
-			]
-		},
-		{
-			"ID": "20220415232239-muzrygb",
-			"Type": "NodeParagraph",
-			"Properties": {
-				"id": "20220415232239-muzrygb",
-				"updated": "20220415232239"
-			},
-			"Children": [
-				{
-					"Type": "NodeText",
-					"Data": "Use parentheses "
-				},
-				{
-					"Type": "NodeCodeSpan",
-					"Data": "code",
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "()"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker"
-						}
-					]
-				},
-				{
-					"Type": "NodeText",
-					"Data": " to combine query priorities, for example:"
-				}
-			]
-		},
-		{
-			"ID": "20220415232239-3z0w5v1",
-			"Type": "NodeCodeBlock",
-			"IsFencedCodeBlock": true,
-			"Properties": {
-				"id": "20220415232239-3z0w5v1",
-				"updated": "20220502163630"
-			},
-			"Children": [
-				{
-					"Type": "NodeCodeBlockFenceOpenMarker",
-					"Data": "```"
-				},
-				{
-					"Type": "NodeCodeBlockFenceInfoMarker",
-					"CodeBlockInfo": "c3Fs"
-				},
-				{
-					"Type": "NodeCodeBlockCode",
-					"Data": "-- Matches documents that contain at least one instance of either \"one\" or \"two\", but do not contain any instances of token \"three\".\n'one OR two NOT three'\n\n-- Match all documents that contain the token \"two\" but not \"three\", or contain the token \"one\".\n'one OR (two NOT three)'\n"
-				},
-				{
-					"Type": "NodeCodeBlockFenceCloseMarker",
-					"Data": "```"
-				}
-			]
-		},
-		{
-			"ID": "20220415232239-sjz7nbl",
-			"Type": "NodeParagraph",
-			"Properties": {
-				"id": "20220415232239-sjz7nbl",
-				"updated": "20220415232239"
-			},
-			"Children": [
-				{
-					"Type": "NodeText",
-					"Data": "Multiple phrases separated by spaces use "
-				},
-				{
-					"Type": "NodeCodeSpan",
-					"Data": "code",
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "AND"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker"
-						}
-					]
-				},
-				{
-					"Type": "NodeText",
-					"Data": " by default, for example:"
-				}
-			]
-		},
-		{
-			"ID": "20220415232239-axj842d",
-			"Type": "NodeCodeBlock",
-			"IsFencedCodeBlock": true,
-			"Properties": {
-				"id": "20220415232239-axj842d",
-				"updated": "20220502163624"
-			},
-			"Children": [
-				{
-					"Type": "NodeCodeBlockFenceOpenMarker",
-					"Data": "```"
-				},
-				{
-					"Type": "NodeCodeBlockFenceInfoMarker",
-					"CodeBlockInfo": "c3Fs"
-				},
-				{
-					"Type": "NodeCodeBlockCode",
-					"Data": "'one two three'         -- 'one AND two AND three'\n'three \"one two\"'       -- 'three AND \"one two\"'\n'NEAR(one two) three'   -- 'NEAR(one two) AND three'\n'one OR two three'      -- 'one OR two AND three'\n\n'(one OR two) three'    -- Syntax error!\n'func(one two)'         -- Syntax error!\n"
-				},
-				{
-					"Type": "NodeCodeBlockFenceCloseMarker",
-					"Data": "```"
+					"Data": " if they can appear anywhere in the same block."
 				}
 			]
 		},
@@ -1329,12 +906,12 @@
 			"HeadingLevel": 2,
 			"Properties": {
 				"id": "20220415233433-mnuypxn",
-				"updated": "20220415234726"
+				"updated": "20261128161308"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "Technical implementation"
+					"Data": "Reference: SQL and FTS queries"
 				}
 			]
 		},
@@ -1351,30 +928,10 @@
 					"Data": "We implement global search through "
 				},
 				{
-					"Type": "NodeLink",
-					"Data": "span",
-					"Children": [
-						{
-							"Type": "NodeOpenBracket"
-						},
-						{
-							"Type": "NodeLinkText",
-							"Data": "SQLite FTS5"
-						},
-						{
-							"Type": "NodeCloseBracket"
-						},
-						{
-							"Type": "NodeOpenParen"
-						},
-						{
-							"Type": "NodeLinkDest",
-							"Data": "https://www.sqlite.org/fts5.html"
-						},
-						{
-							"Type": "NodeCloseParen"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "a",
+					"TextMarkAHref": "https://www.sqlite.org/fts5.html",
+					"TextMarkTextContent": "SQLite FTS5"
 				},
 				{
 					"Type": "NodeText",
@@ -1387,158 +944,53 @@
 			"Type": "NodeParagraph",
 			"Properties": {
 				"id": "20220415233433-63nplm9",
-				"updated": "20220415233534"
+				"updated": "20261024161058"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "The key part of the query statement generated by the system is roughly "
+					"Data": "The attribute options in "
 				},
 				{
-					"Type": "NodeCodeSpan",
-					"Data": "code",
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "MATCH '{content name alias memo}:\" + query"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker"
-						}
-					]
-				},
-				{
-					"Type": "NodeText",
-					"Data": ", "
-				},
-				{
-					"Type": "NodeCodeSpan",
-					"Data": "code",
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "query"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker"
-						}
-					]
-				},
-				{
-					"Type": "NodeText",
-					"Data": " is the user input part, for "
-				},
-				{
-					"Type": "NodeLink",
-					"Data": "span",
-					"Children": [
-						{
-							"Type": "NodeOpenBracket"
-						},
-						{
-							"Type": "NodeLinkText",
-							"Data": "column filter"
-						},
-						{
-							"Type": "NodeCloseBracket"
-						},
-						{
-							"Type": "NodeOpenParen"
-						},
-						{
-							"Type": "NodeLinkDest",
-							"Data": "https://www.sqlite.org/fts5 .html#fts5_column_filters"
-						},
-						{
-							"Type": "NodeCloseParen"
-						}
-					]
-				},
-				{
-					"Type": "NodeText",
-					"Data": " "
-				},
-				{
-					"Type": "NodeCodeSpan",
-					"Data": "code",
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "{content name alias memo}:"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker"
-						}
-					]
-				},
-				{
-					"Type": "NodeText",
-					"Data": " is generated by "
-				},
-				{
-					"Type": "NodeKbd",
-					"Data": "kbd",
-					"Children": [
-						{
-							"Type": "NodeKbdOpenMarker"
-						},
-						{
-							"Type": "NodeText",
-							"Data": "Settings"
-						},
-						{
-							"Type": "NodeKbdCloseMarker"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Settings"
 				},
 				{
 					"Type": "NodeText",
 					"Data": " - "
 				},
 				{
-					"Type": "NodeKbd",
-					"Data": "kbd",
-					"Children": [
-						{
-							"Type": "NodeKbdOpenMarker"
-						},
-						{
-							"Type": "NodeText",
-							"Data": "Search"
-						},
-						{
-							"Type": "NodeKbdCloseMarker"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Search"
 				},
 				{
 					"Type": "NodeText",
-					"Data": " - "
+					"Data": " determine which properties are searched. FTS5 column filters specify that scope: "
 				},
 				{
-					"Type": "NodeKbd",
-					"Data": "kbd",
-					"Children": [
-						{
-							"Type": "NodeKbdOpenMarker"
-						},
-						{
-							"Type": "NodeText",
-							"Data": "Attribute"
-						},
-						{
-							"Type": "NodeKbdCloseMarker"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "{content name alias memo}:foo"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " searches for "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "foo"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " in content, names, aliases, and memos. A complete SQL example is "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "SELECT * FROM blocks_fts WHERE blocks_fts MATCH '{content name alias memo}:foo'"
 				},
 				{
 					"Type": "NodeText",
@@ -1556,7 +1008,7 @@
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "After knowing these, we can implement the query embedding block through the query syntax, so that the query performance will be better:"
+					"Data": "This example searches the full-text index and embeds the matching block in the document."
 				}
 			]
 		},
@@ -1601,234 +1053,12 @@
 			]
 		},
 		{
-			"ID": "20220415233433-g35tpdb",
-			"Type": "NodeHeading",
-			"HeadingLevel": 3,
-			"Properties": {
-				"id": "20220415233433-g35tpdb",
-				"updated": "20220415233433"
-			},
-			"Children": [
-				{
-					"Type": "NodeText",
-					"Data": "Case Sensitive"
-				}
-			]
-		},
-		{
-			"ID": "20220415233433-sux85ge",
+			"ID": "20260613193430-9q9g9da",
 			"Type": "NodeParagraph",
 			"Properties": {
-				"id": "20220415233433-sux85ge",
-				"updated": "20220415233433"
-			},
-			"Children": [
-				{
-					"Type": "NodeText",
-					"Data": "If the "
-				},
-				{
-					"Type": "NodeKbd",
-					"Data": "kbd",
-					"Children": [
-						{
-							"Type": "NodeKbdOpenMarker"
-						},
-						{
-							"Type": "NodeText",
-							"Data": "Settings"
-						},
-						{
-							"Type": "NodeKbdCloseMarker"
-						}
-					]
-				},
-				{
-					"Type": "NodeText",
-					"Data": " - "
-				},
-				{
-					"Type": "NodeKbd",
-					"Data": "kbd",
-					"Children": [
-						{
-							"Type": "NodeKbdOpenMarker"
-						},
-						{
-							"Type": "NodeText",
-							"Data": "Search"
-						},
-						{
-							"Type": "NodeKbdCloseMarker"
-						}
-					]
-				},
-				{
-					"Type": "NodeText",
-					"Data": " - "
-				},
-				{
-					"Type": "NodeKbd",
-					"Data": "kbd",
-					"Children": [
-						{
-							"Type": "NodeKbdOpenMarker"
-						},
-						{
-							"Type": "NodeText",
-							"Data": "Case Sensitivity"
-						},
-						{
-							"Type": "NodeKbdCloseMarker"
-						}
-					]
-				},
-				{
-					"Type": "NodeText",
-					"Data": " option is enabled, the search will be case-sensitive. By default, this option is disabled, that is, insensitive upper and lower case."
-				}
-			]
-		},
-		{
-			"ID": "20220415233433-i4kcfj4",
-			"Type": "NodeParagraph",
-			"Properties": {
-				"id": "20220415233433-i4kcfj4",
-				"updated": "20220415233433"
-			},
-			"Children": [
-				{
-					"Type": "NodeText",
-					"Data": "Since the tokenizer is case-sensitive, we build two virtual tables to index separately:"
-				}
-			]
-		},
-		{
-			"ID": "20220415233433-f30zc20",
-			"Type": "NodeList",
-			"ListData": {},
-			"Properties": {
-				"id": "20220415233433-f30zc20",
-				"updated": "20220415233433"
-			},
-			"Children": [
-				{
-					"ID": "20220415233433-t271q5k",
-					"Type": "NodeListItem",
-					"ListData": {
-						"BulletChar": 42,
-						"Marker": "Kg=="
-					},
-					"Properties": {
-						"id": "20220415233433-t271q5k",
-						"updated": "20220415233433"
-					},
-					"Children": [
-						{
-							"ID": "20220415233433-90wb0ni",
-							"Type": "NodeParagraph",
-							"Properties": {
-								"id": "20220415233433-90wb0ni",
-								"updated": "20220415233433"
-							},
-							"Children": [
-								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "blocks_fts"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
-								},
-								{
-									"Type": "NodeText",
-									"Data": ": word segmentation by character"
-								}
-							]
-						}
-					]
-				},
-				{
-					"ID": "20220415233433-1tgbpan",
-					"Type": "NodeListItem",
-					"ListData": {
-						"BulletChar": 42,
-						"Marker": "Kg=="
-					},
-					"Properties": {
-						"id": "20220415233433-1tgbpan",
-						"updated": "20220415233433"
-					},
-					"Children": [
-						{
-							"ID": "20220415233433-dctynln",
-							"Type": "NodeParagraph",
-							"Properties": {
-								"id": "20220415233433-dctynln",
-								"updated": "20220415233433"
-							},
-							"Children": [
-								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "blocks_fts_case_insensitive"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
-								},
-								{
-									"Type": "NodeText",
-									"Data": ": Convert English letters to lowercase participles"
-								}
-							]
-						}
-					]
-				}
-			]
-		},
-		{
-			"ID": "20220415233433-tcac279",
-			"Type": "NodeParagraph",
-			"Properties": {
-				"id": "20220415233433-tcac279",
-				"updated": "20220415233433"
-			},
-			"Children": [
-				{
-					"Type": "NodeText",
-					"Data": "The disadvantage of this is that it increases disk space usage and reduces indexing performance, but there is currently no better solution, so it can only be done first. In addition, Unicode case folding and diacritics are not supported, only English letters are supported ignoring case."
-				}
-			]
-		},
-		{
-			"ID": "20220415233433-hexjxcl",
-			"Type": "NodeParagraph",
-			"Properties": {
-				"id": "20220415233433-hexjxcl",
-				"updated": "20220415233433"
-			},
-			"Children": [
-				{
-					"Type": "NodeText",
-					"Data": "If you have a better implementation, please let us know, thank you very much."
-				}
-			]
+				"id": "20260613193430-9q9g9da",
+				"updated": "20260613193430"
+			}
 		}
 	]
 }

@@ -1,0 +1,3286 @@
+{
+	"ID": "20261122113000-l7t5898",
+	"Spec": "2",
+	"Type": "NodeDocument",
+	"Properties": {
+		"icon": "1f4f8",
+		"id": "20261122113000-l7t5898",
+		"title": "Флеш-карточки",
+		"type": "doc",
+		"updated": "20261220100121"
+	},
+	"Children": [
+		{
+			"ID": "20261122113000-r80loua",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20261122113000-r80loua",
+				"updated": "20261201172039"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Обзор"
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-en2xr96",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-en2xr96",
+				"updated": "20261128140431"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "После превращения блока содержимого во флеш-карточку SiYuan использует алгоритм интервального повторения FSRS, планируя следующее повторение на основе вашей оценки при каждом повторении. Можно напрямую использовать содержимое заметок, не создавая отдельные карточки."
+				}
+			]
+		},
+		{
+			"ID": "20261201172039-ush69lm",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20261201172039-ush69lm",
+				"updated": "20261201172039"
+			},
+			"Children": [
+				{
+					"ID": "20261201172039-cyxw0n3",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20261201172039-cyxw0n3",
+						"updated": "20261201172039"
+					},
+					"Children": [
+						{
+							"ID": "20261201172039-qk7t4d3",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20261201172039-qk7t4d3",
+								"updated": "20261201172039"
+							},
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "block-ref",
+									"TextMarkBlockRefID": "20261128115453-8vm89jy",
+									"TextMarkBlockRefSubtype": "s",
+									"TextMarkTextContent": "Как скрыть ответ на изображении?"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20261201172039-dyzrggn",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20261201172039-dyzrggn",
+						"updated": "20261201172039"
+					},
+					"Children": [
+						{
+							"ID": "20261201172039-5vy8poc",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20261201172039-5vy8poc",
+								"updated": "20261201172039"
+							},
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "block-ref",
+									"TextMarkBlockRefID": "20261201155052-ldxdqpc",
+									"TextMarkBlockRefSubtype": "s",
+									"TextMarkTextContent": "Как отложить карточку до завтра?"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20261201172039-w62f7hb",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20261201172039-w62f7hb",
+						"updated": "20261201172039"
+					},
+					"Children": [
+						{
+							"ID": "20261201172039-789m2jg",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20261201172039-789m2jg",
+								"updated": "20261201172039"
+							},
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "block-ref",
+									"TextMarkBlockRefID": "20261128141000-ioezhe2",
+									"TextMarkBlockRefSubtype": "s",
+									"TextMarkTextContent": "Как исправить ответ и сохранить прогресс?"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20261128140431-ui2f1rp",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128140431-ui2f1rp",
+				"updated": "20261201172039"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Выполните первое повторение"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20261128140431-wkn7e72",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128140431-wkn7e72",
+				"updated": "20261128140431"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Откройте доступный для редактирования документ в обычном блокноте. Напишите в заголовке «Какова столица Китая?», а в абзаце под ним — «Пекин». По умолчанию заголовок станет вопросом, а текст под ним — ответом."
+				}
+			]
+		},
+		{
+			"ID": "20261128140431-acq3ayz",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128140431-acq3ayz",
+				"updated": "20261128140431"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Откройте меню значка этого заголовка и выберите "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Создание карточек"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Блочная карточка"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ". Жёлтая вертикальная линия рядом с исходным блоком означает, что карточка создана."
+				}
+			]
+		},
+		{
+			"ID": "20261128140431-82fdwhz",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128140431-82fdwhz",
+				"updated": "20261128165216"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "В меню документа выберите "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Флеш-карточка"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Повторить карточки этого документа"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ". Сначала попробуйте вспомнить ответ, затем откройте его и оцените, насколько хорошо вы его помнили."
+				}
+			]
+		},
+		{
+			"ID": "20261128140431-9jrcg4g",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128140431-9jrcg4g",
+				"updated": "20261201172039"
+			},
+			"Children": [
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20261128033010-riindy6",
+					"TextMarkBlockRefSubtype": "s",
+					"TextMarkTextContent": "Блоки, источники и флеш-карточки"
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-nk054fv",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20261122113000-nk054fv",
+				"updated": "20261215193433"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Способ использования"
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-930wh6j",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20261122113000-930wh6j",
+				"updated": "20261215193433"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Создание карточек"
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-d2vddz3",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-d2vddz3",
+				"updated": "20261122113000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "По умолчанию вопрос и ответ зависят от выбранного блока."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-s8unuw2",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20261122113000-s8unuw2",
+				"updated": "20261126195512"
+			},
+			"Children": [
+				{
+					"ID": "20261122113000-vz4mf51",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20261122113000-vz4mf51",
+						"updated": "20261122113000"
+					},
+					"Children": [
+						{
+							"ID": "20261122113000-6v6t40j",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20261122113000-6v6t40j",
+								"updated": "20261122113000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "Элемент "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "mark",
+									"TextMarkTextContent": "выделение"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " считается скрытым ответом. При создании карточки из всего документа выделение в его заголовке также становится пропуском"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20261122113000-3lsm83u",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20261122113000-3lsm83u",
+						"updated": "20261126195512"
+					},
+					"Children": [
+						{
+							"ID": "20261122113000-r7kwtfo",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20261122113000-r7kwtfo",
+								"updated": "20261126195512"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "В суперблоке первый дочерний блок — вопрос, остальные — ответ"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20261122113000-3zygh2x",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20261122113000-3zygh2x",
+						"updated": "20261126195512"
+					},
+					"Children": [
+						{
+							"ID": "20261122113000-avw8yur",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20261122113000-avw8yur",
+								"updated": "20261126195512"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "В списке или его элементе вложенные списки образуют ответ, а остальное содержимое — вопрос"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20261122113000-9a2x9g1",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20261122113000-9a2x9g1",
+						"updated": "20261126195512"
+					},
+					"Children": [
+						{
+							"ID": "20261122113000-qyki3dz",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20261122113000-qyki3dz",
+								"updated": "20261126195512"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "В блоке цитаты первый дочерний блок — вопрос, остальные — ответ"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20261122113000-9lfj6uu",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20261122113000-9lfj6uu",
+						"updated": "20261126195512"
+					},
+					"Children": [
+						{
+							"ID": "20261122113000-dp3ifwt",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20261122113000-dp3ifwt",
+								"updated": "20261126195512"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "В блоке подсказки заголовок — вопрос, содержимое — ответ"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20261122113000-znia4ia",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20261122113000-znia4ia",
+						"updated": "20261126195512"
+					},
+					"Children": [
+						{
+							"ID": "20261122113000-egf4kmy",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20261122113000-egf4kmy",
+								"updated": "20261126195512"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "В блоке заголовка сам заголовок — вопрос, а содержимое раздела — ответ"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-ggrc0oi",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-ggrc0oi",
+				"updated": "20261122113000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Вышеуказанные правила можно настроить в разделе "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Настройки"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Флеш-карточка"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-djy948g",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-djy948g",
+				"updated": "20261201105926"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Завершение создания карточки: выберите "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Создание карточек"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Блочная карточка"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " в меню значка блока. Рядом с исходным блоком появится жёлтая вертикальная линия. В системе источников карточек повторный выбор блочной карточки отключает источник, созданный быстрым способом. Следующее создание восстанавливает те же карточки, расписание и историю повторений. Созданные вручную источники того же блока сохраняются. При выборе нескольких блоков все быстрые источники отключаются, только если они активны. Иначе недостающие источники создаются или восстанавливаются. Если сделать блочную карточку из всего документа, при повторении его заголовок появится над текстом."
+				}
+			]
+		},
+		{
+			"ID": "20261215192049-okytf3j",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261215192049-okytf3j",
+				"updated": "20261215193433"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "В пустом абзаце введите "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "/"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " и выберите "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Многострочная карточка"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ". На мобильном устройстве можно также нажать "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "+"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " на панели клавиатуры и выбрать "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Многострочная карточка"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ". Напишите вопрос и введите первый пункт ответа под ним. Чтобы добавить следующий пункт, нажмите "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Enter"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " в конце последнего пункта или выберите "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Добавить пункт"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ". Ещё раз нажмите "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Enter"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " на пустой строке, чтобы вернуться к тексту заметки."
+				}
+			]
+		},
+		{
+			"ID": "20261215192049-4y11c6g",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261215192049-4y11c6g",
+				"updated": "20261215192049"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "По умолчанию пункты открываются по одному. После последнего пункта оцените карточку целиком. Нажмите значок карточки рядом с вопросом и откройте настройки источника, чтобы добавить существующий блок как пункт ответа, убрать пункт или изменить порядок показа. Исходные блоки останутся на месте, а история повторений сохранится."
+				}
+			]
+		},
+		{
+			"ID": "20261128115453-8vm89jy",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128115453-8vm89jy",
+				"updated": "20261201172039"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "В пустом абзаце введите "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "/"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ", выберите "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Скрытие областей изображения"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " и добавьте изображение: выберите файл, перетащите его или вставьте из буфера. Обведите рамкой подпись, которую хотите запомнить, и сохраните. При повторении попробуйте назвать её до открытия ответа."
+				}
+			]
+		},
+		{
+			"ID": "20261128115453-xdh66p1",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128115453-xdh66p1",
+				"updated": "20261202175101"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Нажмите значок флеш-карточки рядом с исходным блоком, чтобы просмотреть карточки, приостановить или возобновить повторение отдельной карточки либо открыть расширенные настройки источника. Команда «Приостановить» исключает карточку из повторения, пока вы не возобновите его вручную. Для источника вопросов и ответов можно также выбрать прямое, обратное или двустороннее направление. Чтобы создать расширенный источник из тех же блоков, выберите «Новый». Если в меню значка несколько источников, сначала выберите тот, блоки которого нужно использовать. Когда значки списка и первого абзаца совпадают по расположению, число на значке показывает количество представленных им блоков. В меню значка типы карточек с одинаковым номером относятся к одному блоку."
+				}
+			]
+		},
+		{
+			"ID": "20261128033010-riindy6",
+			"Type": "NodeHeading",
+			"HeadingLevel": 4,
+			"Properties": {
+				"id": "20261128033010-riindy6",
+				"updated": "20261201110352"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Блоки, источники и флеш-карточки"
+				}
+			]
+		},
+		{
+			"ID": "20261128033010-3bnea33",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128033010-3bnea33",
+				"updated": "20261128033010"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Допустим, вы сделали двусторонние карточки из блоков «Столица Китая» и «Пекин». Источник карточек хранит сведения о том, какие блоки использовать и как задавать вопрос. Здесь один источник создаёт две карточки, прямую и обратную. Изменения заметки отражаются в обеих, но у каждой свои оценки и прогресс. Те же блоки можно использовать и в других источниках."
+				}
+			]
+		},
+		{
+			"ID": "20261128033010-ewb0xrn",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128033010-ewb0xrn",
+				"updated": "20261128033010"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "В колоду входят отдельные карточки, а не их источники. Прямую карточку можно добавить в «Географию», обратную — в «Вспомнить вопрос по ответу», а обе — в «Подготовку к экзамену». У одной и той же карточки общий прогресс во всех колодах."
+				}
+			]
+		},
+		{
+			"ID": "20261128033010-x86au0l",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128033010-x86au0l",
+				"updated": "20261128033010"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Теги флеш-карточек не связаны с тегами заметок. Если добавить тег «Столицы» к источнику, его унаследуют обе карточки. Если добавить тег «Частая ошибка» только к обратной карточке, прямая не изменится. При фильтрации учитываются как унаследованные теги, так и теги, добавленные к отдельной карточке. Нажмите значок флеш-карточки рядом с исходным блоком и выберите «Теги источника карточек»."
+				}
+			]
+		},
+		{
+			"ID": "20261128033010-964odqm",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128033010-964odqm",
+				"updated": "20261201110352"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Предустановка отдельной карточки имеет приоритет над предустановкой источника. Если обе не заданы, встроенная карточка следует настройкам текущего документа основного блока, ближайшего настроенного родительского документа, блокнота или рабочего пространства. После перемещения новая предустановка применяется к следующей оценке; назначенные даты и история повторений не меняются. Колоды не назначают предустановки. Чтобы изменить предустановку источника, откройте меню значка карточки рядом с исходным блоком."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-wazw33q",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20261122113000-wazw33q",
+				"updated": "20261211131818"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Повторение"
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-i6cnlw0",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-i6cnlw0",
+				"updated": "20261122113000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Состав карточек зависит от того, откуда вы начинаете повторение."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-2c7lwa6",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20261122113000-2c7lwa6",
+				"updated": "20261211131818"
+			},
+			"Children": [
+				{
+					"ID": "20261122113000-vmzvfk8",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20261122113000-vmzvfk8",
+						"updated": "20261128165439"
+					},
+					"Children": [
+						{
+							"ID": "20261122113000-l815x0l",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20261122113000-l815x0l",
+								"updated": "20261128165216"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "В дереве документов щёлкните по документу правой кнопкой мыши и выберите "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "Флеш-карточка"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "Повторить карточки этого документа"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20261122113000-lql333y",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20261122113000-lql333y",
+						"updated": "20261211131818"
+					},
+					"Children": [
+						{
+							"ID": "20261122113000-zp6djto",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20261122113000-zp6djto",
+								"updated": "20261211131818"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "В меню документа выберите "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "Флеш-карточка"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "Настраиваемое повторение"
+								},
+								{
+									"Type": "NodeText",
+									"Data": ", чтобы задать начальный порядок карточек. SiYuan запоминает последний подтверждённый порядок отдельно для обычного и закрепляющего повторения. При обычном повторении карточки, которые вы уже изучали в этом сеансе, снова получают приоритет, когда наступает срок их повторения. Отключите "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "Включить блоки дочерних документов"
+								},
+								{
+									"Type": "NodeText",
+									"Data": ", чтобы повторять карточки только этого документа"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20261122113000-6baz2qb",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20261122113000-6baz2qb",
+						"updated": "20261128165439"
+					},
+					"Children": [
+						{
+							"ID": "20261122113000-2oxcd02",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20261122113000-2oxcd02",
+								"updated": "20261128165216"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "Щёлкните правой кнопкой мыши по блокноту и выберите "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "Флеш-карточка"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "Повторить карточки этого блокнота"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20261122113000-hr93i8j",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20261122113000-hr93i8j",
+						"updated": "20261211131818"
+					},
+					"Children": [
+						{
+							"ID": "20261122113000-743ju3v",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20261122113000-743ju3v",
+								"updated": "20261211131818"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "В главном меню выберите "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "Флеш-карточка"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "Повторить предпочтительную колоду"
+								},
+								{
+									"Type": "NodeText",
+									"Data": ", чтобы начать новое повторение"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20261204000000-m5q3b7n",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261204000000-m5q3b7n",
+				"updated": "20261204000000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "На компьютере откройте "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Настройки"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Карта клавиш"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Редактор"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Общее"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " и назначьте сочетание для команды «Повторить карточки документа и его вложенных документов». Оно работает в редакторе и для выбранного документа в дереве документов."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-jbfjvln",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-jbfjvln",
+				"updated": "20261204223723"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "После входа в режим повторения интерфейс поочерёдно показывает карточки. При повторении или предварительном просмотре обычной карточки нажмите на название вкладки, чтобы переключить её содержимое. При повторении блочной карточки или просмотре сохранённой карточки отображаются результаты встроенных SQL-запросов. Сначала отображается сторона вопроса; нажмите «Показать ответ» или клавишу "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Пробел"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " / "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Enter"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ", чтобы открыть сторону ответа. В обычном режиме выберите оценку в зависимости от степени усвоения:"
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-6y99wxg",
+			"Type": "NodeTable",
+			"TableAligns": [
+				0,
+				0,
+				0
+			],
+			"Properties": {
+				"colgroup": "||",
+				"id": "20261122113000-6y99wxg",
+				"updated": "20261122113000"
+			},
+			"Children": [
+				{
+					"Type": "NodeTableHead",
+					"Data": "thead",
+					"Children": [
+						{
+							"Type": "NodeTableRow",
+							"Data": "tr",
+							"Children": [
+								{
+									"Type": "NodeTableCell",
+									"Data": "th",
+									"Children": [
+										{
+											"Type": "NodeText",
+											"Data": "Оценка"
+										}
+									]
+								},
+								{
+									"Type": "NodeTableCell",
+									"Data": "th",
+									"Children": [
+										{
+											"Type": "NodeText",
+											"Data": "Горячая клавиша"
+										}
+									]
+								},
+								{
+									"Type": "NodeTableCell",
+									"Data": "th",
+									"Children": [
+										{
+											"Type": "NodeText",
+											"Data": "Описание"
+										}
+									]
+								}
+							]
+						}
+					]
+				},
+				{
+					"Type": "NodeTableRow",
+					"Data": "tr",
+					"Children": [
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "Снова"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "1"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​ / "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "j"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​ / "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "a"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "Полностью забыто, нужно выучить заново"
+								}
+							]
+						}
+					]
+				},
+				{
+					"Type": "NodeTableRow",
+					"Data": "tr",
+					"Children": [
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "Трудно"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "2"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​ / "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "k"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​ / "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "s"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "Удалось вспомнить, но с большим трудом"
+								}
+							]
+						}
+					]
+				},
+				{
+					"Type": "NodeTableRow",
+					"Data": "tr",
+					"Children": [
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "Хорошо"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "3"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​ / "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "l"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​ / "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "d"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "Удалось правильно вспомнить"
+								}
+							]
+						}
+					]
+				},
+				{
+					"Type": "NodeTableRow",
+					"Data": "tr",
+					"Children": [
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "Легко"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "4"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​ / "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": ";"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​ / "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "f"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "Удалось вспомнить очень легко"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-ga6wkmn",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-ga6wkmn",
+				"updated": "20261128173559"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "После показа ответа "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Пробел"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " и "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Enter"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " активируют кнопку в фокусе. Если фокус на карточке, они выставляют оценку «Хорошо». Оценка напрямую влияет на интервал повторения карточки: высокая оценка увеличивает время до следующего повторения, а низкая — сокращает. Система использует алгоритм FSRS для автоматической оптимизации расписания повторений на основе истории оценок. В обычном режиме каждая кнопка оценки показывает примерный интервал до следующего повторения."
+				}
+			]
+		},
+		{
+			"ID": "20261205120000-585f9ba",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261205120000-585f9ba",
+				"updated": "20261205120000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "В закрепляющем повторении две оценки. «Снова» ("
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "1"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " / "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "J"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " / "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "A"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ") возвращает карточку дальше в очередь текущего сеанса, а «Хорошо» ("
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "3"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " / "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "L"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " / "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "D"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ") завершает её повторение. Сочетания для оценок «Трудно» и «Легко» отключены. Расписание FSRS и приостановка карточки сохраняются."
+				}
+			]
+		},
+		{
+			"ID": "20261205120000-1284635",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261205120000-1284635",
+				"updated": "20261205120000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "При закрепляющем повторении загружается до 500 подходящих карточек. При превышении лимита показано, сколько карточек загрузилось и сколько их всего."
+				}
+			]
+		},
+		{
+			"ID": "20261205120000-9786805",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261205120000-9786805",
+				"updated": "20261205120000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Если в обычном повторении остались только карточки краткосрочного обучения, по умолчанию идёт обратный отсчёт. Во время ожидания можно открыть "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Ждут редактирования"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " или "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Снова потренировать трудные карточки"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ", если такие карточки есть. Кнопка "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Учить досрочно"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " позволяет ответить на карточку краткосрочного обучения из текущего сеанса. Расписание обновляется по времени фактического ответа."
+				}
+			]
+		},
+		{
+			"ID": "20261128173559-bzxll8u",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128173559-bzxll8u",
+				"updated": "20261211131818"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Счётчики показывают новые и старые карточки по их состоянию в начале сеанса. Чтобы увидеть подробности, наведите указатель на счётчик на компьютере или коснитесь его на телефоне."
+				}
+			]
+		},
+		{
+			"ID": "20261128141000-ioezhe2",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128141000-ioezhe2",
+				"updated": "20261201172039"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Если во время повторения заметили ошибку в ответе, нажмите кнопку с карандашом ( "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Редактировать"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "), исправьте исходную заметку и сохраните изменения. На той же карточке появится исправленный ответ, а история повторений сохранится. Поле ответа на карточке предназначено для ответа во время повторения."
+				}
+			]
+		},
+		{
+			"ID": "20261201172039-o25sjxg",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261201172039-o25sjxg",
+				"updated": "20261203143242"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "После показа всех ответов на карточке с одним исходным блоком или пропусками в одном абзаце можно изменить текст прямо на карточке и нажать "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Продолжить просмотр"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " для сохранения. Если блоков несколько, нажмите карандаш для общей правки или дважды нажмите один блок для отдельной правки."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-c5rbbso",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-c5rbbso",
+				"updated": "20261211131818"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "На телефоне коснитесь пути к блоку, чтобы увидеть источник карточки. Если во время повторения сохранить правку не удалось, карточка и черновик останутся на экране. Когда связь восстановится, повторите действие."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-8r7pf9p",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20261122113000-8r7pf9p",
+				"updated": "20261211132203"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Настройки"
+				}
+			]
+		},
+		{
+			"ID": "20261206093000-bz5n3p4",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261206093000-bz5n3p4",
+				"updated": "20261206093000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Откройте "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Настройки"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Флеш-карточка"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Повторение"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Предустановка расписания"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ", чтобы настроить целевое запоминание, дневные лимиты и параметры FSRS. Колоды с одной предустановкой делят дневную квоту. При значении 0 карточки этого типа сегодня не выделяются. Лимиты колоды действуют на один сеанс, а типовые лимиты сеанса применяются вне колоды и при создании колоды. Встроенную предустановку можно редактировать. В новых предустановках лимиты новых карточек и повторений по умолчанию независимы. Чтобы сначала повторять старые карточки, включите учёт новых карточек в дневном лимите повторений. Например, если из 40 мест 30 заняты повторениями, остаётся место максимум для 10 новых карточек. Дневной лимит новых карточек также действует. В старых версиях лимиты остаются независимыми. Восстановленные веса применяются при сохранении."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-bkbhonx",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-bkbhonx",
+				"updated": "20261126195512"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "В разделе "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Настройки"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Флеш-карточка"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " задайте "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "strong",
+					"TextMarkTextContent": "лимит новых карточек за сеанс по умолчанию"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " и "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "strong",
+					"TextMarkTextContent": "лимит карточек на повторение за сеанс по умолчанию"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ". Чтобы изменить их для конкретного документа, добавьте его блоку следующие пользовательские атрибуты."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-hvhzgvc",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20261122113000-hvhzgvc",
+				"updated": "20261122113000"
+			},
+			"Children": [
+				{
+					"ID": "20261122113000-nqrx80u",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20261122113000-nqrx80u",
+						"updated": "20261122113000"
+					},
+					"Children": [
+						{
+							"ID": "20261122113000-hekv39n",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20261122113000-hekv39n",
+								"updated": "20261122113000"
+							},
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "riff-new-card-limit"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " ограничивает число новых карточек за сеанс"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20261122113000-snq9l9h",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20261122113000-snq9l9h",
+						"updated": "20261122113000"
+					},
+					"Children": [
+						{
+							"ID": "20261122113000-9tod7nd",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20261122113000-9tod7nd",
+								"updated": "20261122113000"
+							},
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "riff-review-card-limit"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " ограничивает число карточек на повторение за сеанс"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-667evo8",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-667evo8",
+				"updated": "20261211132203"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Действует лимит документа, из которого вы начали повторение. Например, если у родительского документа лимит 5, а у дочернего — 10, при запуске из родительского действует лимит 5."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-4iww2ho",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20261122113000-4iww2ho",
+				"updated": "20261128165439"
+			},
+			"Children": [
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "tag",
+					"TextMarkTextContent": "Примечание"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "​"
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-gib0tr4",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20261122113000-gib0tr4",
+				"updated": "20261128165439"
+			},
+			"Children": [
+				{
+					"ID": "20261122113000-d7wfjwx",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20261122113000-d7wfjwx",
+						"updated": "20261126195512"
+					},
+					"Children": [
+						{
+							"ID": "20261122113000-rkr2511",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20261122113000-rkr2511",
+								"updated": "20261126195512"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "После удаления блока содержимого (или изменения его ID) соответствующая флеш-карточка становится недействительной"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20261122113000-tvrc9w3",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20261122113000-tvrc9w3",
+						"updated": "20261128165439"
+					},
+					"Children": [
+						{
+							"ID": "20261122113000-v7q253i",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20261122113000-v7q253i",
+								"updated": "20261212110700"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "Карточки можно добавить сразу в несколько колод или удалить из них. Выбранные колоды, скрытые при поиске, учитываются в счётчике и тоже участвуют в операции. Чтобы следовать правилам колоды, выберите только одну колоду. Это действие сбрасывает ручное включение и исключение и применяет фильтры колоды. Если фильтров нет, карточки выходят из колоды. Сами карточки, расписание и история сохраняются. Новую колоду можно создать прямо в окне выбора колоды. После сохранения она будет выбрана автоматически. Подтвердите добавление выбранных карточек. Одна карточка может входить в несколько колод с общими расписанием и историей. Удаление колоды не удаляет её карточки и историю повторений"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20261128165216-rts8de6",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128165216-rts8de6",
+				"updated": "20261211131818"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "AnkiConnect"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20261130171500-0b63a55",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261130171500-0b63a55",
+				"updated": "20261211131818"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "В управлении карточками можно переключаться между таблицей и карточками. Включите показ ответов, чтобы видеть их краткий текст. Фильтры доступны по колоде, тегу, флагу и состоянию повторения. На компьютере управление можно открыть в новой вкладке."
+				}
+			]
+		},
+		{
+			"ID": "20261130171500-1b83f0e",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261130171500-1b83f0e",
+				"updated": "20261130171500"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "В статистике можно выбрать активные карточки, отдельную колоду или всю историю повторений, включая удалённые карточки. На графике добавленных карточек используется дата создания. Диапазон дат применяется к календарю повторений и сохранению памяти. Периоды для динамики обучения и прогноза настраиваются отдельно."
+				}
+			]
+		},
+		{
+			"ID": "20261128165216-dliqobe",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128165216-dliqobe",
+				"updated": "20261128165216"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Включите интерфейс в "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Настройки"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Флеш-карточка"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "AnkiConnect"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " и выберите открытый обычный блокнот для хранения полей карточек. Созданные клиентом колоды отображаются в SiYuan как колоды. Зашифрованные блокноты не поддерживаются."
+				}
+			]
+		},
+		{
+			"ID": "20261128165216-bka04gt",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128165216-bka04gt",
+				"updated": "20261128165216"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "В Aictionary или другом клиенте укажите полный адрес API: http://127.0.0.1:6806/api/flashcard/ankiConnect, заменив узел и порт для своей среды. Модель Basic использует поля Front и Back; поддерживаются также Basic (and reversed card), Cloze и импортированные модели Anki с сохранёнными шаблонами."
+				}
+			]
+		},
+		{
+			"ID": "20261128165216-l3j7nv3",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128165216-l3j7nv3",
+				"updated": "20261128165216"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Передайте токен API SiYuan в "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "key"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ", заголовке "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "Authorization"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " или параметре "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "token"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " в адресе. Разрешайте доступ без ключа только доверенным приложениям на этом компьютере. Для удалённых клиентов и межсайтовых запросов браузера авторизация обязательна."
+				}
+			]
+		},
+		{
+			"ID": "20261128165216-hmjmp1h",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128165216-hmjmp1h",
+				"updated": "20261202200234"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Можно искать модели и колоды, создавать колоды, проверять дубликаты, добавлять сразу несколько заметок, сохранять медиа и обновлять поля. При обновлении сохраняются карточки и история повторений. Для поиска сочетайте текст, поля, "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "deck"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ", "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "note"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ", "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "tag"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " и "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "nid"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ". Порядок полей задаёт модель. При повторении используются шаблоны обеих сторон карточки. HTML преобразуется в блоки без скриптов и пользовательских стилей. Медиа передавайте в виде данных Base64 или HTTP-адреса. Локальные пути, синхронизация AnkiWeb и управление повторениями в Anki не поддерживаются."
+				}
+			]
+		},
+		{
+			"ID": "20261128140431-z4a2opb",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128140431-z4a2opb",
+				"updated": "20261218100545"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Справочная информация"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20261128142554-ni644cu",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128142554-ni644cu",
+				"updated": "20261201172039"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Справка по созданию карточек"
+				}
+			],
+			"HeadingLevel": 3
+		},
+		{
+			"ID": "20261128140431-pwmuktq",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128140431-pwmuktq",
+				"updated": "20261128165216"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "В меню значка блока или заголовка документа откройте "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Создание карточек"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " и выберите тип карточки. Для карточки с вопросом и ответом выделите не менее двух блоков. Для управления готовой карточкой используйте значок "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Источник карточки"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " рядом с исходным блоком."
+				}
+			]
+		},
+		{
+			"ID": "20261201172039-rq1ucai",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261201172039-rq1ucai",
+				"updated": "20261201172039"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Выберите маску, чтобы добавить ответ для самопроверки. Через "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Связать блок"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " можно выбрать пояснение из текущего документа или найти его в обычном блокноте. Открыв маску, можно сверить ответ, прочитать пояснение или перейти к оригиналу. Оцените карточку после открытия последней маски."
+				}
+			]
+		},
+		{
+			"ID": "20261128140431-1704rvc",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128140431-1704rvc",
+				"updated": "20261128142554"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Откройте редактор из панели или меню изображения, чтобы продолжить работу с существующими масками. Если с одним изображением связано несколько источников, выберите нужный. Наведите указатель на изображение или переведите фокус на его панель, чтобы увидеть контуры масок в документе. На сенсорном экране нажмите значок источника и выберите «Показать маски изображения»."
+				}
+			]
+		},
+		{
+			"ID": "20261128140431-f14xl1q",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128140431-f14xl1q",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Нарисуйте маску поверх области, которую нужно скрыть. По умолчанию это прямоугольник. Можно также выбрать эллипс или многоугольник. Чтобы начать рисовать внутри другой маски, удерживайте Alt (Option в macOS)."
+				}
+			]
+		},
+		{
+			"ID": "20261201155052-vbwabd2",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261201155052-vbwabd2",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Для работы с несколькими масками обведите их инструментом выделения, отметьте флажками или выберите по одной с нажатой Shift. На панели рядом с маской можно объединить, разделить или удалить маски и задать область повторения. Число на маске обозначает группу. При последовательном раскрытии группе ставят одну оценку после последнего шага. Пунктир обозначает приостановленную группу. Возобновите её на панели или в настройках и сохраните изменения."
+				}
+			]
+		},
+		{
+			"ID": "20261201155052-q0ihuh2",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261201155052-q0ihuh2",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Когда холст в фокусе, V включает выделение, R — прямоугольник, O — эллипс, P — многоугольник. Удерживайте пробел для перемещения по холсту. Ctrl+A (Command+A в macOS) выделяет все маски. Esc сначала отменяет рисование или выделение."
+				}
+			]
+		},
+		{
+			"ID": "20261201155052-2sdicyz",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261201155052-2sdicyz",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Если настроено локальное распознавание текста (OCR), из найденных надписей можно создать маски и заполнить ими ответы. Чтобы обновить исходное изображение, выберите замену изображения и сохраните изменения. Маски и история повторений сохранятся."
+				}
+			]
+		},
+		{
+			"ID": "20261128140431-eabvw09",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128140431-eabvw09",
+				"updated": "20261128142554"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Подсказка выбранной маски отображается на стороне вопроса. Задайте область повторения вокруг всех масок группы, чтобы ограничить ею повторение и увеличение. «Показать изображение целиком» снимает ограничение. Параметр «Скрывать другие маски при повторении» управляет видимостью других областей в качестве подсказок. Выбор, сохранённый при создании нового источника изображения, применяется при следующем создании."
+				}
+			]
+		},
+		{
+			"ID": "20261128140431-pyzu3r6",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128140431-pyzu3r6",
+				"updated": "20261204105418"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Выделите текст и выберите групповые пропуски. Если в абзаце не больше одного источника с активными карточками с пропусками, новая группа создаётся сразу. Если таких источников несколько, выберите нужный. Если выделение, которое используется в источнике, удалено из текста, проверьте оставшиеся выделения и новую группу в редакторе карточки перед сохранением. Можно использовать уже выделенный цветом текст. В уведомлении доступны отмена и настройка. Если вы скрываете целые блоки, снимите все флажки групп у блока, который должен оставаться видимым. Оставьте хотя бы один блок в группе."
+				}
+			]
+		},
+		{
+			"ID": "20261204105418-1810458",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261204105418-1810458",
+				"updated": "20261204105418"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "На компьютере выделите текст и нажмите Alt+Z (Option+Z в macOS), чтобы создать сгруппированные пропуски. Сочетание меняется в разделе "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Настройки"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Карта клавиш"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Редактор"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "элемент"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Сгруппированные пропуски"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "."
+				}
+			]
+		},
+		{
+			"ID": "20261204105418-b3d568a",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261204105418-b3d568a",
+				"updated": "20261204105418"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Карточки из слеш-меню создаются со стандартными настройками. В вопросах с выбором по умолчанию верен первый вариант. Изменить его можно через настройку в уведомлении. Отмена удаляет новый источник и отменяет нетронутые заготовки или разбиение, сохраняя отредактированный текст."
+				}
+			]
+		},
+		{
+			"ID": "20261128142554-kr0w2sz",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128142554-kr0w2sz",
+				"updated": "20261204121414"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Создание карточек на мобильном устройстве"
+				}
+			],
+			"HeadingLevel": 3
+		},
+		{
+			"ID": "20261128140431-m7k8vx9",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128140431-m7k8vx9",
+				"updated": "20261128142554"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "В настройках мобильной панели включите "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Создание карточек"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " в разделе "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Текст не выделен"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ". В редактируемом тексте обычного блокнота эта кнопка открывает меню типов карточек для блока под курсором. В зашифрованном блокноте кнопка недоступна."
+				}
+			]
+		},
+		{
+			"ID": "20261128142554-hx98kn8",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128142554-hx98kn8",
+				"updated": "20261218100545"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Действия во время повторения"
+				}
+			],
+			"HeadingLevel": 3
+		},
+		{
+			"ID": "20261128100000-outlnru",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128100000-outlnru",
+				"updated": "20261128144608"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Чтобы увидеть место карточки в документе, откройте панель структуры сочетанием клавиш или через меню дополнительных действий на телефоне и в окне повторения. Видимые заголовки ведут к нужному месту в карточке, остальные открывают исходный документ. Скрытые заголовки заменены номерами. Эта возможность доступна в окнах с панелью структуры."
+				}
+			]
+		},
+		{
+			"ID": "20261128173559-otd317u",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128173559-otd317u",
+				"updated": "20261211131818"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Кнопка отмены отменяет оценки текущего сеанса, начиная с последней. Двойной щелчок увеличивает обычное изображение на карточке."
+				}
+			]
+		},
+		{
+			"ID": "20261128173559-37swqat",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128173559-37swqat",
+				"updated": "20261128173559"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "При запуске усиленного повторения из одной колоды, нескольких колод или управления карточками можно включить приостановленные, скрытые до завтра или отложенные карточки."
+				}
+			]
+		},
+		{
+			"ID": "20261128173559-gs0sebg",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128173559-gs0sebg",
+				"updated": "20261220100121"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Во время повторения можно поставить флаг, добавить тег или отметить карточку для правки. В меню дополнительных действий можно посмотреть очередь сеанса или обработать карточки одного источника. Такие действия затрагивают и другие колоды. Перед подтверждением проверьте число карточек. На компьютере сочетания клавиш указаны в подсказках и меню. Кнопка озвучивания читает текущую карточку. В разделе "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Настройки"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Карта клавиш"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Общее"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " можно назначить сочетания клавиш, чтобы скрыть текущую карточку до завтра, приостановить её повторение, сбросить или удалить её. Сброс и удаление требуют подтверждения."
+				}
+			]
+		},
+		{
+			"ID": "20261218100545-9lqprrr",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261218100545-9lqprrr",
+				"updated": "20261218100545"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Нажмите «Колода» рядом со счётчиком повторений. Установите или снимите флажки рядом с названиями колод и подтвердите изменения. Чтобы снова применить правила колоды, нажмите круговые стрелки справа от её названия. Если текущая карточка больше не входит в выборку сеанса, вы перейдёте к следующей карточке без оценки текущей."
+				}
+			]
+		},
+		{
+			"ID": "20261211131818-j43w140",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261211131818-j43w140",
+				"updated": "20261211131818"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Чтобы исправить отмеченную карточку, откройте исходный текст из списка ожидающих правки. Завершите правку, чтобы снять отметку. Чтобы ответить позже в том же сеансе, переместите карточку в конец очереди. Срок повторения сохранится."
+				}
+			]
+		},
+		{
+			"ID": "20261128140431-fd7znto",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128140431-fd7znto",
+				"updated": "20261201111234"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "«Открыть другие области» показывает лишь остальные группы. Текущую группу откройте пробелом и оцените цифровой клавишей. На компьютере прокручивайте с зажатой "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Ctrl"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " (на macOS — "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Command"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ") для изменения масштаба. Клавиша "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Esc"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " закрывает полноэкранный режим и сбрасывает масштаб."
+				}
+			]
+		},
+		{
+			"ID": "20261128140431-3k7xvdo",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128140431-3k7xvdo",
+				"updated": "20261128142554"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Панель повторения переключает сеанс между диалогом, вкладкой и разделённым представлением. Настольное приложение также поддерживает перенос текущего повторения в отдельное окно."
+				}
+			]
+		},
+		{
+			"ID": "20261128142554-koik8ux",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128142554-koik8ux",
+				"updated": "20261211132321"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Управление и область действия"
+				}
+			],
+			"HeadingLevel": 3
+		},
+		{
+			"ID": "20261128173559-t9szcnr",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128173559-t9szcnr",
+				"updated": "20261128173559"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Через меню блока можно повторять карточки этого блока и его потомков или управлять ими. У заголовка область охватывает весь раздел. На компьютере нажмите Alt+F (⌥F в macOS), чтобы начать обычное повторение карточек блока в фокусе и его потомков. В обычном виде сочетание запускает повторение всего документа. В управлении карточками есть быстрые фильтры по состоянию."
+				}
+			]
+		},
+		{
+			"ID": "20261128173559-l93lgm9",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128173559-l93lgm9",
+				"updated": "20261128173559"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "В широком окне щёлкните заголовок карточки, чтобы увидеть её исходный блок справа. Внизу области исходного блока можно приостановить или возобновить повторение. Кнопка просмотра в строке открывает предпросмотр карточки."
+				}
+			]
+		},
+		{
+			"ID": "20261128165216-3v69kbh",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128165216-3v69kbh",
+				"updated": "20261211131818"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "В разделе «Флеш-карточки» главного меню можно повторить предпочтительную колоду или все карточки, а также продолжить прошлый сеанс. Кнопка в нижней панели телефона прежде всего возобновляет незавершённый сеанс, затем открывает предпочтительную колоду. Если такой колоды нет, доступна вся библиотека."
+				}
+			]
+		},
+		{
+			"ID": "20261211131818-li3jf0d",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261211131818-li3jf0d",
+				"updated": "20261211131818"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "В главном меню также доступны колоды, пресеты расписания, статистика и импорт Anki. Можно импортировать колоды .apkg с медиафайлами в новых и старых форматах Anki. Выберите один или несколько файлов либо папку, если устройство это поддерживает. В папке будут найдены и файлы .apkg из подпапок. Проверьте данные перед импортом и выберите открытый незашифрованный блокнот. При пакетном импорте сохраняются карточки из других пакетов той же коллекции. Родительский документ получает имя файла пакета без расширения. Все заметки размещаются в пронумерованных дочерних документах, до 100 заметок в каждом. Перед очисткой запустите проверку недействительных карточек, чтобы отличить закрытые блокноты от действительно отсутствующих источников."
+				}
+			]
+		},
+		{
+			"ID": "20261211132321-swdo9gl",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261211132321-swdo9gl",
+				"updated": "20261211132321"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "При удалении источника все его карточки исключаются из повторения. Перед подтверждением проверьте, какие карточки будут затронуты. При восстановлении источника вернутся прежние история и расписание."
+				}
+			]
+		},
+		{
+			"ID": "20261208100000-e39c43a",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261208100000-e39c43a",
+				"updated": "20261208100000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Выберите в главном меню "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Флеш-карточка"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Управление карточками"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " или найдите эту команду в палитре команд. Сочетание клавиш можно назначить в разделе "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Настройки"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Карта клавиш"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Общее"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Управление карточками"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ". По умолчанию сочетание не задано. В окне управления карточками откройте настройки рядом с заголовком "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Колода"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ", чтобы открыть управление колодами. Стрелками вверх и вниз рядом с колодой можно изменить порядок отображения колод. Он сохраняется только на этом устройстве и не влияет на расписание повторений. Если у колоды есть конфликт, нажмите "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Конфликт"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " рядом с ней и выберите версию, которую хотите сохранить."
+				}
+			]
+		},
+		{
+			"ID": "20261205120156-7icwtmo",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261205120156-7icwtmo",
+				"updated": "20261211131818"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "На мобильном устройстве в главном меню выберите "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Флеш-карточка"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Выбрать колоду"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ", чтобы повторять одну или несколько колод вместе. В меню блокнота команда "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Настраиваемое повторение"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " позволяет выбрать режим. Для блока можно отключить "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Включить дочерние блоки"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ", чтобы сузить диапазон. Если срок повторения не наступил, но есть карточки для закрепления, команда "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Закрепить текущий диапазон"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " сохраняет диапазон и текущий экран."
+				}
+			]
+		},
+		{
+			"ID": "20261128140431-1n4j85s",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128140431-1n4j85s",
+				"updated": "20261212110700"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Рядом с колодой указано общее число карточек. Счётчики состояний, флагов и тегов учитывают уже загруженные результаты. Знак ≥ означает, что есть ещё результаты. Отключите группировку по источникам для сортировки по дате создания, приоритету или данным повторения. Удалённые карточки можно найти через фильтр по состоянию генерации."
+				}
+			]
+		},
+		{
+			"ID": "20261128165216-ame0f96",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128165216-ame0f96",
+				"updated": "20261211131818"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Если колода не выбрана, текущие фильтры можно сохранить как колоду. Условие «Ни один» исключает карточки с любым из выбранных тегов. В результат могут попасть карточки без тегов. Теги можно менять в настройках боковой панели. Перед удалением проверьте затронутые карточки, дочерние теги и использующие тег динамические колоды."
+				}
+			]
+		},
+		{
+			"ID": "20261211131818-i7zxety",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261211131818-i7zxety",
+				"updated": "20261211132321"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Для блочной карточки или карточки с пропусками, которая ссылается на один абзац или заголовок с выделениями, выберите в меню источника "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Изменить режим повторения выделений"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ". Можно использовать одну карточку для всех выделений или отдельную карточку для каждого. Перед подтверждением проверьте, какие карточки сохранятся, появятся или будут отключены. При возврате к прежнему режиму карточки, которые по-прежнему соответствуют исходным вопросам, получат прежнее расписание и историю. Карточки с последовательными пропусками выбираются как отдельный тип при расширенном создании."
+				}
+			]
+		},
+		{
+			"ID": "20261211110000-a0280f4",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261211110000-a0280f4",
+				"updated": "20261211110000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "В управлении карточками откройте "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Фильтр"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Тег"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ", чтобы найти теги по имени или пути. При изменении поискового запроса выбранные теги сохраняются."
+				}
+			]
+		},
+		{
+			"ID": "20261128140431-89ambrw",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128140431-89ambrw",
+				"updated": "20261128165216"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "В меню карточек документа откройте управление карточками текущего документа. На панели управления можно включить карточки дочерних документов. Настройки текущего документа остаются доступны. Меню документа также позволяет повторять карточки и смотреть статистику вместе с дочерними документами. В меню блокнота доступны повторение, выбор режима, управление, статистика и настройки всего блокнота."
+				}
+			]
+		},
+		{
+			"ID": "20261128165216-7y0r1xr",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128165216-7y0r1xr",
+				"updated": "20261211131818"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Выбор и групповые действия"
+				}
+			],
+			"HeadingLevel": 3
+		},
+		{
+			"ID": "20261128165216-6g8szgj",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128165216-6g8szgj",
+				"updated": "20261203111349"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Сначала выберите загруженные карточки. Если есть другие результаты, нажмите "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Выбрать все подходящие карточки"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ". При смене фильтра или сортировки выбор сбрасывается. Групповые действия доступны в меню управления на панели. На компьютере щелчок правой кнопкой по выбранной карточке открывает групповое меню, а по невыбранной открывает меню этой карточки. Карточки с конфликтами пропускаются. Перед сбросом или удалением проверьте количество карточек. В настольном приложении удерживайте "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Shift"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " и щёлкните другую загруженную карточку, чтобы выделить диапазон между двумя карточками."
+				}
+			]
+		},
+		{
+			"ID": "20261206150000-8986f5b",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261206150000-8986f5b",
+				"updated": "20261206150000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "В меню блока можно управлять карточками блока и его потомков. Чтобы сузить область, отключите включение дочерних блоков. При выборе нескольких блоков управление и удаление охватывают выбранные блоки. Удаление требует подтверждения. В меню значка карточек можно открыть управление для одного источника или для всех источников этого значка."
+				}
+			]
+		},
+		{
+			"ID": "20261206150000-480fb36",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261206150000-480fb36",
+				"updated": "20261206150000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "В списке отображается действующий приоритет. Отключите группировку по источникам, чтобы сортировать карточки по приоритету. В деталях видны действующие настройки расписания и унаследованные теги. Условия фильтра можно снимать по одному. В разделе состояний можно показать карточки на сегодня или уже повторённые сегодня."
+				}
+			]
+		},
+		{
+			"ID": "20261206150000-f3d0cca",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261206150000-f3d0cca",
+				"updated": "20261211131818"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Во время повторения в дополнительном меню можно открыть очередь в управлении карточками а срок текущей карточки можно задать в меню расписания. Пока ответ не открыт, в управлении он по умолчанию скрыт."
+				}
+			]
+		},
+		{
+			"ID": "20261201155052-ldxdqpc",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261201155052-ldxdqpc",
+				"updated": "20261203112606"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Во время повторения откройте "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Больше"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ". Выберите "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Скрыть до завтра"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ", чтобы пропустить карточку сегодня. Завтра она снова сможет появиться при обычном повторении. Если хотите сами решить, когда вернуться к ней, выберите "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Приостановить"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ". Действие касается только этой карточки. Исходная заметка, другие карточки и история повторений сохранятся."
+				}
+			]
+		},
+		{
+			"ID": "20261201173238-hr2yikw",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261201173238-hr2yikw",
+				"updated": "20261203111349"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Если срок повторения ещё не подошёл, найдите карточку через "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Главное меню"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Флеш-карточка"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Управление карточками"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ". Отметьте только её, откройте "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Управлять"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Состояние повторения"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " и выберите приостановку."
+				}
+			]
+		},
+		{
+			"ID": "20261201172039-q1x58ao",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261201172039-q1x58ao",
+				"updated": "20261203111349"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Чтобы возобновить повторение, примените фильтр "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Приостановленные карточки"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ", отметьте нужные карточки и выберите "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Управлять"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Состояние повторения"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Возобновить повторение"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "."
+				}
+			]
+		},
+		{
+			"ID": "20261201172039-yqrub1x",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261201172039-yqrub1x",
+				"updated": "20261201172039"
+			},
+			"Children": [
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Приостановить карточки из этого источника"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " затрагивает все карточки этого источника, даже если они не показаны в списке. Перед подтверждением проверьте количество. Для карточек, которые нужно исправить, выберите "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Редактировать позже"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ". Прежние комментарии сохранятся."
+				}
+			]
+		},
+		{
+			"ID": "20261201155052-qwyx2hg",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261201155052-qwyx2hg",
+				"updated": "20261204114824"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Удаление убирает выбранные карточки из всей коллекции. Источник, другие карточки и история повторений сохраняются. При выборе "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Флеш-карточка"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Удалить карточку"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " в дереве документов или меню заголовка выделите и нужные дочерние документы. До подтверждения проверьте, сколько карточек будет удалено и сколько пропущено из-за конфликтов."
+				}
+			]
+		},
+		{
+			"ID": "20261128165216-5qywmu0",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128165216-5qywmu0",
+				"updated": "20261128165216"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Режим отображения и сравнение конфликтов"
+				}
+			],
+			"HeadingLevel": 3
+		},
+		{
+			"ID": "20261128165216-se1j1c7",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128165216-se1j1c7",
+				"updated": "20261128165216"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Настройка режима отображения применяется к следующему открываемому повторению и не перемещает текущий сеанс в другое окно или вкладку. Сравнение конфликтов выделяет только различия распознанных полей. Отсутствующее поле отличается от пустого значения и нуля. Разверните JSON для просмотра полной версии: отсутствие выделения не означает, что версии совпадают."
+				}
+			]
+		},
+		{
+			"ID": "20261128165216-fjlvkgx",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128165216-fjlvkgx",
+				"updated": "20261128165216"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Предпросмотр до сохранения"
+				}
+			],
+			"HeadingLevel": 3
+		},
+		{
+			"ID": "20261128165216-xnwh061",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128165216-xnwh061",
+				"updated": "20261128165216"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "В расширенном редакторе можно просмотреть статические карточки до сохранения. Предпросмотр не сохраняет карточки и не меняет расписание или историю. Плагины, динамические неверные варианты и новые метки пропусков, ещё не сохранённые в тексте, не поддерживаются; кнопка поясняет причину. Предпросмотр не включает окружающий контекст и использует снимок только для чтения из открытых незашифрованных блокнотов."
+				}
+			]
+		},
+		{
+			"ID": "20261128165216-bbg650q",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128165216-bbg650q",
+				"updated": "20261128165216"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Порядок шагов и справка по шаблону"
+				}
+			],
+			"HeadingLevel": 3
+		},
+		{
+			"ID": "20261128165216-5qhoa3w",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128165216-5qhoa3w",
+				"updated": "20261128165216"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Изменение порядка шагов в меню карточки сохраняет расписание и историю повторений. Если источник или текст изменился, загрузите данные заново. Несохранённый порядок будет потерян. Просмотр шаблона показывает настройки без выполнения кода и проверки автора или плагина."
+				}
+			]
+		}
+	]
+}

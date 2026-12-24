@@ -1,53 +1,73 @@
 {
 	"ID": "20211226121329-c5v3dto",
+	"Spec": "2",
 	"Type": "NodeDocument",
 	"Properties": {
 		"id": "20211226121329-c5v3dto",
 		"title": "Kernel API",
-		"updated": "20211226122348"
+		"type": "doc",
+		"updated": "20261201155052"
 	},
 	"Children": [
+		{
+			"ID": "20261024161816-66bm2wc",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261024161816-66bm2wc",
+				"updated": "20261024161816"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "腳本和外部工具可以透過 HTTP 介面讀寫思源的文件、內容區塊和資源檔案。呼叫前請啟動思源，並按介面要求提供 API Token。"
+				}
+			]
+		},
+		{
+			"ID": "20261201155052-ldw4g9q",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261201155052-ldw4g9q",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "要檢查連線，可以在瀏覽器裡開啟思源的存取地址，在主機名和連接埠號後加上 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "/api/system/version"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "。傳回結果中的 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "data"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 就是目前核心版本。更多介面和引數見下方文件。"
+				}
+			]
+		},
 		{
 			"ID": "20211226121329-6wf1aig",
 			"Type": "NodeParagraph",
 			"Properties": {
 				"id": "20211226121329-6wf1aig",
-				"updated": "20211226122348"
+				"updated": "20261024163429"
 			},
 			"Children": [
 				{
-					"Type": "NodeText",
-					"Data": "請瀏覽 "
-				},
-				{
-					"Type": "NodeLink",
-					"Data": "span",
-					"Children": [
-						{
-							"Type": "NodeOpenBracket"
-						},
-						{
-							"Type": "NodeLinkText",
-							"Data": "API 文檔"
-						},
-						{
-							"Type": "NodeCloseBracket"
-						},
-						{
-							"Type": "NodeOpenParen"
-						},
-						{
-							"Type": "NodeLinkDest",
-							"Data": "https://github.com/siyuan-note/siyuan/blob/master/API.md"
-						},
-						{
-							"Type": "NodeCloseParen"
-						}
-					]
-				},
-				{
-					"Type": "NodeText",
-					"Data": "。"
+					"Type": "NodeTextMark",
+					"TextMarkType": "a",
+					"TextMarkTextContent": "API 文件",
+					"TextMarkAHref": "https://github.com/siyuan-note/siyuan/blob/dev/docs/API.md"
 				}
 			]
 		},
@@ -58,6 +78,31 @@
 				"id": "20211226122348-5t303hg",
 				"updated": "20211226122348"
 			}
+		},
+		{
+			"ID": "20260804225003-apitw01",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260804225003-apitw01",
+				"updated": "20260804230000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "思源還透過 MCP 向外部用戶端提供工具，連線方式和權限說明請參閱 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20260804223001-mcpsv02",
+					"TextMarkBlockRefSubtype": "s",
+					"TextMarkTextContent": "MCP 服務"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "。"
+				}
+			]
 		}
 	]
 }

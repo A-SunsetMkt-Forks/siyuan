@@ -1,0 +1,425 @@
+{
+	"ID": "20221016213308-uz5af79",
+	"Spec": "2",
+	"Type": "NodeDocument",
+	"Properties": {
+		"id": "20221016213308-uz5af79",
+		"title": "标题与列表混合排版",
+		"type": "doc",
+		"updated": "20261201155337"
+	},
+	"Children": [
+		{
+			"ID": "20221016213413-q3c2v8u",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20221016213413-q3c2v8u",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "一个列表项里可以放标题、段落和子列表。下面的例子把它们组合成一份提纲：同一层的项目并列显示，缩进的项目从属于上一层。"
+				}
+			]
+		},
+		{
+			"ID": "20221016213413-tvei9w1",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20221016213413-tvei9w1",
+				"updated": "20261201155337"
+			},
+			"Children": [
+				{
+					"ID": "20221016213413-jix2j4n",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20221016213413-jix2j4n",
+						"updated": "20261201155337"
+					},
+					"Children": [
+						{
+							"ID": "20221016213413-z0me3u8",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20221016213413-z0me3u8",
+								"updated": "20261201155052"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "编程小组第一次见面"
+								}
+							]
+						},
+						{
+							"ID": "20221016213413-200ctns",
+							"Type": "NodeHeading",
+							"HeadingLevel": 2,
+							"Properties": {
+								"id": "20221016213413-200ctns",
+								"updated": "20261201155337"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "课前准备"
+								}
+							]
+						},
+						{
+							"ID": "20221016213413-cs670bw",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20221016213413-cs670bw",
+								"updated": "20261201155337"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "每个人先准备一台可以运行示例的电脑"
+								}
+							]
+						},
+						{
+							"ID": "20221016213413-7uzib20",
+							"Type": "NodeBlockquote",
+							"Properties": {
+								"id": "20221016213413-7uzib20",
+								"updated": "20261201155052"
+							},
+							"Children": [
+								{
+									"Type": "NodeBlockquoteMarker",
+									"Data": "\u003e"
+								},
+								{
+									"ID": "20221016213413-i4qk36k",
+									"Type": "NodeParagraph",
+									"Properties": {
+										"id": "20221016213413-i4qk36k",
+										"updated": "20261201155052"
+									},
+									"Children": [
+										{
+											"Type": "NodeText",
+											"Data": "老师给小组的建议："
+										}
+									]
+								},
+								{
+									"ID": "20221016213413-ikvn6vb",
+									"Type": "NodeList",
+									"ListData": {},
+									"Properties": {
+										"id": "20221016213413-ikvn6vb",
+										"updated": "20261201155052"
+									},
+									"Children": [
+										{
+											"ID": "20221016213413-spybkfv",
+											"Type": "NodeListItem",
+											"ListData": {
+												"BulletChar": 42,
+												"Marker": "Kg=="
+											},
+											"Properties": {
+												"id": "20221016213413-spybkfv",
+												"updated": "20261201155052"
+											},
+											"Children": [
+												{
+													"ID": "20221016213413-ym1objc",
+													"Type": "NodeParagraph",
+													"Properties": {
+														"id": "20221016213413-ym1objc",
+														"updated": "20261201155052"
+													},
+													"Children": [
+														{
+															"Type": "NodeText",
+															"Data": "结对练习时轮流完成两件事"
+														}
+													]
+												},
+												{
+													"ID": "20221016213413-odm40yl",
+													"Type": "NodeList",
+													"ListData": {},
+													"Properties": {
+														"id": "20221016213413-odm40yl",
+														"updated": "20261201155052"
+													},
+													"Children": [
+														{
+															"ID": "20221016213413-bt9bha1",
+															"Type": "NodeListItem",
+															"ListData": {
+																"BulletChar": 42,
+																"Marker": "Kg=="
+															},
+															"Properties": {
+																"id": "20221016213413-bt9bha1",
+																"updated": "20261201155052"
+															},
+															"Children": [
+																{
+																	"ID": "20221016213413-920g5t5",
+																	"Type": "NodeParagraph",
+																	"Properties": {
+																		"id": "20221016213413-920g5t5",
+																		"updated": "20261201155052"
+																	},
+																	"Children": [
+																		{
+																			"Type": "NodeText",
+																			"Data": "一人输入示例代码"
+																		}
+																	]
+																}
+															]
+														},
+														{
+															"ID": "20221016213413-gsh94nl",
+															"Type": "NodeListItem",
+															"ListData": {
+																"BulletChar": 42,
+																"Marker": "Kg=="
+															},
+															"Properties": {
+																"id": "20221016213413-gsh94nl",
+																"updated": "20261201155052"
+															},
+															"Children": [
+																{
+																	"ID": "20221016213413-5fadobm",
+																	"Type": "NodeParagraph",
+																	"Properties": {
+																		"id": "20221016213413-5fadobm",
+																		"updated": "20261201155052"
+																	},
+																	"Children": [
+																		{
+																			"Type": "NodeText",
+																			"Data": "另一人观察运行结果"
+																		}
+																	]
+																}
+															]
+														}
+													]
+												}
+											]
+										}
+									]
+								}
+							]
+						},
+						{
+							"ID": "20221016213413-mkw2eme",
+							"Type": "NodeList",
+							"ListData": {},
+							"Properties": {
+								"id": "20221016213413-mkw2eme",
+								"updated": "20261201155052"
+							},
+							"Children": [
+								{
+									"ID": "20221016213413-y6xqbpx",
+									"Type": "NodeListItem",
+									"ListData": {
+										"BulletChar": 42,
+										"Marker": "Kg=="
+									},
+									"Properties": {
+										"id": "20221016213413-y6xqbpx",
+										"updated": "20261201155052"
+									},
+									"Children": [
+										{
+											"ID": "20221016213413-d5gr4hg",
+											"Type": "NodeParagraph",
+											"Properties": {
+												"id": "20221016213413-d5gr4hg",
+												"updated": "20261201155052"
+											},
+											"Children": [
+												{
+													"Type": "NodeText",
+													"Data": "检查电脑能否启动编辑器"
+												}
+											]
+										}
+									]
+								},
+								{
+									"ID": "20221016213413-7lhiqdk",
+									"Type": "NodeListItem",
+									"ListData": {
+										"BulletChar": 42,
+										"Marker": "Kg=="
+									},
+									"Properties": {
+										"id": "20221016213413-7lhiqdk",
+										"updated": "20261201155052"
+									},
+									"Children": [
+										{
+											"ID": "20221016213413-jff32ti",
+											"Type": "NodeParagraph",
+											"Properties": {
+												"id": "20221016213413-jff32ti",
+												"updated": "20261201155052"
+											},
+											"Children": [
+												{
+													"Type": "NodeText",
+													"Data": "建立存放练习的文件夹"
+												}
+											]
+										}
+									]
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20221016213413-9ul22ro",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20221016213413-9ul22ro",
+						"updated": "20261201155052"
+					},
+					"Children": [
+						{
+							"ID": "20221016213413-2wndet0",
+							"Type": "NodeHeading",
+							"HeadingLevel": 2,
+							"Properties": {
+								"id": "20221016213413-2wndet0",
+								"updated": "20261201155052"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "运行第一个程序"
+								}
+							]
+						},
+						{
+							"ID": "20221016213413-zokk6y7",
+							"Type": "NodeList",
+							"ListData": {
+								"Typ": 1
+							},
+							"Properties": {
+								"id": "20221016213413-zokk6y7",
+								"updated": "20261201155052"
+							},
+							"Children": [
+								{
+									"ID": "20221016213413-a8qr83f",
+									"Type": "NodeListItem",
+									"ListData": {
+										"Typ": 1,
+										"Delimiter": 46,
+										"Marker": "MS4=",
+										"Num": 1
+									},
+									"Properties": {
+										"id": "20221016213413-a8qr83f",
+										"updated": "20261201155052"
+									},
+									"Children": [
+										{
+											"ID": "20221016213413-xwyt4at",
+											"Type": "NodeParagraph",
+											"Properties": {
+												"id": "20221016213413-xwyt4at",
+												"updated": "20261201155052"
+											},
+											"Children": [
+												{
+													"Type": "NodeText",
+													"Data": "输入下面的示例代码"
+												}
+											]
+										},
+										{
+											"ID": "20221016213413-fqdbv8o",
+											"Type": "NodeCodeBlock",
+											"IsFencedCodeBlock": true,
+											"Properties": {
+												"id": "20221016213413-fqdbv8o",
+												"updated": "20221016213413"
+											},
+											"Children": [
+												{
+													"Type": "NodeCodeBlockFenceOpenMarker",
+													"Data": "```"
+												},
+												{
+													"Type": "NodeCodeBlockFenceInfoMarker",
+													"CodeBlockInfo": "Z28="
+												},
+												{
+													"Type": "NodeCodeBlockCode",
+													"Data": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tfmt.Println(\"Hello, 世界\")\n}\n"
+												},
+												{
+													"Type": "NodeCodeBlockFenceCloseMarker",
+													"Data": "```"
+												}
+											]
+										}
+									]
+								},
+								{
+									"ID": "20221016213413-mc8tpzy",
+									"Type": "NodeListItem",
+									"ListData": {
+										"Typ": 1,
+										"Delimiter": 46,
+										"Marker": "Mi4=",
+										"Num": 2
+									},
+									"Properties": {
+										"id": "20221016213413-mc8tpzy",
+										"updated": "20261201155052"
+									},
+									"Children": [
+										{
+											"ID": "20221016213413-qqm37un",
+											"Type": "NodeParagraph",
+											"Properties": {
+												"id": "20221016213413-qqm37un",
+												"updated": "20261201155052"
+											},
+											"Children": [
+												{
+													"Type": "NodeText",
+													"Data": "运行程序，看看屏幕上显示了什么"
+												}
+											]
+										}
+									]
+								}
+							]
+						}
+					]
+				}
+			]
+		}
+	]
+}

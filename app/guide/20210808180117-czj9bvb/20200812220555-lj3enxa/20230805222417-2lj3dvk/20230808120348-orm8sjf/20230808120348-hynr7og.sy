@@ -1,0 +1,780 @@
+{
+	"ID": "20230808120348-hynr7og",
+	"Spec": "2",
+	"Type": "NodeDocument",
+	"Properties": {
+		"id": "20230808120348-hynr7og",
+		"title": "收集箱",
+		"type": "doc",
+		"updated": "20261201155052"
+	},
+	"Children": [
+		{
+			"ID": "20230808120348-acmzrvi",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20230808120348-acmzrvi",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "概述"
+				}
+			]
+		},
+		{
+			"ID": "20230808120348-n9cbk6m",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230808120348-n9cbk6m",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "把稍后想整理的内容先存入云端收集箱。回到思源后，可以逐条选择放在哪个笔记本或文档下。"
+				}
+			]
+		},
+		{
+			"ID": "20261128154110-igt0oie",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128154110-igt0oie",
+				"updated": "20261128154110"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "把收集的内容转入笔记"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20261128154110-5wcwm62",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128154110-5wcwm62",
+				"updated": "20261128154110"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "在 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "收集箱"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 面板（"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Alt"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "+"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "6"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "）里打开条目菜单，选择 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "移动"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "，再选择笔记本或上级文档。每个条目都会存成一篇新文档。看不到刚发来的内容时，点 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "刷新"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "。"
+				}
+			]
+		},
+		{
+			"ID": "20261128154110-rv0s4el",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128154110-rv0s4el",
+				"updated": "20261128154110"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "要把内容追加到已打开的文档末尾，请选 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "插入到当前文档"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "。文档必须可编辑。无论用哪种方式，转入成功后，云端收集箱里的原条目都会移除。"
+				}
+			]
+		},
+		{
+			"ID": "20230808120348-4fzvj00",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20230808120348-4fzvj00",
+				"updated": "20261128154408"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "把内容发送到收集箱"
+				}
+			]
+		},
+		{
+			"ID": "20230808120348-8bke4u1",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230808120348-8bke4u1",
+				"updated": "20220414111331"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "订阅后，可以通过微信或 API 发送内容。"
+				}
+			]
+		},
+		{
+			"ID": "20230808120348-jx88s8k",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20230808120348-jx88s8k",
+				"updated": "20261016202635"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "微信输入"
+				}
+			]
+		},
+		{
+			"ID": "20230808120348-36js739",
+			"Type": "NodeList",
+			"ListData": {
+				"Typ": 1
+			},
+			"Properties": {
+				"id": "20230808120348-36js739",
+				"updated": "20260809232000"
+			},
+			"Children": [
+				{
+					"ID": "20230808120348-eusvjur",
+					"Type": "NodeListItem",
+					"ListData": {
+						"Typ": 1,
+						"Delimiter": 46,
+						"Marker": "MS4=",
+						"Num": 1
+					},
+					"Properties": {
+						"id": "20230808120348-eusvjur",
+						"updated": "20220420002346"
+					},
+					"Children": [
+						{
+							"ID": "20230808120348-7ned990",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230808120348-7ned990",
+								"updated": "20220420002346"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "在 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "a",
+									"TextMarkAHref": "https://ld246.com/settings/account",
+									"TextMarkTextContent": "链滴 - 设置 - 账号"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " 中绑定微信"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20230808120348-qj3s8nv",
+					"Type": "NodeListItem",
+					"ListData": {
+						"Typ": 1,
+						"Delimiter": 46,
+						"Marker": "Mi4=",
+						"Num": 2
+					},
+					"Properties": {
+						"id": "20230808120348-qj3s8nv",
+						"updated": "20220414111447"
+					},
+					"Children": [
+						{
+							"ID": "20230808120348-je6pvfj",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230808120348-je6pvfj",
+								"updated": "20220414111447"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "关注 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "B3log开源"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " 公众号"
+								}
+							]
+						},
+						{
+							"ID": "20230808120348-q3mlobm",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230808120348-q3mlobm",
+								"updated": "20220414111447"
+							},
+							"Children": [
+								{
+									"Type": "NodeImage",
+									"Data": "span",
+									"Children": [
+										{
+											"Type": "NodeBang"
+										},
+										{
+											"Type": "NodeOpenBracket"
+										},
+										{
+											"Type": "NodeLinkText",
+											"Data": "image.png"
+										},
+										{
+											"Type": "NodeCloseBracket"
+										},
+										{
+											"Type": "NodeOpenParen"
+										},
+										{
+											"Type": "NodeLinkDest",
+											"Data": "assets/image-20220119231125-qt2ooye.png"
+										},
+										{
+											"Type": "NodeCloseParen"
+										}
+									]
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20230808120348-369kixi",
+					"Type": "NodeListItem",
+					"ListData": {
+						"Typ": 1,
+						"Delimiter": 46,
+						"Marker": "My4=",
+						"Num": 3
+					},
+					"Properties": {
+						"id": "20230808120348-369kixi"
+					},
+					"Children": [
+						{
+							"ID": "20230808120348-i0k95p5",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230808120348-i0k95p5"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "在公众号右下角绑定账号"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20230808120348-oisdiw6",
+					"Type": "NodeListItem",
+					"ListData": {
+						"Typ": 1,
+						"Delimiter": 46,
+						"Marker": "NC4=",
+						"Num": 4
+					},
+					"Properties": {
+						"id": "20230808120348-oisdiw6"
+					},
+					"Children": [
+						{
+							"ID": "20230808120348-vgnod3s",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230808120348-vgnod3s",
+								"updated": "20220414111616"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "给公众号发送文本、图片或链接，也可以从微信收藏中转发"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20230808120348-bgc22ov",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230808120348-bgc22ov",
+				"updated": "20220803163323"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "绑定后，还可以添加 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "思源小助手"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 为联系人，直接转发聊天记录。"
+				}
+			]
+		},
+		{
+			"ID": "20230808120348-sgs1od3",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230808120348-sgs1od3",
+				"updated": "20220803164829"
+			},
+			"Children": [
+				{
+					"Type": "NodeImage",
+					"Data": "span",
+					"Children": [
+						{
+							"Type": "NodeBang"
+						},
+						{
+							"Type": "NodeOpenBracket"
+						},
+						{
+							"Type": "NodeLinkText",
+							"Data": "image"
+						},
+						{
+							"Type": "NodeCloseBracket"
+						},
+						{
+							"Type": "NodeOpenParen"
+						},
+						{
+							"Type": "NodeLinkDest",
+							"Data": "assets/image-20220803164829-wrh3h5w.png"
+						},
+						{
+							"Type": "NodeCloseParen"
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20230808120348-4sudh2q",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230808120348-4sudh2q",
+				"updated": "20231205211419"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "小助手能接收文本、图片、语音、视频和文件。单个附件不能超过 20 MB。"
+				}
+			]
+		},
+		{
+			"ID": "20231129102819-rqksxav",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20231129102819-rqksxav",
+				"updated": "20231129102825"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "​"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "tag",
+					"TextMarkTextContent": "注意"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "​："
+				}
+			]
+		},
+		{
+			"ID": "20231129102826-1m9j1ih",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20231129102826-1m9j1ih",
+				"updated": "20261016202635"
+			},
+			"Children": [
+				{
+					"ID": "20231129102829-s580zzl",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20231129102829-s580zzl",
+						"updated": "20231129102919"
+					},
+					"Children": [
+						{
+							"ID": "20231129102829-sux4bg1",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20231129102829-sux4bg1",
+								"updated": "20231129102919"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "订阅到期后，小助手会从联系人中移除"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20260827144113-bmltu3w",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260827144113-bmltu3w",
+						"updated": "20261016202635"
+					},
+					"Children": [
+						{
+							"ID": "20260827144113-3mh00n0",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260827144113-3mh00n0",
+								"updated": "20261016202635"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "网页剪藏每分钟最多 7 条，每 24 小时最多 128 条。最多保留 7 条未完成的请求，按顺序逐条处理。超出限制的内容不会进入收集箱，请稍后重试"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20230808120348-nr87lcz",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20230808120348-nr87lcz",
+				"updated": "20261128154110"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "通过 API 发送"
+				}
+			]
+		},
+		{
+			"ID": "20230808120348-3os6f8y",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20230808120348-3os6f8y",
+				"updated": "20220420002338"
+			},
+			"Children": [
+				{
+					"ID": "20230808120348-odp49x3",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20230808120348-odp49x3",
+						"updated": "20220419193441"
+					},
+					"Children": [
+						{
+							"ID": "20230808120348-7do558a",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230808120348-7do558a",
+								"updated": "20220419193441"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "POST "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "https://ld246.com/apis/siyuan/inbox/addCloudShorthand"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20230808120348-bclrn6g",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20230808120348-bclrn6g"
+					},
+					"Children": [
+						{
+							"ID": "20230808120348-nlq5qiw",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230808120348-nlq5qiw",
+								"updated": "20220419193503"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "请求正文示例"
+								}
+							]
+						},
+						{
+							"ID": "20230808120348-7j439tl",
+							"Type": "NodeCodeBlock",
+							"IsFencedCodeBlock": true,
+							"Properties": {
+								"id": "20230808120348-7j439tl",
+								"updated": "20220419193522"
+							},
+							"Children": [
+								{
+									"Type": "NodeCodeBlockFenceOpenMarker",
+									"Data": "```"
+								},
+								{
+									"Type": "NodeCodeBlockFenceInfoMarker",
+									"CodeBlockInfo": "anNvbg=="
+								},
+								{
+									"Type": "NodeCodeBlockCode",
+									"Data": "{\n    \"title\": \"A simple text title\",\n    \"content\": \"Content with **Markdown**.\"\n}\n"
+								},
+								{
+									"Type": "NodeCodeBlockFenceCloseMarker",
+									"Data": "```"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20230808120348-9h6ee98",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20230808120348-9h6ee98",
+						"updated": "20220420002338"
+					},
+					"Children": [
+						{
+							"ID": "20230808120348-bw0eiza",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230808120348-bw0eiza",
+								"updated": "20220420002338"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "从"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "a",
+									"TextMarkAHref": "https://ld246.com/settings/account",
+									"TextMarkTextContent": "链滴 - 设置 - 账号"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "获取 API Token，把 HTTP 请求头 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "Authorization"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " 设为 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "token {Your API Token}"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "。请保留大小写和空格"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20230808120348-q3ir0il",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230808120348-q3ir0il",
+				"updated": "20230802115243"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "​"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "tag",
+					"TextMarkTextContent": "注意"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "​："
+				}
+			]
+		},
+		{
+			"ID": "20230808120348-yjvbip7",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20230808120348-yjvbip7",
+				"updated": "20220419193608"
+			},
+			"Children": [
+				{
+					"ID": "20230808120348-wgpteh3",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20230808120348-wgpteh3",
+						"updated": "20220419193608"
+					},
+					"Children": [
+						{
+							"ID": "20230808120348-vycxbo0",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230808120348-vycxbo0",
+								"updated": "20220419193608"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "每 24 小时最多发送 128 条"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20230808120348-qxwlf1n",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230808120348-qxwlf1n",
+				"updated": "20220419112427"
+			}
+		}
+	]
+}

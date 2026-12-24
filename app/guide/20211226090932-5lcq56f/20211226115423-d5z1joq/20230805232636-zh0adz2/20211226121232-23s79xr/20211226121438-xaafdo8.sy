@@ -1,0 +1,1911 @@
+{
+	"ID": "20211226121438-xaafdo8",
+	"Spec": "2",
+	"Type": "NodeDocument",
+	"Properties": {
+		"id": "20211226121438-xaafdo8",
+		"title": "資料同步",
+		"type": "doc",
+		"updated": "20261211132408"
+	},
+	"Children": [
+		{
+			"ID": "20261128140431-69kh9i4",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128140431-69kh9i4",
+				"updated": "20261128140431"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "第一次同步和新增裝置"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20261128140431-heek7j6",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128140431-heek7j6",
+				"updated": "20261128140431"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "第一次同步時，先在筆記最完整的裝置上做好備份，再設定資料倉庫金鑰，選擇雲端儲存，完成同步。"
+				}
+			]
+		},
+		{
+			"ID": "20261128140431-pbnkttu",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128140431-pbnkttu",
+				"updated": "20261128140431"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "等第一台裝置同步完成，再在其他裝置上選擇同一個雲端目錄，使用相同的資料倉庫金鑰。如果另一台裝置上也有需要保留的筆記，先備份，再核對同步方向，避免誤覆蓋。"
+				}
+			]
+		},
+		{
+			"ID": "20261128140431-2g476vo",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128140431-2g476vo",
+				"updated": "20261128140431"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "想檢查同步結果，可以在一台裝置上寫一篇帶圖片的筆記。兩台裝置依次同步後，在另一台上開啟這篇筆記。開啟「按需下載」時，圖片可能要等到開啟筆記時才會下載。遇到問題請先排查原因，別急著清空資料或重設金鑰。"
+				}
+			]
+		},
+		{
+			"ID": "20211226121454-8vr6fgn",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20211226121454-8vr6fgn",
+				"updated": "20261128173117"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "哪些內容會同步？"
+				}
+			]
+		},
+		{
+			"ID": "20211226121454-2wnvrmj",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20211226121454-2wnvrmj",
+				"updated": "20260917202413"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "思源會在裝置間同步 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "工作空間/data/"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 下的文件、資源檔案、自訂表情、主題、圖示包、外掛、程式碼片段、範本和掛件等。開啟按需下載時，資源檔案可以等到使用時再下載。"
+				}
+			]
+		},
+		{
+			"ID": "20261102100000-zbxluob",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261102100000-zbxluob",
+				"updated": "20261102100000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "舊版思源能同步新版格式的文件，但可能無法開啟、編輯或搜尋。為避免舊版的編輯快取覆蓋新版內容，請先將各台裝置升級到支援該格式的版本。"
+				}
+			]
+		},
+		{
+			"ID": "20220831004246-flqtcf2",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20220831004246-flqtcf2",
+				"updated": "20261128173117"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "​"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "tag",
+					"TextMarkTextContent": "注意"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "​​："
+				}
+			]
+		},
+		{
+			"ID": "20230220103637-v3wy8lv",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20230220103637-v3wy8lv",
+				"updated": "20261128173117"
+			},
+			"Children": [
+				{
+					"ID": "20211226121454-150ti1m",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20211226121454-150ti1m",
+						"updated": "20261128173117"
+					},
+					"Children": [
+						{
+							"ID": "20211226121454-vtdl325",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20211226121454-vtdl325",
+								"updated": "20261128173117"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "請勿同時使用第三方同步碟和思源同步，可能會導致資料損壞"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20260614203626-5d8grrv",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260614203626-5d8grrv",
+						"updated": "20261128173117"
+					},
+					"Children": [
+						{
+							"ID": "20260614203626-1xm9wts",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260614203626-1xm9wts",
+								"updated": "20261128173117"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "思源會自動檢測工作空間是否位於第三方同步目錄下，如果檢測到會強制退出以防止資料損壞"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20230220103642-bba2hvw",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20230220103642-bba2hvw",
+						"updated": "20230220103721"
+					},
+					"Children": [
+						{
+							"ID": "20230220103642-jkqyctc",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230220103642-jkqyctc",
+								"updated": "20230220103721"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "啟用同步前，請確保參與同步的所有裝置系統時間一致"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20230220103640-opmw3uo",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20230220103640-opmw3uo",
+						"updated": "20261024163013"
+					},
+					"Children": [
+						{
+							"ID": "20230220103640-gpbn39m",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230220103640-gpbn39m",
+								"updated": "20261024163013"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "如果資料量較大，建議透過 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "設定"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "應用"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "資料"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "匯出 Data"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " 匯出資料包，傳輸到新裝置後，在該裝置的同一設定頁面使用 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "匯入 Data"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​，最後再設定同步"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20211226121454-g3niy0i",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20211226121454-g3niy0i",
+				"updated": "20261211132408"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "使用方式"
+				}
+			]
+		},
+		{
+			"ID": "20220703231425-knmdjxb",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20220703231425-knmdjxb",
+				"updated": "20261024161816"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "點選同步按鈕可以開啟設定精靈。先"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20220615120134-y8wnvbq",
+					"TextMarkBlockRefSubtype": "s",
+					"TextMarkTextContent": "初始化資料倉庫金鑰"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "，再選擇儲存服務和同步目錄，開啟雲端同步。"
+				}
+			]
+		},
+		{
+			"ID": "20261103104841-3c6934e",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261103104841-3c6934e",
+				"updated": "20261211131818"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "如果預覽已過期，請重新整理後核對最新的變更，再選擇同步方向。"
+				}
+			]
+		},
+		{
+			"ID": "20220703231555-yc4t5qa",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20220703231555-yc4t5qa",
+				"updated": "20220708102401"
+			},
+			"Children": [
+				{
+					"ID": "20220708102233-tk3qmmv",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20220708102233-tk3qmmv",
+						"updated": "20220708102233"
+					},
+					"Children": [
+						{
+							"ID": "20220708102233-81pb7sf",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20220708102233-81pb7sf",
+								"updated": "20220708102235"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "要暫停同步，請關閉 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "設定"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "帳號與同步"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "同步"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "雲端同步"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20220708102235-855mfu5",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20220708102235-855mfu5",
+						"updated": "20220708102401"
+					},
+					"Children": [
+						{
+							"ID": "20220708102235-tsri69k",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20220708102235-tsri69k",
+								"updated": "20220708102401"
+							},
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "block-ref",
+									"TextMarkBlockRefID": "20211226121454-8ay5lbb",
+									"TextMarkBlockRefSubtype": "d",
+									"TextMarkTextContent": "忽略文件"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20261011151543-1587etm",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20261011151543-1587etm",
+				"updated": "20261211132408"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "設定第三方同步"
+				}
+			]
+		},
+		{
+			"ID": "20261011151543-j3donul",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261011151543-j3donul",
+				"updated": "20261016111431"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "在 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "設定"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "帳號與同步"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "同步"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 中選擇 S3、WebDAV 或本地檔案系統，開啟對應的服務設定。只有桌面標準核心和 Docker 核心支援本地檔案系統。請填寫執行核心的裝置或容器內的路徑。在 macOS 或 Linux 上使用本機掛載的 exFAT 卷宗時，請為思源建立專用的同步目錄，避免其他程式在裡面寫入檔案。"
+				}
+			]
+		},
+		{
+			"ID": "20261020224352-a5ax2ei",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261020224352-a5ax2ei",
+				"updated": "20261211132408"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "填好 WebDAV 位址後，在 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "雲端同步目錄"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 中重新整理清單，選擇目錄。儲存前可以用 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "測試連線"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 檢查連線。"
+				}
+			]
+		},
+		{
+			"ID": "20261102160000-274c563",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261102160000-274c563",
+				"updated": "20261102160000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "填寫 S3 或 WebDAV 位址時，建議寫明 http:// 或 https://。如果省略協定，帶點的主機名預設使用 HTTPS，IP 位址、localhost 和不帶點的主機名預設使用 HTTP。已儲存的位址不會自動更改。"
+				}
+			]
+		},
+		{
+			"ID": "20261122184916-70xv9y4",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122184916-70xv9y4",
+				"updated": "20261122184916"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "設定 WebDAV 同步時，建議在端點位址中明確填寫 https://，確認伺服器使用受信任的憑證，並將 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "TLS Verify"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 設為 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Verify"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "。"
+				}
+			]
+		},
+		{
+			"ID": "20261102113000-ebead70",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261102113000-ebead70",
+				"updated": "20261211131818"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "切換同步位置前，思源會儲存編輯內容並建立本機快照。新位置為空時，首次同步會上傳本機資料。如果已有資料，先預覽將要上傳、覆蓋或刪除的檔案，再決定上傳本機資料，還是從新位置還原本機資料。要找回切換前的內容，可以從資料歷史還原快照。"
+				}
+			]
+		},
+		{
+			"ID": "20261011151543-tvc378w",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261011151543-tvc378w",
+				"updated": "20261011151543"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "在服務設定中選擇 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "清除設定"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 會刪除已儲存的位址和憑據。如果正在使用該服務，同步也會關閉。本機筆記和雲端資料都會保留。"
+				}
+			]
+		},
+		{
+			"ID": "20261011151543-ard7rnq",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261011151543-ard7rnq",
+				"updated": "20261011151543"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "如果還有資源檔案或歷史快照沒下載完，暫時無法更換或清除同步設定。請重新連線原來的同步服務，完成全部下載後再試。操作失敗時，原設定和草稿都會保留。"
+				}
+			]
+		},
+		{
+			"ID": "20261020231029-8zr82uz",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261020231029-8zr82uz",
+				"updated": "20261211131818"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "同步通常在背景進行，點選同步圖示可以檢視進度。思源寫入本機檔案、重新整理文件時會暫時停止編輯。要中途停止同步，請點「取消」，等恢復完成後再繼續編輯。"
+				}
+			]
+		},
+		{
+			"ID": "20261201155052-8bf0zzy",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261201155052-8bf0zzy",
+				"updated": "20261202181023"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "同步圖示上的對勾表示上次同步成功，錯誤標記表示同步失敗或自動同步已暫停，普通雲朵表示結果未知。桌面版把滑鼠移到圖示上可檢視上次成功的時間。如果提示等待視窗儲存逾時，請把該視窗切回前景，手動同步或等五分鐘後自動重試。"
+				}
+			]
+		},
+		{
+			"ID": "20261020231029-6xu32w1",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261020231029-6xu32w1",
+				"updated": "20261020231029"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "取消同步會保留已完成的檔案。再次同步可以繼續傳輸剩餘內容。空間不足時，請先騰出空間再重試。"
+				}
+			]
+		},
+		{
+			"ID": "20260905184908-43b5is5",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20260905184908-43b5is5",
+				"updated": "20261105042900"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "資源檔案下載"
+				}
+			]
+		},
+		{
+			"ID": "20260905184908-r2oumjv",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260905184908-r2oumjv",
+				"updated": "20260905184908"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "在 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "設定"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "帳號與同步"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "同步"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "資源檔案下載"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 中選擇下載方式。設定只對目前裝置生效。"
+				}
+			]
+		},
+		{
+			"ID": "20260905184908-ydno2ri",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260905184908-ydno2ri",
+				"updated": "20260905184908"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "思源預設下載全部資源檔案。改為「按需下載」後，文件、資料庫定義和資源檔案清單仍會完整同步。檢視圖片、音訊和影片、PDF 或開啟資源連結時，思源才會下載所需檔案。加密筆記本中的資源需要先解鎖才能檢視。"
+				}
+			]
+		},
+		{
+			"ID": "20260905184908-u69286b",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260905184908-u69286b",
+				"updated": "20260905184908"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "已下載的資源檔案會留在本機，繼續隨同步更新。改為按需下載不會立即釋放空間。"
+				}
+			]
+		},
+		{
+			"ID": "20260905184908-nspliig",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260905184908-nspliig",
+				"updated": "20260905191024"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "離線時打不開尚未下載的資源檔案。按需下載時，本機快照可能依賴雲端，不能當作完整的離線備份。下載完整快照、匯出或復原資料時，如果無法取回所需檔案，思源會提示錯誤。"
+				}
+			]
+		},
+		{
+			"ID": "20260905184908-ihj48vx",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260905184908-ihj48vx",
+				"updated": "20260905184908"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "更換同步目標、重設資料倉庫或用舊版思源開啟工作空間前，請先切換到「全部下載」，等目前檔案和本機快照需要的歷史版本都下載完成。下載失敗時會保留原模式，恢復連線後可以重試。"
+				}
+			]
+		},
+		{
+			"ID": "20260905184908-qskt7h0",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260905184908-qskt7h0",
+				"updated": "20261105042900"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "如果只是選錯了帳號或雲端區域，請用原帳號登入原區域再切換。下載狀態正常、所需檔案都在本機時，登出或關閉同步後也能切換。如果換過雲端目錄或倉庫金鑰，或下載狀態遺失、損壞，重新登入無法解決問題。請保留工作空間和原備份，不要刪除狀態檔案或倉庫標記來跳過檢查。"
+				}
+			]
+		},
+		{
+			"ID": "20261012014537-nwm5grr",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261012014537-nwm5grr",
+				"updated": "20261012014859"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "主題和圖示"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20260917190844-m610sh8",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260917190844-m610sh8",
+				"updated": "20260918195936"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "安裝、更新或移除主題和圖示包會同步到其他裝置，但每台裝置可以選用不同的主題和圖示。包裡的圖片、字型等始終會完整下載。回復到不含某個包的快照會移除這個包。"
+				}
+			]
+		},
+		{
+			"ID": "20230219121211-f7pvncg",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20230219121211-f7pvncg",
+				"updated": "20261203182003"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "同步模式"
+				}
+			]
+		},
+		{
+			"ID": "20230219121211-z22snch",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230219121211-z22snch",
+				"updated": "20261024163013"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "在 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "設定"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "帳號與同步"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "同步"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "雲端同步模式"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 中選擇同步方式。"
+				}
+			]
+		},
+		{
+			"ID": "20230219121211-kxpzt8h",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20230219121211-kxpzt8h",
+				"updated": "20261016111431"
+			},
+			"Children": [
+				{
+					"ID": "20230219121211-ghv6fxi",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20230219121211-ghv6fxi",
+						"updated": "20261016111431"
+					},
+					"Children": [
+						{
+							"ID": "20230219121211-hw2zzbi",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230219121211-hw2zzbi",
+								"updated": "20230219121211"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "自動同步會在啟動和正常結束時各同步一次。使用中，停止編輯一段時間後也會同步"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20230219121211-n8bv4ng",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20230219121211-n8bv4ng",
+						"updated": "20230219121211"
+					},
+					"Children": [
+						{
+							"ID": "20230219121211-3gem3an",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230219121211-3gem3an",
+								"updated": "20230219121211"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "手動同步也會在啟動和正常結束時同步。使用中需要自己發起同步"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20230219121211-153y0rh",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20230219121211-153y0rh",
+						"updated": "20230219121211"
+					},
+					"Children": [
+						{
+							"ID": "20230219121211-kasx6tm",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230219121211-kasx6tm",
+								"updated": "20230219121211"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "完全手動同步由你決定何時同步、上傳還是下載。啟動和結束時都不會自動同步"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20261203182003-04f0222",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261203182003-04f0222",
+				"updated": "20261203182003"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "使用完全手動同步時，請先核對兩端的檔案數和預計上傳、覆蓋、刪除的數量。下載會用雲端快照還原本機，可能刪除僅存在於本機的檔案。雲端還沒有快照時只能上傳。如果預覽有變化，請重新核對後再確認方向。"
+				}
+			]
+		},
+		{
+			"ID": "20261126185000-394c812",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261126185000-394c812",
+				"updated": "20261126185000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "下載舊版掛件時，思源會自動修正檔案路徑。如果出現重名，思源會優先保留路徑格式正確的檔案，其他版本可從資料歷史找回。如果無法確定保留哪一份，同步會停止並提示衝突。"
+				}
+			]
+		},
+		{
+			"ID": "20261026111206-3c8pqj7",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261026111206-3c8pqj7",
+				"updated": "20261026115057"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "結束時若等待同步超過 12 秒，可選擇「略過同步並結束」。未同步的修改只保留在本機。"
+				}
+			]
+		},
+		{
+			"ID": "20211226121454-i5h1wl1",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20211226121454-i5h1wl1",
+				"updated": "20261016111431"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "自動同步和手動同步怎樣合併修改？"
+				}
+			]
+		},
+		{
+			"ID": "20220703231942-d4h4gcm",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20220703231942-d4h4gcm",
+				"updated": "20220703231942"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "思源會比較本機和雲端的快照，只同步有變化的檔案。"
+				}
+			]
+		},
+		{
+			"ID": "20220703231942-e565c49",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20220703231942-e565c49",
+				"updated": "20260918195936"
+			},
+			"Children": [
+				{
+					"ID": "20220703231942-xzs4i10",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20220703231942-xzs4i10",
+						"updated": "20260918195936"
+					},
+					"Children": [
+						{
+							"ID": "20220703231942-314drnc",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20220703231942-314drnc",
+								"updated": "20220703231942"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "不同檔案上的修改會自動合併。本機的修改傳到雲端，雲端的修改下載到本機"
+								}
+							]
+						},
+						{
+							"ID": "20220703231942-kniy7e9",
+							"Type": "NodeList",
+							"ListData": {},
+							"Properties": {
+								"id": "20220703231942-kniy7e9",
+								"updated": "20260918195936"
+							},
+							"Children": [
+								{
+									"ID": "20220703231942-skyyrpj",
+									"Type": "NodeListItem",
+									"ListData": {
+										"BulletChar": 42,
+										"Marker": "Kg=="
+									},
+									"Properties": {
+										"id": "20220703231942-skyyrpj",
+										"updated": "20260918195936"
+									},
+									"Children": [
+										{
+											"ID": "20220703231942-24cgfdl",
+											"Type": "NodeParagraph",
+											"Properties": {
+												"id": "20220703231942-24cgfdl",
+												"updated": "20260918195936"
+											},
+											"Children": [
+												{
+													"Type": "NodeText",
+													"Data": "如果兩台裝置各自修改了同一檔案，思源會選用其中一版。在偵測到衝突的裝置上，可以從「資料歷史」找回另一版。主題和圖示檔案也一樣"
+												}
+											]
+										}
+									]
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20220703231942-pkvgxz9",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20220703231942-pkvgxz9",
+				"updated": "20230219121811"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "自動同步的時間取決於最近一次修改。"
+				}
+			]
+		},
+		{
+			"ID": "20220510105029-d1ufczf",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20220510105029-d1ufczf",
+				"updated": "20261016111431"
+			},
+			"Children": [
+				{
+					"ID": "20220510105029-4ri0ne0",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20220510105029-4ri0ne0",
+						"updated": "20261016111431"
+					},
+					"Children": [
+						{
+							"ID": "20220510105029-8rsvfuv",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20220510105029-8rsvfuv",
+								"updated": "20261016111431"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "在 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "設定"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "帳號與同步"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "同步"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "同步間隔"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " 中可以設定等待時間，預設為 30 秒，可設為 30 到 43200 秒。期間有新修改就重新計時"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20220510105029-rdxn16v",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20220510105029-rdxn16v",
+						"updated": "20261016111431"
+					},
+					"Children": [
+						{
+							"ID": "20220510105029-7q5kg5g",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20220510105029-7q5kg5g",
+								"updated": "20261016111431"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "長時間沒有修改時，思源會逐漸減少檢查次數。有新修改後，會恢復到你設定的間隔"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20261016111431-g4i7r5n",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20261016111431-g4i7r5n",
+				"updated": "20261016111710"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "同步感知與區域網路加速"
+				}
+			]
+		},
+		{
+			"ID": "20261016111431-77viyw8",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261016111431-77viyw8",
+				"updated": "20261016111710"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "開啟 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "設定"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "帳號與同步"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "同步"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "同步感知"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 後，自動同步模式可以在收到思源官方雲端的通知時提前同步。Docker 核心不支援此功能。"
+				}
+			]
+		},
+		{
+			"ID": "20261016111431-kcvxs23",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261016111431-kcvxs23",
+				"updated": "20261016111710"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "開啟 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "設定"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "帳號與同步"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "同步"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "區域網路同步加速"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 後，思源優先從同一區域網路內的裝置下載加密資料。兩台裝置要使用相同的倉庫金鑰和同步目標。使用 S3 時，Endpoint、Bucket 和 Region 必須一致，不能一端選 auto，另一端指定 Region。同步仍需連線雲端，區域網路傳輸失敗時會改從雲端下載。只有自動同步模式會回應區域網路通知。Docker 核心不支援區域網路加速。"
+				}
+			]
+		},
+		{
+			"ID": "20220307095239-5sgxvyl",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20220307095239-5sgxvyl",
+				"updated": "20261016111431"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "在兩台裝置上接著寫同一篇筆記"
+				}
+			]
+		},
+		{
+			"ID": "20220307095239-14zl03b",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20220307095239-14zl03b",
+				"updated": "20261016111431"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "即使開了同步感知和區域網路加速，同時在兩台裝置上改同一篇筆記，仍可能發生衝突。"
+				}
+			]
+		},
+		{
+			"ID": "20220307095239-elclvy3",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20220307095239-elclvy3",
+				"updated": "20261016111431"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "換裝置前後怎樣同步？"
+				}
+			]
+		},
+		{
+			"ID": "20220307095239-8s5z7ki",
+			"Type": "NodeList",
+			"ListData": {
+				"Typ": 1
+			},
+			"Properties": {
+				"id": "20220307095239-8s5z7ki",
+				"updated": "20261016111431"
+			},
+			"Children": [
+				{
+					"ID": "20220307095239-bqfn42n",
+					"Type": "NodeListItem",
+					"ListData": {
+						"Typ": 1,
+						"Delimiter": 46,
+						"Marker": "MS4=",
+						"Num": 1
+					},
+					"Properties": {
+						"id": "20220307095239-bqfn42n",
+						"updated": "20261016111431"
+					},
+					"Children": [
+						{
+							"ID": "20220307095239-iz19nv1",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20220307095239-iz19nv1",
+								"updated": "20261016111431"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "在電腦上寫完後，等同步成功再闔上筆電"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20220307095239-fz84088",
+					"Type": "NodeListItem",
+					"ListData": {
+						"Typ": 1,
+						"Delimiter": 46,
+						"Marker": "Mi4=",
+						"Num": 2
+					},
+					"Properties": {
+						"id": "20220307095239-fz84088",
+						"updated": "20261016111431"
+					},
+					"Children": [
+						{
+							"ID": "20220307095239-1yu2g8x",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20220307095239-1yu2g8x",
+								"updated": "20261016111431"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "換到手機上，先同步，看到電腦上的最新修改後再接著寫。換回電腦時也一樣"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20220703231640-y2kpysi",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20220703231640-y2kpysi",
+				"updated": "20261202233240"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "兩邊都改了怎麼辦？"
+				}
+			]
+		},
+		{
+			"ID": "20261202233240-xwcm7b8",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261202233240-xwcm7b8",
+				"updated": "20261202233240"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "如果上次同步後只有一台裝置改過檔案，即使檔案的修改時間較早，也會保留這次編輯。"
+				}
+			]
+		},
+		{
+			"ID": "20220703231640-9pkvgzl",
+			"Type": "NodeList",
+			"ListData": {
+				"Typ": 1
+			},
+			"Properties": {
+				"id": "20220703231640-9pkvgzl",
+				"updated": "20261202233240"
+			},
+			"Children": [
+				{
+					"ID": "20220703231640-i8rkg1k",
+					"Type": "NodeListItem",
+					"ListData": {
+						"Typ": 1,
+						"Delimiter": 46,
+						"Marker": "MS4=",
+						"Num": 1
+					},
+					"Properties": {
+						"id": "20220703231640-i8rkg1k",
+						"updated": "20261016111431"
+					},
+					"Children": [
+						{
+							"ID": "20220703231640-jqwuxcf",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20220703231640-jqwuxcf",
+								"updated": "20261016111431"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "你在電腦上修改了筆記，已同步到雲端"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20220703231640-avwyybn",
+					"Type": "NodeListItem",
+					"ListData": {
+						"Typ": 1,
+						"Delimiter": 46,
+						"Marker": "Mi4=",
+						"Num": 2
+					},
+					"Properties": {
+						"id": "20220703231640-avwyybn",
+						"updated": "20261016111431"
+					},
+					"Children": [
+						{
+							"ID": "20220703231640-2klknr1",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20220703231640-2klknr1",
+								"updated": "20261016111431"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "手機還沒收到這次修改，你就在舊版筆記上接著寫，然後從手機發起同步"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20220703231640-ytzbgh6",
+					"Type": "NodeListItem",
+					"ListData": {
+						"Typ": 1,
+						"Delimiter": 46,
+						"Marker": "My4=",
+						"Num": 3
+					},
+					"Properties": {
+						"id": "20220703231640-ytzbgh6",
+						"updated": "20261202233240"
+					},
+					"Children": [
+						{
+							"ID": "20220703231640-qqg6ca6",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20220703231640-qqg6ca6",
+								"updated": "20261202233240"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "如果發生衝突，可以在手機的「資料歷史」裡找到另一版，把要保留的內容補回目前筆記"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20211226121454-0nlneiq",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20211226121454-0nlneiq",
+				"updated": "20261128173117"
+			},
+			"Children": [
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "tag",
+					"TextMarkTextContent": "注意"
+				}
+			]
+		},
+		{
+			"ID": "20211226121454-kv5itch",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20211226121454-kv5itch",
+				"updated": "20261128173117"
+			},
+			"Children": [
+				{
+					"ID": "20220420100402-490hslt",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20220420100402-490hslt",
+						"updated": "20220420100403"
+					},
+					"Children": [
+						{
+							"ID": "20220420100402-5hyxqsg",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20220420100402-5hyxqsg",
+								"updated": "20220420100403"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "休眠、關機或突然斷網可能中斷同步。恢復連線後請手動同步一次"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20211226121454-99w8h02",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20211226121454-99w8h02",
+						"updated": "20220807180200"
+					},
+					"Children": [
+						{
+							"ID": "20211226121454-4s0b9k4",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20211226121454-4s0b9k4",
+								"updated": "20220807180200"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "符號連結和隱藏文件不會被同步"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20231120213057-gojar0n",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20231120213057-gojar0n",
+						"updated": "20231120213316"
+					},
+					"Children": [
+						{
+							"ID": "20231120213057-v754ak8",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20231120213057-v754ak8",
+								"updated": "20231120213316"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "要在結束時自動同步，請正常結束思源。直接滑掉行動應用程式或強制結束程序可能會跳過同步"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20231120213105-95jggay",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20231120213105-95jggay",
+						"updated": "20261016111431"
+					},
+					"Children": [
+						{
+							"ID": "20231120213106-0hx9knh",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20231120213106-0hx9knh",
+								"updated": "20261011203418"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "同步前建立快照超過 12 秒時，思源會提示清理資料倉庫。可以用以下任一種方式調整提示時間"
+								}
+							]
+						},
+						{
+							"ID": "20231120213106-kbnm4po",
+							"Type": "NodeList",
+							"ListData": {},
+							"Properties": {
+								"id": "20231120213106-kbnm4po",
+								"updated": "20231120213106"
+							},
+							"Children": [
+								{
+									"ID": "20231120213106-qr96es4",
+									"Type": "NodeListItem",
+									"ListData": {
+										"BulletChar": 42,
+										"Marker": "Kg=="
+									},
+									"Properties": {
+										"id": "20231120213106-qr96es4",
+										"updated": "20231120213106"
+									},
+									"Children": [
+										{
+											"ID": "20231120213106-6m5igg4",
+											"Type": "NodeParagraph",
+											"Properties": {
+												"id": "20231120213106-6m5igg4",
+												"updated": "20231120213106"
+											},
+											"Children": [
+												{
+													"Type": "NodeText",
+													"Data": "設定環境變數 "
+												},
+												{
+													"Type": "NodeTextMark",
+													"TextMarkType": "code",
+													"TextMarkTextContent": "SIYUAN_SYNC_INDEX_TIMING"
+												},
+												{
+													"Type": "NodeText",
+													"Data": "，單位為毫秒。例如，"
+												},
+												{
+													"Type": "NodeTextMark",
+													"TextMarkType": "code",
+													"TextMarkTextContent": "SIYUAN_SYNC_INDEX_TIMING=30000"
+												},
+												{
+													"Type": "NodeText",
+													"Data": " 表示 30 秒"
+												}
+											]
+										}
+									]
+								},
+								{
+									"ID": "20231120213106-d3jyt3j",
+									"Type": "NodeListItem",
+									"ListData": {
+										"BulletChar": 42,
+										"Marker": "Kg=="
+									},
+									"Properties": {
+										"id": "20231120213106-d3jyt3j",
+										"updated": "20231120213106"
+									},
+									"Children": [
+										{
+											"ID": "20231120213106-jnkaa0w",
+											"Type": "NodeParagraph",
+											"Properties": {
+												"id": "20231120213106-jnkaa0w",
+												"updated": "20231120213106"
+											},
+											"Children": [
+												{
+													"Type": "NodeText",
+													"Data": "結束思源後，修改 "
+												},
+												{
+													"Type": "NodeTextMark",
+													"TextMarkType": "code",
+													"TextMarkTextContent": "工作空間/conf/conf.json"
+												},
+												{
+													"Type": "NodeText",
+													"Data": " 中的 "
+												},
+												{
+													"Type": "NodeTextMark",
+													"TextMarkType": "code",
+													"TextMarkTextContent": "repo.syncIndexTiming"
+												}
+											]
+										}
+									]
+								}
+							]
+						},
+						{
+							"ID": "20231120213106-56yd2us",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20231120213106-56yd2us",
+								"updated": "20261016111431"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "最小值為 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "12000"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "（12 秒）。啟動時優先使用環境變數的值"
+								}
+							]
+						}
+					]
+				}
+			]
+		}
+	]
+}

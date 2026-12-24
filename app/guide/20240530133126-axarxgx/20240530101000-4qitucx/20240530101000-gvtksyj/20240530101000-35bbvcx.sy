@@ -1,0 +1,4545 @@
+{
+	"ID": "20240530101000-35bbvcx",
+	"Spec": "3",
+	"Type": "NodeDocument",
+	"Properties": {
+		"ID": "20240530101000-detubz9",
+		"id": "20240530101000-35bbvcx",
+		"title": "コンテンツブロックの種類",
+		"type": "doc",
+		"updated": "20261217152720"
+	},
+	"Children": [
+		{
+			"ID": "20240530101000-n0tipvh",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"ID": "20240530101000-6nam42g",
+				"id": "20240530101000-n0tipvh",
+				"updated": "20261217152720"
+			},
+			"Children": [
+				{
+					"Type": "NodeHeadingC8hMarker",
+					"Data": "## ",
+					"Properties": {
+						"id": ""
+					}
+				},
+				{
+					"Type": "NodeText",
+					"Data": "アイコンでブロックの種類を見分ける"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-qyiokg1",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"ID": "20240530101000-pyh5ez5",
+				"id": "20240530101000-qyiokg1",
+				"updated": "20261217152720"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "ブロックにポインターを重ねると、左側にアイコンが表示されます。アイコンを見ると、段落、見出し、リストなど、どの種類かが分かります。"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 書式の実例は"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20240530101000-3qhz7br",
+					"TextMarkBlockRefSubtype": "s",
+					"TextMarkTextContent": "完全な Markdown のデモ"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "を参照してください。"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-7ed5u6l",
+			"Type": "NodeTable",
+			"TableAligns": [
+				0,
+				0,
+				0
+			],
+			"Properties": {
+				"colgroup": "||",
+				"id": "20240530101000-7ed5u6l",
+				"updated": "20261016111305"
+			},
+			"Children": [
+				{
+					"Type": "NodeTableHead",
+					"Data": "thead",
+					"Children": [
+						{
+							"Type": "NodeTableRow",
+							"Data": "tr",
+							"Children": [
+								{
+									"Type": "NodeTableCell",
+									"Data": "th",
+									"Children": [
+										{
+											"Type": "NodeText",
+											"Data": "アイコン"
+										},
+										{
+											"Type": "NodeBr",
+											"Data": "br"
+										}
+									]
+								},
+								{
+									"Type": "NodeTableCell",
+									"Data": "th",
+									"Children": [
+										{
+											"Type": "NodeText",
+											"Data": "種類"
+										}
+									]
+								},
+								{
+									"Type": "NodeTableCell",
+									"Data": "th",
+									"Children": [
+										{
+											"Type": "NodeTextMark",
+											"TextMarkType": "block-ref",
+											"TextMarkBlockRefID": "20240530101000-yy3nfa8",
+											"TextMarkBlockRefSubtype": "s",
+											"TextMarkTextContent": "メタタイプ"
+										}
+									]
+								}
+							]
+						}
+					]
+				},
+				{
+					"Type": "NodeTableRow",
+					"Data": "tr",
+					"Children": [
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​​"
+								},
+								{
+									"Type": "NodeImage",
+									"Data": "span",
+									"Children": [
+										{
+											"Type": "NodeBang"
+										},
+										{
+											"Type": "NodeOpenBracket"
+										},
+										{
+											"Type": "NodeLinkText",
+											"Data": "paragraph"
+										},
+										{
+											"Type": "NodeCloseBracket"
+										},
+										{
+											"Type": "NodeOpenParen"
+										},
+										{
+											"Type": "NodeLinkDest",
+											"Data": "assets/paragraph-block-20260425165426-oay2mn8.png"
+										},
+										{
+											"Type": "NodeCloseParen"
+										}
+									]
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "段落ブロック"
+								},
+								{
+									"Type": "NodeBr",
+									"Data": "br"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "リーフブロック"
+								},
+								{
+									"Type": "NodeBr",
+									"Data": "br"
+								}
+							]
+						}
+					]
+				},
+				{
+					"Type": "NodeTableRow",
+					"Data": "tr",
+					"Children": [
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​​"
+								},
+								{
+									"Type": "NodeImage",
+									"Data": "span",
+									"Children": [
+										{
+											"Type": "NodeBang"
+										},
+										{
+											"Type": "NodeOpenBracket"
+										},
+										{
+											"Type": "NodeLinkText",
+											"Data": "heading"
+										},
+										{
+											"Type": "NodeCloseBracket"
+										},
+										{
+											"Type": "NodeOpenParen"
+										},
+										{
+											"Type": "NodeLinkDest",
+											"Data": "assets/heading-block-20260425165426-u0noubu.png"
+										},
+										{
+											"Type": "NodeCloseParen"
+										}
+									]
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "見出しブロック"
+								},
+								{
+									"Type": "NodeBr",
+									"Data": "br"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "リーフブロック"
+								},
+								{
+									"Type": "NodeBr",
+									"Data": "br"
+								}
+							]
+						}
+					]
+				},
+				{
+					"Type": "NodeTableRow",
+					"Data": "tr",
+					"Children": [
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​​"
+								},
+								{
+									"Type": "NodeImage",
+									"Data": "span",
+									"Children": [
+										{
+											"Type": "NodeBang"
+										},
+										{
+											"Type": "NodeOpenBracket"
+										},
+										{
+											"Type": "NodeLinkText",
+											"Data": "math-block"
+										},
+										{
+											"Type": "NodeCloseBracket"
+										},
+										{
+											"Type": "NodeOpenParen"
+										},
+										{
+											"Type": "NodeLinkDest",
+											"Data": "assets/formula-block-20260425165426-wompa7r.png"
+										},
+										{
+											"Type": "NodeCloseParen"
+										}
+									]
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "数式ブロック"
+								},
+								{
+									"Type": "NodeBr",
+									"Data": "br"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "リーフブロック"
+								},
+								{
+									"Type": "NodeBr",
+									"Data": "br"
+								}
+							]
+						}
+					]
+				},
+				{
+					"Type": "NodeTableRow",
+					"Data": "tr",
+					"Children": [
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​​"
+								},
+								{
+									"Type": "NodeImage",
+									"Data": "span",
+									"Children": [
+										{
+											"Type": "NodeBang"
+										},
+										{
+											"Type": "NodeOpenBracket"
+										},
+										{
+											"Type": "NodeLinkText",
+											"Data": "code-block"
+										},
+										{
+											"Type": "NodeCloseBracket"
+										},
+										{
+											"Type": "NodeOpenParen"
+										},
+										{
+											"Type": "NodeLinkDest",
+											"Data": "assets/code-block-20260425165426-coms7xv.png"
+										},
+										{
+											"Type": "NodeCloseParen"
+										}
+									]
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "コードブロック"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "リーフブロック"
+								},
+								{
+									"Type": "NodeBr",
+									"Data": "br"
+								}
+							]
+						}
+					]
+				},
+				{
+					"Type": "NodeTableRow",
+					"Data": "tr",
+					"Children": [
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​​"
+								},
+								{
+									"Type": "NodeImage",
+									"Data": "span",
+									"Children": [
+										{
+											"Type": "NodeBang"
+										},
+										{
+											"Type": "NodeOpenBracket"
+										},
+										{
+											"Type": "NodeLinkText",
+											"Data": "table"
+										},
+										{
+											"Type": "NodeCloseBracket"
+										},
+										{
+											"Type": "NodeOpenParen"
+										},
+										{
+											"Type": "NodeLinkDest",
+											"Data": "assets/table-block-20260425165426-knfl9o2.png"
+										},
+										{
+											"Type": "NodeCloseParen"
+										}
+									]
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "テーブルブロック"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "リーフブロック"
+								},
+								{
+									"Type": "NodeBr",
+									"Data": "br"
+								}
+							]
+						}
+					]
+				},
+				{
+					"Type": "NodeTableRow",
+					"Data": "tr",
+					"Children": [
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​​"
+								},
+								{
+									"Type": "NodeImage",
+									"Data": "span",
+									"Children": [
+										{
+											"Type": "NodeBang"
+										},
+										{
+											"Type": "NodeOpenBracket"
+										},
+										{
+											"Type": "NodeLinkText",
+											"Data": "embed-block"
+										},
+										{
+											"Type": "NodeCloseBracket"
+										},
+										{
+											"Type": "NodeOpenParen"
+										},
+										{
+											"Type": "NodeLinkDest",
+											"Data": "assets/embed-block-20260425165426-1m1ufx0.png"
+										},
+										{
+											"Type": "NodeCloseParen"
+										}
+									]
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "埋め込みブロック"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "リーフブロック"
+								}
+							]
+						}
+					]
+				},
+				{
+					"Type": "NodeTableRow",
+					"Data": "tr",
+					"Children": [
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​​"
+								},
+								{
+									"Type": "NodeImage",
+									"Data": "span",
+									"Children": [
+										{
+											"Type": "NodeBang"
+										},
+										{
+											"Type": "NodeOpenBracket"
+										},
+										{
+											"Type": "NodeLinkText",
+											"Data": "html-block"
+										},
+										{
+											"Type": "NodeCloseBracket"
+										},
+										{
+											"Type": "NodeOpenParen"
+										},
+										{
+											"Type": "NodeLinkDest",
+											"Data": "assets/html-block-20260425165426-qje2gkf.png"
+										},
+										{
+											"Type": "NodeCloseParen"
+										}
+									]
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "HTML ブロック"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "リーフブロック"
+								},
+								{
+									"Type": "NodeBr",
+									"Data": "br"
+								}
+							]
+						}
+					]
+				},
+				{
+					"Type": "NodeTableRow",
+					"Data": "tr",
+					"Children": [
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​​"
+								},
+								{
+									"Type": "NodeImage",
+									"Data": "span",
+									"Children": [
+										{
+											"Type": "NodeBang"
+										},
+										{
+											"Type": "NodeOpenBracket"
+										},
+										{
+											"Type": "NodeLinkText",
+											"Data": "database"
+										},
+										{
+											"Type": "NodeCloseBracket"
+										},
+										{
+											"Type": "NodeOpenParen"
+										},
+										{
+											"Type": "NodeLinkDest",
+											"Data": "assets/database-block-20260425165426-vgzt70f.png"
+										},
+										{
+											"Type": "NodeCloseParen"
+										}
+									]
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "データベースブロック"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "リーフブロック"
+								}
+							]
+						}
+					]
+				},
+				{
+					"Type": "NodeTableRow",
+					"Data": "tr",
+					"Children": [
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​​"
+								},
+								{
+									"Type": "NodeImage",
+									"Data": "span",
+									"Children": [
+										{
+											"Type": "NodeBang"
+										},
+										{
+											"Type": "NodeOpenBracket"
+										},
+										{
+											"Type": "NodeLinkText",
+											"Data": "unordered-list"
+										},
+										{
+											"Type": "NodeCloseBracket"
+										},
+										{
+											"Type": "NodeOpenParen"
+										},
+										{
+											"Type": "NodeLinkDest",
+											"Data": "assets/unordered-list-block-20260425165426-nr12e3p.png"
+										},
+										{
+											"Type": "NodeCloseParen"
+										}
+									]
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "順序なしリストブロック"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "コンテナブロック"
+								},
+								{
+									"Type": "NodeBr",
+									"Data": "br"
+								}
+							]
+						}
+					]
+				},
+				{
+					"Type": "NodeTableRow",
+					"Data": "tr",
+					"Children": [
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​​"
+								},
+								{
+									"Type": "NodeImage",
+									"Data": "span",
+									"Children": [
+										{
+											"Type": "NodeBang"
+										},
+										{
+											"Type": "NodeOpenBracket"
+										},
+										{
+											"Type": "NodeLinkText",
+											"Data": "ordered-list"
+										},
+										{
+											"Type": "NodeCloseBracket"
+										},
+										{
+											"Type": "NodeOpenParen"
+										},
+										{
+											"Type": "NodeLinkDest",
+											"Data": "assets/ordered-list-block-20260425165426-xju1xnf.png"
+										},
+										{
+											"Type": "NodeCloseParen"
+										}
+									]
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "順序付きリストブロック"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "コンテナブロック"
+								},
+								{
+									"Type": "NodeBr",
+									"Data": "br"
+								}
+							]
+						}
+					]
+				},
+				{
+					"Type": "NodeTableRow",
+					"Data": "tr",
+					"Children": [
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​​"
+								},
+								{
+									"Type": "NodeImage",
+									"Data": "span",
+									"Children": [
+										{
+											"Type": "NodeBang"
+										},
+										{
+											"Type": "NodeOpenBracket"
+										},
+										{
+											"Type": "NodeLinkText",
+											"Data": "task-list"
+										},
+										{
+											"Type": "NodeCloseBracket"
+										},
+										{
+											"Type": "NodeOpenParen"
+										},
+										{
+											"Type": "NodeLinkDest",
+											"Data": "assets/task-list-block-20260425165426-641pl4h.png"
+										},
+										{
+											"Type": "NodeCloseParen"
+										}
+									]
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "タスクリストブロック"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "コンテナブロック"
+								},
+								{
+									"Type": "NodeBr",
+									"Data": "br"
+								}
+							]
+						}
+					]
+				},
+				{
+					"Type": "NodeTableRow",
+					"Data": "tr",
+					"Children": [
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​​"
+								},
+								{
+									"Type": "NodeImage",
+									"Data": "span",
+									"Children": [
+										{
+											"Type": "NodeBang"
+										},
+										{
+											"Type": "NodeOpenBracket"
+										},
+										{
+											"Type": "NodeLinkText",
+											"Data": "mindmap-list"
+										},
+										{
+											"Type": "NodeCloseBracket"
+										},
+										{
+											"Type": "NodeOpenParen"
+										},
+										{
+											"Type": "NodeLinkDest",
+											"Data": "assets/mindmap-list-20260921215248-e039c4.svg"
+										},
+										{
+											"Type": "NodeCloseParen"
+										}
+									]
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "マインドマップブロック"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "コンテナブロック"
+								}
+							]
+						}
+					]
+				},
+				{
+					"Type": "NodeTableRow",
+					"Data": "tr",
+					"Children": [
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​​"
+								},
+								{
+									"Type": "NodeImage",
+									"Data": "span",
+									"Children": [
+										{
+											"Type": "NodeBang"
+										},
+										{
+											"Type": "NodeOpenBracket"
+										},
+										{
+											"Type": "NodeLinkText",
+											"Data": "list-item"
+										},
+										{
+											"Type": "NodeCloseBracket"
+										},
+										{
+											"Type": "NodeOpenParen"
+										},
+										{
+											"Type": "NodeLinkDest",
+											"Data": "assets/listitem-block-20260425175517-4uac18s.png"
+										},
+										{
+											"Type": "NodeCloseParen"
+										}
+									]
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "マインドマップ項目ブロック"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "コンテナブロック"
+								},
+								{
+									"Type": "NodeBr",
+									"Data": "br"
+								}
+							]
+						}
+					]
+				},
+				{
+					"Type": "NodeTableRow",
+					"Data": "tr",
+					"Children": [
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​​"
+								},
+								{
+									"Type": "NodeImage",
+									"Data": "span",
+									"Children": [
+										{
+											"Type": "NodeBang"
+										},
+										{
+											"Type": "NodeOpenBracket"
+										},
+										{
+											"Type": "NodeLinkText",
+											"Data": "list-item"
+										},
+										{
+											"Type": "NodeCloseBracket"
+										},
+										{
+											"Type": "NodeOpenParen"
+										},
+										{
+											"Type": "NodeLinkDest",
+											"Data": "assets/listitem-block-20260425175517-4uac18s.png"
+										},
+										{
+											"Type": "NodeCloseParen"
+										}
+									]
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "リスト項目ブロック"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "コンテナブロック"
+								},
+								{
+									"Type": "NodeBr",
+									"Data": "br"
+								}
+							]
+						}
+					]
+				},
+				{
+					"Type": "NodeTableRow",
+					"Data": "tr",
+					"Children": [
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​​"
+								},
+								{
+									"Type": "NodeImage",
+									"Data": "span",
+									"Children": [
+										{
+											"Type": "NodeBang"
+										},
+										{
+											"Type": "NodeOpenBracket"
+										},
+										{
+											"Type": "NodeLinkText",
+											"Data": "blockquote"
+										},
+										{
+											"Type": "NodeCloseBracket"
+										},
+										{
+											"Type": "NodeOpenParen"
+										},
+										{
+											"Type": "NodeLinkDest",
+											"Data": "assets/blockquote-block-20260425165426-hdgswh2.png"
+										},
+										{
+											"Type": "NodeCloseParen"
+										}
+									]
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "ブロック"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "引用"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "コンテナブロック"
+								}
+							]
+						}
+					]
+				},
+				{
+					"Type": "NodeTableRow",
+					"Data": "tr",
+					"Children": [
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​​"
+								},
+								{
+									"Type": "NodeImage",
+									"Data": "span",
+									"Children": [
+										{
+											"Type": "NodeBang"
+										},
+										{
+											"Type": "NodeOpenBracket"
+										},
+										{
+											"Type": "NodeLinkText",
+											"Data": "callout"
+										},
+										{
+											"Type": "NodeCloseBracket"
+										},
+										{
+											"Type": "NodeOpenParen"
+										},
+										{
+											"Type": "NodeLinkDest",
+											"Data": "assets/callout-block-20260425165426-n22bky2.png"
+										},
+										{
+											"Type": "NodeCloseParen"
+										}
+									]
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "コールアウトブロック"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "コンテナブロック"
+								}
+							]
+						}
+					]
+				},
+				{
+					"Type": "NodeTableRow",
+					"Data": "tr",
+					"Children": [
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeImage",
+									"Children": [
+										{
+											"Type": "NodeBang"
+										},
+										{
+											"Type": "NodeOpenBracket"
+										},
+										{
+											"Type": "NodeLinkText",
+											"Data": "tabs-block"
+										},
+										{
+											"Type": "NodeCloseBracket"
+										},
+										{
+											"Type": "NodeOpenParen"
+										},
+										{
+											"Type": "NodeLinkDest",
+											"Data": "assets/tabs-block-20260906010000-kzrxtfp.png"
+										},
+										{
+											"Type": "NodeCloseParen"
+										}
+									]
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "タブブロック"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "コンテナブロック"
+								}
+							]
+						}
+					]
+				},
+				{
+					"Type": "NodeTableRow",
+					"Data": "tr",
+					"Children": [
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeImage",
+									"Children": [
+										{
+											"Type": "NodeBang"
+										},
+										{
+											"Type": "NodeOpenBracket"
+										},
+										{
+											"Type": "NodeLinkText",
+											"Data": "tab-item-block"
+										},
+										{
+											"Type": "NodeCloseBracket"
+										},
+										{
+											"Type": "NodeOpenParen"
+										},
+										{
+											"Type": "NodeLinkDest",
+											"Data": "assets/tab-item-block-20260906010000-gdmnqvw.png"
+										},
+										{
+											"Type": "NodeCloseParen"
+										}
+									]
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "タブ項目ブロック"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "コンテナブロック"
+								}
+							]
+						}
+					]
+				},
+				{
+					"Type": "NodeTableRow",
+					"Data": "tr",
+					"Children": [
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​​"
+								},
+								{
+									"Type": "NodeImage",
+									"Data": "span",
+									"Children": [
+										{
+											"Type": "NodeBang"
+										},
+										{
+											"Type": "NodeOpenBracket"
+										},
+										{
+											"Type": "NodeLinkText",
+											"Data": "super-block"
+										},
+										{
+											"Type": "NodeCloseBracket"
+										},
+										{
+											"Type": "NodeOpenParen"
+										},
+										{
+											"Type": "NodeLinkDest",
+											"Data": "assets/super-block-20260425165426-ae8e5uq.png"
+										},
+										{
+											"Type": "NodeCloseParen"
+										}
+									]
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "スーパーブロック"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "コンテナブロック"
+								},
+								{
+									"Type": "NodeBr",
+									"Data": "br"
+								}
+							]
+						}
+					]
+				},
+				{
+					"Type": "NodeTableRow",
+					"Data": "tr",
+					"Children": [
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​​"
+								},
+								{
+									"Type": "NodeImage",
+									"Data": "span",
+									"Children": [
+										{
+											"Type": "NodeBang"
+										},
+										{
+											"Type": "NodeOpenBracket"
+										},
+										{
+											"Type": "NodeLinkText",
+											"Data": "doc"
+										},
+										{
+											"Type": "NodeCloseBracket"
+										},
+										{
+											"Type": "NodeOpenParen"
+										},
+										{
+											"Type": "NodeLinkDest",
+											"Data": "assets/doc-block-20260425165426-b4lweek.png"
+										},
+										{
+											"Type": "NodeCloseParen"
+										}
+									]
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "ドキュメントブロック"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "コンテナブロック"
+								},
+								{
+									"Type": "NodeBr",
+									"Data": "br"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-p035stn",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"ID": "20240530101000-rjjxxn8",
+				"id": "20240530101000-p035stn",
+				"updated": "20261217152720"
+			},
+			"Children": [
+				{
+					"Type": "NodeHeadingC8hMarker",
+					"Data": "## ",
+					"Properties": {
+						"id": ""
+					}
+				},
+				{
+					"Type": "NodeText",
+					"Data": "種類の解説",
+					"Properties": {
+						"id": ""
+					}
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-c98casl",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"ID": "20240530101000-bmbns5i",
+				"id": "20240530101000-c98casl",
+				"updated": "20240530101000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "主なブロックの使い方を例で紹介します。"
+				},
+				{
+					"Type": "NodeTextMark",
+					"Properties": {
+						"id": ""
+					},
+					"TextMarkType": "tag",
+					"TextMarkTextContent": "コンテンツブロック/種類"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-flxhi3g",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20240530101000-flxhi3g",
+				"updated": "20260425180829"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "段落ブロック"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-1gpo382",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"ID": "20240530101000-xoe3vf6",
+				"id": "20240530101000-1gpo382",
+				"updated": "20240530101000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "これは段落の例です。",
+					"Properties": {
+						"id": ""
+					}
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-pv98km6",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"ID": "20240530101000-qa4b5rm",
+				"id": "20240530101000-pv98km6",
+				"updated": "20240530101000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "段落の末尾で "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Enter"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " を押すと、新しい段落が始まります。"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-03pf2kg",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20240530101000-03pf2kg",
+				"updated": "20261024162311"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "見出しブロック"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-t6yrrww",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"ID": "20240530101000-d18x0up",
+				"id": "20240530101000-t6yrrww",
+				"updated": "20240530101000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "見出しには 6 段階あります。すぐ上の「見出しブロック」もその一つです。"
+				}
+			]
+		},
+		{
+			"ID": "20261024162311-btgqk1b",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261024162311-btgqk1b",
+				"updated": "20261024162311"
+			},
+			"Children": [
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "設定"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "エクスポート"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "ドキュメントのタイトルを追加"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " をオンにすると、書き出した文書のタイトルがレベル 1 の見出しになります。本文はレベル 2 から始めると、各節がタイトルの下に収まります。"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-8lyvhuw",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20240530101000-8lyvhuw",
+				"updated": "20250330192701"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "数式ブロック"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-jq8t9gv",
+			"Type": "NodeMathBlock",
+			"Properties": {
+				"ID": "20240530101000-aruuwlm",
+				"id": "20240530101000-jq8t9gv",
+				"updated": "20240530101000"
+			},
+			"Children": [
+				{
+					"Type": "NodeMathBlockOpenMarker"
+				},
+				{
+					"Type": "NodeMathBlockContent",
+					"Data": "a^2 + b^2 = c^2"
+				},
+				{
+					"Type": "NodeMathBlockCloseMarker"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-1m00fmd",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20240530101000-1m00fmd",
+				"updated": "20250330192702"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "コードブロック"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-zfilkfw",
+			"Type": "NodeCodeBlock",
+			"IsFencedCodeBlock": true,
+			"Properties": {
+				"ID": "20240530101000-71n8j2d",
+				"id": "20240530101000-zfilkfw",
+				"updated": "20240530101000"
+			},
+			"Children": [
+				{
+					"Type": "NodeCodeBlockFenceOpenMarker",
+					"Data": "```"
+				},
+				{
+					"Type": "NodeCodeBlockFenceInfoMarker",
+					"CodeBlockInfo": "anM="
+				},
+				{
+					"Type": "NodeCodeBlockCode",
+					"Data": "function hello() {}\n"
+				},
+				{
+					"Type": "NodeCodeBlockFenceCloseMarker",
+					"Data": "```"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-riwihza",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20240530101000-riwihza",
+				"updated": "20261211131818"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "テーブルブロック"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-u4j4agr",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"ID": "20240530101000-tli0yir",
+				"id": "20240530101000-u4j4agr",
+				"updated": "20261201172039"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "段落で "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "/"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " を入力し、"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "テーブル"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " を選ぶと表を挿入できます。"
+				}
+			]
+		},
+		{
+			"ID": "20261128153026-o54m3p5",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128153026-o54m3p5",
+				"updated": "20261201172039"
+			},
+			"Children": [
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20240530101000-hen4g1y",
+					"TextMarkBlockRefSubtype": "s",
+					"TextMarkTextContent": "会議の分担表の例"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " · "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20240530101000-9x0xqew",
+					"TextMarkBlockRefSubtype": "s",
+					"TextMarkTextContent": "表のショートカット"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " · "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20261128153026-4wzkd56",
+					"TextMarkBlockRefSubtype": "s",
+					"TextMarkTextContent": "表のサイズと表示"
+				}
+			]
+		},
+		{
+			"ID": "20240818180047-zgu22l5",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20240818180047-zgu22l5",
+				"updated": "20240818180047"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Markdown の表で縦線 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "|"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " を表示するには、前にバックスラッシュ "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "\\"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " を付けて "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "\\|"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " と入力します。"
+				}
+			]
+		},
+		{
+			"ID": "20240818180047-hluqmta",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20240818180047-hluqmta",
+				"updated": "20260222162348"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "セル内に改行を追加するには、"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Shift"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "​ + "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Enter"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "​ を使用します。"
+				}
+			]
+		},
+		{
+			"ID": "20260222161957-z5l9kwc",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260222161957-z5l9kwc",
+				"updated": "20261024162311"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "結合セルや複数行のヘッダーを含むテーブルは、構造を保持するため、コピーやエクスポートした Markdown 内で HTML テーブルとして表現されます。"
+				}
+			]
+		},
+		{
+			"ID": "20261128153026-me0hnn9",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128153026-me0hnn9",
+				"updated": "20261211131818"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "表の内容を編集・選択する"
+				}
+			],
+			"HeadingLevel": 4
+		},
+		{
+			"ID": "20261201172039-q1d5wow",
+			"Type": "NodeHeading",
+			"HeadingLevel": 5,
+			"Properties": {
+				"id": "20261201172039-q1d5wow",
+				"updated": "20261201172039"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "セルに文章を書く"
+				}
+			]
+		},
+		{
+			"ID": "20260909090723-b3zszao",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260909090723-b3zszao",
+				"updated": "20261201172039"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "セルには段落、見出し、リスト、引用、コード、数式を書けます。スラッシュやプラスのメニューから画像の挿入、文書の新規作成と参照、文字の装飾ができます。既存の書式は保たれ、元の Markdown 記号や単独で入力した "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "---"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " は文字のまま表示されます。"
+				}
+			]
+		},
+		{
+			"ID": "20260909090723-or0hf4r",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260909090723-or0hf4r",
+				"updated": "20261201172039"
+			},
+			"Children": [
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Enter"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " で段落、リスト項目、コードの行を追加し、"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Shift+Enter"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " で段落内を改行します。セル間の移動には "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Tab"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " と "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Shift+Tab"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " を使います。"
+				}
+			]
+		},
+		{
+			"ID": "20261024164212-u91d11k",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261024164212-u91d11k",
+				"updated": "20261201172039"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "リストとコードブロックでは Tab キーでインデントを調整します。プレーンテキストとしてコピーしても段落間の空行は残ります。"
+				}
+			]
+		},
+		{
+			"ID": "20261201172039-2g89sqb",
+			"Type": "NodeHeading",
+			"HeadingLevel": 5,
+			"Properties": {
+				"id": "20261201172039-2g89sqb",
+				"updated": "20261211131818"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "セルの選択と行・列の調整"
+				}
+			]
+		},
+		{
+			"ID": "20261017142635-kll3m6b",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261017142635-kll3m6b",
+				"updated": "20261128153026"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "モバイルではセルを長押しし、角をドラッグして範囲を選びます。編集中の長押しは文字選択になるため、セルの選択にはキーボードツールバーのブロックメニューを使います。"
+				}
+			]
+		},
+		{
+			"ID": "20261017142635-udb0p1z",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261017142635-udb0p1z",
+				"updated": "20261128153026"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "列の上や行の左のハンドルで列や行を選べます。離れた行や列を選ぶには上部のツールバーで複数選択をオンにします。セルの結合、書式、配置の変更は「詳細」から行えます。"
+				}
+			]
+		},
+		{
+			"ID": "20261017142635-99sm3ym",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261017142635-99sm3ym",
+				"updated": "20261204214035"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "列の境界をドラッグして幅を変えます。列を選択し「詳細」で内容に合わせるか均等幅にできます。表の幅をページに合わせる設定をオフにすると、元の列幅に戻ります。"
+				}
+			]
+		},
+		{
+			"ID": "20261024164212-c08x4vc",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261024164212-c08x4vc",
+				"updated": "20261211131818"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "表の端のハンドルをドラッグすると、複数の行や列を一度に増減できます。貼り付けで足りない行は自動で追加され、貼り付けを取り消すと追加した行も消えます。"
+				}
+			]
+		},
+		{
+			"ID": "20261201172039-gsooq7j",
+			"Type": "NodeHeading",
+			"HeadingLevel": 5,
+			"Properties": {
+				"id": "20261201172039-gsooq7j",
+				"updated": "20261201172039"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "貼り付け・コピー・エクスポート"
+				}
+			]
+		},
+		{
+			"ID": "20260909090723-xl7wtk2",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260909090723-xl7wtk2",
+				"updated": "20261201172039"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "セル内の段落やリスト項目には固有のブロック ID はありませんが、ほかのブロックを参照できます。画像や文字の書式も貼り付けられます。"
+				}
+			]
+		},
+		{
+			"ID": "20261024161816-x7mkec8",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261024161816-x7mkec8",
+				"updated": "20261201172039"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "表、データベース、音声、動画など未対応のブロックが混ざっていると、その種類を表示して貼り付け全体を中止します。レイアウトを保つには HTML、PDF、Word に書き出します。標準 Markdown では行内の内容だけが残ります。"
+				}
+			]
+		},
+		{
+			"ID": "20250330192102-eq3j7o6",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20250330192102-eq3j7o6",
+				"updated": "20250330192711"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "埋め込みブロック"
+				}
+			]
+		},
+		{
+			"ID": "20250330192120-xz91z81",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20250330192120-xz91z81",
+				"updated": "20250330192210"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "コンテンツ ブロックの"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20240530101000-1vvnhju",
+					"TextMarkBlockRefSubtype": "s",
+					"TextMarkTextContent": "埋め込みを"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "参照してください。"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-3b4bvhu",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20240530101000-3b4bvhu",
+				"updated": "20261024163013"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "HTML ブロック"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-twb2trd",
+			"Type": "NodeHTMLBlock",
+			"Data": "<div>\n<ruby>\n你<rt>nǐ</rt>\n　好<rt>　hǎo</rt>\n　世<rt>　shì</rt>\n　界<rt>　jiè</rt>\n</ruby><br>\nHello World\n</div>",
+			"Properties": {
+				"ID": "20240530101000-5o1iaz1",
+				"id": "20240530101000-twb2trd",
+				"updated": "20240530101000"
+			}
+		},
+		{
+			"ID": "20240530101000-rkcr5fk",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"ID": "20240530101000-anu2ro8",
+				"id": "20240530101000-rkcr5fk",
+				"updated": "20240530101000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "​",
+					"Properties": {
+						"id": ""
+					}
+				},
+				{
+					"Type": "NodeTextMark",
+					"Properties": {
+						"id": ""
+					},
+					"TextMarkType": "tag",
+					"TextMarkTextContent": "注意事項"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "​:",
+					"Properties": {
+						"id": ""
+					}
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-jplysif",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20240530101000-jplysif",
+				"updated": "20261024163013"
+			},
+			"Children": [
+				{
+					"ID": "20240530101000-veodkk2",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20240530101000-veodkk2",
+						"updated": "20261024163013"
+					},
+					"Children": [
+						{
+							"ID": "20240530101000-u4lkzdu",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20240530101000-u4lkzdu",
+								"updated": "20261024163013"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "HTML ブロックのスクリプトは既定で除去される。クロスサイトスクリプティング（XSS）を防ぐため、コードの安全性を確認できた場合に限り "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "設定"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "エディタ"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "HTML コンテンツ内のスクリプトの実行を許可"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " をオンにする"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20240530101000-af3aq09",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20240530101000-af3aq09",
+						"updated": "20261016202856"
+					},
+					"Children": [
+						{
+							"ID": "20240530101000-znnyg92",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20240530101000-znnyg92",
+								"updated": "20261016202856"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "Markdown の仕様では HTML ブロックの解析ルールが複雑なため、HTML コード全体を "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "&lt;div&gt;&lt;/div&gt;"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​ で囲み、空の行は削除することを推奨します"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20251230141957-1a2yhar",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20251230141957-1a2yhar",
+				"updated": "20251230162933"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "データベースブロック"
+				}
+			]
+		},
+		{
+			"ID": "20251230142010-ihoh4dv",
+			"Type": "NodeAttributeView",
+			"Properties": {
+				"custom-sy-av-view": "20251230142020-srwlylx",
+				"id": "20251230142010-ihoh4dv",
+				"updated": "20251230142019"
+			},
+			"AttributeViewID": "20251230142020-5frasem",
+			"AttributeViewType": "table"
+		},
+		{
+			"ID": "20251230162932-9udtkk5",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20251230162932-9udtkk5",
+				"updated": "20251230162933"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "セル内に改行を追加するには、"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Shift"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "​ + "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Enter"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "​ を使用します。"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-qkndmzb",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20240530101000-qkndmzb",
+				"updated": "20250330192713"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "順序なしリストブロック"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-z9gjeaa",
+			"Type": "NodeList",
+			"ListData": {
+				"Tight": true,
+				"BulletChar": 42,
+				"Padding": 2,
+				"Marker": "Kg==",
+				"Num": -1
+			},
+			"Properties": {
+				"ID": "20240530101000-0tmcplf",
+				"id": "20240530101000-z9gjeaa",
+				"updated": "20240530101000"
+			},
+			"Children": [
+				{
+					"ID": "20240530101000-w9hift9",
+					"Type": "NodeListItem",
+					"Data": "*",
+					"ListData": {
+						"Tight": true,
+						"BulletChar": 42,
+						"Padding": 2,
+						"Marker": "Kg==",
+						"Num": -1
+					},
+					"Properties": {
+						"ID": "20240530101000-r80sep7",
+						"id": "20240530101000-w9hift9",
+						"updated": "20240530101000"
+					},
+					"Children": [
+						{
+							"ID": "20240530101000-g6vu7ql",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"ID": "20240530101000-u5q11r4",
+								"id": "20240530101000-g6vu7ql",
+								"updated": "20240530101000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "リスト項目 1",
+									"Properties": {
+										"id": ""
+									}
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20240530101000-7m4ocbg",
+					"Type": "NodeListItem",
+					"Data": "*",
+					"ListData": {
+						"Tight": true,
+						"BulletChar": 42,
+						"Padding": 2,
+						"Marker": "Kg==",
+						"Num": -1
+					},
+					"Properties": {
+						"ID": "20240530101000-ibvd6sy",
+						"id": "20240530101000-7m4ocbg",
+						"updated": "20240530101000"
+					},
+					"Children": [
+						{
+							"ID": "20240530101000-blkgfr0",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"ID": "20240530101000-gvm5bgx",
+								"id": "20240530101000-blkgfr0",
+								"updated": "20240530101000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "リスト項目 2"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-33n1c8b",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"ID": "20240530101000-kj0f5mq",
+				"id": "20240530101000-33n1c8b",
+				"updated": "20240530101000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "順序なしリストブロックは",
+					"Properties": {
+						"id": ""
+					}
+				},
+				{
+					"Type": "NodeTextMark",
+					"Properties": {
+						"id": ""
+					},
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20240530101000-yy3nfa8",
+					"TextMarkBlockRefSubtype": "s",
+					"TextMarkTextContent": "コンテナブロック"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "の一種です。",
+					"Properties": {
+						"id": ""
+					}
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-72ut0rq",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"ID": "20240530101000-ds0yoa9",
+				"id": "20240530101000-72ut0rq",
+				"updated": "20240530101000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "順序なしリストブロックにはリスト項目ブロックのみを含めることができ、隣接する順序なしリストブロック同士の間隔は広くなります。"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-knbkfqu",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20240530101000-knbkfqu",
+				"updated": "20250115145231"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "リスト項目内で改行するには、"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Shift"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "​+"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Enter"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "​ を使用してください。"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-90qe1d4",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20240530101000-90qe1d4",
+				"updated": "20250330192715"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "順序付きリストブロック"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-d3zs5gk",
+			"Type": "NodeList",
+			"ListData": {
+				"Typ": 1,
+				"Tight": true,
+				"Start": 1,
+				"Delimiter": 46,
+				"Padding": 3,
+				"Marker": "MQ==",
+				"Num": 1
+			},
+			"Properties": {
+				"ID": "20240530101000-9smsx8n",
+				"id": "20240530101000-d3zs5gk",
+				"updated": "20240530101000"
+			},
+			"Children": [
+				{
+					"ID": "20240530101000-u5g66l6",
+					"Type": "NodeListItem",
+					"Data": "1",
+					"ListData": {
+						"Typ": 1,
+						"Tight": true,
+						"Start": 1,
+						"Delimiter": 46,
+						"Padding": 3,
+						"Marker": "MQ==",
+						"Num": 1
+					},
+					"Properties": {
+						"ID": "20240530101000-ak3an7c",
+						"id": "20240530101000-u5g66l6",
+						"updated": "20240530101000"
+					},
+					"Children": [
+						{
+							"ID": "20240530101000-kz5gokr",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"ID": "20240530101000-80sifx7",
+								"id": "20240530101000-kz5gokr",
+								"updated": "20240530101000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "リスト項目 1"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20240530101000-9f05kok",
+					"Type": "NodeListItem",
+					"Data": "2",
+					"ListData": {
+						"Typ": 1,
+						"Tight": true,
+						"Start": 2,
+						"Delimiter": 46,
+						"Padding": 3,
+						"Marker": "Mg==",
+						"Num": 2
+					},
+					"Properties": {
+						"ID": "20240530101000-0h09195",
+						"id": "20240530101000-9f05kok",
+						"updated": "20240530101000"
+					},
+					"Children": [
+						{
+							"ID": "20240530101000-ru11z6f",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"ID": "20240530101000-ftdggoj",
+								"id": "20240530101000-ru11z6f",
+								"updated": "20240530101000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "リスト項目 2",
+									"Properties": {
+										"id": ""
+									}
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-cdyxgvc",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"ID": "20240530101000-jw5vay9",
+				"id": "20240530101000-cdyxgvc",
+				"updated": "20240530101000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "順序付きリストブロックは"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20240530101000-yy3nfa8",
+					"TextMarkBlockRefSubtype": "s",
+					"TextMarkTextContent": "コンテナブロック"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "の一種です。"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-vjp7yla",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"ID": "20240530101000-pswk2t6",
+				"id": "20240530101000-vjp7yla",
+				"updated": "20240530101000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "順序付きリストブロックにはリスト項目ブロックのみを含めることができ、隣接する順序付きリストブロック同士の間隔は広くなります。"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-go4k70s",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20240530101000-go4k70s",
+				"updated": "20250330192728"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "タスクリストブロック"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-nhu96jw",
+			"Type": "NodeList",
+			"ListData": {
+				"Typ": 3,
+				"Tight": true,
+				"BulletChar": 45,
+				"Padding": 2,
+				"Checked": true,
+				"Marker": "LQ==",
+				"Num": -1
+			},
+			"Properties": {
+				"ID": "20240530101000-rq0fsrc",
+				"id": "20240530101000-nhu96jw",
+				"updated": "20240530101000"
+			},
+			"Children": [
+				{
+					"ID": "20240530101000-x6w6k0s",
+					"Type": "NodeListItem",
+					"Data": "-",
+					"ListData": {
+						"Typ": 3,
+						"Tight": true,
+						"BulletChar": 45,
+						"Padding": 2,
+						"Checked": true,
+						"Marker": "LQ==",
+						"Num": -1
+					},
+					"Properties": {
+						"ID": "20240530101000-tiatkqv",
+						"id": "20240530101000-x6w6k0s",
+						"updated": "20240530101000"
+					},
+					"Children": [
+						{
+							"Type": "NodeTaskListItemMarker",
+							"Data": "[X]",
+							"TaskListItemChecked": true,
+							"Properties": {
+								"id": ""
+							}
+						},
+						{
+							"ID": "20240530101000-o61md30",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"ID": "20240530101000-m399uzo",
+								"id": "20240530101000-o61md30",
+								"updated": "20240530101000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "やること 1",
+									"Properties": {
+										"id": ""
+									}
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20240530101000-vsrr4wb",
+					"Type": "NodeListItem",
+					"Data": "-",
+					"ListData": {
+						"Typ": 3,
+						"Tight": true,
+						"BulletChar": 45,
+						"Padding": 2,
+						"Marker": "LQ==",
+						"Num": -1
+					},
+					"Properties": {
+						"ID": "20240530101000-2lg1ak6",
+						"id": "20240530101000-vsrr4wb",
+						"updated": "20240530101000"
+					},
+					"Children": [
+						{
+							"Type": "NodeTaskListItemMarker",
+							"Data": "[ ]",
+							"Properties": {
+								"id": ""
+							}
+						},
+						{
+							"ID": "20240530101000-jkb2e75",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"ID": "20240530101000-66ff1lm",
+								"id": "20240530101000-jkb2e75",
+								"updated": "20240530101000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "やること 2"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-ez50hve",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"ID": "20240530101000-qc2vrcl",
+				"id": "20240530101000-ez50hve",
+				"updated": "20240530101000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "タスクリストブロックは",
+					"Properties": {
+						"id": ""
+					}
+				},
+				{
+					"Type": "NodeTextMark",
+					"Properties": {
+						"id": ""
+					},
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20240530101000-yy3nfa8",
+					"TextMarkBlockRefSubtype": "s",
+					"TextMarkTextContent": "コンテナブロック"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "の一種です。",
+					"Properties": {
+						"id": ""
+					}
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-zcx2t11",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"ID": "20240530101000-ei1gf70",
+				"id": "20240530101000-zcx2t11",
+				"updated": "20240530101000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "タスクリストブロックにはリスト項目ブロックのみを含めることができ、隣接するタスクリストブロック同士の間隔は広くなります。"
+				}
+			]
+		},
+		{
+			"ID": "20260921215916-odykie5",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20260921215916-odykie5",
+				"updated": "20261016111305"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "マインドマップブロック"
+				}
+			]
+		},
+		{
+			"ID": "20260921215248-kduw3ym",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260921215248-kduw3ym",
+				"updated": "20261116005812"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "マインドマップブロックは独立したブロックタイプです。箇条書き、番号付きリスト、タスクリストから変換でき、リストに戻すこともできます。変換時には項目の内容、番号、タスクの状態が保持されます。リストとして保存された以前のマインドマップは、文書を編集用に開いたときに更新されます。読み取り専用の文書は自動更新されません。変換に失敗した場合は、文書を開き直してから再試行してください。"
+				}
+			]
+		},
+		{
+			"ID": "20261016111305-5075456",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261016111305-5075456",
+				"updated": "20261016111305"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "マインドマップブロックには、マインドマップ項目ブロックのみを格納できます。各項目は独自のブロック ID を持ち、通常のコンテンツブロックや入れ子のマインドマップを格納できますが、リストブロック、リスト項目ブロック、別のマインドマップ項目ブロックを直接格納することはできません。"
+				}
+			]
+		},
+		{
+			"ID": "20261012014537-okp6gop",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261012014537-okp6gop",
+				"updated": "20261012014859"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "詳しくは "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20240530101000-1ev7xub",
+					"TextMarkBlockRefSubtype": "s",
+					"TextMarkTextContent": "マインドマップブロック"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " を参照してください。"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-y5kx7kx",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20240530101000-y5kx7kx",
+				"updated": "20251021231004"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "リスト項目ブロック"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-1r5mv4q",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"ID": "20240530101000-kbfqli1",
+				"id": "20240530101000-1r5mv4q",
+				"updated": "20240530101000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "項目の下に子項目を追加していくと、アウトライン形式のノートを作れます。"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-toywiyt",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"ID": "20240530101000-j0m7qqq",
+				"id": "20240530101000-toywiyt",
+				"updated": "20240530101000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "リスト項目ブロックは"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20240530101000-yy3nfa8",
+					"TextMarkBlockRefSubtype": "s",
+					"TextMarkTextContent": "コンテナブロック"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "の一種です。"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-p3p6338",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"ID": "20240530101000-cxa17vk",
+				"id": "20240530101000-p3p6338",
+				"updated": "20240530101000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "リスト項目ブロックはリストブロックの中に含まれ、隣接するリスト項目ブロック同士の間隔は狭くなります。"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-68p4w33",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20240530101000-68p4w33",
+				"updated": "20250115145227"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "リスト項目内で改行するには、"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Shift"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "​+"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Enter"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "​ を使用してください。"
+				}
+			]
+		},
+		{
+			"ID": "20251021231003-8yfhynt",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20251021231003-8yfhynt",
+				"updated": "20251021231004"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "リスト項目はリスト間で移動できます。"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-op92isk",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20240530101000-op92isk",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "ブロック"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "引用"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-u12auvt",
+			"Type": "NodeBlockquote",
+			"Properties": {
+				"ID": "20240530101000-jzpai4x",
+				"id": "20240530101000-u12auvt",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeBlockquoteMarker",
+					"Data": "> ",
+					"Properties": {
+						"id": ""
+					}
+				},
+				{
+					"ID": "20240530101000-bohuj7t",
+					"Type": "NodeParagraph",
+					"Properties": {
+						"ID": "20240530101000-xbny290",
+						"id": "20240530101000-bohuj7t",
+						"updated": "20261201155052"
+					},
+					"Children": [
+						{
+							"Type": "NodeText",
+							"Data": "文章を引用するには、空の段落の先頭で "
+						},
+						{
+							"Type": "NodeTextMark",
+							"TextMarkType": "code",
+							"TextMarkTextContent": ">"
+						},
+						{
+							"Type": "NodeText",
+							"Data": " と半角スペースを入力してから、引用文を書きます。"
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-4k5tmx5",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20240530101000-4k5tmx5",
+				"updated": "20240530101000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "ブロック引用は"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20240530101000-yy3nfa8",
+					"TextMarkBlockRefSubtype": "s",
+					"TextMarkTextContent": "コンテナブロック"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "の一種です。"
+				}
+			]
+		},
+		{
+			"ID": "20251209213140-klg8b5l",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20251209213140-klg8b5l",
+				"updated": "20251209213509"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "コールアウトブロック"
+				}
+			]
+		},
+		{
+			"ID": "20251209213158-l1k56n4",
+			"Type": "NodeCallout",
+			"Properties": {
+				"id": "20251209213158-l1k56n4",
+				"updated": "20251209213308"
+			},
+			"CalloutType": "IMPORTANT",
+			"CalloutTitle": "Important",
+			"CalloutIcon": "❗",
+			"Children": [
+				{
+					"ID": "20251209213259-uyrez9i",
+					"Type": "NodeParagraph",
+					"Properties": {
+						"id": "20251209213259-uyrez9i",
+						"updated": "20251209213307"
+					},
+					"Children": [
+						{
+							"Type": "NodeText",
+							"Data": "目立つメッセージです！"
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20251209213308-0ypdp29",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20251209213308-0ypdp29",
+				"updated": "20251209213325"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "コールアウトブロックは"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20240530101000-yy3nfa8",
+					"TextMarkBlockRefSubtype": "s",
+					"TextMarkTextContent": "コンテナブロック"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "の一種です。"
+				}
+			]
+		},
+		{
+			"ID": "20261218005121-k7frv4d",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261218005121-k7frv4d",
+				"updated": "20261218005121"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "パソコンでは、コールアウトのタイトルバーにポインターを合わせ、ブロックアイコンの横にある三角形をクリックすると、コールアウトを折りたたんだり展開したりできます。モバイル端末ではタイトルバー右端の矢印をタップします。折りたたむと、アイコンとタイトルはそのままで、すべての子ブロックが非表示になります。"
+				}
+			]
+		},
+		{
+			"ID": "20260905124213-rmj1ui2",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20260905124213-rmj1ui2",
+				"updated": "20260906202104"
+			},
+			"HeadingLevel": 3,
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "タブブロック"
+				}
+			]
+		},
+		{
+			"ID": "20260905124213-q5thtxj",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260905124213-q5thtxj",
+				"updated": "20260906202104"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "タブブロックは内容をグループに分けて表示します。タイトルのクリックで切り替え、ドラッグで並べ替え、ダブルクリックで名前を変更できます。ブロックをドラッグしたままタブのタイトルで少し待つと、そのタブに切り替わります。上部または左側に配置でき、編集モードで選択したタブは保存・同期されます。編集をロックしたドキュメントでは、既定のタブを変更せず、閲覧位置をローカルに記憶します。"
+				}
+			]
+		},
+		{
+			"ID": "20260906003122-lqlyood",
+			"Type": "NodeTabs",
+			"Properties": {
+				"id": "20260906003122-lqlyood",
+				"updated": "20260906003122",
+				"tabs-active-id": "20260906003122-pdn8pj5"
+			},
+			"Children": [
+				{
+					"ID": "20260906003122-pdn8pj5",
+					"Type": "NodeTabItem",
+					"Properties": {
+						"id": "20260906003122-pdn8pj5",
+						"updated": "20260906003122"
+					},
+					"Children": [
+						{
+							"ID": "20260906003122-5klv23t",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260906003122-5klv23t",
+								"updated": "20260906003122"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "最初のタブの本文です。"
+								}
+							]
+						}
+					],
+					"TabItemTitle": "最初のタブ"
+				},
+				{
+					"ID": "20260906003122-lodxejd",
+					"Type": "NodeTabItem",
+					"Properties": {
+						"id": "20260906003122-lodxejd",
+						"updated": "20260906003122"
+					},
+					"Children": [
+						{
+							"ID": "20260906003122-t08src6",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260906003122-t08src6",
+								"updated": "20260906003122"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "二つ目のタブの本文です。"
+								}
+							]
+						}
+					],
+					"TabItemTitle": "二つ目のタブ"
+				}
+			]
+		},
+		{
+			"ID": "20260906003122-3mia0g1",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20260906003122-3mia0g1",
+				"updated": "20260906220233"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "タブ項目ブロック"
+				}
+			],
+			"HeadingLevel": 3
+		},
+		{
+			"ID": "20260906003122-azyooos",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260906003122-azyooos",
+				"updated": "20260906220233"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "タブごとにタイトルと本文があります。タイトルのスラッシュメニューやモバイルのプラスメニューから画像や添付ファイルを追加したり、新しい文書を作って参照したりできます。グループ全体のタスクモードはブロックアイコンのメニューの "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "タブブロック"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "タスク"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " で切り替えます。"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-cb0jgj8",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20240530101000-cb0jgj8",
+				"updated": "20260928225427"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "スーパーブロック"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-dojzgfm",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"ID": "20240530101000-j4p2sh0",
+				"id": "20240530101000-dojzgfm",
+				"updated": "20240530101000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "隣り合うブロックをまとめて、たとえば画像と説明文を左右に並べられます。"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-w1fylrz",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"ID": "20240530101000-zpqqlvx",
+				"id": "20240530101000-w1fylrz",
+				"updated": "20240530101000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "スーパーブロックは",
+					"Properties": {
+						"id": ""
+					}
+				},
+				{
+					"Type": "NodeTextMark",
+					"Properties": {
+						"id": ""
+					},
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20240530101000-yy3nfa8",
+					"TextMarkBlockRefSubtype": "s",
+					"TextMarkTextContent": "コンテナブロック"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "の一種です。",
+					"Properties": {
+						"id": ""
+					}
+				}
+			]
+		},
+		{
+			"ID": "20260928225427-067f59x",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20260928225427-067f59x",
+				"updated": "20260928225427"
+			},
+			"Children": [
+				{
+					"ID": "20260928225427-hbgeetu",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260928225427-hbgeetu",
+						"updated": "20260928225427"
+					},
+					"Children": [
+						{
+							"ID": "20260928225427-e9kqvn5",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260928225427-e9kqvn5",
+								"updated": "20260928225427"
+							},
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "/"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " を入力して "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "横向きスーパーブロック"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " か "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "縦向きスーパーブロック"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " を選ぶと、空の段落を 2 つ左右または上下に並べられます。モバイルではキーボードツールバーの挿入パネルからも選べます"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20260928225427-yj8hs5v",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260928225427-yj8hs5v",
+						"updated": "20260928225427"
+					},
+					"Children": [
+						{
+							"ID": "20260928225427-o90dbbh",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260928225427-o90dbbh",
+								"updated": "20260928225427"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "一番左か右に列を追加するには、ブロックアイコンのメニューで "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "スーパーブロック"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "現在のスーパーブロックの先頭に列を追加"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " または "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "スーパーブロック"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "現在のスーパーブロックの末尾に列を追加"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " を選びます。縦向きの場合は先頭または末尾に空のブロックを追加できます"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20260928225427-szdbffm",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260928225427-szdbffm",
+						"updated": "20260928225427"
+					},
+					"Children": [
+						{
+							"ID": "20260928225427-ddjfwhu",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260928225427-ddjfwhu",
+								"updated": "20260928225427"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "縦向きスーパーブロックの 1 行だけを 2 列にするには、その行のブロックアイコンのメニューで "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "左側に局所的な段組みを作成"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " か "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "右側に局所的な段組みを作成"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " を選びます。横に空の段落が増え、他の行の配置は変わりません"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-gtx9sbs",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20240530101000-gtx9sbs",
+				"updated": "20261217152720"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "ドキュメントブロック"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-5hg00zi",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"ID": "20240530101000-mbfq2gj",
+				"id": "20240530101000-5hg00zi",
+				"updated": "20240530101000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "ドキュメント全体もまたブロックです。",
+					"Properties": {
+						"id": ""
+					}
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-9pt3z47",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"ID": "20240530101000-vz4sede",
+				"id": "20240530101000-9pt3z47",
+				"updated": "20240530101000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "ドキュメントブロックは",
+					"Properties": {
+						"id": ""
+					}
+				},
+				{
+					"Type": "NodeTextMark",
+					"Properties": {
+						"id": ""
+					},
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20240530101000-yy3nfa8",
+					"TextMarkBlockRefSubtype": "s",
+					"TextMarkTextContent": "コンテナブロック"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "の一種です。",
+					"Properties": {
+						"id": ""
+					}
+				}
+			]
+		},
+		{
+			"ID": "20261025133233-qxtaq27",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261025133233-qxtaq27",
+				"updated": "20261128153026"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "文書タイトルには、文字の書式のほか、画像、リンク、タグ、ブロック参照、インライン数式、メモ、ファイル注釈への参照を使えます。本文の上やモバイルのトップバーで編集できます。デスクトップでは文書ツリーで文書を選んで "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "F2"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " を押しても名前を変更できます。本文をロックしていてもタイトルは編集できます。"
+				}
+			]
+		},
+		{
+			"ID": "20261025133233-i41b4j9",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261025133233-i41b4j9",
+				"updated": "20261128153026"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "タイトルで "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Enter"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " を押すと本文に移り、名前変更ダイアログでは新しいタイトルが保存されます。文字の書式を変えるショートカットは使えますが、改行やブロックの変換はできません。"
+				}
+			]
+		},
+		{
+			"ID": "20261025133233-tnapbnr",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261025133233-tnapbnr",
+				"updated": "20261128153038"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "別のエディターでタイトルが変更された場合、入力内容は保持されます。最新のタイトルを確認してから自分のタイトルを保存するか、リッチテキストのクリップボードに対応している場合は入力内容をコピーして最新のタイトルを読み込めます。"
+				}
+			]
+		},
+		{
+			"ID": "20261025133233-4i46nkg",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261025133233-4i46nkg",
+				"updated": "20261025133233"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "タイトル内の参照はドキュメントブロックに属し、参照先のバックリンクに表示されます。タイトルのバックリンクを開くとタイトルエディターに移動します。動的な参照テキストは参照先に合わせて更新されます。循環参照では安定したローカルテキストを使用し、タイトルが繰り返し長くなることを防ぎます。"
+				}
+			]
+		},
+		{
+			"ID": "20261025133233-hytdvxr",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261025133233-hytdvxr",
+				"updated": "20261025133233"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "見出しをドキュメントに変換すると、インラインの内容がすべてタイトルに保持されます。逆の変換では見出しの内容に戻ります。本文の既存の段落は、タイトルと同じ文字列でも削除されません。"
+				}
+			]
+		},
+		{
+			"ID": "20261128153026-6twx0qb",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128153026-6twx0qb",
+				"updated": "20261217152720"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "タイトルの複製と表示については"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20261128153026-5jnks5x",
+					"TextMarkBlockRefSubtype": "s",
+					"TextMarkTextContent": "文書タイトルの参考：コピーと表示"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "をご覧ください。"
+				}
+			]
+		},
+		{
+			"ID": "20261024163013-ah0zz8v",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261024163013-ah0zz8v",
+				"updated": "20261024163013"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "カスタムブロック"
+				}
+			],
+			"HeadingLevel": 3
+		},
+		{
+			"ID": "20261024163013-zhe5fk6",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261024163013-zhe5fk6",
+				"updated": "20261024163013"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "カスタムブロックの表示や操作は、対応する"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20240530101000-8m2dowc",
+					"TextMarkBlockRefSubtype": "s",
+					"TextMarkTextContent": "プラグイン"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "が提供します。利用するにはインストールして有効にしてください。プラグインが利用できない場合や、その環境で描画できない場合は、保存済みの元の内容が表示されます。プラグインを無効にしても、その内容は自動では削除されません。"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-yy3nfa8",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"ID": "20240530101000-f8xitg4",
+				"id": "20240530101000-yy3nfa8",
+				"updated": "20261016111305"
+			},
+			"Children": [
+				{
+					"Type": "NodeHeadingC8hMarker",
+					"Data": "## ",
+					"Properties": {
+						"id": ""
+					}
+				},
+				{
+					"Type": "NodeText",
+					"Data": "コンテンツブロックのメタタイプ",
+					"Properties": {
+						"id": ""
+					}
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-jfogj0f",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"ID": "20240530101000-fcrdpb7",
+				"id": "20240530101000-jfogj0f",
+				"updated": "20240530101000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "コンテンツブロックは、論理的にリーフブロックとコンテナブロックに分けられます。リーフブロックは他のブロックを含めず、コンテナブロックは他のブロックを含めることができます:"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-jcermop",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20240530101000-jcermop",
+				"updated": "20261016111305"
+			},
+			"Children": [
+				{
+					"ID": "20240530101000-7th2d8c",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20240530101000-7th2d8c",
+						"updated": "20240530101000"
+					},
+					"Children": [
+						{
+							"ID": "20240530101000-tnp4ixy",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20240530101000-tnp4ixy",
+								"updated": "20240530101000"
+							},
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "strong",
+									"TextMarkTextContent": "リストブロック"
+								},
+								{
+									"Type": "NodeText",
+									"Data": ": リスト項目ブロックのみを含めることができます"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20240530101000-rosbalv",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20240530101000-rosbalv",
+						"updated": "20240530101000"
+					},
+					"Children": [
+						{
+							"ID": "20240530101000-yryht7w",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20240530101000-yryht7w",
+								"updated": "20240530101000"
+							},
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "strong",
+									"TextMarkTextContent": "リスト項目ブロック"
+								},
+								{
+									"Type": "NodeText",
+									"Data": ": "
+								},
+								{
+									"Type": "NodeText",
+									"Data": "ドキュメントブロック"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "以外の任意のブロックを含めることができます"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20240530101000-5xtpdyw",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20240530101000-5xtpdyw",
+						"updated": "20240530101000"
+					},
+					"Children": [
+						{
+							"ID": "20240530101000-tw233jl",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20240530101000-tw233jl",
+								"updated": "20240530101000"
+							},
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "strong",
+									"TextMarkTextContent": "ブロック引用"
+								},
+								{
+									"Type": "NodeText",
+									"Data": ": ドキュメントブロック以外の任意のブロックを含めることができます"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20251209213337-t8ez8c7",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20251209213337-t8ez8c7",
+						"updated": "20251209213348"
+					},
+					"Children": [
+						{
+							"ID": "20251209213337-6apo2zd",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20251209213337-6apo2zd",
+								"updated": "20251209213348"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "コールアウトブロック: ドキュメントブロック以外の任意のブロックを含めることができます"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20240530101000-bmti3rh",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20240530101000-bmti3rh",
+						"updated": "20240530101000"
+					},
+					"Children": [
+						{
+							"ID": "20240530101000-4yzepyv",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20240530101000-4yzepyv",
+								"updated": "20240530101000"
+							},
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "strong",
+									"TextMarkTextContent": "スーパーブロック"
+								},
+								{
+									"Type": "NodeText",
+									"Data": ": "
+								},
+								{
+									"Type": "NodeText",
+									"Data": "ドキュメントブロック"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "以外の任意のブロックを含めることができます"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20240530101000-qj9h8j9",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20240530101000-qj9h8j9",
+						"updated": "20240530101000"
+					},
+					"Children": [
+						{
+							"ID": "20240530101000-ak34l2s",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20240530101000-ak34l2s",
+								"updated": "20240530101000"
+							},
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "strong",
+									"TextMarkTextContent": "ドキュメントブロック"
+								},
+								{
+									"Type": "NodeText",
+									"Data": ": "
+								},
+								{
+									"Type": "NodeText",
+									"Data": "ドキュメントブロック"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "以外の任意のブロックを含めることができます"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20260906003122-wh1g93x",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260906003122-wh1g93x",
+						"updated": "20260906003122"
+					},
+					"Children": [
+						{
+							"ID": "20260906003122-vu4206u",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260906003122-vu4206u",
+								"updated": "20260906003122"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "タブブロック：タブ項目ブロックだけを格納できます"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20260906003122-wkvs6ra",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260906003122-wkvs6ra",
+						"updated": "20260906003122"
+					},
+					"Children": [
+						{
+							"ID": "20260906003122-efb4636",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260906003122-efb4636",
+								"updated": "20260906003122"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "タブ項目ブロック：通常のコンテンツブロックや入れ子のタブブロックを格納できます"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20261016111305-185rt07",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20261016111305-185rt07",
+						"updated": "20261016111305"
+					},
+					"Children": [
+						{
+							"ID": "20261016111305-542n4gi",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20261016111305-542n4gi",
+								"updated": "20261016111305"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "マインドマップブロック：マインドマップ項目ブロックのみを格納できます"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20261016111305-nzg0rz2",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20261016111305-nzg0rz2",
+						"updated": "20261016111305"
+					},
+					"Children": [
+						{
+							"ID": "20261016111305-ml76y5v",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20261016111305-ml76y5v",
+								"updated": "20261016111305"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "マインドマップ項目ブロック：通常のコンテンツブロックや入れ子のマインドマップを格納でき、リスト、リスト項目、マインドマップ項目ブロックを直接格納することはできません"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-28sah71",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"ID": "20240530101000-seqo826",
+				"id": "20240530101000-28sah71",
+				"updated": "20240530101000"
+			}
+		},
+		{
+			"ID": "20261128153026-4wzkd56",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128153026-4wzkd56",
+				"updated": "20261201172039"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "表の参考：寸法と表示"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20261120112341-i1ns6br",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261120112341-i1ns6br",
+				"updated": "20261128153038"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "スクロール中も先頭列を表示するには、ブロックアイコンのメニューで "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "表ブロック"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "見出し列を固定"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " を選びます。見出し行も残すには "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "見出し行を固定"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " をオンにします。表示幅が狭いときの先頭列や、先頭列と次の列を結合したセルは表と一緒にスクロールします。"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "見出し行の背景"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " と "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "見出し列の背景"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " で背景と太字を切り替えられます。"
+				}
+			]
+		},
+		{
+			"ID": "20261127165000-1d850bc",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261127165000-1d850bc",
+				"updated": "20261128153026"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "表の表示領域を制限するには、ブロックアイコンのメニューで "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "高さ"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " を選び、ピクセル数かウィンドウの高さに対する割合を指定します。"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "デフォルト"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " に戻すと通常の表は内容に合わせて広がり、見出し行を固定した表は既定の高さでスクロールします。"
+				}
+			]
+		},
+		{
+			"ID": "20261022190543-t2a8r2z",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261022190543-t2a8r2z",
+				"updated": "20261201172039"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "行の下端をドラッグすると最小の高さを設定できます。モバイルでは境界をタップしてからハンドルをドラッグします。内容が増えると行は自動で広がります。最小の高さを解除するには行を選んで "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "行の高さを自動調整"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " を使います。標準 Markdown へのエクスポートでは行の高さが失われる場合があります。"
+				}
+			]
+		},
+		{
+			"ID": "20261128153026-5jnks5x",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128153026-5jnks5x",
+				"updated": "20261128153026"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "文書タイトルの参考：コピーと表示"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20261023112115-4rumyue",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261023112115-4rumyue",
+				"updated": "20261128153038"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "タイトルにスラッシュを入れても子文書は作られません。"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "A/B"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " という一つの文書と、A の下にある子文書 B は別物です。複製すると書式を保ったままタイトルの末尾に印が付きます。空のタイトルと、一緒に複製した子文書のタイトルは変わりません。"
+				}
+			]
+		},
+		{
+			"ID": "20261025133233-hn617y9",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261025133233-hn617y9",
+				"updated": "20261128153038"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "ノートブック名も半角 / を保持できますが、名前はプレーンテキストのままです。名前内のスラッシュは階層を作りません。エクスポート時にはファイルシステムで使用できる名前を生成し、保存済みの名前は変更しません。"
+				}
+			]
+		},
+		{
+			"ID": "20261023112115-31enzcv",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261023112115-31enzcv",
+				"updated": "20261128153038"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "特定の文書を開くには文書リンクかブロック参照を使ってください。表示されたパスだけでは、スラッシュがタイトルの一部なのか階層の区切りなのか区別できない場合があります。"
+				}
+			]
+		},
+		{
+			"ID": "20261128153026-ltjv57p",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128153026-ltjv57p",
+				"updated": "20261128153026"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "文書ツリー、タブ、デスクトップのタブ一覧にはタイトルの書式と画像を表示し、ウィンドウタイトルと本文のパンくずリストにはプレーンテキストの要約を表示します。ノートブック文書が有効なら、ノートブックの名前変更から完全なタイトルを編集できます。ノートブック名には画像の代替テキストを含むタイトルのプレーンテキストを反映します。"
+				}
+			]
+		},
+		{
+			"ID": "20261128153026-50pm0cm",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128153026-50pm0cm",
+				"updated": "20261128153026"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "タイトルに複数のブロックを貼ると、空白で区切られます。文字の書式とリンクは残り、見出しレベルなどの属性は外れ、タスクの記号は文字になります。ウェブページから貼り付けた改行も空白になります。データベースの主キーでは、文書に紐付けても改行できます。主キーの編集と文書タイトルの変更は別の操作です。"
+				}
+			]
+		}
+	]
+}

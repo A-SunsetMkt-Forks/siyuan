@@ -1,50 +1,94 @@
 {
 	"ID": "20201227194925-7ipoiv6",
+	"Spec": "2",
 	"Type": "NodeDocument",
 	"Properties": {
 		"id": "20201227194925-7ipoiv6",
 		"title": "内核 API",
 		"type": "doc",
-		"updated": "20220224233723"
+		"updated": "20261201155052"
 	},
 	"Children": [
+		{
+			"ID": "20261024161816-bx2hbeo",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261024161816-bx2hbeo",
+				"updated": "20261024161816"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "脚本和外部工具可以通过 HTTP 接口读写思源的文档、内容块和资源文件。调用前请启动思源，并按接口要求提供 API Token。"
+				}
+			]
+		},
+		{
+			"ID": "20261201155052-fpj2pwz",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261201155052-fpj2pwz",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "要检查连接，可以在浏览器里打开思源的访问地址，在主机名和端口号后加上 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "/api/system/version"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "。返回结果中的 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "data"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 就是当前内核版本。更多接口和参数见下方文档。"
+				}
+			]
+		},
 		{
 			"ID": "20210822163618-m0zvvbe",
 			"Type": "NodeParagraph",
 			"Properties": {
 				"id": "20210822163618-m0zvvbe",
-				"updated": "20220224233723"
+				"updated": "20261024163429"
+			},
+			"Children": [
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "a",
+					"TextMarkTextContent": "API 文档",
+					"TextMarkAHref": "https://github.com/siyuan-note/siyuan/blob/dev/docs/API.zh-CN.md"
+				}
+			]
+		},
+		{
+			"ID": "20260804225001-apicn01",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260804225001-apicn01",
+				"updated": "20260804230000"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "请浏览 "
+					"Data": "思源还通过 MCP 向外部客户端提供工具，连接方式和权限说明请参阅 "
 				},
 				{
-					"Type": "NodeLink",
-					"Data": "span",
-					"Children": [
-						{
-							"Type": "NodeOpenBracket"
-						},
-						{
-							"Type": "NodeLinkText",
-							"Data": "API 文档"
-						},
-						{
-							"Type": "NodeCloseBracket"
-						},
-						{
-							"Type": "NodeOpenParen"
-						},
-						{
-							"Type": "NodeLinkDest",
-							"Data": "https://github.com/siyuan-note/siyuan/blob/master/API_zh_CN.md"
-						},
-						{
-							"Type": "NodeCloseParen"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20260804223000-mcpsv01",
+					"TextMarkBlockRefSubtype": "s",
+					"TextMarkTextContent": "MCP 服务"
 				},
 				{
 					"Type": "NodeText",

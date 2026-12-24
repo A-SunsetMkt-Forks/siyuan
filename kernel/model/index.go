@@ -1,391 +1,596 @@
-// SiYuan - Build Your Eternal Digital Garden
+// SiYuan - https://github.com/siyuan-note/siyuan
 // Copyright (c) 2020-present, b3log.org
-//
-// This program is free software: you can redistribute it and/or modify
-// it under the terms of the GNU Affero General Public License as published by
-// the Free Software Foundation, either version 3 of the License, or
-// (at your option) any later version.
-//
-// This program is distributed in the hope that it will be useful,
-// but WITHOUT ANY WARRANTY; without even the implied warranty of
-// MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-// GNU Affero General Public License for more details.
-//
-// You should have received a copy of the GNU Affero General Public License
-// along with this program.  If not, see <https://www.gnu.org/licenses/>.
+// SPDX-License-Identifier: AGPL-3.0-or-later
 
 package model
 
 import (
-	"bytes"
-	"crypto/sha256"
+	"context"
 	"fmt"
+	"io/fs"
+	"path/filepath"
+	"runtime"
 	"runtime/debug"
-	"sort"
 	"strings"
+	"sync"
 	"time"
-	"unicode/utf8"
 
+	"github.com/88250/go-humanize"
 	"github.com/88250/gulu"
 	"github.com/88250/lute/ast"
+	"github.com/88250/lute/html"
 	"github.com/88250/lute/parse"
-	"github.com/dustin/go-humanize"
-	"github.com/emirpasic/gods/sets/hashset"
+	"github.com/panjf2000/ants/v2"
+	"github.com/siyuan-note/eventbus"
+	"github.com/siyuan-note/filelock"
+	"github.com/siyuan-note/logging"
+	"github.com/siyuan-note/siyuan/kernel/av"
 	"github.com/siyuan-note/siyuan/kernel/cache"
 	"github.com/siyuan-note/siyuan/kernel/filesys"
 	"github.com/siyuan-note/siyuan/kernel/sql"
+	"github.com/siyuan-note/siyuan/kernel/task"
 	"github.com/siyuan-note/siyuan/kernel/treenode"
 	"github.com/siyuan-note/siyuan/kernel/util"
 )
 
-func (box *Box) BootIndex() {
-	util.SetBootDetails("Listing files...")
-	files := box.ListFiles("/")
-	boxLen := len(Conf.GetOpenedBoxes())
-	if 1 > boxLen {
-		boxLen = 1
+// databaseIndexDataLock 用于避免索引任务读取正在被替换或删除的笔记本目录。
+var databaseIndexDataLock sync.Mutex
+
+const indexBatchDocuments = 32
+const indexBatchBytes int64 = 8 * 1024 * 1024
+
+func UpsertIndexes(paths []string) {
+	var syFiles []string
+	for _, p := range paths {
+		if strings.HasSuffix(p, "/") {
+			syFiles = append(syFiles, listSyFiles(p)...)
+			continue
+		}
+
+		if strings.HasSuffix(p, ".sy") {
+			syFiles = append(syFiles, p)
+		}
 	}
-	bootProgressPart := 10.0 / float64(boxLen) / float64(len(files))
 
-	luteEngine := NewLute()
-	i := 0
-	// 读取并缓存路径映射
-	for _, file := range files {
-		if file.isdir || !strings.HasSuffix(file.name, ".sy") {
+	syFiles = gulu.Str.RemoveDuplicatedElem(syFiles)
+	upsertIndexes(syFiles)
+}
+
+func RemoveIndexes(paths []string) {
+	var syFiles []string
+	for _, p := range paths {
+		if strings.HasSuffix(p, "/") {
+			syFiles = append(syFiles, listSyFiles(p)...)
 			continue
 		}
 
-		p := file.path
-		tree, err := filesys.LoadTree(box.ID, p, luteEngine)
-		if nil != err {
-			util.LogErrorf("read box [%s] tree [%s] failed: %s", box.ID, p, err)
-			continue
+		if strings.HasSuffix(p, ".sy") {
+			syFiles = append(syFiles, p)
+		}
+	}
+
+	syFiles = gulu.Str.RemoveDuplicatedElem(syFiles)
+	removeIndexes(syFiles)
+}
+
+func listSyFiles(dir string) (ret []string) {
+	dirPath := filepath.Join(util.DataDir, dir)
+	err := filelock.Walk(dirPath, func(path string, d fs.DirEntry, err error) error {
+		if err != nil {
+			logging.LogWarnf("walk dir [%s] failed: %s", dirPath, err)
+			return err
 		}
 
-		docIAL := parse.IAL2MapUnEsc(tree.Root.KramdownIAL)
-		cache.PutDocIAL(p, docIAL)
-
-		util.IncBootProgress(bootProgressPart, "Parsing tree "+util.ShortPathForBootingDisplay(tree.Path))
-		// 缓存块树
-		treenode.IndexBlockTree(tree)
-		if 1 < i && 0 == i%64 {
-			filesys.ReleaseAllFileLocks()
+		if d.IsDir() {
+			return nil
 		}
-		i++
+
+		if strings.HasSuffix(path, ".sy") {
+			p := filepath.ToSlash(strings.TrimPrefix(path, util.DataDir))
+			ret = append(ret, p)
+		}
+		return nil
+	})
+	if err != nil {
+		logging.LogWarnf("walk dir [%s] failed: %s", dirPath, err)
 	}
 	return
 }
 
-func (box *Box) Index(fullRebuildIndex bool) (treeCount int, treeSize int64) {
-	defer debug.FreeOSMemory()
+func (box *Box) Unindex() {
+	task.AppendTask(task.DatabaseIndex, unindex, box.ID)
+	go func() {
+		sql.FlushQueue()
+		ResetVirtualBlockRefCache()
+	}()
+}
 
-	sql.IndexMode()
-	defer sql.NormalMode()
+func unindex(boxID string) {
+	cache.InvalidateDocTree(boxID)
+	cache.InvalidateDocTreeRefs()
+	treenode.RemoveBlockTreesByBoxID(boxID)
+	sql.DeleteBoxQueue(boxID)
+}
 
-	//os.MkdirAll("pprof", 0755)
-	//cpuProfile, _ := os.Create("pprof/cpu_profile_index")
-	//pprof.StartCPUProfile(cpuProfile)
-	//defer pprof.StopCPUProfile()
-
-	util.SetBootDetails("Listing files...")
-	files := box.ListFiles("/")
-	boxLen := len(Conf.GetOpenedBoxes())
-	if 1 > boxLen {
-		boxLen = 1
+func (box *Box) Index() {
+	// 排队时即撤销就绪状态，避免创建请求在后台重建开始前通过检查。
+	if err := treenode.SetDocumentMetadataState(box.ID, "building"); err != nil {
+		logging.LogErrorf("prepare queued document metadata [%s] failed: %s", box.ID, err)
+		return
 	}
-	bootProgressPart := 10.0 / float64(boxLen) / float64(len(files))
+	task.AppendTask(task.DatabaseIndexRef, removeBoxRefs, box.ID)
+	task.AppendTask(task.DatabaseIndex, indexBox, box.ID)
+	task.AppendTask(task.DatabaseIndexRef, IndexRefs)
+	go func() {
+		sql.FlushQueue()
+		ResetVirtualBlockRefCache()
+	}()
+}
 
-	luteEngine := NewLute()
-	idTitleMap := map[string]string{}
-	idHashMap := map[string]string{}
+func removeBoxRefs(boxID string) {
+	if IsEncryptedBox(boxID) {
+		if err := AcquireEncryptedBoxOperation(boxID); err != nil {
+			return
+		}
+		defer ReleaseEncryptedBoxOperation(boxID)
+	}
+	sql.DeleteBoxRefsQueue(boxID)
+}
 
-	util.PushEndlessProgress(fmt.Sprintf("["+box.Name+"] "+Conf.Language(64), len(files)))
+func indexBox(boxID string) {
+	finishDocTreeChange := cache.BeginDocTreeMutation(boxID)
+	defer finishDocTreeChange()
+	encrypted := IsEncryptedBox(boxID)
+	if encrypted {
+		if err := AcquireEncryptedBoxOperation(boxID); err != nil {
+			logging.LogWarnf("skip indexing encrypted notebook [%s]: %s", boxID, err)
+			return
+		}
+		defer ReleaseEncryptedBoxOperation(boxID)
+		if !isEncryptedBoxMounted(boxID) {
+			return
+		}
+	}
 
-	i := 0
-	// 读取并缓存路径映射
+	databaseIndexDataLock.Lock()
+	defer databaseIndexDataLock.Unlock()
+
+	box := Conf.Box(boxID)
+	if nil == box {
+		return
+	}
+	if err := treenode.SetDocumentMetadataState(boxID, "building"); err != nil {
+		logging.LogErrorf("prepare document metadata [%s] failed: %s", boxID, err)
+		return
+	}
+	metadataReady := false
+	defer func() {
+		if !metadataReady {
+			_ = treenode.SetDocumentMetadataState(boxID, "error")
+		}
+	}()
+	// 全量索引使用纯 INSERT，开始前必须清理该笔记本的旧数据，避免重复任务叠加相同行。
+	sql.DeleteBoxQueue(boxID)
+	recoveringSources := hasDocumentSourceRecovery(boxID)
+
+	util.SetBootStage(util.BootStageListingFiles)
+	files, scanErr := box.listFilesForIndex("/")
+	if scanErr != nil {
+		logging.LogErrorf("enumerate notebook [%s] failed: %s", boxID, scanErr)
+		return
+	}
+	boxLen := max(1, len(Conf.GetOpenedBoxes()))
+	bootProgressPart := int32(30.0 / float64(boxLen) / float64(len(files)))
+
+	start := time.Now()
+	luteEngine := util.NewLute()
+	var treeCount int
+	var treeSize int64
+	lock := sync.Mutex{}
+	var sourceFailed bool
+	util.PushStatusBar(fmt.Sprintf("["+html.EscapeString(box.Name)+"] "+Conf.Language(64), len(files)))
+
+	poolSize := min(runtime.NumCPU(), 4)
+	waitGroup := &sync.WaitGroup{}
+	var avNodes []*ast.Node
+	p, _ := ants.NewPoolWithFunc(poolSize, func(arg any) {
+		defer waitGroup.Done()
+
+		file := arg.(*FileInfo)
+		lock.Lock()
+		treeSize += file.size
+		treeCount++
+		i := treeCount
+		lock.Unlock()
+		var tree *parse.Tree
+		var err error
+		if recoveringSources {
+			tree, _, err = filesys.ReadTreeSnapshot(box.ID, file.path)
+		} else {
+			tree, err = filesys.LoadTree(box.ID, file.path, luteEngine)
+		}
+		if err != nil {
+			lock.Lock()
+			sourceFailed = true
+			lock.Unlock()
+			logging.LogErrorf("read box [%s] tree [%s] failed: %s", box.ID, file.path, err)
+			return
+		}
+
+		docIAL := parse.IAL2Map(tree.Root.KramdownIAL)
+		if "" == docIAL["updated"] { // 早期的数据可能没有 updated 属性，这里进行订正
+			updated := util.TimeFromID(tree.Root.ID)
+			tree.Root.SetIALAttr("updated", updated)
+			docIAL["updated"] = updated
+			if !recoveringSources {
+				if _, writeErr := filesys.WriteTree(tree); writeErr != nil {
+					logging.LogErrorf("write tree [%s] failed: %s", tree.Path, writeErr)
+					lock.Lock()
+					sourceFailed = true
+					lock.Unlock()
+					return
+				}
+			}
+		}
+
+		lock.Lock()
+		for _, node := range tree.Root.ChildrenByType(ast.NodeAttributeView) {
+			// 关联镜像只需要节点标识，避免父节点和兄弟节点引用把整篇文档保留到重建结束。
+			avNodes = append(avNodes, &ast.Node{Type: ast.NodeAttributeView, ID: node.ID, AttributeViewID: node.AttributeViewID})
+		}
+		lock.Unlock()
+
+		cache.PutDocIALInBox(file.path, tree.Box, docIAL)
+		if recoveringSources {
+			for _, block := range treenode.GetBlockTreesByRootIDInBox(tree.ID, tree.Box) {
+				cache.RemoveBlockIALInBox(block.ID, tree.Box)
+			}
+			if err := treenode.ReplaceBlockTree(tree); err != nil {
+				lock.Lock()
+				sourceFailed = true
+				lock.Unlock()
+				logging.LogErrorf("rebuild recovered block identities [%s]: %s", tree.ID, err)
+				return
+			}
+		} else {
+			treenode.IndexBlockTree(tree)
+		}
+		sql.IndexTreeQueue(tree)
+		util.UpdateBootProgress(bootProgressPart, util.BootStageIndexingDocuments, int64(i), int64(len(files)))
+		if 1 < i && 0 == i%64 {
+			util.PushStatusBar(fmt.Sprintf(Conf.Language(88), i, (len(files))-i))
+		}
+	})
+	defer p.Release()
+	var batchDocuments int
+	var batchBytes int64
+	flushBatch := func() {
+		waitGroup.Wait()
+		sql.FlushQueue()
+		batchDocuments, batchBytes = 0, 0
+		debug.FreeOSMemory()
+	}
 	for _, file := range files {
+		if util.IsExiting.Load() {
+			waitGroup.Wait()
+			return
+		}
 		if file.isdir || !strings.HasSuffix(file.name, ".sy") {
 			continue
 		}
 
-		p := file.path
-
-		tree, err := filesys.LoadTree(box.ID, p, luteEngine)
-		if nil != err {
-			util.LogErrorf("read box [%s] tree [%s] failed: %s", box.ID, p, err)
+		if !ast.IsNodeIDPattern(strings.TrimSuffix(file.name, ".sy")) {
+			// 不以块 ID 命名的 .sy 文件不应该被加载到思源中 https://github.com/siyuan-note/siyuan/issues/16089
 			continue
 		}
-
-		docIAL := parse.IAL2MapUnEsc(tree.Root.KramdownIAL)
-		cache.PutDocIAL(p, docIAL)
-
-		util.IncBootProgress(bootProgressPart, "Parsing tree "+util.ShortPathForBootingDisplay(tree.Path))
-		treeSize += file.size
-		treeCount++
-		// 缓存文档标题，后面做 Path -> HPath 路径映射时需要
-		idTitleMap[tree.ID] = tree.Root.IALAttr("title")
-		// 缓存块树
-		treenode.IndexBlockTree(tree)
-		// 缓存 ID-Hash，后面需要用于判断是否要重建库
-		idHashMap[tree.ID] = tree.Hash
-		if 1 < i && 0 == i%64 {
-			util.PushEndlessProgress(fmt.Sprintf(Conf.Language(88), i, len(files)-i))
-			filesys.ReleaseAllFileLocks()
+		// 同时限制文档数量和源文件体积；单篇大文档独立处理，避免与其他文档叠加峰值。
+		if batchDocuments > 0 && (batchDocuments >= indexBatchDocuments || batchBytes+file.size > indexBatchBytes) {
+			flushBatch()
 		}
-		i++
+
+		waitGroup.Add(1)
+		invokeErr := p.Invoke(file)
+		if nil != invokeErr {
+			waitGroup.Done()
+			lock.Lock()
+			sourceFailed = true
+			lock.Unlock()
+			logging.LogErrorf("invoke [%s] failed: %s", file.path, invokeErr)
+			continue
+		}
+		batchDocuments++
+		batchBytes += file.size
+	}
+	flushBatch()
+	if !sourceFailed {
+		paths := make([]string, 0, len(files))
+		for _, file := range files {
+			paths = append(paths, file.path)
+		}
+		treenode.ClearRedundantBlockTrees(boxID, paths)
+		pending, pendingErr := treenode.PendingDocumentMetadata(boxID)
+		for _, doc := range pending {
+			if pendingErr = filesys.RecoverDocumentMetadataWrite(doc); pendingErr != nil {
+				break
+			}
+		}
+		if pendingErr != nil {
+			logging.LogErrorf("recover document metadata [%s] failed: %s", boxID, pendingErr)
+		} else if err := treenode.SetDocumentMetadataState(boxID, "ready"); err != nil {
+			logging.LogErrorf("complete document metadata [%s] failed: %s", boxID, err)
+		} else {
+			metadataReady = true
+		}
+	}
+
+	// 关联数据库和块
+	av.BatchUpsertBlockRel(avNodes)
+	if metadataReady {
+		if err := finishDocumentSourceRecovery(box.ID); err != nil {
+			logging.LogErrorf("complete document source recovery [%s] failed: %s", box.ID, err)
+		}
 	}
 
 	box.UpdateHistoryGenerated() // 初始化历史生成时间为当前时间
-
-	// 检查是否需要重新建库
-	util.SetBootDetails("Checking data hashes...")
-	var ids []string
-	for id := range idTitleMap {
-		ids = append(ids, id)
-	}
-	sort.Slice(ids, func(i, j int) bool { return ids[i] >= ids[j] })
-	buf := bytes.Buffer{}
-	for _, id := range ids {
-		hash, _ := idHashMap[id]
-		buf.WriteString(hash)
-		util.SetBootDetails("Checking hash " + hash)
-	}
-	boxHash := fmt.Sprintf("%x", sha256.Sum256(buf.Bytes()))
-
-	dbBoxHash := sql.GetBoxHash(box.ID)
-	if boxHash == dbBoxHash {
-		//util.LogInfof("use existing database for box [%s]", box.ID)
-		util.SetBootDetails("Use existing database for notebook " + box.ID)
-		return
-	}
-
-	// 开始重建库
-
-	sql.DisableCache()
-	defer sql.EnableCache()
-
-	start := time.Now()
-	if !fullRebuildIndex {
-		tx, err := sql.BeginTx()
-		if nil != err {
-			return
-		}
-		sql.PutBoxHash(tx, box.ID, boxHash)
-		util.SetBootDetails("Cleaning obsolete indexes...")
-		util.PushEndlessProgress(Conf.Language(108))
-		if err = sql.DeleteByBoxTx(tx, box.ID); nil != err {
-			return
-		}
-		if err = sql.CommitTx(tx); nil != err {
-			return
-		}
-	}
-
-	bootProgressPart = 40.0 / float64(boxLen) / float64(treeCount)
-
-	i = 0
-	// 块级行级入库，缓存块
-	// 这里不能并行插入，因为 SQLite 不支持
-	for _, file := range files {
-		if file.isdir || !strings.HasSuffix(file.name, ".sy") {
-			continue
-		}
-
-		tree, err := filesys.LoadTree(box.ID, file.path, luteEngine)
-		if nil != err {
-			util.LogErrorf("read box [%s] tree [%s] failed: %s", box.ID, file.path, err)
-			continue
-		}
-
-		util.IncBootProgress(bootProgressPart, "Indexing tree "+util.ShortPathForBootingDisplay(tree.Path))
-		tx, err := sql.BeginTx()
-		if nil != err {
-			continue
-		}
-		if err = sql.InsertBlocksSpans(tx, tree); nil != err {
-			continue
-		}
-		if err = sql.CommitTx(tx); nil != err {
-			continue
-		}
-		if 1 < i && 0 == i%64 {
-			util.PushEndlessProgress(fmt.Sprintf("["+box.Name+"] "+Conf.Language(53), i, treeCount-i))
-			filesys.ReleaseAllFileLocks()
-		}
-		i++
-	}
-
 	end := time.Now()
 	elapsed := end.Sub(start).Seconds()
-	util.LogInfof("rebuilt database for notebook [%s] in [%.2fs], tree [count=%d, size=%s]", box.ID, elapsed, treeCount, humanize.Bytes(uint64(treeSize)))
-
-	util.PushEndlessProgress(fmt.Sprintf(Conf.Language(56), treeCount))
-	return
+	logging.LogInfof("rebuilt database for notebook [%s] in [%.2fs], tree [count=%d, size=%s]", box.ID, elapsed, treeCount, humanize.BytesCustomCeil(uint64(treeSize), 2))
+	debug.FreeOSMemory()
 }
 
 func IndexRefs() {
-	sql.EnableCache()
-	defer sql.ClearBlockCache()
+	boxes := Conf.GetOpenedBoxes()
+	boxIDs := make([]string, 0, len(boxes))
+	for _, box := range boxes {
+		boxIDs = append(boxIDs, box.ID)
+	}
+	release, err := AcquireEncryptedBoxOperations(context.Background(), boxIDs)
+	if err != nil {
+		logging.LogWarnf("skip resolving references while an encrypted notebook is unavailable: %s", err)
+		return
+	}
+	defer release()
+
+	databaseIndexDataLock.Lock()
+	defer databaseIndexDataLock.Unlock()
 
 	start := time.Now()
-	util.SetBootDetails("Resolving refs...")
-	util.PushEndlessProgress(Conf.Language(54))
+	util.SetBootStage(util.BootStageResolvingRefs)
+	util.PushStatusBar(Conf.Language(54))
+	util.SetBootStage(util.BootStageIndexingRefs)
 
-	// 解析并更新引用块
-	util.SetBootDetails("Resolving ref block content...")
-	refUnresolvedBlocks := sql.GetRefUnresolvedBlocks() // TODO: v2.2.0 以后移除
-	if 0 < len(refUnresolvedBlocks) {
-		dynamicRefTreeIDs := hashset.New()
-		bootProgressPart := 10.0 / float64(len(refUnresolvedBlocks))
-		anchors := map[string]string{}
-		var refBlockIDs []string
-		for i, refBlock := range refUnresolvedBlocks {
-			util.IncBootProgress(bootProgressPart, "Resolving ref block content "+util.ShortPathForBootingDisplay(refBlock.ID))
-			tx, err := sql.BeginTx()
-			if nil != err {
-				return
-			}
-			blockContent := sql.ResolveRefContent(refBlock, &anchors)
-			refBlock.Content = blockContent
-			refBlockIDs = append(refBlockIDs, refBlock.ID)
-			dynamicRefTreeIDs.Add(refBlock.RootID)
-			sql.CommitTx(tx)
-			if 1 < i && 0 == i%64 {
-				util.PushEndlessProgress(fmt.Sprintf(Conf.Language(53), i, len(refUnresolvedBlocks)-i))
+	var defBlockIDs []string
+	defBlockBoxes := map[string]string{} // defBlockID -> boxID，加密笔记本下需按 box 路由后续加载
+	luteEngine := util.NewLute()
+	for _, box := range boxes {
+		encryptedBox := IsEncryptedBox(box.ID)
+		pages := pagedPaths(filepath.Join(util.DataDir, box.ID), 32)
+		for _, paths := range pages {
+			for _, treeAbsPath := range paths {
+				p := filepath.ToSlash(strings.TrimPrefix(treeAbsPath, filepath.Join(util.DataDir, box.ID)))
+
+				// Encrypted documents must be authenticated by filesys.LoadTree.
+				var tree *parse.Tree
+				if encryptedBox {
+					loadTree, loadErr := filesys.LoadTree(box.ID, p, luteEngine)
+					if nil != loadErr {
+						logging.LogWarnf("load encrypted box [%s] tree [%s] failed: %s", box.ID, treeAbsPath, loadErr)
+						continue
+					}
+					tree = loadTree
+				} else {
+					data, readErr := filelock.ReadFile(treeAbsPath)
+					if nil != readErr {
+						logging.LogWarnf("get data [path=%s] failed: %s", treeAbsPath, readErr)
+						continue
+					}
+
+					parseTree, parseErr := filesys.LoadTreeByData(data, box.ID, p, luteEngine)
+					if nil != parseErr {
+						logging.LogWarnf("parse json to tree [%s] failed: %s", treeAbsPath, parseErr)
+						continue
+					}
+					tree = parseTree
+				}
+
+				if sql.TreeHasRefs(tree) {
+					defBlockIDs = append(defBlockIDs, tree.Root.ID)
+					defBlockBoxes[tree.Root.ID] = box.ID
+				}
 			}
 		}
+	}
 
-		// 将需要更新动态引用文本内容的块先删除，后面会重新插入，这样比直接 update 快很多
-		util.SetBootDetails("Deleting unresolved block content...")
-		tx, err := sql.BeginTx()
-		if nil != err {
+	defBlockIDs = gulu.Str.RemoveDuplicatedElem(defBlockIDs)
+
+	i := 0
+	size := len(defBlockIDs)
+	if 0 < size {
+		bootProgressPart := int32(10.0 / float64(size))
+
+		for _, defBlockID := range defBlockIDs {
+			// 加密笔记本的 defBlock 在加密 blocktree db，需按 box 路由加载
+			var defTree *parse.Tree
+			var loadErr error
+			if boxID, ok := defBlockBoxes[defBlockID]; ok && IsEncryptedBox(boxID) {
+				defTree, loadErr = loadTreeByBlockIDInBox(defBlockID, boxID)
+			} else {
+				defTree, loadErr = LoadTreeByBlockID(defBlockID)
+			}
+			if nil != loadErr {
+				continue
+			}
+
+			util.UpdateBootProgress(bootProgressPart, util.BootStageIndexingRefs, int64(i+1), int64(size))
+			sql.UpdateRefsTreeQueue(defTree)
+			if 1 < i && 0 == i%64 {
+				util.PushStatusBar(fmt.Sprintf(Conf.Language(55), i))
+			}
+			i++
+		}
+	}
+	logging.LogInfof("resolved refs [%d] in [%dms]", size, time.Since(start).Milliseconds())
+	util.PushStatusBar(fmt.Sprintf(Conf.Language(55), i))
+}
+
+var indexEmbedBlockLock = sync.Mutex{}
+
+// IndexEmbedBlockJob 嵌入块支持搜索 https://github.com/siyuan-note/siyuan/issues/7112
+func IndexEmbedBlockJob() {
+	task.AppendTaskWithTimeout(task.DatabaseIndexEmbedBlock, 30*time.Second, autoIndexEmbedBlock)
+}
+
+func autoIndexEmbedBlock() {
+	indexEmbedBlockLock.Lock()
+	defer indexEmbedBlockLock.Unlock()
+
+	embedBlocks := sql.QueryEmptyContentEmbedBlocks()
+	for _, boxID := range treenode.GetOpenedEncryptedBoxIDs() {
+		embedBlocks = append(embedBlocks, sql.QueryEmptyContentEmbedBlocksInBox(boxID)...)
+	}
+	for i, embedBlock := range embedBlocks {
+		content, supported := sql.CalculateEmbedBlockContent(embedBlock)
+		if !supported {
+			continue
+		}
+		embedBlock.Content = content
+		sql.UpdateBlockContentQueue(embedBlock)
+
+		if 63 <= i { // 一次任务中最多处理 64 个嵌入块，防止卡顿
+			break
+		}
+	}
+}
+
+func updateEmbedBlockContent(embedBlockID string, queryResultBlocks []*EmbedBlock, boxIDs ...string) {
+	boxID := ""
+	if len(boxIDs) > 0 {
+		boxID = boxIDs[0]
+	}
+	embedBlock := sql.GetBlockInBox(embedBlockID, boxID)
+	if nil == embedBlock {
+		return
+	}
+
+	content := "" // 嵌入块每查询一次多一个结果 https://github.com/siyuan-note/siyuan/issues/7196
+	for _, block := range queryResultBlocks {
+		content += block.Block.Markdown
+	}
+	if "" == content {
+		content = "no query result"
+	}
+	if embedBlock.Content == content {
+		return
+	}
+	embedBlock.Content = content
+	sql.UpdateBlockContentQueue(embedBlock)
+}
+
+func init() {
+	subscribeSQLEvents()
+}
+
+var (
+	pushSQLInsertBlocksFTSMsg bool
+	pushSQLDeleteBlocksMsg    bool
+)
+
+func subscribeSQLEvents() {
+	// 使用下面的 EvtSQLInsertBlocksFTS 就可以了
+	//eventbus.Subscribe(eventbus.EvtSQLInsertBlocks, func(context map[string]any, current, total, blockCount int, hash string) {
+	//
+	//	msg := fmt.Sprintf(Conf.Language(89), current, total, blockCount, hash)
+
+	//	util.ContextPushMsg(context, msg)
+	//})
+	eventbus.Subscribe(eventbus.EvtSQLInsertBlocksFTS, func(context map[string]any, blockCount int, hash string) {
+		if !pushSQLInsertBlocksFTSMsg {
 			return
 		}
-		sql.DeleteBlockByIDs(tx, refBlockIDs)
-		sql.CommitTx(tx)
 
-		bootProgressPart = 10.0 / float64(len(refUnresolvedBlocks))
-		for i, refBlock := range refUnresolvedBlocks {
-			util.IncBootProgress(bootProgressPart, "Updating block content "+util.ShortPathForBootingDisplay(refBlock.ID))
-			tx, err = sql.BeginTx()
-			if nil != err {
-				return
-			}
-			sql.InsertBlock(tx, refBlock)
-			sql.CommitTx(tx)
-			if 1 < i && 0 == i%64 {
-				util.PushEndlessProgress(fmt.Sprintf(Conf.Language(53), i, len(refUnresolvedBlocks)-i))
-			}
+		if nil == context["current"] || nil == context["total"] {
+			logging.LogWarnf("EvtSQLInsertBlocksFTS handler missing key [current] or [total] in context")
+			return
 		}
-
-		if 0 < dynamicRefTreeIDs.Size() {
-			// 块引锚文本静态化
-			for _, dynamicRefTreeIDVal := range dynamicRefTreeIDs.Values() {
-				dynamicRefTreeID := dynamicRefTreeIDVal.(string)
-				util.IncBootProgress(bootProgressPart, "Persisting block ref text "+util.ShortPathForBootingDisplay(dynamicRefTreeID))
-				tree, err := loadTreeByBlockID(dynamicRefTreeID)
-				if nil != err {
-					util.LogErrorf("tree [%s] dynamic ref text to static failed: %s", dynamicRefTreeID, err)
-					continue
-				}
-				legacyDynamicRefTreeToStatic(tree)
-				if err := filesys.WriteTree(tree); nil == err {
-					//util.LogInfof("persisted tree [%s] dynamic ref text", tree.Box+tree.Path)
-				}
-			}
-		}
-	}
-
-	// 引用入库
-	util.SetBootDetails("Indexing refs...")
-	refBlocks := sql.GetRefExistedBlocks()
-	refTreeIDs := hashset.New()
-	for _, refBlock := range refBlocks {
-		refTreeIDs.Add(refBlock.RootID)
-	}
-	if 0 < refTreeIDs.Size() {
-		luteEngine := NewLute()
-		bootProgressPart := 10.0 / float64(refTreeIDs.Size())
-		for _, box := range Conf.GetOpenedBoxes() {
-			tx, err := sql.BeginTx()
-			if nil != err {
-				return
-			}
-			sql.DeleteRefsByBoxTx(tx, box.ID)
-			sql.CommitTx(tx)
-
-			files := box.ListFiles("/")
-			i := 0
-			for _, file := range files {
-				if file.isdir || !strings.HasSuffix(file.name, ".sy") {
-					continue
-				}
-
-				if file.isdir || !strings.HasSuffix(file.name, ".sy") {
-					continue
-				}
-
-				id := strings.TrimSuffix(file.name, ".sy")
-				if !refTreeIDs.Contains(id) {
-					continue
-				}
-
-				util.IncBootProgress(bootProgressPart, "Indexing ref "+util.ShortPathForBootingDisplay(file.path))
-
-				tree, err := filesys.LoadTree(box.ID, file.path, luteEngine)
-				if nil != err {
-					util.LogErrorf("parse box [%s] tree [%s] failed", box.ID, file.path)
-					continue
-				}
-
-				tx, err = sql.BeginTx()
-				if nil != err {
-					continue
-				}
-				sql.InsertRefs(tx, tree)
-				if err = sql.CommitTx(tx); nil != err {
-					continue
-				}
-				if 1 < i && 0 == i%64 {
-					util.PushEndlessProgress(fmt.Sprintf(Conf.Language(55), i))
-					filesys.ReleaseAllFileLocks()
-				}
-				i++
-			}
-		}
-	}
-	util.LogInfof("resolved refs [%d] in [%dms]", len(refBlocks), time.Now().Sub(start).Milliseconds())
-}
-
-func legacyDynamicRefTreeToStatic(tree *parse.Tree) {
-	ast.Walk(tree.Root, func(n *ast.Node, entering bool) ast.WalkStatus {
-		if !entering || ast.NodeBlockRef != n.Type {
-			return ast.WalkContinue
-		}
-		if isLegacyDynamicBlockRef(n) {
-			idNode := n.ChildByType(ast.NodeBlockRefID)
-			defID := idNode.TokensStr()
-			def := sql.GetBlock(defID)
-			var text string
-			if nil == def {
-				if "zh_CN" == Conf.Lang {
-					text = "解析引用锚文本失败，请尝试更新该引用指向的定义块后再重新打开该文档"
-				} else {
-					text = "Failed to parse the ref anchor text, please try to update the def block pointed to by the ref and then reopen this document"
-				}
-			} else {
-				text = sql.GetRefText(defID)
-			}
-			if Conf.Editor.BlockRefDynamicAnchorTextMaxLen < utf8.RuneCountInString(text) {
-				text = gulu.Str.SubStr(text, Conf.Editor.BlockRefDynamicAnchorTextMaxLen) + "..."
-			}
-			treenode.SetDynamicBlockRefText(n, text)
-			return ast.WalkSkipChildren
-		}
-		return ast.WalkContinue
+		current := context["current"].(int)
+		total := context["total"]
+		msg := fmt.Sprintf(Conf.Language(90), current, total, blockCount, hash)
+		util.UpdateBootProgress(0, util.BootStageIndexingDocuments, int64(current), 0)
+		util.ContextPushMsg(context, msg)
 	})
-}
+	eventbus.Subscribe(eventbus.EvtSQLDeleteBlocks, func(context map[string]any, rootID string) {
+		if !pushSQLDeleteBlocksMsg {
+			return
+		}
 
-func isLegacyDynamicBlockRef(blockRef *ast.Node) bool {
-	return nil == blockRef.ChildByType(ast.NodeBlockRefText) && nil == blockRef.ChildByType(ast.NodeBlockRefDynamicText)
+		if nil == context["current"] || nil == context["total"] {
+			logging.LogWarnf("EvtSQLDeleteBlocks handler missing key [current] or [total] in context")
+			return
+		}
+		current := context["current"].(int)
+		total := context["total"]
+		msg := fmt.Sprintf(Conf.Language(93), current, total, rootID)
+		util.UpdateBootProgress(0, util.BootStageIndexingDocuments, int64(current), 0)
+		util.ContextPushMsg(context, msg)
+	})
+	eventbus.Subscribe(eventbus.EvtSQLUpdateBlocksHPaths, func(context map[string]any, blockCount int, hash string) {
+		if util.IsMobileContainer() {
+			return
+		}
+
+		if nil == context["current"] || nil == context["total"] {
+			logging.LogWarnf("EvtSQLUpdateBlocksHPaths handler missing key [current] or [total] in context")
+			return
+		}
+		current := context["current"].(int)
+		total := context["total"]
+		msg := fmt.Sprintf(Conf.Language(234), current, total, blockCount, hash)
+		util.UpdateBootProgress(0, util.BootStageIndexingDocuments, int64(current), 0)
+		util.ContextPushMsg(context, msg)
+	})
+
+	eventbus.Subscribe(eventbus.EvtSQLInsertHistory, func(context map[string]any) {
+		if util.IsMobileContainer() {
+			return
+		}
+
+		if nil == context["current"] || nil == context["total"] {
+			logging.LogWarnf("EvtSQLInsertHistory handler missing key [current] or [total] in context")
+			return
+		}
+		current := context["current"].(int)
+		total := context["total"]
+		msg := fmt.Sprintf(Conf.Language(191), current, total)
+		util.UpdateBootProgress(0, util.BootStageIndexingDocuments, int64(current), 0)
+		util.ContextPushMsg(context, msg)
+	})
+
+	eventbus.Subscribe(eventbus.EvtSQLInsertAssetContent, func(context map[string]any) {
+		if util.IsMobileContainer() {
+			return
+		}
+
+		if nil == context["current"] || nil == context["total"] {
+			logging.LogWarnf("EvtSQLInsertAssetContent handler missing key [current] or [total] in context")
+			return
+		}
+		current := context["current"].(int)
+		total := context["total"]
+		msg := fmt.Sprintf(Conf.Language(217), current, total)
+		util.UpdateBootProgress(0, util.BootStageIndexingDocuments, int64(current), 0)
+		util.ContextPushMsg(context, msg)
+	})
+
+	// 持久化索引队列负责崩溃恢复，状态事件只更新供查询使用的运行时标志。
+	eventbus.Subscribe(eventbus.EvtSQLIndexChanged, func() {
+		Conf.m.Lock()
+		Conf.DataIndexState = 1
+		Conf.m.Unlock()
+	})
+
+	eventbus.Subscribe(eventbus.EvtSQLIndexFlushed, func() {
+		Conf.m.Lock()
+		Conf.DataIndexState = 0
+		Conf.m.Unlock()
+	})
 }

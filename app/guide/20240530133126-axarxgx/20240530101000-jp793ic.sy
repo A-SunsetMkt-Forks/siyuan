@@ -1,0 +1,2031 @@
+{
+	"ID": "20240530101000-jp793ic",
+	"Spec": "2",
+	"Type": "NodeDocument",
+	"Properties": {
+		"ID": "20240530101000-nmkk65t",
+		"icon": "2753",
+		"id": "20240530101000-jp793ic",
+		"title": "よくある質問",
+		"type": "doc",
+		"updated": "20261217152720"
+	},
+	"Children": [
+		{
+			"ID": "20261002224424-iojgoju",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20261002224424-iojgoju",
+				"updated": "20261002224424"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "設定をリセットするには？"
+				}
+			]
+		},
+		{
+			"ID": "20261002224424-9vrcu1f",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261002224424-9vrcu1f",
+				"updated": "20261002224424"
+			},
+			"Children": [
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "設定"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "アプリ"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "メンテナンス"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "設定をリセット"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " で、現在のワークスペースの一般設定、標準ショートカット、メニューとモバイルツールバーの設定、現在のウィンドウレイアウトを初期値に戻せます。"
+				}
+			]
+		},
+		{
+			"ID": "20261002224424-ed1bsg7",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261002224424-ed1bsg7",
+				"updated": "20261002224424"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "ノート、アセット、履歴、スナップショット、フラッシュカードの学習状況、現在の履歴保持日数は保持されます。アカウント、認証、同期と暗号化の鍵、AI/MCP 接続、シークレット、変数、言語、ネットワーク設定も保持されます。"
+				}
+			]
+		},
+		{
+			"ID": "20261002224424-d865u2u",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261002224424-d865u2u",
+				"updated": "20261002224424"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "インストール済みのテーマとアイコンは削除されませんが、外観は標準に戻ります。プラグイン、コードスニペットとその有効状態、プラグインのショートカット、保存済みのレイアウトは保持されます。更新チャンネル、アクセシビリティ、Linux 入力メソッド、ログイン時の起動など、アプリ全体の設定も変更されません。"
+				}
+			]
+		},
+		{
+			"ID": "20261002224424-60ib6si",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261002224424-60ib6si",
+				"updated": "20261002224424"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "リセット前に、このワークスペースに接続中のすべてのクライアントで保存を完了する必要があります。保存に失敗するとリセットは中止されます。その後、クライアントは再読み込みされます。ローカルのデスクトップアプリから実行した場合、再読み込み後にアプリが終了するので再起動してください。モバイルとブラウザーでは再読み込みのみ行われます。"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-r8dsete",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"ID": "20240530101000-xkwaw8d",
+				"id": "20240530101000-r8dsete",
+				"updated": "20261128162557"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "データリポジトリキーをなくしたら？"
+				}
+			]
+		},
+		{
+			"ID": "20261021111316-0db9udw",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261021111316-0db9udw",
+				"updated": "20261128162557"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "データリポジトリキーはスナップショットと同期データを保護するもので、暗号化ノートブックのマスターパスワードやキーバックアップとは別のものです。データリポジトリをリセットしても、紛失したマスターパスワードを復元したり、対応する暗号化キーのバックアップを代替したりすることはできません。"
+				}
+			]
+		},
+		{
+			"ID": "20261021111316-4azknzb",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261021111316-4azknzb",
+				"updated": "20261128162557"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "リポジトリをリセットすると、この端末のリポジトリキーとローカルスナップショットがすべて削除され、クラウド同期がオフになります。ワークスペースのドキュメントは残ります。"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-uqxlw8g",
+			"Type": "NodeList",
+			"ListData": {
+				"BulletChar": 42,
+				"Padding": 2,
+				"Marker": "Kg==",
+				"Num": -1
+			},
+			"Properties": {
+				"ID": "20240530101000-86x5uzc",
+				"id": "20240530101000-uqxlw8g",
+				"updated": "20261128162557"
+			},
+			"Children": [
+				{
+					"ID": "20240530101000-qwvljpb",
+					"Type": "NodeListItem",
+					"Data": "*",
+					"ListData": {
+						"BulletChar": 42,
+						"Padding": 2,
+						"Marker": "Kg==",
+						"Num": -1
+					},
+					"Properties": {
+						"ID": "20240530101000-19bohb0",
+						"id": "20240530101000-qwvljpb",
+						"updated": "20261024163013"
+					},
+					"Children": [
+						{
+							"ID": "20240530101000-sa4zw1a",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"ID": "20240530101000-l1h5udu",
+								"id": "20240530101000-sa4zw1a",
+								"updated": "20261024163013"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "同じワークスペースを同期した別の端末を確認します。キーが残っていれば、そちらで "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "設定"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "アカウントと同期"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "データリポジトリ"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "データリポジトリキー"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "キー文字列をコピー"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " を選び、この端末にインポートします"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20240530101000-idjxzo9",
+					"Type": "NodeListItem",
+					"Data": "*",
+					"ListData": {
+						"Tight": true,
+						"BulletChar": 42,
+						"Padding": 2,
+						"Marker": "Kg==",
+						"Num": -1
+					},
+					"Properties": {
+						"ID": "20240530101000-508zmqc",
+						"id": "20240530101000-idjxzo9",
+						"updated": "20261024163013"
+					},
+					"Children": [
+						{
+							"ID": "20240530101000-z69cpib",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"ID": "20240530101000-tspwa80",
+								"id": "20240530101000-z69cpib",
+								"updated": "20261021111316"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "どの端末にも使えるキーがない場合に限り、以下の手順でリセットしてください"
+								}
+							]
+						},
+						{
+							"ID": "20240530101000-bkcq3ah",
+							"Type": "NodeList",
+							"ListData": {
+								"Typ": 1,
+								"Tight": true,
+								"Start": 1,
+								"Delimiter": 46,
+								"Padding": 3,
+								"Marker": "MQ==",
+								"Num": 1
+							},
+							"Properties": {
+								"ID": "20240530101000-kiyyp29",
+								"id": "20240530101000-bkcq3ah",
+								"updated": "20261024163013"
+							},
+							"Children": [
+								{
+									"ID": "20240530101000-j626kwo",
+									"Type": "NodeListItem",
+									"Data": "1",
+									"ListData": {
+										"Typ": 1,
+										"Tight": true,
+										"Start": 1,
+										"Delimiter": 46,
+										"Padding": 3,
+										"Marker": "MQ==",
+										"Num": 1
+									},
+									"Properties": {
+										"ID": "20240530101000-m67unc5",
+										"id": "20240530101000-j626kwo",
+										"updated": "20261021111316"
+									},
+									"Children": [
+										{
+											"ID": "20240530101000-f7nk7ay",
+											"Type": "NodeParagraph",
+											"Properties": {
+												"ID": "20240530101000-l0xrhri",
+												"id": "20240530101000-f7nk7ay",
+												"updated": "20261021111316"
+											},
+											"Children": [
+												{
+													"Type": "NodeText",
+													"Data": "「必要時にダウンロード」を利用している場合は「すべてダウンロード」に切り替え、完了を待ちます。SiYuan を通常の手順で終了し、ワークスペース全体をバックアップします。暗号化ノートブックがある場合はキーを別途バックアップし、マスターパスワードが使えることも確認します"
+												}
+											]
+										}
+									]
+								},
+								{
+									"ID": "20240530101000-nbh4zn7",
+									"Type": "NodeListItem",
+									"Data": "2",
+									"ListData": {
+										"Typ": 1,
+										"Tight": true,
+										"Start": 2,
+										"Delimiter": 46,
+										"Padding": 3,
+										"Marker": "Mg==",
+										"Num": 2
+									},
+									"Properties": {
+										"ID": "20240530101000-y8ykhvp",
+										"id": "20240530101000-nbh4zn7",
+										"updated": "20261024163013"
+									},
+									"Children": [
+										{
+											"ID": "20240530101000-2bzatij",
+											"Type": "NodeParagraph",
+											"Properties": {
+												"ID": "20240530101000-zl7ne0h",
+												"id": "20240530101000-2bzatij",
+												"updated": "20261024163013"
+											},
+											"Children": [
+												{
+													"Type": "NodeText",
+													"Data": "SiYuan を再起動し、"
+												},
+												{
+													"Type": "NodeTextMark",
+													"TextMarkType": "kbd",
+													"TextMarkTextContent": "設定"
+												},
+												{
+													"Type": "NodeText",
+													"Data": " - "
+												},
+												{
+													"Type": "NodeTextMark",
+													"TextMarkType": "kbd",
+													"TextMarkTextContent": "アカウントと同期"
+												},
+												{
+													"Type": "NodeText",
+													"Data": " - "
+												},
+												{
+													"Type": "NodeTextMark",
+													"TextMarkType": "kbd",
+													"TextMarkTextContent": "データリポジトリ"
+												},
+												{
+													"Type": "NodeText",
+													"Data": " - "
+												},
+												{
+													"Type": "NodeTextMark",
+													"TextMarkType": "kbd",
+													"TextMarkTextContent": "データリポジトリキー"
+												},
+												{
+													"Type": "NodeText",
+													"Data": " - "
+												},
+												{
+													"Type": "NodeTextMark",
+													"TextMarkType": "kbd",
+													"TextMarkTextContent": "データリポジトリのリセット"
+												},
+												{
+													"Type": "NodeText",
+													"Data": " を選びます"
+												}
+											]
+										}
+									]
+								},
+								{
+									"ID": "20240530101000-shu4th0",
+									"Type": "NodeListItem",
+									"Data": "3",
+									"ListData": {
+										"Typ": 1,
+										"Tight": true,
+										"Start": 3,
+										"Delimiter": 46,
+										"Padding": 3,
+										"Marker": "Mw==",
+										"Num": 3
+									},
+									"Properties": {
+										"ID": "20240530101000-ziowgm5",
+										"id": "20240530101000-shu4th0",
+										"updated": "20261021111316"
+									},
+									"Children": [
+										{
+											"ID": "20240530101000-au0mf5v",
+											"Type": "NodeParagraph",
+											"Properties": {
+												"ID": "20240530101000-glsf17c",
+												"id": "20240530101000-au0mf5v",
+												"updated": "20261021111316"
+											},
+											"Children": [
+												{
+													"Type": "NodeText",
+													"Data": "1 台で新しいリポジトリキーを生成し、ほかの端末にそのキーをインポートします"
+												}
+											]
+										}
+									]
+								},
+								{
+									"ID": "20240530101000-fl0ix0m",
+									"Type": "NodeListItem",
+									"Data": "4",
+									"ListData": {
+										"Typ": 1,
+										"Tight": true,
+										"Start": 4,
+										"Delimiter": 46,
+										"Padding": 3,
+										"Marker": "NA==",
+										"Num": 4
+									},
+									"Properties": {
+										"ID": "20240530101000-725q7r8",
+										"id": "20240530101000-fl0ix0m",
+										"updated": "20261021111316"
+									},
+									"Children": [
+										{
+											"ID": "20240530101000-91zw5g6",
+											"Type": "NodeParagraph",
+											"Properties": {
+												"ID": "20240530101000-cv34uf4",
+												"id": "20240530101000-91zw5g6",
+												"updated": "20261021111316"
+											},
+											"Children": [
+												{
+													"Type": "NodeText",
+													"Data": "新しいクラウドディレクトリで同期し、ノートとリソースファイルが揃っていることを確認します"
+												}
+											]
+										}
+									]
+								},
+								{
+									"ID": "20240530101000-lcrcoyt",
+									"Type": "NodeListItem",
+									"Data": "5",
+									"ListData": {
+										"Typ": 1,
+										"Tight": true,
+										"Start": 5,
+										"Delimiter": 46,
+										"Padding": 3,
+										"Marker": "NQ==",
+										"Num": 5
+									},
+									"Properties": {
+										"ID": "20240530101000-42rthkp",
+										"id": "20240530101000-lcrcoyt",
+										"updated": "20261021111316"
+									},
+									"Children": [
+										{
+											"ID": "20240530101000-rhl7rel",
+											"Type": "NodeParagraph",
+											"Properties": {
+												"ID": "20240530101000-qmq7x4y",
+												"id": "20240530101000-rhl7rel",
+												"updated": "20261021111316"
+											},
+											"Children": [
+												{
+													"Type": "NodeText",
+													"Data": "データが揃い、復元に必要なキーとバックアップを保管できたことを確認してから、不要になった古い同期ディレクトリやクラウドスナップショットを削除します"
+												}
+											]
+										}
+									]
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20261201183337-yb2nr3x",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20261201183337-yb2nr3x",
+				"updated": "20261217152720"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "パソコンで見える画像がスマートフォンで開けないのはなぜ？"
+				}
+			]
+		},
+		{
+			"ID": "20261201183337-nn3vxwi",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261201183337-nn3vxwi",
+				"updated": "20261201183337"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "パソコンで画像のリンク先を確認します。"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "file://"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " で始まる場合は、パソコン内のファイルを参照しています。"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20240530101000-m11xu1w",
+					"TextMarkBlockRefSubtype": "s",
+					"TextMarkTextContent": "画像やファイルの挿入"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " の手順で元画像をアセットとしてコピーして挿入し、両方の端末を同期してください。"
+				}
+			]
+		},
+		{
+			"ID": "20261201183337-lqtkqtg",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261201183337-lqtkqtg",
+				"updated": "20261217152720"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "リンク先が "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "assets/"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " で始まる場合は、パソコンで同期が完了し、スマートフォンにも最新の本文が表示されることを確認します。必要なときにダウンロードする設定なら、ネットワークに接続してノートを開き直すと画像が読み込まれます。暗号化されたノートブックは先にロックを解除してください。詳しくは"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20260905184908-ntlbfyd",
+					"TextMarkBlockRefSubtype": "s",
+					"TextMarkTextContent": "リソースファイルのダウンロード"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "を参照してください。"
+				}
+			]
+		},
+		{
+			"ID": "20260807094000-a1s2e3j",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20260807094000-a1s2e3j",
+				"updated": "20261217152720"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "ノート内の画像やファイルを削除しても、アセットが残るのはなぜですか？"
+				}
+			]
+		},
+		{
+			"ID": "20260807094000-faqja01",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260807094000-faqja01",
+				"updated": "20261128162557"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "画像や添付ファイルを挿入すると、ノートにそのファイルへの参照が作られます。ノートから画像や添付ファイルを削除しても、消えるのはその参照だけです。"
+				}
+			]
+		},
+		{
+			"ID": "20260807094000-faqja02",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260807094000-faqja02",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "例えば 2 つのノートに同じ画像があれば、片方から消してももう片方では表示されます。データベース、タイトル画像、HTML でも同じファイルを使うことがあります。"
+				}
+			]
+		},
+		{
+			"ID": "20260807094000-faqja03",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260807094000-faqja03",
+				"updated": "20261217152720"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "空き容量を増やすには、"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "設定"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "アセット"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "参照されていないアセット"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " で一覧を確認し、不要なファイルだけを削除してください。誤って削除したファイルは保存期間内なら"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20240530101000-txrc7z1",
+					"TextMarkBlockRefSubtype": "d",
+					"TextMarkTextContent": "データ履歴"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "から復元できます。"
+				}
+			]
+		},
+		{
+			"ID": "20261111211629-f338618",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20261111211629-f338618",
+				"updated": "20261111211629"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "システムログをエクスポートするには？"
+				}
+			]
+		},
+		{
+			"ID": "20261111211629-56a3e9e",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261111211629-56a3e9e",
+				"updated": "20261111211629"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "異常な状態を示すダイアログの左下にある "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "システムログをエクスポート"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " をクリックすると、ZIP ファイルを保存できます。"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "設定"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "アプリ"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "メンテナンス"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "システムログ"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " からもログをエクスポートできます。"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-koxcm1m",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"ID": "20240530101000-zzi4hcc",
+				"id": "20240530101000-koxcm1m",
+				"updated": "20261128162557"
+			},
+			"Children": [
+				{
+					"Type": "NodeHeadingC8hMarker",
+					"Data": "## ",
+					"Properties": {
+						"id": ""
+					}
+				},
+				{
+					"Type": "NodeText",
+					"Data": "新しいバージョンにアップグレードする方法は？",
+					"Properties": {
+						"id": ""
+					}
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-m9hbtpx",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"ID": "20240530101000-e74hr3y",
+				"id": "20240530101000-m9hbtpx",
+				"updated": "20261128162557"
+			},
+			"Children": [
+				{
+					"ID": "20240530101000-d7sx7ym",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"ID": "20240530101000-ke1xxg1",
+						"id": "20240530101000-d7sx7ym",
+						"updated": "20261016202856"
+					},
+					"Children": [
+						{
+							"ID": "20240530101000-epa3km2",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"ID": "20240530101000-n61x4xz",
+								"id": "20240530101000-epa3km2",
+								"updated": "20261016202856"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "アプリストアからインストールした場合は、同じストアで更新します"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20240530101000-8s9aebg",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"ID": "20240530101000-ytqityo",
+						"id": "20240530101000-8s9aebg",
+						"updated": "20261024163013"
+					},
+					"Children": [
+						{
+							"ID": "20240530101000-h7rotnf",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"ID": "20240530101000-fzsf35i",
+								"id": "20240530101000-h7rotnf",
+								"updated": "20261024163013"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "Windows または macOS のインストーラーを使った場合は、"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "設定"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "情報"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "更新パッケージの自動ダウンロード"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " をオンにできます。ダウンロードが終われば、終了時にインストールするかどうかを選べます"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20240530101000-madn5i3",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"ID": "20240530101000-udaggvt",
+						"id": "20240530101000-madn5i3",
+						"updated": "20261016202856"
+					},
+					"Children": [
+						{
+							"ID": "20240530101000-ind6vgj",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"ID": "20240530101000-nb2qzv0",
+								"id": "20240530101000-ind6vgj",
+								"updated": "20261016202856"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "手動で更新するには、お使いの OS 用の最新版をダウンロードしてください"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-cmehye5",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"ID": "20240530101000-486vf8j",
+				"id": "20240530101000-cmehye5",
+				"updated": "20261128162557"
+			},
+			"Children": [
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "設定"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "情報"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "現在のバージョン"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " で "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "アップデートを確認"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " を選ぶか、"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "a",
+					"TextMarkAHref": "https://b3log.org/siyuan/",
+					"TextMarkTextContent": "公式サイト"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "からダウンロードできます。"
+				}
+			]
+		},
+		{
+			"ID": "20261109130054-p3fzt7l",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261109130054-p3fzt7l",
+				"updated": "20261128162557"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "このクライアントが対応する形式より新しい形式で保存されたドキュメントは、属性を読み取れる場合、タイトルとアイコンがドキュメントツリーに薄い色で表示されます。開いたり編集したりするには SiYuan を更新してください。展開用の矢印から子ドキュメントを参照することはできます。"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-kibjam5",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"ID": "20240530101000-kzr1stl",
+				"id": "20240530101000-kibjam5",
+				"updated": "20261217152720"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "外部の同期フォルダーにワークスペースを置けますか？"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-vtdiqmt",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"ID": "20240530101000-8defrs9",
+				"id": "20240530101000-vtdiqmt",
+				"updated": "20261217152720"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "ワークスペースのフォルダーを直接同期すると、データが破損するおそれがあります。ご自身のストレージを利用するには"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20240530101000-na9sys7",
+					"TextMarkBlockRefSubtype": "s",
+					"TextMarkTextContent": "クラウドストレージとの連携"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "をご覧ください。"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-4bed6jj",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"ID": "20240530101000-fzhenyg",
+				"id": "20240530101000-4bed6jj",
+				"updated": "20261128162031"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "一度だけ移す場合は、元の端末で Data をエクスポートし、移行先でインポートします。先に移行先のワークスペースをバックアップしてください。詳しくはインポートとエクスポートの章をご覧ください。"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-dc55vlo",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20240530101000-dc55vlo",
+				"updated": "20261016191102"
+			},
+			"Children": [
+				{
+					"ID": "20240530101000-zgsohz6",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20240530101000-zgsohz6",
+						"updated": "20261016191102"
+					},
+					"Children": [
+						{
+							"ID": "20240530101000-qf51d1d",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20240530101000-qf51d1d",
+								"updated": "20261016191102"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "デスクトップ版でもモバイル版でも、"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "設定"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "アプリ"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "データ"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " から "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "エクスポート Data"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " または "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "インポート Data"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " を選びます"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20250518103454-fe6q6bd",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20250518103454-fe6q6bd",
+				"updated": "20250518103515"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "macOS では、ワークスペースが iCloud の同期対象になっているかどうかを調べるため、SiYuan はデスクトップ、書類、iCloud Drive の各フォルダーにアクセスします。"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-1u51q5t",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"ID": "20240530101000-owjuw7q",
+				"id": "20240530101000-1u51q5t",
+				"updated": "20261018005815"
+			},
+			"Children": [
+				{
+					"Type": "NodeHeadingC8hMarker",
+					"Data": "## ",
+					"Properties": {
+						"id": ""
+					}
+				},
+				{
+					"Type": "NodeText",
+					"Data": "ブロックアイコンが見当たらないときは？"
+				}
+			]
+		},
+		{
+			"ID": "20261017212429-yem61n3",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261017212429-yem61n3",
+				"updated": "20261018005815"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "既定では一部のブロックアイコンが省略されます。例えばリスト項目内の最初の段落です。"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "設定"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "エディタ"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "動作"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "ブロックアイコンをすべて表示"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " をオンにすると、その段落のアイコンからメニューを開いたり、段落をドラッグしたりできます。"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-iryhc7k",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"ID": "20240530101000-lvkbcyv",
+				"id": "20240530101000-iryhc7k",
+				"updated": "20260809232000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "ブロックアイコンが表示されていない場合は、そのブロックにカーソルを置き、"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Shift"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "+"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "↑"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " を複数回押してブロックを選択してから、"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Ctrl"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "+"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "/"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " でブロックメニューを開きます。macOS では "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "⌘"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "+"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "/"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " を使用します。"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-8up071z",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"ID": "20240530101000-cxeqe3k",
+				"id": "20240530101000-8up071z",
+				"updated": "20261128162557"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "SiYuan はどこにデータを保存しているの？"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-xtx5f76",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"ID": "20240530101000-za9qke6",
+				"id": "20240530101000-xtx5f76",
+				"updated": "20261128162557"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "ノートや関連ファイルは"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20240530101000-4p096e8",
+					"TextMarkBlockRefSubtype": "s",
+					"TextMarkTextContent": "ワークスペース"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "の "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "data"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " フォルダーに保存されます。主なフォルダーの内容は次のとおりです。"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-1jtqnm2",
+			"Type": "NodeList",
+			"ListData": {
+				"Tight": true,
+				"BulletChar": 42,
+				"Padding": 2,
+				"Marker": "Kg==",
+				"Num": -1
+			},
+			"Properties": {
+				"ID": "20240530101000-c3dgugw",
+				"id": "20240530101000-1jtqnm2",
+				"updated": "20261128162557"
+			},
+			"Children": [
+				{
+					"ID": "20240530101000-3u60k55",
+					"Type": "NodeListItem",
+					"Data": "*",
+					"ListData": {
+						"Tight": true,
+						"BulletChar": 42,
+						"Padding": 2,
+						"Marker": "Kg==",
+						"Num": -1
+					},
+					"Properties": {
+						"ID": "20240530101000-ombb69l",
+						"id": "20240530101000-3u60k55",
+						"updated": "20240530101000"
+					},
+					"Children": [
+						{
+							"ID": "20240530101000-38s05qu",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"ID": "20240530101000-zpny0ox",
+								"id": "20240530101000-38s05qu",
+								"updated": "20240530101000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "assets"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​: 挿入されたすべての"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "block-ref",
+									"TextMarkBlockRefID": "20240530101000-1m5un7l",
+									"TextMarkBlockRefSubtype": "s",
+									"TextMarkTextContent": "アセット"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20240530101000-9ggkb0l",
+					"Type": "NodeListItem",
+					"Data": "*",
+					"ListData": {
+						"Tight": true,
+						"BulletChar": 42,
+						"Padding": 2,
+						"Marker": "Kg==",
+						"Num": -1
+					},
+					"Properties": {
+						"ID": "20240530101000-gpp1anb",
+						"id": "20240530101000-9ggkb0l",
+						"updated": "20240530101000"
+					},
+					"Children": [
+						{
+							"ID": "20240530101000-bgd1b7a",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"ID": "20240530101000-badh8vo",
+								"id": "20240530101000-bgd1b7a",
+								"updated": "20240530101000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "emojis"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​: 絵文字画像"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20240530101000-acdkviy",
+					"Type": "NodeListItem",
+					"Data": "*",
+					"ListData": {
+						"Tight": true,
+						"BulletChar": 42,
+						"Padding": 2,
+						"Marker": "Kg==",
+						"Num": -1
+					},
+					"Properties": {
+						"ID": "20240530101000-1vuet16",
+						"id": "20240530101000-acdkviy",
+						"updated": "20240530101000"
+					},
+					"Children": [
+						{
+							"ID": "20240530101000-j79bord",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"ID": "20240530101000-m35cl8l",
+								"id": "20240530101000-j79bord",
+								"updated": "20240530101000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "snippets"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​: コードスニペット"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20240530101000-e0bkyb6",
+					"Type": "NodeListItem",
+					"Data": "*",
+					"ListData": {
+						"Tight": true,
+						"BulletChar": 42,
+						"Padding": 2,
+						"Marker": "Kg==",
+						"Num": -1
+					},
+					"Properties": {
+						"ID": "20240530101000-oixj3ar",
+						"id": "20240530101000-e0bkyb6",
+						"updated": "20240530101000"
+					},
+					"Children": [
+						{
+							"ID": "20240530101000-2048czr",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"ID": "20240530101000-w8gjiw8",
+								"id": "20240530101000-2048czr",
+								"updated": "20240530101000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "storage"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​: クエリ条件、レイアウト、"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "block-ref",
+									"TextMarkBlockRefID": "20240530101000-ynpmvl7",
+									"TextMarkBlockRefSubtype": "s",
+									"TextMarkTextContent": "フラッシュカード"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "など"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20240530101000-qo4rpnq",
+					"Type": "NodeListItem",
+					"Data": "*",
+					"ListData": {
+						"Tight": true,
+						"BulletChar": 42,
+						"Padding": 2,
+						"Marker": "Kg==",
+						"Num": -1
+					},
+					"Properties": {
+						"ID": "20240530101000-1exv5ab",
+						"id": "20240530101000-qo4rpnq",
+						"updated": "20240530101000"
+					},
+					"Children": [
+						{
+							"ID": "20240530101000-wjwhgaa",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"ID": "20240530101000-7ov4ypf",
+								"id": "20240530101000-wjwhgaa",
+								"updated": "20240530101000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "templates"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​: "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "block-ref",
+									"TextMarkBlockRefID": "20240530101000-6x9ivi7",
+									"TextMarkBlockRefSubtype": "s",
+									"TextMarkTextContent": "テンプレートスニペット"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20240530101000-ziecays",
+					"Type": "NodeListItem",
+					"Data": "*",
+					"ListData": {
+						"Tight": true,
+						"BulletChar": 42,
+						"Padding": 2,
+						"Marker": "Kg==",
+						"Num": -1
+					},
+					"Properties": {
+						"ID": "20240530101000-nxl2tjg",
+						"id": "20240530101000-ziecays",
+						"updated": "20240530101000"
+					},
+					"Children": [
+						{
+							"ID": "20240530101000-xgltg21",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"ID": "20240530101000-ncfs6cf",
+								"id": "20240530101000-xgltg21",
+								"updated": "20240530101000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "widgets"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​: "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "block-ref",
+									"TextMarkBlockRefID": "20240530101000-5gi76ax",
+									"TextMarkBlockRefSubtype": "s",
+									"TextMarkTextContent": "ウィジェット"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20240530101000-lchtsbo",
+					"Type": "NodeListItem",
+					"Data": "*",
+					"ListData": {
+						"Tight": true,
+						"BulletChar": 42,
+						"Padding": 2,
+						"Marker": "Kg==",
+						"Num": -1
+					},
+					"Properties": {
+						"ID": "20240530101000-jgzaph8",
+						"id": "20240530101000-lchtsbo",
+						"updated": "20240530101000"
+					},
+					"Children": [
+						{
+							"ID": "20240530101000-6lk163o",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"ID": "20240530101000-j6nyl9g",
+								"id": "20240530101000-6lk163o",
+								"updated": "20240530101000"
+							},
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "plugins"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " には"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "block-ref",
+									"TextMarkBlockRefID": "20240530101000-8m2dowc",
+									"TextMarkBlockRefSubtype": "s",
+									"TextMarkTextContent": "プラグイン"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "、"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "themes"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " と "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "icons"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " にはそれぞれ外部のテーマとアイコンパックが保存されます"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20240530101000-szaufiw",
+					"Type": "NodeListItem",
+					"Data": "*",
+					"ListData": {
+						"Tight": true,
+						"BulletChar": 42,
+						"Padding": 2,
+						"Marker": "Kg==",
+						"Num": -1
+					},
+					"Properties": {
+						"ID": "20240530101000-tlmvf3w",
+						"id": "20240530101000-szaufiw",
+						"updated": "20240530101000"
+					},
+					"Children": [
+						{
+							"ID": "20240530101000-85uu10u",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"ID": "20240530101000-y6c7lbi",
+								"id": "20240530101000-85uu10u",
+								"updated": "20240530101000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "public"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​: 公開データ"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20240530101000-qjpknj6",
+					"Type": "NodeListItem",
+					"Data": "*",
+					"ListData": {
+						"Tight": true,
+						"BulletChar": 42,
+						"Padding": 2,
+						"Marker": "Kg==",
+						"Num": -1
+					},
+					"Properties": {
+						"ID": "20240530101000-tmb2uts",
+						"id": "20240530101000-qjpknj6",
+						"updated": "20261016191102"
+					},
+					"Children": [
+						{
+							"ID": "20240530101000-b8k62b9",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"ID": "20240530101000-f8pe9hl",
+								"id": "20240530101000-b8k62b9",
+								"updated": "20261016191102"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "ノートブックごとに専用のフォルダーがあり、"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": ".sy"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " ファイルにドキュメントを保存します。通常のノートブックでは JSON 形式ですが、"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "block-ref",
+									"TextMarkBlockRefID": "20260907120000-cryja01",
+									"TextMarkBlockRefSubtype": "d",
+									"TextMarkTextContent": "暗号化ノートブック"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "ではファイルが暗号化されるため、JSON として直接読み書きできません"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-zzt7ueu",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"ID": "20240530101000-r2jzxjs",
+				"id": "20240530101000-zzt7ueu",
+				"updated": "20261217152720"
+			},
+			"Children": [
+				{
+					"Type": "NodeHeadingC8hMarker",
+					"Data": "## ",
+					"Properties": {
+						"id": ""
+					}
+				},
+				{
+					"Type": "NodeText",
+					"Data": "お金を払わないと使えないの？",
+					"Properties": {
+						"id": ""
+					}
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-9v8uoem",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"ID": "20240530101000-l38vpcd",
+				"id": "20240530101000-9v8uoem",
+				"updated": "20240530101000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "ほとんどの機能は商用利用を含め無料です。"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-qpmlidy",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"ID": "20240530101000-5yask4p",
+				"id": "20240530101000-qpmlidy",
+				"updated": "20261217152720"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "有料機能とサブスクリプションについては"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20240530101000-cb37szr",
+					"TextMarkBlockRefSubtype": "s",
+					"TextMarkTextContent": "メンバーシップサービス"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "と"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "a",
+					"TextMarkAHref": "https://b3log.org/siyuan/en/pricing.html",
+					"TextMarkTextContent": "料金ページ"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "をご覧ください。"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-hx6kozp",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"ID": "20240530101000-e2t5ly8",
+				"id": "20240530101000-hx6kozp",
+				"updated": "20261128162557"
+			},
+			"Children": [
+				{
+					"Type": "NodeHeadingC8hMarker",
+					"Data": "## ",
+					"Properties": {
+						"id": ""
+					}
+				},
+				{
+					"Type": "NodeText",
+					"Data": "SiYuan はオープンソースなの？",
+					"Properties": {
+						"id": ""
+					}
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-k3j7458",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"ID": "20240530101000-mv5igat",
+				"id": "20240530101000-k3j7458",
+				"updated": "20261128162557"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "SiYuan は完全にオープンソースであり、ソースコードは "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "a",
+					"TextMarkAHref": "https://github.com/siyuan-note",
+					"TextMarkTextContent": "GitHub"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " で入手できます。"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-6cg9mi2",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"ID": "20240530101000-hectwle",
+				"id": "20240530101000-6cg9mi2",
+				"updated": "20240530101000"
+			},
+			"Children": [
+				{
+					"Type": "NodeHeadingC8hMarker",
+					"Data": "## ",
+					"Properties": {
+						"id": ""
+					}
+				},
+				{
+					"Type": "NodeText",
+					"Data": "SiYuan という名前の由来は？",
+					"Properties": {
+						"id": ""
+					}
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-cg2z3j6",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"ID": "20240530101000-publukn",
+				"id": "20240530101000-cg2z3j6",
+				"updated": "20240530101000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "SiYuan (思源) という名前は、中国の故事成語である「飲水思源」に由来しています。これは、「水を飲むとき、その源を思い起こす」という意味で、自分のルーツを忘れず、感謝の心を持つことの大切さを表しています。",
+					"Properties": {
+						"id": ""
+					}
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-aobqxmk",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"ID": "20240530101000-uk461bn",
+				"id": "20240530101000-aobqxmk",
+				"updated": "20240530101000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "知識の出どころを大切にし、知識同士のつながりを見つけ、学んだことを社会に還元してほしい。そんな願いを込めています。"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-0jv3mn1",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"ID": "20240530101000-bkvrf87",
+				"id": "20240530101000-0jv3mn1",
+				"updated": "20240530101000"
+			}
+		}
+	]
+}

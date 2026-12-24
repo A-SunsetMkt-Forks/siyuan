@@ -1,0 +1,295 @@
+/* 桌面端 pre-boot 窗口（init.html / workspace.html）共享样式 */
+
+body {
+    --b3-theme-primary: #4073cf;
+    --b3-theme-primary-text: #355b9f;
+    --b3-focus-color: rgba(66, 107, 188, .8);
+    --b3-focus-shadow-color: rgba(66, 107, 188, .24);
+    --b3-button-shadow: inset 0 1px 0 rgba(255, 255, 255, .16), 0 2px 4px rgba(22, 34, 52, .16);
+    --b3-button-active-shadow: inset 0 1px 3px rgba(22, 34, 52, .28);
+    --b3-border-color: #e0e4ea;
+    --b3-field-hover-border-color: #b3bdcc;
+    margin: 0;
+    background-color: #fff;
+    text-align: center;
+    color: #222;
+    font-size: 16px;
+    font-family: BlinkMacSystemFont, Helvetica, "PingFang SC", "Luxi Sans", "DejaVu Sans", arial, "Microsoft Yahei", "Hiragino Sans GB", "Source Han Sans SC", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", "Segoe UI Symbol", "Twemoji Mozilla", "Android Emoji", "EmojiSymbols";
+}
+
+.fn__flex-column {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    margin: 0 auto;
+    min-height: 100vh;
+    box-sizing: border-box;
+    padding: 0 calc((100vw - 608px) * 0.3);
+}
+
+.fn__flex-1 {
+    flex: 1;
+    min-height: 32px;
+    flex-shrink: 0;
+    min-width: 8px;
+}
+
+h2 {
+    margin: 0 0 16px 0;
+    font-size: 28px;
+}
+
+.b3-select {
+    border-radius: 6px;
+    color: #222;
+    height: 28px;
+    width: 96px;
+    border: 0;
+    padding: 4px 26px 4px 8px;
+    box-sizing: border-box;
+    line-height: 20px;
+    font-size: 14px;
+    box-shadow: inset 0 0 0 1px var(--b3-border-color);
+    background: url("data:image/svg+xml;utf8,<svg fill='rgba(0, 0, 0, .4)' height='24' viewBox='0 0 24 24' width='24' xmlns='http://www.w3.org/2000/svg'><path d='M7 10l5 5 5-5z'/><path d='M0 0h24v24H0z' fill='none'/></svg>") no-repeat right 2px center #fff;
+    appearance: none;
+    cursor: pointer;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.b3-select:where(:enabled):hover {
+    box-shadow: inset 0 0 0 1px var(--b3-field-hover-border-color);
+}
+
+.b3-select:focus {
+    outline: 1px solid var(--b3-focus-color);
+    outline-offset: -1px;
+    box-shadow: 0 0 0 .6px var(--b3-focus-shadow-color);
+}
+
+.b3-button {
+    cursor: pointer;
+    color: #fff;
+    border-radius: 6px;
+    line-height: 20px;
+    padding: 4px 8px;
+    background-color: var(--b3-theme-primary);
+    white-space: nowrap;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 0;
+    box-sizing: border-box;
+    text-align: center;
+    width: 96px;
+    flex-shrink: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .b3-select,
+    .b3-button {
+        transition: box-shadow 140ms cubic-bezier(.2, 0, 0, 1);
+    }
+}
+
+.b3-button:where(:enabled):hover,
+.b3-button:focus-visible {
+    text-decoration: none;
+    box-shadow: var(--b3-button-shadow);
+}
+
+.b3-button:focus-visible {
+    outline: 2px solid var(--b3-focus-color);
+    outline-offset: 2px;
+}
+
+.b3-button:where(:enabled):active {
+    box-shadow: var(--b3-button-active-shadow);
+}
+
+.b3-label {
+    padding: 16px 24px 0;
+    margin-bottom: 16px;
+    display: flex;
+    text-align: left;
+    box-shadow: 0 15px 0 0 #fff, 0 16px 0 0 #e0e0e0;
+}
+
+.b3-label__text {
+    color: rgba(0, 0, 0, .6);
+    font-size: 14px;
+    margin-top: 4px;
+    overflow: hidden;
+    line-height: 1.65;
+}
+
+.remote-kernel {
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px 16px;
+}
+
+.remote-kernel > div {
+    flex: 1 1 12rem;
+    min-width: 0;
+}
+
+.remote-kernel .b3-button {
+    margin-left: auto;
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+
+.fn__flex-center {
+    align-self: center;
+}
+
+.svg {
+    position: fixed;
+    right: 32px;
+    top: 0;
+    width: 13px;
+    fill: rgba(0, 0, 0, .6);
+    padding: 9.5px;
+    cursor: pointer;
+    z-index: 1;
+}
+
+.svg:hover {
+    background: #dfe0e1;
+    fill: #222;
+}
+
+#close {
+    right: 0;
+    width: 10px;
+    padding: 11px 11px;
+}
+
+#close:hover {
+    background-color: #d23f31;
+    fill: #fff;
+}
+
+a {
+    text-decoration: none;
+    color: var(--b3-theme-primary-text);
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+a:focus-visible {
+    outline: 1px solid var(--b3-focus-color);
+    outline-offset: 2px;
+}
+
+.fn__none {
+    display: none !important;
+}
+
+.slogan {
+    color: rgba(0, 0, 0, .6);
+    font-size: 15px;
+}
+
+.notice {
+    font-size: 14px;
+    color: rgba(0, 0, 0, .6);
+    text-align: center;
+}
+
+.icon {
+    width: 96px;
+    margin: 0 auto 16px;
+}
+
+kbd {
+    font: 75% SFMono-Regular, Consolas, "Liberation Mono";
+    line-height: 1;
+    border-radius: 6px;
+    padding: 2px 4px;
+    color: rgba(0, 0, 0, .6);
+    vertical-align: middle;
+    background-color: #f6f6f6;
+    border: solid 1px #e0e0e0;
+    box-shadow: inset 0 -1px 0 #e0e0e0;
+}
+
+.feedback {
+    display: flex;
+    justify-content: space-around;
+    font-size: 14px
+}
+
+.drag {
+    -webkit-app-region: drag;
+    height: 32px;
+    cursor: pointer;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 64px;
+}
+
+.darwin #min,
+.darwin #close {
+    display: none;
+}
+
+.darwin .drag {
+    right: 0;
+}
+
+@media (prefers-color-scheme: dark) {
+    body {
+        --b3-theme-primary: #4873cc;
+        --b3-theme-primary-text: #a0bff2;
+        --b3-focus-color: rgba(137, 174, 239, .8);
+        --b3-focus-shadow-color: rgba(137, 174, 239, .3);
+        --b3-button-shadow: inset 0 1px 0 rgba(255, 255, 255, .14), 0 2px 4px rgba(0, 0, 0, .26);
+        --b3-button-active-shadow: inset 0 1px 3px rgba(0, 0, 0, .32);
+        --b3-border-color: #42454a;
+        --b3-field-hover-border-color: #646b76;
+        background-color: #1e1e1e;
+        color: #dadada;
+    }
+
+    .b3-select {
+        color: #dadada;
+        background: url("data:image/svg+xml;utf8,<svg fill='rgba(154, 160, 166, .68)' height='24' viewBox='0 0 24 24' width='24' xmlns='http://www.w3.org/2000/svg'><path d='M7 10l5 5 5-5z'/><path d='M0 0h24v24H0z' fill='none'/></svg>") no-repeat right 2px center #1e1e1e;
+    }
+
+    .b3-label {
+        box-shadow: 0 15px 0 0 #1e1e1e, 0 16px 0 0 #363636;
+    }
+
+    .b3-label__text {
+        color: #9aa0a6;
+    }
+
+    .svg {
+        fill: #9aa0a6;
+    }
+
+    .svg:hover {
+        background: rgba(255, 255, 255, .075);
+        fill: #dadada;
+    }
+
+    .slogan {
+        color: #9aa0a6;
+    }
+
+    .notice {
+        color: #9aa0a6;
+    }
+
+    kbd {
+        color: #9aa0a6;
+        background-color: #262626;
+        border: solid 1px rgba(230, 230, 230, .06);
+        box-shadow: inset 0 -1px 0 rgba(230, 230, 230, .06);
+    }
+}

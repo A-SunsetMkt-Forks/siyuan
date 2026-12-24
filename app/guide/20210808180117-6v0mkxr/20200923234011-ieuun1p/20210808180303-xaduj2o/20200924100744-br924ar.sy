@@ -1,11 +1,12 @@
 {
 	"ID": "20200924100744-br924ar",
+	"Spec": "2",
 	"Type": "NodeDocument",
 	"Properties": {
 		"id": "20200924100744-br924ar",
 		"title": "Assets",
 		"type": "doc",
-		"updated": "20220503122616"
+		"updated": "20261223170307"
 	},
 	"Children": [
 		{
@@ -14,7 +15,7 @@
 			"HeadingLevel": 2,
 			"Properties": {
 				"id": "20210503095708-2g6bgl4",
-				"updated": "20210503095731"
+				"updated": "20261211132203"
 			},
 			"Children": [
 				{
@@ -32,12 +33,55 @@
 			"Type": "NodeParagraph",
 			"Properties": {
 				"id": "20210503095710-1vp1uxw",
-				"updated": "20210615102935"
+				"updated": "20261211132203"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "Attachments inserted through the editor will be regarded as asset files and will be placed in the workspace data/assets folder by default."
+					"Data": "Images and attachments inserted into notes are called assets. By default, SiYuan saves them in the workspace’s "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "data/assets/"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " folder."
+				}
+			]
+		},
+		{
+			"ID": "20261016111305-wsz5ty2",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261016111305-wsz5ty2",
+				"updated": "20261223170307"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "To find the block containing an image, open "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Global Search"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " and enter a few words that OCR recognized in the image. To search the contents of attachments, see "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20230805232134-3d6mx2k",
+					"TextMarkBlockRefSubtype": "s",
+					"TextMarkTextContent": "Search asset content"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "."
 				}
 			]
 		},
@@ -46,44 +90,267 @@
 			"Type": "NodeHeading",
 			"HeadingLevel": 2,
 			"Properties": {
-				"id": "20201210194734-v2rmiaq"
+				"id": "20201210194734-v2rmiaq",
+				"updated": "20261211131818"
 			},
 			"Children": [
 				{
-					"Type": "NodeHeadingC8hMarker",
-					"Data": "## "
+					"Type": "NodeText",
+					"Data": "Insert picture or file"
+				}
+			]
+		},
+		{
+			"ID": "20261128144007-23h1fdf",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128144007-23h1fdf",
+				"updated": "20261128144007"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Copy the file into your workspace if you need it on other devices. A local link is enough if you only need the original on this computer."
+				}
+			]
+		},
+		{
+			"ID": "20220824172815-s8znsau",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20220824172815-s8znsau",
+				"updated": "20220905215835"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "On desktop, drag a file or image into the editor. You can also copy a file and choose how to paste it."
+				}
+			]
+		},
+		{
+			"ID": "20220824172815-ckivl7c",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20220824172815-ckivl7c",
+				"updated": "20250115152723"
+			},
+			"Children": [
+				{
+					"ID": "20220824172815-q1oeusj",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20220824172815-q1oeusj",
+						"updated": "20250115152714"
+					},
+					"Children": [
+						{
+							"ID": "20220824172815-fqyy0l6",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20220824172815-fqyy0l6",
+								"updated": "20250115152714"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "Use "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "Ctrl"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "+"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "V"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " ("
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "⌘V"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " on macOS) to insert a copy as an asset"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20220824172815-0lsclx1",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20220824172815-0lsclx1",
+						"updated": "20250115152723"
+					},
+					"Children": [
+						{
+							"ID": "20220824172815-dqfasin",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20220824172815-dqfasin",
+								"updated": "20250115152723"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "To insert a "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "file://"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " link, hold "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "Alt"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " while dragging the file. You can also paste the path with "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "Ctrl"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "+"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "Shift"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "+"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "V"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " on Windows or "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "⇧⌘V"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " on macOS. On Linux, use drag and drop"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20261128144007-cevkdho",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128144007-cevkdho",
+				"updated": "20261128144007"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "A file:// absolute-path link points to the original file without copying it into the workspace. Moving or deleting that file, or using a device without the same path, may break the link. Copy a file as an asset when you want to keep it with your notes."
+				}
+			]
+		},
+		{
+			"ID": "20261130150444-8eb268e",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261130150444-8eb268e",
+				"updated": "20261211131818"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "On desktop, SiYuan shows the full path and asks for confirmation before opening a file or folder in the system’s default app. In "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Settings"
 				},
 				{
 					"Type": "NodeText",
-					"Data": "Insert picture"
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Editor"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Behavior"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Confirm before opening local files with the default application"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " choose to confirm only high-risk or unrecognized files. Recognized common documents, images, audio, and video can open directly. Markdown containing HTML still requires confirmation. Network-share links are blocked."
 				}
 			]
 		},
 		{
-			"ID": "20210104091430-uqs502r",
+			"ID": "20220824172815-6f3pj5z",
 			"Type": "NodeParagraph",
 			"Properties": {
-				"id": "20210104091430-uqs502r",
-				"updated": "20210503095810"
+				"id": "20220824172815-6f3pj5z",
+				"updated": "20220824172910"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "In the editor, you can directly paste the copied picture from the system clipboard, or you can also insert pictures by dragging and dropping picture files into the editor."
-				}
-			]
-		},
-		{
-			"ID": "20210104091430-tj5w1co",
-			"Type": "NodeParagraph",
-			"Properties": {
-				"id": "20210104091430-tj5w1co",
-				"updated": "20210615102951"
-			},
-			"Children": [
-				{
-					"Type": "NodeText",
-					"Data": "If you specify a title for a picture, then the title will be rendered below the image as a legend."
+					"Data": "By default, an image title appears below the image as a caption."
 				}
 			]
 		},
@@ -92,15 +359,12 @@
 			"Type": "NodeParagraph",
 			"Properties": {
 				"id": "20210104091430-yd3zyeu",
-				"updated": "20210604092437"
+				"updated": "20260809232000"
 			},
 			"Children": [
 				{
 					"Type": "NodeImage",
 					"Data": "span",
-					"Properties": {
-						"style": "display: block;"
-					},
 					"Children": [
 						{
 							"Type": "NodeBang"
@@ -133,10 +397,320 @@
 							"Type": "NodeCloseParen"
 						}
 					]
+				}
+			]
+		},
+		{
+			"ID": "20230505084028-ztfxqzm",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230505084028-ztfxqzm",
+				"updated": "20230505084035"
+			},
+			"Children": [
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "tag",
+					"TextMarkTextContent": "Note"
 				},
 				{
 					"Type": "NodeText",
-					"Data": "\n"
+					"Data": " that SiYuan keeps the original files and doesn’t compress images on insertion."
+				}
+			]
+		},
+		{
+			"ID": "20260930085927-fd25q1l",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260930085927-fd25q1l",
+				"updated": "20260930085927"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "When inserting an existing asset, keywords also match image titles, tooltip text, and existing OCR text. The same image may have different titles or tooltip text in different documents; any matching reference can locate the asset. Encrypted notebook assets are excluded from this global search."
+				}
+			]
+		},
+		{
+			"ID": "20261210215500-h4s8f2k",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261210215500-h4s8f2k",
+				"updated": "20261210215500"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Drag or paste a JPEG XL (.jxl) file into a document to insert an image. Inline previews require a browser or system WebView that supports JPEG XL, such as the desktop app with Electron 45 or later."
+				}
+			]
+		},
+		{
+			"ID": "20261021003402-19jkwn2",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261021003402-19jkwn2",
+				"updated": "20261021003402"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "TIFF images"
+				}
+			],
+			"HeadingLevel": 3
+		},
+		{
+			"ID": "20261021003402-g6tlloh",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261021003402-g6tlloh",
+				"updated": "20261021003402"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "TIFF images (.tif/.tiff) inserted as assets display the first frame. The original file is preserved for download; switching frames is not currently supported. Preview brightness for 16-bit grayscale images follows a valid ImageJ display range, or the actual grayscale range of the first frame when no display range is available."
+				}
+			]
+		},
+		{
+			"ID": "20261021003402-up66rhq",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261021003402-up66rhq",
+				"updated": "20261021003402"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Previews accept files up to 64 MiB and frames up to 50 million pixels on desktop or 12.5 million pixels on mobile. BigTIFF, floating-point, CMYK, and JPEG-compressed TIFF images are not supported. Unsupported files remain available for download and can be opened in an external application."
+				}
+			]
+		},
+		{
+			"ID": "20261018221152-70wtkp3",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261018221152-70wtkp3",
+				"updated": "20261018221152"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Live Photos"
+				}
+			],
+			"HeadingLevel": 3
+		},
+		{
+			"ID": "20261018221152-5v49fj9",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261018221152-5v49fj9",
+				"updated": "20261018221152"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "On iOS, use "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Insert image"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " in the editor to select Live Photos from Photos. SiYuan retains the original photo and its paired video, including their original metadata."
+				}
+			]
+		},
+		{
+			"ID": "20261018221152-wun4xf3",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261018221152-wun4xf3",
+				"updated": "20261018221152"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Open the image preview on any client, then select Live Photo to play it. If the original video cannot play, SiYuan generates a compatible preview on demand. The first playback may take longer; the local cache is reused afterward and is not synchronized. The compatible preview is lossy, while the original files stay unchanged."
+				}
+			]
+		},
+		{
+			"ID": "20261018221152-qkagk4i",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261018221152-qkagk4i",
+				"updated": "20261018221152"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "HDR and some uncommon encodings currently cannot be converted for compatible playback. The still image and original files remain available. Android Motion Photo import and restoring a system Live Photo from exported files are not supported yet."
+				}
+			]
+		},
+		{
+			"ID": "20261010134815-v9k29uo",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261010134815-v9k29uo",
+				"updated": "20261024164212"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Image title"
+				}
+			],
+			"HeadingLevel": 3
+		},
+		{
+			"ID": "20261010134815-bb1k769",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261010134815-bb1k769",
+				"updated": "20261024164212"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Click the caption to edit it. Only this occurrence changes. The image file keeps its name."
+				}
+			]
+		},
+		{
+			"ID": "20261024164212-ikstowk",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261024164212-ikstowk",
+				"updated": "20261024164212"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Moving focus away or going back on mobile saves the change. Press "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Esc"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " to cancel."
+				}
+			]
+		},
+		{
+			"ID": "20261122120803-rd8uzwh",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20261122120803-rd8uzwh",
+				"updated": "20261122235513"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Share and save assets on mobile"
+				}
+			]
+		},
+		{
+			"ID": "20261122120803-0enm0xf",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122120803-0enm0xf",
+				"updated": "20261122120803"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "On Android and HarmonyOS, open an image, attachment link, or database attachment menu and choose "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Share"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ". For audio, video, or an embedded local HTML file, open the block menu and choose "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Assets"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Share"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ". The system share sheet sends the attachment in its original format. On iOS, choose "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Export"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " in the resource menu where available to open the system share sheet."
+				}
+			]
+		},
+		{
+			"ID": "20261122235513-23af5ee",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122235513-23af5ee",
+				"updated": "20261122235513"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "On Android, touch and hold a local image and choose "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Save to Gallery"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ". For a local video, open the block menu and choose "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Assets"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Save to Gallery"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ". SiYuan saves the original file to the system gallery."
 				}
 			]
 		},
@@ -145,7 +719,8 @@
 			"Type": "NodeHeading",
 			"HeadingLevel": 2,
 			"Properties": {
-				"id": "20210115224203-q8bj2gd"
+				"id": "20210115224203-q8bj2gd",
+				"updated": "20261128144607"
 			},
 			"Children": [
 				{
@@ -159,126 +734,57 @@
 			]
 		},
 		{
-			"ID": "20210115224203-he7ycn9",
+			"ID": "20261128144007-gheovc6",
 			"Type": "NodeParagraph",
 			"Properties": {
-				"id": "20210115224203-he7ycn9",
-				"updated": "20210503095907"
+				"id": "20261128144007-gheovc6",
+				"updated": "20261128144007"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "\"Reference\" refers to the link "
+					"Data": "Back up your files and review the list before deleting anything. Plugins and other tools may still use files that no document references. Use the rules below to exclude those files."
+				}
+			]
+		},
+		{
+			"ID": "20220920003905-soehefi",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20220920003905-soehefi",
+				"updated": "20220920003954"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Hyperlinks, inserted images and the "
 				},
 				{
-					"Type": "NodeCodeSpan",
-					"CodeMarkerLen": 1,
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker",
-							"Data": "`"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "[foo](bar)"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker",
-							"Data": "`"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "src"
 				},
 				{
 					"Type": "NodeText",
-					"Data": " through Markdown, the image syntax "
+					"Data": " attribute of HTML tags such as "
 				},
 				{
-					"Type": "NodeCodeSpan",
-					"CodeMarkerLen": 1,
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker",
-							"Data": "`"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "![foo](bar)"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker",
-							"Data": "`"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "&lt;img&gt;"
 				},
 				{
 					"Type": "NodeText",
-					"Data": " or the attribute "
+					"Data": " and "
 				},
 				{
-					"Type": "NodeCodeSpan",
-					"CodeMarkerLen": 1,
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker",
-							"Data": "`"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "src"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker",
-							"Data": "`"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "&lt;iframe&gt;"
 				},
 				{
 					"Type": "NodeText",
-					"Data": " of HTML tags (such as "
-				},
-				{
-					"Type": "NodeCodeSpan",
-					"CodeMarkerLen": 1,
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker",
-							"Data": "`"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "\u003cimg\u003e"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker",
-							"Data": "`"
-						}
-					]
-				},
-				{
-					"Type": "NodeText",
-					"Data": ", "
-				},
-				{
-					"Type": "NodeCodeSpan",
-					"CodeMarkerLen": 1,
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker",
-							"Data": "`"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "\u003ciframe\u003e"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker",
-							"Data": "`"
-						}
-					]
-				},
-				{
-					"Type": "NodeText",
-					"Data": ") link the asset files. There are two situations:"
+					"Data": " can all reference assets."
 				}
 			]
 		},
@@ -295,7 +801,8 @@
 				"Num": 1
 			},
 			"Properties": {
-				"id": "20210115224203-r3mwskz"
+				"id": "20210115224203-r3mwskz",
+				"updated": "20241027164345"
 			},
 			"Children": [
 				{
@@ -312,19 +819,21 @@
 						"Num": 1
 					},
 					"Properties": {
-						"id": "20210115224203-1g8zvdg"
+						"id": "20210115224203-1g8zvdg",
+						"updated": "20241027164342"
 					},
 					"Children": [
 						{
 							"ID": "20210204172630-7rtyepg",
 							"Type": "NodeParagraph",
 							"Properties": {
-								"id": "20210204172630-7rtyepg"
+								"id": "20210204172630-7rtyepg",
+								"updated": "20241027164342"
 							},
 							"Children": [
 								{
 									"Type": "NodeText",
-									"Data": "Reference to a specific asset file, such as a picture or a file"
+									"Data": "A link to a file protects that file from cleanup"
 								}
 							]
 						}
@@ -344,59 +853,39 @@
 						"Num": 2
 					},
 					"Properties": {
-						"id": "20210115224203-xb0ycqg"
+						"id": "20210115224203-xb0ycqg",
+						"updated": "20241027164345"
 					},
 					"Children": [
 						{
 							"ID": "20210204172630-kq680iv",
 							"Type": "NodeParagraph",
 							"Properties": {
-								"id": "20210204172630-kq680iv"
+								"id": "20210204172630-kq680iv",
+								"updated": "20241027164345"
 							},
 							"Children": [
 								{
 									"Type": "NodeText",
-									"Data": "Reference to a asset folder (a subfolder under the assets folder) must end with "
+									"Data": "For a folder under assets, end the path with "
 								},
 								{
-									"Type": "NodeCodeSpan",
-									"CodeMarkerLen": 1,
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker",
-											"Data": "`"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "/"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker",
-											"Data": "`"
-										}
-									]
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "/"
 								},
 								{
 									"Type": "NodeText",
-									"Data": ", such as "
+									"Data": ". For example, "
 								},
 								{
-									"Type": "NodeCodeSpan",
-									"CodeMarkerLen": 1,
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker",
-											"Data": "`"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "[foo](assets/bar/)"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker",
-											"Data": "`"
-										}
-									]
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "[foo](assets/bar/)"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " protects every file in that folder"
 								}
 							]
 						}
@@ -405,99 +894,129 @@
 			]
 		},
 		{
-			"ID": "20210115224203-hb1ykk2",
-			"Type": "NodeParagraph",
-			"Properties": {
-				"id": "20210115224203-hb1ykk2"
-			},
-			"Children": [
-				{
-					"Type": "NodeText",
-					"Data": "The second case is special: if a asset folder is referenced, all the following asset files will be counted as already referenced regardless of whether they are individually referenced."
-				}
-			]
-		},
-		{
 			"ID": "20210115224203-e03wglt",
 			"Type": "NodeParagraph",
 			"Properties": {
 				"id": "20210115224203-e03wglt",
-				"updated": "20210512160530"
+				"updated": "20260803171606"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "In "
+					"Data": "Run cleanup in "
 				},
 				{
-					"Type": "NodeKbd",
-					"Children": [
-						{
-							"Type": "NodeKbdOpenMarker"
-						},
-						{
-							"Type": "NodeText",
-							"Data": "Settings"
-						},
-						{
-							"Type": "NodeKbdCloseMarker"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Settings"
 				},
 				{
 					"Type": "NodeText",
 					"Data": " - "
 				},
 				{
-					"Type": "NodeKbd",
-					"Children": [
-						{
-							"Type": "NodeKbdOpenMarker"
-						},
-						{
-							"Type": "NodeText",
-							"Data": "Assets"
-						},
-						{
-							"Type": "NodeKbdCloseMarker"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Assets"
 				},
 				{
 					"Type": "NodeText",
-					"Data": ", you can clean up unreferenced assets by one-click. If you need to retrieve files that have been deleted by mistake, please via "
+					"Data": ". If you deleted a file by mistake, try "
 				},
 				{
-					"Type": "NodeBlockRef",
-					"Children": [
-						{
-							"Type": "NodeOpenParen"
-						},
-						{
-							"Type": "NodeOpenParen"
-						},
-						{
-							"Type": "NodeBlockRefID",
-							"Data": "20210104091559-kgrtuyh"
-						},
-						{
-							"Type": "NodeBlockRefSpace"
-						},
-						{
-							"Type": "NodeBlockRefText",
-							"Data": "Rollback"
-						},
-						{
-							"Type": "NodeCloseParen"
-						},
-						{
-							"Type": "NodeCloseParen"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20210104091559-kgrtuyh",
+					"TextMarkBlockRefSubtype": "s",
+					"TextMarkTextContent": "restoring it from file history"
 				},
 				{
 					"Type": "NodeText",
 					"Data": "."
+				}
+			]
+		},
+		{
+			"ID": "20261112034624-1efeafc",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261112034624-1efeafc",
+				"updated": "20261112034624"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "To keep assets used by plugins or other tools even when no document references them, create or edit data/.siyuan/assets-cleanup-ignore in your workspace as UTF-8 plain text. Use one rule per line, with the same go-gitignore pattern syntax as syncignore. Blank lines and lines starting with # are ignored. Match actual file paths relative to the data directory, not document links or URLs. For example:"
+				}
+			]
+		},
+		{
+			"ID": "20261112034624-42f7473",
+			"Type": "NodeCodeBlock",
+			"Properties": {
+				"id": "20261112034624-42f7473",
+				"updated": "20261112034624"
+			},
+			"IsFencedCodeBlock": true,
+			"Children": [
+				{
+					"Type": "NodeCodeBlockFenceOpenMarker",
+					"Data": "```",
+					"CodeBlockFenceLen": 3
+				},
+				{
+					"Type": "NodeCodeBlockFenceInfoMarker"
+				},
+				{
+					"Type": "NodeCodeBlockCode",
+					"Data": "# assets\n/assets/example.png\n/assets/plugin/**\n!/assets/plugin/tmp/**\n"
+				},
+				{
+					"Type": "NodeCodeBlockFenceCloseMarker",
+					"Data": "```",
+					"CodeBlockFenceLen": 3
+				}
+			]
+		},
+		{
+			"ID": "20261112034624-64c9ade",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261112034624-64c9ade",
+				"updated": "20261112034624"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "These rules protect assets/example.png and files under assets/plugin/, except assets/plugin/tmp/. Later matching rules override earlier ones. A leading ! removes only the protection provided by these rules; files still referenced by documents are not made unused."
+				}
+			]
+		},
+		{
+			"ID": "20261112034624-6513aa2",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261112034624-6513aa2",
+				"updated": "20261112034624"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Protected files are excluded from the unused-assets list and from both bulk and individual unused-asset cleanup. Cleanup also preserves parent directories containing protected files. The rules remain in the workspace after a plugin is uninstalled; remove unneeded rules yourself. This protection does not prevent manual file deletion."
+				}
+			]
+		},
+		{
+			"ID": "20261112034624-cc49a40",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261112034624-cc49a40",
+				"updated": "20261112034624"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "The rule file participates in data synchronization by default, unless excluded by syncignore. Before cleaning on another device, synchronize the rules and verify that the client supports this protection: older kernels ignore the rules. If the rule file cannot be read or its rules cannot be parsed, cleanup stops with an error; correct the file before retrying."
 				}
 			]
 		},
@@ -510,24 +1029,119 @@
 			},
 			"Children": [
 				{
-					"Type": "NodeTag",
-					"Data": "span",
-					"Children": [
-						{
-							"Type": "NodeTagOpenMarker"
-						},
-						{
-							"Type": "NodeText",
-							"Data": "Note"
-						},
-						{
-							"Type": "NodeTagCloseMarker"
-						}
-					]
+					"Type": "NodeText",
+					"Data": "​"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "tag",
+					"TextMarkTextContent": "Note"
 				},
 				{
 					"Type": "NodeText",
-					"Data": ": Using absolute paths (local or network paths) will not be included Clean up calculations."
+					"Data": "​: Using absolute paths (local or network paths) will not be included Clean up calculations."
+				}
+			]
+		},
+		{
+			"ID": "20230604120616-qjigoyt",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20230604120616-qjigoyt",
+				"updated": "20261024163013"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "List missing assets"
+				}
+			]
+		},
+		{
+			"ID": "20230604120616-95dv931",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230604120616-95dv931",
+				"updated": "20261024163013"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "You can view the missing resources in "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Settings"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Assets"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ", and you can find the references in the global search after copying the path."
+				}
+			]
+		},
+		{
+			"ID": "20230604120616-tjs4mx0",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230604120616-tjs4mx0",
+				"updated": "20261024163013"
+			},
+			"Children": [
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "tag",
+					"TextMarkTextContent": "Note"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " To find notes that use a file, turn on "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Settings"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Search"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Index"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Asset path"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " before searching for its path."
 				}
 			]
 		},
@@ -537,7 +1151,7 @@
 			"HeadingLevel": 2,
 			"Properties": {
 				"id": "20220503122349-eacedlu",
-				"updated": "20220503122357"
+				"updated": "20241024163243"
 			},
 			"Children": [
 				{
@@ -556,7 +1170,16 @@
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "If you need to place the inserted assets in the assets folder at the same level as the document by default, you need to manually create a folder named assets first, so that SiYuan will preferentially select the assets folder to store the assets."
+					"Data": "Create an "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "assets"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " folder next to the document file to store new assets there by default."
 				}
 			]
 		},
@@ -570,7 +1193,7 @@
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "It is recommended not to use notebook-level assets as much as possible, as this has some side effects:"
+					"Data": "The workspace’s shared assets folder is usually the better choice. Storing assets in a notebook has the following limitations."
 				}
 			]
 		},
@@ -580,7 +1203,7 @@
 			"ListData": {},
 			"Properties": {
 				"id": "20220503122349-o26mvnq",
-				"updated": "20220503122616"
+				"updated": "20241024163243"
 			},
 			"Children": [
 				{
@@ -592,7 +1215,7 @@
 					},
 					"Properties": {
 						"id": "20220503122349-192fehc",
-						"updated": "20220503122616"
+						"updated": "20241024163243"
 					},
 					"Children": [
 						{
@@ -600,12 +1223,12 @@
 							"Type": "NodeParagraph",
 							"Properties": {
 								"id": "20220503122349-ye6haas",
-								"updated": "20220503122616"
+								"updated": "20241024163243"
 							},
 							"Children": [
 								{
 									"Type": "NodeText",
-									"Data": "When deleting the notebook, in order to ensure that cross-notebook asset references work properly, the assets under the notebook will be copied to the global assets in batches"
+									"Data": "When deleting the doc, the assets referenced by the doc will be copied to the global assets in batches to ensure the normal operation of cross-notebook asset references"
 								}
 							]
 						}
@@ -638,6 +1261,1285 @@
 							]
 						}
 					]
+				},
+				{
+					"ID": "20220715092756-f5azf15",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20220715092756-f5azf15",
+						"updated": "20220715105117"
+					},
+					"Children": [
+						{
+							"ID": "20220715092756-4bzibji",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20220715092756-4bzibji",
+								"updated": "20220715105117"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "Dose not support search by "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "/Assets"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20220715105056-8d652vx",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20220715105056-8d652vx",
+						"updated": "20220715105100"
+					},
+					"Children": [
+						{
+							"ID": "20220715105056-a6p3fg7",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20220715105056-a6p3fg7",
+								"updated": "20220715105100"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "Dose not support rename"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20230117003636-epvk98g",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20230117003636-epvk98g",
+				"updated": "20261024164212"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Image OCR to extract text"
+				}
+			]
+		},
+		{
+			"ID": "20230117003636-0buf00n",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230117003636-0buf00n",
+				"updated": "20261005192208"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "In "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Settings"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "OCR"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ", choose how to recognize text in images and whether to run OCR automatically. PaddleOCR and Tesseract work offline. Install Tesseract on your computer before using it. AI sends images to your provider."
+				}
+			]
+		},
+		{
+			"ID": "20261001000112-e9wid3h",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261001000112-e9wid3h",
+				"updated": "20261024161816"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "PaddleOCR includes PP-OCRv6 Tiny. To import another compatible model such as Small or Medium, select the detection and recognition ONNX files and the corresponding "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "inference.yml"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " files."
+				}
+			]
+		},
+		{
+			"ID": "20261024161816-4qc5uyi",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261024161816-4qc5uyi",
+				"updated": "20261024161816"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "New installations use PaddleOCR with automatic recognition off. Imported models sync with your workspace. Each device remembers your choice of provider and model. Upgrades keep your automatic recognition and threshold settings. The built-in Tiny model replaces the former built-in Small model. Imported models are unaffected. Versions that predate provider selection continue to use Tesseract after upgrading."
+				}
+			]
+		},
+		{
+			"ID": "20261003073646-xagh51u",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261003073646-xagh51u",
+				"updated": "20261024161816"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "If PaddleOCR mistakes icons for text, try raising the recognition thresholds. Higher thresholds can miss faint or blurry text."
+				}
+			]
+		},
+		{
+			"ID": "20261024161816-djp2v4q",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261024161816-djp2v4q",
+				"updated": "20261024161816"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Detection and text box confidence thresholds must be greater than 0 and less than 1. Leave them blank to use the model’s settings. Recognition confidence ranges from 0 to 1 and defaults to 0.5. Changes apply to future runs on this device. To update an existing result, run OCR again from the image menu."
+				}
+			]
+		},
+		{
+			"ID": "20261001000112-ogz08vw",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261001000112-ogz08vw",
+				"updated": "20261105210000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Manual and automatic recognition use the selected provider. Switching providers or a failed attempt leaves earlier results intact. OCR is unavailable in encrypted notebooks. If the AI account or model is misconfigured, SiYuan pauses automatic requests to that provider for 10 minutes. To resume sooner, update the settings or turn automatic recognition off and back on. You can still run OCR manually."
+				}
+			]
+		},
+		{
+			"ID": "20230202231728-0z5bs0m",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230202231728-0z5bs0m",
+				"updated": "20230801231949"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "​"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "tag",
+					"TextMarkTextContent": "Note"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "​:"
+				}
+			]
+		},
+		{
+			"ID": "20230202231731-bdh7lab",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20230202231731-bdh7lab",
+				"updated": "20261012014859"
+			},
+			"Children": [
+				{
+					"ID": "20230202231732-n7z8jth",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20230202231732-n7z8jth",
+						"updated": "20261001013550"
+					},
+					"Children": [
+						{
+							"ID": "20230202231732-f3jkj7p",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230202231732-f3jkj7p",
+								"updated": "20261001013550"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "Install the language packs you need and add the Tesseract folder to "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "PATH"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " so SiYuan can run "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "tesseract"
+								},
+								{
+									"Type": "NodeText",
+									"Data": ". Look for "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "tesseract-ocr enabled"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " in the startup log. To disable Tesseract, set "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "SIYUAN_TESSERACT_ENABLED=false"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20230202231800-z8hswmk",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20230202231800-z8hswmk",
+						"updated": "20261001013550"
+					},
+					"Children": [
+						{
+							"ID": "20230202231800-c3x45ky",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230202231800-c3x45ky",
+								"updated": "20261001013550"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "Too many language packs can slow recognition. By default, SiYuan uses installed packs matching "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "eng"
+								},
+								{
+									"Type": "NodeText",
+									"Data": ", "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "chi*"
+								},
+								{
+									"Type": "NodeText",
+									"Data": ", "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "fra"
+								},
+								{
+									"Type": "NodeText",
+									"Data": ", "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "spa"
+								},
+								{
+									"Type": "NodeText",
+									"Data": ", "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "deu"
+								},
+								{
+									"Type": "NodeText",
+									"Data": ", "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "rus"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " and "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "osd"
+								},
+								{
+									"Type": "NodeText",
+									"Data": ". To specify languages, set "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "SIYUAN_TESSERACT_LANGS"
+								},
+								{
+									"Type": "NodeText",
+									"Data": ", for example "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "SIYUAN_TESSERACT_LANGS=chi_sim+eng"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20230211102830-9azqf9m",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20230211102830-9azqf9m",
+						"updated": "20261012014859"
+					},
+					"Children": [
+						{
+							"ID": "20230211102830-sbchex4",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230211102830-sbchex4",
+								"updated": "20261012014859"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "Tesseract and PaddleOCR support PNG, JPEG, TIFF, BMP, GIF, and WebP images; Tesseract also supports PBM, PGM, PPM, and PNM"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20230211102834-fx3o5su",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20230211102834-fx3o5su",
+						"updated": "20261001013550"
+					},
+					"Children": [
+						{
+							"ID": "20230211102834-3jzjdrv",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230211102834-3jzjdrv",
+								"updated": "20261001013550"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "Tesseract accepts images up to 2 MB by default. Set "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "SIYUAN_TESSERACT_MAX_SIZE"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " in bytes to change the limit. For example, "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "SIYUAN_TESSERACT_MAX_SIZE=4000000"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " raises it to 4 MB. PaddleOCR accepts up to 32 MiB and 24 million pixels"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20230117003636-ouxlaen",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230117003636-ouxlaen",
+				"updated": "20261001000112"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Automatic OCR processes images that have no results yet, so you can find them by searching for the text they contain. SiYuan retries temporary failures after 10 minutes. If it skips a large or unsupported image, replace it, change the settings or re-enable automatic OCR to try again. You can also retry manually at any time."
+				}
+			]
+		},
+		{
+			"ID": "20261012014537-r2lk28b",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261012014537-r2lk28b",
+				"updated": "20261024164212"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "AI OCR"
+				}
+			],
+			"HeadingLevel": 3
+		},
+		{
+			"ID": "20261003224949-gtf3qng",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261003224949-gtf3qng",
+				"updated": "20261012014859"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "In "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Settings"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "OCR"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ", select AI and a model that accepts images. If AI is missing, check that AI, a provider and a model are enabled. To send a single local image to the model, choose "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "OCR"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Run OCR with AI"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " from the image menu."
+				}
+			]
+		},
+		{
+			"ID": "20261012014737-rvuxtck",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261012014737-rvuxtck",
+				"updated": "20261024164212"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Switching from local OCR to AI turns automatic recognition off. If you turn it back on, SiYuan sends unprocessed images from unencrypted notebooks to the provider. This may incur charges. If you disable or delete the model, SiYuan won’t switch to another one automatically."
+				}
+			]
+		},
+		{
+			"ID": "20261024164212-hq3vjo9",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261024164212-hq3vjo9",
+				"updated": "20261024164212"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "If you normally use local OCR and have no separate AI model for OCR, running AI OCR manually uses the agent’s model."
+				}
+			]
+		},
+		{
+			"ID": "20261012014737-4angbwj",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261012014737-4angbwj",
+				"updated": "20261024164212"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "AI OCR accepts PNG, JPEG, GIF and WebP. SiYuan converts BMP and TIFF to PNG and HEIC and HEIF to JPEG at the original resolution. Both the original and converted images must be at most 20 MiB. Converted images must also be within 40 million pixels."
+				}
+			]
+		},
+		{
+			"ID": "20261024164212-wu0iopj",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261024164212-wu0iopj",
+				"updated": "20261024164212"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "The AI OCR option is unavailable for online images and unsupported formats such as AVIF, SVG and ICO."
+				}
+			]
+		},
+		{
+			"ID": "20261012014737-mgio4g1",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261012014737-mgio4g1",
+				"updated": "20261012014859"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Set "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Reasoning effort"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " independently for manual and automatic AI OCR. Default follows model behavior; None disables or minimizes thinking, depending on provider and model support. Unsupported settings return an error and preserve the previous OCR result."
+				}
+			]
+		},
+		{
+			"ID": "20230414202934-1h96or8",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20230414202934-1h96or8",
+				"updated": "20261024161816"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Manually adjust OCR results"
+				}
+			]
+		},
+		{
+			"ID": "20230414203027-6py4l9z",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230414203027-6py4l9z",
+				"updated": "20230414203027"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "SiYuan stores recognized text in "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "workspace/data/assets/ocr-texts.json"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ". You can edit it in two ways."
+				}
+			]
+		},
+		{
+			"ID": "20230414203027-ga8zni5",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20230414203027-ga8zni5",
+				"updated": "20230414203046"
+			},
+			"Children": [
+				{
+					"ID": "20230414203027-n8cc4ra",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20230414203027-n8cc4ra",
+						"updated": "20230414203036"
+					},
+					"Children": [
+						{
+							"ID": "20230414203027-epcrauz",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230414203027-epcrauz",
+								"updated": "20230414203036"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "Exit SiYuan before editing the file directly. Keep the JSON valid"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20230414203027-zdq3yuf",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20230414203027-zdq3yuf",
+						"updated": "20230414203046"
+					},
+					"Children": [
+						{
+							"ID": "20230414203027-ouvsa2g",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230414203027-ouvsa2g",
+								"updated": "20230414203046"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "In the editor, select "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "OCR"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " from the image menu"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20230414203027-chylp3d",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230414203027-chylp3d",
+				"updated": "20261016202856"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Changes saved in the image result editor automatically update search indexes. After editing the JSON file outside SiYuan, rebuild the asset content index."
+				}
+			]
+		},
+		{
+			"ID": "20261014150710-z1vm4en",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261014150710-z1vm4en",
+				"updated": "20261014150710"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Use "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Image menu"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "OCR"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Clear OCR text"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " to clear the asset’s OCR text in one click. This affects all images referencing the same asset and updates the search index. The empty result is retained, so automatic OCR skips the asset; rerun OCR manually from the image menu to restore text."
+				}
+			]
+		},
+		{
+			"ID": "20260930090802-3zn8sf9",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260930090802-3zn8sf9",
+				"updated": "20261024161816"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Click the OCR icon to copy text or double-click it to edit the result alongside the original image. Both actions are also available in the image menu."
+				}
+			]
+		},
+		{
+			"ID": "20261024161816-nvr7nbe",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261024161816-nvr7nbe",
+				"updated": "20261024161816"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "The Simple profile hides the OCR icon. Enable it in a custom profile under "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Editor"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Image"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "OCR text"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "."
+				}
+			]
+		},
+		{
+			"ID": "20261024161816-c3jdhod",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261024161816-c3jdhod",
+				"updated": "20261024161816"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "To copy the image itself, enable "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Editor"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Image"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Copy as PNG"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " in a custom profile."
+				}
+			]
+		},
+		{
+			"ID": "20261014140201-g0z2wp6",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261014140201-g0z2wp6",
+				"updated": "20261024161816"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Use "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Settings"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "OCR"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Image tooltips"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " to choose which hover tips to show for recognized text, missing text and recognition failures."
+				}
+			]
+		},
+		{
+			"ID": "20261024161816-s7pamdn",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261024161816-s7pamdn",
+				"updated": "20261024161816"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Hiding a tooltip leaves the text and search results intact."
+				}
+			]
+		},
+		{
+			"ID": "20261030095654-cl5w6xj",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261030095654-cl5w6xj",
+				"updated": "20261111142646"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Document cover"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20261030095654-awrf6rs",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261030095654-awrf6rs",
+				"updated": "20261111142646"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Use "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Add cover"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " above the document title. Choose an existing asset to reuse an image without uploading it again. On desktop, you can also drag an image from the global assets folder onto the cover area in an unencrypted notebook."
+				}
+			]
+		},
+		{
+			"ID": "20261128144007-tel7de6",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128144007-tel7de6",
+				"updated": "20261128144007"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Reference: image display, preview and opening options"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20260820101320-r6m4aop",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260820101320-r6m4aop",
+				"updated": "20261128144607"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "On the desktop, you can configure click, Ctrl+click / ⌘click, Alt+click, and Shift+click resource opening behavior in "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Settings"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Editor"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Behavior"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Resource opening"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "."
+				}
+			]
+		},
+		{
+			"ID": "20260930092043-7z9onxu",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260930092043-7z9onxu",
+				"updated": "20261128144607"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Enable "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Settings"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Editor"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Images"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Show image file names"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " to show file names above local images, without the asset path or generated ID and with the extension preserved. Click a name to open the rename dialog. Confirming the new name updates all links that reference the asset; canceling leaves the name unchanged. Read-only views and encrypted notebooks do not support renaming from the image name."
+				}
+			]
+		},
+		{
+			"ID": "20261128134618-gq4rm3a",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128134618-gq4rm3a",
+				"updated": "20261128144607"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "To place image titles above images, turn on "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Show image titles above images"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " in the same group. While image file names are enabled, titles stay below images."
+				}
+			]
+		},
+		{
+			"ID": "20260930092955-wsw0tvh",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260930092955-wsw0tvh",
+				"updated": "20261128144607"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Enable "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Settings"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Editor"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Images"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Show image tooltip text"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " to display the image description below its title. Hovering over an image shows both its title and tooltip text even when this option is off. The description remains the image's existing alternative text and can be searched when inserting assets."
+				}
+			]
+		},
+		{
+			"ID": "20261212182008-ghfozj2",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261212182008-ghfozj2",
+				"updated": "20261212182008"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "In "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Settings"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Editor"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Images"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Default maximum width for newly uploaded images"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ", set the default maximum display width of newly uploaded images as a percentage of the editor width. The default is 50%, and 0 means no limit."
+				}
+			]
+		},
+		{
+			"ID": "20261212182008-leh9p1s",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261212182008-leh9p1s",
+				"updated": "20261212182008"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "This setting affects only images uploaded afterward and does not modify images in existing documents. Images narrower than the limit keep their original size, and wider images are scaled down while keeping their aspect ratio. Adjusting the width or height manually removes the default limit; choosing Default in the width menu restores it."
+				}
+			]
+		},
+		{
+			"ID": "20260930093600-gqubib2",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260930093600-gqubib2",
+				"updated": "20261128144607"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Hover over an image to see its file name, format, loaded original dimensions, title, and tooltip text, even if it has no title. Local workspace images also show file size when available. File size is omitted for remote and encrypted notebook images."
+				}
+			]
+		},
+		{
+			"ID": "20261120223328-87b0828",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261120223328-87b0828",
+				"updated": "20261128144607"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "On mobile, double-tap the preview to zoom to twice its original size. Double-tap again to reset."
+				}
+			]
+		},
+		{
+			"ID": "20261105133656-ez7ztx2",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261105133656-ez7ztx2",
+				"updated": "20261128144607"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "When previewing a local image in a document or database, use Copy image address to get its "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "assets/..."
+				},
+				{
+					"Type": "NodeText",
+					"Data": " path. Search for that path to find where the image is used."
 				}
 			]
 		}

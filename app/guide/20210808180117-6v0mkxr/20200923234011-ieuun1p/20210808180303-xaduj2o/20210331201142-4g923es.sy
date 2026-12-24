@@ -1,11 +1,12 @@
 {
 	"ID": "20210331201142-4g923es",
+	"Spec": "2",
 	"Type": "NodeDocument",
 	"Properties": {
 		"id": "20210331201142-4g923es",
-		"title": "Hyperlink",
+		"title": "Block hyperlink",
 		"type": "doc",
-		"updated": "20220407101643"
+		"updated": "20261211132203"
 	},
 	"Children": [
 		{
@@ -14,7 +15,7 @@
 			"HeadingLevel": 2,
 			"Properties": {
 				"id": "20210331201142-dwke6pz",
-				"updated": "20210331201208"
+				"updated": "20261211132203"
 			},
 			"Children": [
 				{
@@ -32,136 +33,21 @@
 			"Type": "NodeParagraph",
 			"Properties": {
 				"id": "20210331201206-pqjejoj",
-				"updated": "20210331201214"
+				"updated": "20261211132203"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "If you need to pull up the SiYuan desktop application in other places (such as a browser or software that supports hyperlinks), you can use the "
+					"Data": "A link beginning with "
 				},
 				{
-					"Type": "NodeCodeSpan",
-					"CodeMarkerLen": 1,
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker",
-							"Data": "`"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "siyuan://"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker",
-							"Data": "`"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "siyuan://"
 				},
 				{
 					"Type": "NodeText",
-					"Data": " hyperlink."
-				}
-			]
-		},
-		{
-			"ID": "20210331201206-uas6ebz",
-			"Type": "NodeHeading",
-			"HeadingLevel": 2,
-			"Properties": {
-				"id": "20210331201206-uas6ebz"
-			},
-			"Children": [
-				{
-					"Type": "NodeHeadingC8hMarker",
-					"Data": "## "
-				},
-				{
-					"Type": "NodeText",
-					"Data": "Link format"
-				}
-			]
-		},
-		{
-			"ID": "20210331201206-ozhui09",
-			"Type": "NodeParagraph",
-			"Properties": {
-				"id": "20210331201206-ozhui09",
-				"updated": "20210502203113"
-			},
-			"Children": [
-				{
-					"Type": "NodeCodeSpan",
-					"Data": "code",
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "siyuan://blocks/{id}"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker"
-						}
-					]
-				},
-				{
-					"Type": "NodeText",
-					"Data": ": Open the content block directly, and the notebook where the block is located is already open."
-				}
-			]
-		},
-		{
-			"ID": "20220312232923-7df11yf",
-			"Type": "NodeParagraph",
-			"Properties": {
-				"id": "20220312232923-7df11yf",
-				"updated": "20220312232923"
-			},
-			"Children": [
-				{
-					"Type": "NodeText",
-					"Data": "Add query string parameter "
-				},
-				{
-					"Type": "NodeCodeSpan",
-					"Data": "code",
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "focus=1"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker"
-						}
-					]
-				},
-				{
-					"Type": "NodeText",
-					"Data": " ("
-				},
-				{
-					"Type": "NodeCodeSpan",
-					"Data": "code",
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "siyuan://blocks/{id}?focus=1"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker"
-						}
-					]
-				},
-				{
-					"Type": "NodeText",
-					"Data": ") to indicate focus is on."
+					"Data": " opens the desktop app at a specific block. Paste it into a browser or another app that supports links."
 				}
 			]
 		},
@@ -170,18 +56,110 @@
 			"Type": "NodeHeading",
 			"HeadingLevel": 2,
 			"Properties": {
-				"id": "20210331201206-o84lpl5"
+				"id": "20210331201206-o84lpl5",
+				"updated": "20261128151639"
 			},
 			"Children": [
 				{
-					"Type": "NodeHeadingC8hMarker",
-					"Data": "## "
-				},
-				{
 					"Type": "NodeText",
-					"Data": "How to use"
+					"Data": "Copy and open a block link"
 				}
 			]
+		},
+		{
+			"ID": "20261128151639-q5q1g3r",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128151639-q5q1g3r",
+				"updated": "20261128151639"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Open the notebook containing the block before following the link. Sharing the link does not grant access to the note."
+				}
+			]
+		},
+		{
+			"ID": "20261128151639-1n8ngf2",
+			"Type": "NodeList",
+			"Properties": {
+				"id": "20261128151639-1n8ngf2",
+				"updated": "20261128151639"
+			},
+			"Children": [
+				{
+					"ID": "20210331201206-u9iykb3",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20210331201206-u9iykb3",
+						"updated": "20261128151654"
+					},
+					"Children": [
+						{
+							"ID": "20210331201206-zibhjts",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20210331201206-zibhjts",
+								"updated": "20261128151654"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": ""
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "Block icon menu"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "Copy"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "Copy block hyperlink"
+								},
+								{
+									"Type": "NodeText",
+									"Data": ""
+								}
+							]
+						}
+					]
+				}
+			],
+			"ListData": {}
+		},
+		{
+			"ID": "20261128151639-cddmviy",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128151639-cddmviy",
+				"updated": "20261128151639"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "If it will not open: check protocol registration"
+				}
+			],
+			"HeadingLevel": 2
 		},
 		{
 			"ID": "20210331201206-rkvtd1b",
@@ -189,7 +167,7 @@
 			"ListData": {},
 			"Properties": {
 				"id": "20210331201206-rkvtd1b",
-				"updated": "20220407101643"
+				"updated": "20261128151654"
 			},
 			"Children": [
 				{
@@ -213,27 +191,16 @@
 							"Children": [
 								{
 									"Type": "NodeText",
-									"Data": "After startup on Windows and macOS, it will automatically apply to the system for registration of the "
+									"Data": "On Windows and macOS, SiYuan asks the system to register the "
 								},
 								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "siyuan://"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "siyuan://"
 								},
 								{
 									"Type": "NodeText",
-									"Data": " protocol"
+									"Data": " protocol at startup"
 								}
 							]
 						}
@@ -248,7 +215,7 @@
 					},
 					"Properties": {
 						"id": "20220407101343-vd9llkw",
-						"updated": "20220407101410"
+						"updated": "20261016202856"
 					},
 					"Children": [
 						{
@@ -271,7 +238,7 @@
 							"ListData": {},
 							"Properties": {
 								"id": "20220407101344-deo5hik",
-								"updated": "20220407101410"
+								"updated": "20261016202856"
 							},
 							"Children": [
 								{
@@ -282,7 +249,8 @@
 										"Marker": "Kg=="
 									},
 									"Properties": {
-										"id": "20220407101344-ml7oa9j"
+										"id": "20220407101344-ml7oa9j",
+										"updated": "20261016111305"
 									},
 									"Children": [
 										{
@@ -297,20 +265,9 @@
 													"Data": "Create or find the "
 												},
 												{
-													"Type": "NodeCodeSpan",
-													"Data": "code",
-													"Children": [
-														{
-															"Type": "NodeCodeSpanOpenMarker"
-														},
-														{
-															"Type": "NodeCodeSpanContent",
-															"Data": "siyuan.desktop"
-														},
-														{
-															"Type": "NodeCodeSpanCloseMarker"
-														}
-													]
+													"Type": "NodeTextMark",
+													"TextMarkType": "code",
+													"TextMarkTextContent": "siyuan.desktop"
 												},
 												{
 													"Type": "NodeText",
@@ -323,7 +280,8 @@
 											"Type": "NodeList",
 											"ListData": {},
 											"Properties": {
-												"id": "20220407101344-t4jebj9"
+												"id": "20220407101344-t4jebj9",
+												"updated": "20261016111305"
 											},
 											"Children": [
 												{
@@ -334,31 +292,48 @@
 														"Marker": "Kg=="
 													},
 													"Properties": {
-														"id": "20220407101344-5xe1jqu"
+														"id": "20220407101344-5xe1jqu",
+														"updated": "20261016111305"
 													},
 													"Children": [
 														{
 															"ID": "20220407101344-8strkrw",
 															"Type": "NodeParagraph",
 															"Properties": {
-																"id": "20220407101344-8strkrw"
+																"id": "20220407101344-8strkrw",
+																"updated": "20261016111305"
 															},
 															"Children": [
 																{
-																	"Type": "NodeCodeSpan",
-																	"Data": "code",
-																	"Children": [
-																		{
-																			"Type": "NodeCodeSpanOpenMarker"
-																		},
-																		{
-																			"Type": "NodeCodeSpanContent",
-																			"Data": "MimeType=MimeType=x-scheme-handler/siyuan;"
-																		},
-																		{
-																			"Type": "NodeCodeSpanCloseMarker"
-																		}
-																	]
+																	"Type": "NodeText",
+																	"Data": "Under "
+																},
+																{
+																	"Type": "NodeTextMark",
+																	"TextMarkType": "code",
+																	"TextMarkTextContent": "[Desktop Entry]"
+																},
+																{
+																	"Type": "NodeText",
+																	"Data": ", add "
+																},
+																{
+																	"Type": "NodeTextMark",
+																	"TextMarkType": "code",
+																	"TextMarkTextContent": "MimeType=x-scheme-handler/siyuan;"
+																},
+																{
+																	"Type": "NodeText",
+																	"Data": ". If a MimeType line already exists, append "
+																},
+																{
+																	"Type": "NodeTextMark",
+																	"TextMarkType": "code",
+																	"TextMarkTextContent": "x-scheme-handler/siyuan;"
+																},
+																{
+																	"Type": "NodeText",
+																	"Data": " to it"
 																}
 															]
 														}
@@ -387,60 +362,27 @@
 																	"Data": "Add "
 																},
 																{
-																	"Type": "NodeCodeSpan",
-																	"Data": "code",
-																	"Children": [
-																		{
-																			"Type": "NodeCodeSpanOpenMarker"
-																		},
-																		{
-																			"Type": "NodeCodeSpanContent",
-																			"Data": "%u"
-																		},
-																		{
-																			"Type": "NodeCodeSpanCloseMarker"
-																		}
-																	]
+																	"Type": "NodeTextMark",
+																	"TextMarkType": "code",
+																	"TextMarkTextContent": "%u"
 																},
 																{
 																	"Type": "NodeText",
 																	"Data": " at the end of "
 																},
 																{
-																	"Type": "NodeCodeSpan",
-																	"Data": "code",
-																	"Children": [
-																		{
-																			"Type": "NodeCodeSpanOpenMarker"
-																		},
-																		{
-																			"Type": "NodeCodeSpanContent",
-																			"Data": "Exec"
-																		},
-																		{
-																			"Type": "NodeCodeSpanCloseMarker"
-																		}
-																	]
+																	"Type": "NodeTextMark",
+																	"TextMarkType": "code",
+																	"TextMarkTextContent": "Exec"
 																},
 																{
 																	"Type": "NodeText",
 																	"Data": ", that is, "
 																},
 																{
-																	"Type": "NodeCodeSpan",
-																	"Data": "code",
-																	"Children": [
-																		{
-																			"Type": "NodeCodeSpanOpenMarker"
-																		},
-																		{
-																			"Type": "NodeCodeSpanContent",
-																			"Data": "Exec=executable file path %u"
-																		},
-																		{
-																			"Type": "NodeCodeSpanCloseMarker"
-																		}
-																	]
+																	"Type": "NodeTextMark",
+																	"TextMarkType": "code",
+																	"TextMarkTextContent": "Exec=executable file path %u"
 																}
 															]
 														}
@@ -459,7 +401,7 @@
 									},
 									"Properties": {
 										"id": "20220407101344-dekuz0i",
-										"updated": "20220407101410"
+										"updated": "20261016202856"
 									},
 									"Children": [
 										{
@@ -506,7 +448,8 @@
 											"ID": "20220407101344-x47q6cj",
 											"Type": "NodeParagraph",
 											"Properties": {
-												"id": "20220407101344-x47q6cj"
+												"id": "20220407101344-x47q6cj",
+												"updated": "20261016202856"
 											},
 											"Children": [
 												{
@@ -514,34 +457,14 @@
 													"Data": "For more details, refer to "
 												},
 												{
-													"Type": "NodeLink",
-													"Data": "span",
-													"Children": [
-														{
-															"Type": "NodeOpenBracket"
-														},
-														{
-															"Type": "NodeLinkText",
-															"Data": "xdg-utils"
-														},
-														{
-															"Type": "NodeCloseBracket"
-														},
-														{
-															"Type": "NodeOpenParen"
-														},
-														{
-															"Type": "NodeLinkDest",
-															"Data": "https://www.freedesktop.org/wiki/Software/xdg-utils/"
-														},
-														{
-															"Type": "NodeCloseParen"
-														}
-													]
+													"Type": "NodeTextMark",
+													"TextMarkType": "a",
+													"TextMarkAHref": "https://www.freedesktop.org/wiki/Software/xdg-utils/",
+													"TextMarkTextContent": "xdg-utils"
 												},
 												{
 													"Type": "NodeText",
-													"Data": "."
+													"Data": ""
 												}
 											]
 										}
@@ -550,34 +473,108 @@
 							]
 						}
 					]
+				}
+			]
+		},
+		{
+			"ID": "20210331201206-uas6ebz",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20210331201206-uas6ebz",
+				"updated": "20261128151639"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Reference: link format"
+				}
+			]
+		},
+		{
+			"ID": "20210331201206-ozhui09",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20210331201206-ozhui09",
+				"updated": "20210502203113"
+			},
+			"Children": [
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "siyuan://blocks/{id}"
 				},
 				{
-					"ID": "20210331201206-u9iykb3",
-					"Type": "NodeListItem",
-					"ListData": {
-						"BulletChar": 42,
-						"Marker": "Kg=="
-					},
-					"Properties": {
-						"id": "20210331201206-u9iykb3",
-						"updated": "20220407101643"
-					},
-					"Children": [
-						{
-							"ID": "20210331201206-zibhjts",
-							"Type": "NodeParagraph",
-							"Properties": {
-								"id": "20210331201206-zibhjts",
-								"updated": "20220407101643"
-							},
-							"Children": [
-								{
-									"Type": "NodeText",
-									"Data": "Block icon menu - Copy - Copy block hyperlink"
-								}
-							]
-						}
-					]
+					"Type": "NodeText",
+					"Data": ": Open the content block directly, and the notebook where the block is located is already open."
+				}
+			]
+		},
+		{
+			"ID": "20220312232923-7df11yf",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20220312232923-7df11yf",
+				"updated": "20260809232000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Supported query parameters include "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "focus=1"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " to open the block in focus mode and "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "fullscreen=1"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " to open it in full screen. Database item hyperlinks can also contain "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "avItemID"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ", "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "avViewID"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ", and "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "avGroupID"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "; these parameters are normally generated by "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Copy item hyperlink"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "."
 				}
 			]
 		}

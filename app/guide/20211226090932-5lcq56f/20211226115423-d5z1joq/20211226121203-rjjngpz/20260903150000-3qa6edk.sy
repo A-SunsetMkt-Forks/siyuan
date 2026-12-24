@@ -1,0 +1,697 @@
+{
+	"ID": "20260903150000-3qa6edk",
+	"Spec": "2",
+	"Type": "NodeDocument",
+	"Properties": {
+		"id": "20260903150000-3qa6edk",
+		"title": "連線至遠端內核",
+		"type": "doc",
+		"updated": "20261128145745"
+	},
+	"Children": [
+		{
+			"ID": "20260903150000-jrf9aw4",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20260903150000-jrf9aw4",
+				"updated": "20260903150000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "概述"
+				}
+			]
+		},
+		{
+			"ID": "20260903150000-6shebfx",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260903150000-6shebfx",
+				"updated": "20260903150000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "在桌面版連線其他裝置上執行的思源核心，就能直接編輯那台裝置上的筆記。遠端模式下，本機不會啟動核心。"
+				}
+			]
+		},
+		{
+			"ID": "20260903150000-l1lghrh",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20260903150000-l1lghrh",
+				"updated": "20261128145920"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "安全性與版本"
+				}
+			]
+		},
+		{
+			"ID": "20260903150000-dk8m7z0",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260903150000-dk8m7z0",
+				"updated": "20261128145920"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "連線前請確認桌面版和遠端核心的版本完全一致，伺服器位址使用 HTTPS，本機系統信任伺服器的 TLS 證書。只連線你信任的伺服器。介面和登入頁由本機用戶端提供。預設不載入遠端擴充套件，也不能使用遠端嵌入的 HTML 內容。"
+				}
+			]
+		},
+		{
+			"ID": "20260908100358-u9jb6fe",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20260908100358-u9jb6fe",
+				"updated": "20261128145920"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "連線方式"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20260908104736-q8215x7",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20260908104736-q8215x7",
+				"updated": "20261128145920"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "圖形介面"
+				}
+			]
+		},
+		{
+			"ID": "20260908100358-wba4bpx",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260908100358-wba4bpx",
+				"updated": "20261128145920"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "切換連線時，桌面版會儲存並關閉目前工作空間，重新啟動後再連線所選伺服器。請等儲存並結束完成。遠端核心會繼續執行。"
+				}
+			]
+		},
+		{
+			"ID": "20260908100358-1qurfwt",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260908100358-1qurfwt",
+				"updated": "20260914195107"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "在桌面版選擇 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "工作空間"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "連線至遠端核心..."
+				},
+				{
+					"Type": "NodeText",
+					"Data": "，填寫伺服器的 HTTPS 地址，只寫主機名和必要的埠，省略路徑、查詢參數、使用者名和密碼。思源會檢查版本和登入狀態。需要登入時，請輸入鎖定螢幕密碼，也可以選擇記住登入狀態。"
+				}
+			]
+		},
+		{
+			"ID": "20261128145745-h9e0o33",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128145745-h9e0o33",
+				"updated": "20261128145745"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "登入後請先核對文件樹，確認連到了正確的工作空間。編輯會直接改動伺服器上的資料，本機不會同步一份副本。"
+				}
+			]
+		},
+		{
+			"ID": "20260908100358-f7rav2z",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260908100358-f7rav2z",
+				"updated": "20261128145920"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "首次啟動或找不到上次的工作空間時，可在 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "遠端核心"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 一行選擇 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "連線"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "。遠端啟動等待頁和登入頁也有這個入口。連線失敗時，可以修改地址後重試，或改選歷史記錄中的伺服器。連線歷史儲存在本機，鎖定螢幕密碼不會以明文寫入設定。"
+				}
+			]
+		},
+		{
+			"ID": "20260908100358-es7xe07",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260908100358-es7xe07",
+				"updated": "20260908110648"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "在連線歷史中可以重新連線、修改信任設定或移除地址。移除時會一起清除該地址的信任設定。伺服器上的資料、登入狀態和目前已載入擴充套件的權限都不受影響。"
+				}
+			]
+		},
+		{
+			"ID": "20260908082237-vvacz9q",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20260908082237-vvacz9q",
+				"updated": "20261128145920"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "信任遠端擴充功能"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20260908082237-q1w5tx8",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260908082237-q1w5tx8",
+				"updated": "20261128145920"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "啟用後，遠端工作空間中的外掛程式、佈景主題指令碼、圖示指令碼和 JavaScript 程式碼片段會在本機桌面環境中執行，能夠透過 Node.js 讀寫本機檔案和執行程式。請僅在信任伺服器及其提供的擴充程式碼（包括後續更新）時使用。"
+				}
+			]
+		},
+		{
+			"ID": "20260908110648-f6nek7x",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260908110648-f6nek7x",
+				"updated": "20260908110648"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "需要載入遠端擴充套件時，在連線視窗勾選 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "信任並載入遠端外掛與外觀"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "。新地址和舊版留下的歷史記錄預設不勾選。連線成功後，用戶端會按 HTTPS 地址和埠記住選擇。要停止載入，請在連線視窗或歷史記錄中取消勾選，再重新連線。只改勾選狀態不會立即撤銷權限。"
+				}
+			]
+		},
+		{
+			"ID": "20260908082237-rkm8fy4",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260908082237-rkm8fy4",
+				"updated": "20260908110648"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "從命令列連線時，先完全結束桌面版，再加上 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "--remote=https://host[:port] --trust-remote-extensions"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 啟動。授權只對本次指定的伺服器有效，與圖形介面儲存的信任設定相互獨立，也不會自動加入開機啟動引數。要撤銷授權，完全結束後去掉信任引數，重新啟動。"
+				}
+			]
+		},
+		{
+			"ID": "20261213163000-l2nobxg",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261213163000-l2nobxg",
+				"updated": "20261213163000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "僅在信任遠端文件內容時勾選 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "允許執行 JavaScript 查詢嵌入區塊"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "，或在命令列中加入 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "--trust-remote-js-embeds"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "。查詢指令碼會在本機執行。此選項預設關閉，獨立於外掛授權。變更後請重新連線。"
+				}
+			]
+		},
+		{
+			"ID": "20260908082237-hz1tyvi",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260908082237-hz1tyvi",
+				"updated": "20260908082237"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "信任後可以使用遠端外掛、集市、自訂主題、圖示、字型和程式碼片段。內建介面、主題和圖示仍來自本機。外掛在本機執行，工作空間在伺服器上，因此依賴本機路徑、原生模區塊或外部程式的外掛可能無法正常工作。小工具和其他遠端模式限制仍然適用。"
+				}
+			]
+		},
+		{
+			"ID": "20261218203453-39vnhqj",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261218203453-39vnhqj",
+				"updated": "20261218203453"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "僅在信任遠端文件內容時，在連線視窗或歷史記錄中勾選 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "允許開啟外部應用程式連結"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "，或在命令列中加入 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "--trust-remote-app-links"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "。此選項預設關閉，獨立於外掛和指令碼授權，依伺服器位址和連接埠儲存。變更後請重新連線。點選連結或使用開啟快速鍵時，思源會將連結交給本機安裝的 Zotero、VS Code、VS Code Insiders 或 Obsidian 處理。"
+				}
+			]
+		},
+		{
+			"ID": "20260929104942-6kzfymp",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20260929104942-6kzfymp",
+				"updated": "20260929104942"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "文件匯入匯出"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20260929104942-lg6he5t",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260929104942-lg6he5t",
+				"updated": "20260929104942"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "透過文件樹可以匯入 SiYuan "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": ".sy.zip"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 或 Markdown ZIP 壓縮檔，新增筆記本和遷移資料時也能匯入。匯入會把本機選取的壓縮檔上傳到伺服器。匯出時可以選 SiYuan "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": ".sy.zip"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "、Markdown ZIP、圖片或 HTML ZIP，結果會下載到你指定的本機位置。"
+				}
+			]
+		},
+		{
+			"ID": "20260903150000-uleg2f1",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20260903150000-uleg2f1",
+				"updated": "20260929104942"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "功能限制"
+				}
+			]
+		},
+		{
+			"ID": "20260903150000-ovlxdje",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260903150000-ovlxdje",
+				"updated": "20260903205342"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "遠端模式不支援以下功能，本機模式不受影響："
+				}
+			]
+		},
+		{
+			"ID": "20260903150000-lw8m6qj",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20260903150000-lw8m6qj",
+				"updated": "20260929104942"
+			},
+			"Children": [
+				{
+					"ID": "20260903150000-iaab0bj",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260903150000-iaab0bj",
+						"updated": "20260929104942"
+					},
+					"Children": [
+						{
+							"ID": "20260903150000-rj4jvo4",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260903150000-rj4jvo4",
+								"updated": "20260929104942"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "直接匯入 Markdown 檔案或資料夾、Obsidian 儲存庫；匯出 Word 和 PDF；完整資料、設定和備份的匯入匯出"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20260903150000-o4d17am",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260903150000-o4d17am",
+						"updated": "20260903150000"
+					},
+					"Children": [
+						{
+							"ID": "20260903150000-uqpqmld",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260903150000-uqpqmld",
+								"updated": "20260903150000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "檔案剪貼簿操作"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20260903150000-7489c2g",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260903150000-7489c2g",
+						"updated": "20260903150000"
+					},
+					"Children": [
+						{
+							"ID": "20260903150000-gopw68q",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260903150000-gopw68q",
+								"updated": "20260903150000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "依賴用戶端本機路徑或伺服器絕對路徑的操作，例如在檔案管理器中顯示，以及透過路徑拖入或開啟檔案；透過檔案選擇器進行一般資源上傳仍可使用"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20260903150000-yn3mxw7",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260903150000-yn3mxw7",
+						"updated": "20260908082237"
+					},
+					"Children": [
+						{
+							"ID": "20260903150000-m8ot8ql",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260903150000-m8ot8ql",
+								"updated": "20260908082237"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "預設不支援桌面端外掛程式、集市和自訂外觀；可透過上述信任參數啟用遠端外掛程式、集市、自訂佈景主題、圖示、字型和程式碼片段，小工具仍不可用"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20260903150000-3s12hif",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260903150000-3s12hif",
+						"updated": "20260903150000"
+					},
+					"Children": [
+						{
+							"ID": "20260903150000-pfjakt6",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260903150000-pfjakt6",
+								"updated": "20260903150000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "HTML 和 SVG 區塊和資料庫範本中的指令碼不會執行，iframe 區塊不可用；圖表、圖解和數學公式等渲染結果會進行安全淨化"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20260903150000-kl3k0d9",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260903150000-kl3k0d9",
+						"updated": "20260914195107"
+					},
+					"Children": [
+						{
+							"ID": "20260903150000-c7bpnf2",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260903150000-c7bpnf2",
+								"updated": "20260914195107"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "僅支援鎖屏密碼登入，不支援 OIDC 登入"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20260903150000-ie4h9hx",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20260903150000-ie4h9hx",
+				"updated": "20260903150000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "關閉桌面版會影響伺服器嗎？"
+				}
+			]
+		},
+		{
+			"ID": "20260903150000-3bhf4xb",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260903150000-3bhf4xb",
+				"updated": "20260903150000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "不會。要啟動、停止、重新啟動、升級遠端核心或切換它的工作空間，請在伺服器上操作。"
+				}
+			]
+		},
+		{
+			"ID": "20261128145745-1pfuc0k",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128145745-1pfuc0k",
+				"updated": "20261128145745"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "從命令列連線"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20260903150000-o9vrit3",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20260903150000-o9vrit3",
+				"updated": "20261128145920"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "指定伺服器位址"
+				}
+			]
+		},
+		{
+			"ID": "20260903150000-m5fkfh5",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260903150000-m5fkfh5",
+				"updated": "20261128145920"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "完全結束桌面版後，加上 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "--remote=https://host[:port]"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 啟動。桌面版仍在執行時，再次啟動不會切換目前連線。"
+				}
+			]
+		}
+	]
+}

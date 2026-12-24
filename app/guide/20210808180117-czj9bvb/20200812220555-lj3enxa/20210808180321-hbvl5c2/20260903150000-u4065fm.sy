@@ -1,0 +1,697 @@
+{
+	"ID": "20260903150000-u4065fm",
+	"Spec": "2",
+	"Type": "NodeDocument",
+	"Properties": {
+		"id": "20260903150000-u4065fm",
+		"title": "连接远程内核",
+		"type": "doc",
+		"updated": "20261128145745"
+	},
+	"Children": [
+		{
+			"ID": "20260903150000-7adxewf",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20260903150000-7adxewf",
+				"updated": "20260903150000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "概述"
+				}
+			]
+		},
+		{
+			"ID": "20260903150000-f38iwpd",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260903150000-f38iwpd",
+				"updated": "20260903150000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "在桌面端连接其他设备上运行的思源内核，就能直接编辑那台设备上的笔记。远程模式下，本机不会启动内核。"
+				}
+			]
+		},
+		{
+			"ID": "20260903150000-fjznin7",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20260903150000-fjznin7",
+				"updated": "20261128145920"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "安全与版本"
+				}
+			]
+		},
+		{
+			"ID": "20260903150000-54fwkfr",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260903150000-54fwkfr",
+				"updated": "20261128145920"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "连接前请确认桌面端和远程内核的版本完全一致，服务器地址使用 HTTPS，本机系统信任服务器的 TLS 证书。只连接你信任的服务器。界面和登录页由本机客户端提供。默认不加载远程扩展，也不能使用远程嵌入的 HTML 内容。"
+				}
+			]
+		},
+		{
+			"ID": "20260908100338-b5ef1sw",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20260908100338-b5ef1sw",
+				"updated": "20261128145920"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "连接方式"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20260908104736-5cp1hsm",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20260908104736-5cp1hsm",
+				"updated": "20261128145920"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "图形界面"
+				}
+			]
+		},
+		{
+			"ID": "20260908100338-5tea9ns",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260908100338-5tea9ns",
+				"updated": "20261128145920"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "切换连接时，桌面端会保存并关闭当前工作空间，重启后再连接所选服务器。请等保存和退出完成。远程内核会继续运行。"
+				}
+			]
+		},
+		{
+			"ID": "20260908100338-7lr3clk",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260908100338-7lr3clk",
+				"updated": "20260914193156"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "在桌面端选择 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "工作空间"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "连接远程内核..."
+				},
+				{
+					"Type": "NodeText",
+					"Data": "，填写服务器的 HTTPS 地址，只写主机名和必要的端口，省略路径、查询参数、用户名和密码。思源会检查版本和登录状态。需要登录时，请输入锁屏密码，也可以选择记住登录状态。"
+				}
+			]
+		},
+		{
+			"ID": "20261128145745-gmrcwfa",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128145745-gmrcwfa",
+				"updated": "20261128145745"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "登录后请先核对文档树，确认连到了正确的工作空间。编辑会直接改动服务器上的数据，本机不会同步一份副本。"
+				}
+			]
+		},
+		{
+			"ID": "20260908100338-ri3ltil",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260908100338-ri3ltil",
+				"updated": "20261128145920"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "首次启动或找不到上次的工作空间时，可在 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "远程内核"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 一行选择 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "连接"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "。远程启动等待页和登录页也有这个入口。连接失败时，可以修改地址后重试，或改选历史记录中的服务器。连接历史保存在本机，锁屏密码不会以明文写入配置。"
+				}
+			]
+		},
+		{
+			"ID": "20260908100338-yvellnc",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260908100338-yvellnc",
+				"updated": "20260908110648"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "在连接历史中可以重新连接、修改信任设置或移除地址。移除时会一起清除该地址的信任设置。服务器上的数据、登录状态和当前已加载扩展的权限都不受影响。"
+				}
+			]
+		},
+		{
+			"ID": "20260908082237-1yxgmt2",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20260908082237-1yxgmt2",
+				"updated": "20261128145920"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "信任远程扩展"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20260908082237-6wn2z6e",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260908082237-6wn2z6e",
+				"updated": "20261128145920"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "开启后，远程工作空间中的插件、主题脚本、图标脚本和 JavaScript 代码片段会在本机桌面环境中执行，能够通过 Node.js 读写本机文件和执行程序。请仅在信任服务器及其提供的扩展代码（包括后续更新）时使用。"
+				}
+			]
+		},
+		{
+			"ID": "20260908110648-5b7ars8",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260908110648-5b7ars8",
+				"updated": "20260908110648"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "需要加载远程扩展时，在连接窗口勾选 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "信任并加载远程插件与外观"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "。新地址和旧版留下的历史记录默认不勾选。连接成功后，客户端会按 HTTPS 地址和端口记住选择。要停止加载，请在连接窗口或历史记录中取消勾选，再重新连接。只改勾选状态不会立即撤销权限。"
+				}
+			]
+		},
+		{
+			"ID": "20260908082237-t1800dj",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260908082237-t1800dj",
+				"updated": "20260908110648"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "从命令行连接时，先完全退出桌面端，再加上 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "--remote=https://host[:port] --trust-remote-extensions"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 启动。授权只对本次指定的服务器有效，与图形界面保存的信任设置相互独立，也不会自动加入开机启动参数。要撤销授权，完全退出后去掉信任参数，重新启动。"
+				}
+			]
+		},
+		{
+			"ID": "20261213163000-m37dolj",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261213163000-m37dolj",
+				"updated": "20261213163000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "仅在信任远程文档内容时勾选 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "允许执行 JavaScript 查询嵌入块"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "，或在命令行中添加 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "--trust-remote-js-embeds"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "。查询脚本会在本机执行。此项默认关闭，独立于插件授权。更改后请重新连接。"
+				}
+			]
+		},
+		{
+			"ID": "20260908082237-cfxcjm5",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260908082237-cfxcjm5",
+				"updated": "20260908082237"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "信任后可以使用远程插件、集市、自定义主题、图标、字体和代码片段。内置界面、主题和图标仍来自本机。插件在本机运行，工作空间在服务器上，因此依赖本地路径、原生模块或外部程序的插件可能无法正常工作。小部件和其他远程模式限制仍然适用。"
+				}
+			]
+		},
+		{
+			"ID": "20261218203453-603yujr",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261218203453-603yujr",
+				"updated": "20261218203453"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "仅在信任远程文档内容时，在连接窗口或历史记录中勾选 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "允许打开外部应用链接"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "，或在命令行中添加 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "--trust-remote-app-links"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "。此项默认关闭，独立于插件和脚本授权，按服务器地址和端口保存。更改后请重新连接。点击链接或使用打开快捷键时，思源会将链接交给本机安装的 Zotero、VS Code、VS Code Insiders 或 Obsidian 处理。"
+				}
+			]
+		},
+		{
+			"ID": "20260929104942-ctap3kj",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20260929104942-ctap3kj",
+				"updated": "20260929104942"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "文档导入导出"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20260929104942-65vcmn0",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260929104942-65vcmn0",
+				"updated": "20260929104942"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "通过文档树可以导入 SiYuan "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": ".sy.zip"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 或 Markdown ZIP 压缩包，新建笔记本和迁移数据时也能导入。导入会把本机选中的压缩包上传到服务器。导出时可以选 SiYuan "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": ".sy.zip"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "、Markdown ZIP、图片或 HTML ZIP，结果会下载到你指定的本机位置。"
+				}
+			]
+		},
+		{
+			"ID": "20260903150000-bh8cy8d",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20260903150000-bh8cy8d",
+				"updated": "20260929104942"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "功能限制"
+				}
+			]
+		},
+		{
+			"ID": "20260903150000-w1kgmix",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260903150000-w1kgmix",
+				"updated": "20260903205342"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "远程模式不支持以下功能，本地模式不受影响："
+				}
+			]
+		},
+		{
+			"ID": "20260903150000-kvy0i58",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20260903150000-kvy0i58",
+				"updated": "20260929104942"
+			},
+			"Children": [
+				{
+					"ID": "20260903150000-1g1xw92",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260903150000-1g1xw92",
+						"updated": "20260929104942"
+					},
+					"Children": [
+						{
+							"ID": "20260903150000-zljclps",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260903150000-zljclps",
+								"updated": "20260929104942"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "直接导入 Markdown 文件或文件夹、Obsidian 库；导出 Word 和 PDF；完整数据、配置和备份的导入导出"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20260903150000-mxw5obc",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260903150000-mxw5obc",
+						"updated": "20260903150000"
+					},
+					"Children": [
+						{
+							"ID": "20260903150000-em9ib37",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260903150000-em9ib37",
+								"updated": "20260903150000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "文件剪贴板"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20260903150000-dir6dv4",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260903150000-dir6dv4",
+						"updated": "20260903150000"
+					},
+					"Children": [
+						{
+							"ID": "20260903150000-z98z7dm",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260903150000-z98z7dm",
+								"updated": "20260903150000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "依赖客户端本地路径或服务器绝对路径的操作，例如在文件管理器中显示，以及按路径拖入或打开文件；通过文件选择器进行普通资源上传仍可用"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20260903150000-5k7d57t",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260903150000-5k7d57t",
+						"updated": "20260908082237"
+					},
+					"Children": [
+						{
+							"ID": "20260903150000-4p58ioe",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260903150000-4p58ioe",
+								"updated": "20260908082237"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "默认不支持桌面端插件、集市和自定义外观；可通过上述信任参数开启远程插件、集市、自定义主题、图标、字体和代码片段，小部件仍不可用"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20260903150000-c5tbiz0",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260903150000-c5tbiz0",
+						"updated": "20260903150000"
+					},
+					"Children": [
+						{
+							"ID": "20260903150000-0ptz2p4",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260903150000-0ptz2p4",
+								"updated": "20260903150000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "HTML 和 SVG 块和数据库模板中的脚本不会执行，iframe 块不可用；图表、图形和数学公式等渲染结果会进行安全净化"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20260903150000-up6xjxo",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260903150000-up6xjxo",
+						"updated": "20260914193156"
+					},
+					"Children": [
+						{
+							"ID": "20260903150000-zblcgsf",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260903150000-zblcgsf",
+								"updated": "20260914193156"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "仅支持锁屏密码登录，不支持 OIDC 登录"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20260903150000-ia08la1",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20260903150000-ia08la1",
+				"updated": "20260903150000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "关闭桌面端会影响服务器吗？"
+				}
+			]
+		},
+		{
+			"ID": "20260903150000-xv2k13i",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260903150000-xv2k13i",
+				"updated": "20260903150000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "不会。要启动、停止、重启、升级远程内核或切换它的工作空间，请在服务器上操作。"
+				}
+			]
+		},
+		{
+			"ID": "20261128145745-7xhnjdi",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128145745-7xhnjdi",
+				"updated": "20261128145745"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "从命令行连接"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20260903150000-15zokfv",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20260903150000-15zokfv",
+				"updated": "20261128145920"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "指定服务器地址"
+				}
+			]
+		},
+		{
+			"ID": "20260903150000-y92771v",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260903150000-y92771v",
+				"updated": "20261128145920"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "完全退出桌面端后，加上 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "--remote=https://host[:port]"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 启动。桌面端仍在运行时，再次启动不会切换当前连接。"
+				}
+			]
+		}
+	]
+}

@@ -1,10 +1,12 @@
 {
 	"ID": "20220415232129-shpzg6r",
+	"Spec": "2",
 	"Type": "NodeDocument",
 	"Properties": {
 		"id": "20220415232129-shpzg6r",
 		"title": "查詢語法",
-		"updated": "20220502163604"
+		"type": "doc",
+		"updated": "20261201183337"
 	},
 	"Children": [
 		{
@@ -13,7 +15,7 @@
 			"HeadingLevel": 2,
 			"Properties": {
 				"id": "20220415232130-xmz5ru1",
-				"updated": "20220415232130"
+				"updated": "20261201183337"
 			},
 			"Children": [
 				{
@@ -27,106 +29,343 @@
 			"Type": "NodeParagraph",
 			"Properties": {
 				"id": "20220415232130-5qj6u53",
-				"updated": "20220415232309"
+				"updated": "20261201183337"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "全局搜索 "
+					"Data": "在全域搜尋中選擇 "
 				},
 				{
-					"Type": "NodeKbd",
-					"Data": "kbd",
-					"Children": [
-						{
-							"Type": "NodeKbdOpenMarker"
-						},
-						{
-							"Type": "NodeText",
-							"Data": "Ctrl+P"
-						},
-						{
-							"Type": "NodeKbdCloseMarker"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "查詢語法"
 				},
 				{
 					"Type": "NodeText",
-					"Data": " 支持通過查詢語法（Query Syntax）進行高級搜索，以便實現一些邏輯操作，比如包含關鍵字 "
+					"Data": "。例如，輸入 "
 				},
 				{
-					"Type": "NodeCodeSpan",
-					"Data": "code",
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "foo"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "會議紀錄 NOT 草稿"
 				},
 				{
 					"Type": "NodeText",
-					"Data": " 並且不包含關鍵字 "
-				},
-				{
-					"Type": "NodeCodeSpan",
-					"Data": "code",
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "bar"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker"
-						}
-					]
-				},
-				{
-					"Type": "NodeText",
-					"Data": " 的查詢語法為 "
-				},
-				{
-					"Type": "NodeCodeSpan",
-					"Data": "code",
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "foo NOT bar"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker"
-						}
-					]
-				},
-				{
-					"Type": "NodeText",
-					"Data": "。"
+					"Data": "，就能找到含有「會議紀錄」但不含「草稿」的區塊。"
 				}
 			]
+		},
+		{
+			"ID": "20220415232130-6qdgw35",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20220415232130-6qdgw35",
+				"updated": "20261128162557"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "查詢"
+				}
+			]
+		},
+		{
+			"ID": "20220415232130-koepoda",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20220415232130-koepoda",
+				"updated": "20261128162557"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "用 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "AND"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "、"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "OR"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 和 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "NOT"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 組合條件，可以指定哪些詞必須出現、哪些詞只要出現一個、哪些詞要排除。"
+				}
+			]
+		},
+		{
+			"ID": "20220415233043-ic38ywg",
+			"Type": "NodeTable",
+			"TableAligns": [
+				0,
+				0
+			],
+			"Properties": {
+				"colgroup": "|",
+				"id": "20220415233043-ic38ywg",
+				"updated": "20261128162557"
+			},
+			"Children": [
+				{
+					"Type": "NodeTableHead",
+					"Data": "thead",
+					"Children": [
+						{
+							"Type": "NodeTableRow",
+							"Data": "tr",
+							"Children": [
+								{
+									"Type": "NodeTableCell",
+									"Data": "th",
+									"Children": [
+										{
+											"Type": "NodeText",
+											"Data": "操作符"
+										}
+									]
+								},
+								{
+									"Type": "NodeTableCell",
+									"Data": "th",
+									"Children": [
+										{
+											"Type": "NodeText",
+											"Data": "功能"
+										}
+									]
+								}
+							]
+						}
+					]
+				},
+				{
+					"Type": "NodeTableRow",
+					"Data": "tr",
+					"Children": [
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "<query1> AND <query2>"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "query1 和 query2 同時匹配"
+								}
+							]
+						}
+					]
+				},
+				{
+					"Type": "NodeTableRow",
+					"Data": "tr",
+					"Children": [
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "<query1> OR <query2>"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "query1 或者 query2 匹配"
+								}
+							]
+						}
+					]
+				},
+				{
+					"Type": "NodeTableRow",
+					"Data": "tr",
+					"Children": [
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "<query1> NOT <query2>"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "query1 匹配同時 query2 不匹配"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20220415232130-365q5as",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20220415232130-365q5as",
+				"updated": "20261128162557"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "用英文圓括號 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "()"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 把需要先判斷的條件括起來。比較下面兩種寫法，就能看出括號對結果的影響。"
+				}
+			]
+		},
+		{
+			"ID": "20220415232130-8ymwyjm",
+			"Type": "NodeCodeBlock",
+			"IsFencedCodeBlock": true,
+			"Properties": {
+				"id": "20220415232130-8ymwyjm",
+				"updated": "20261128162557"
+			},
+			"Children": [
+				{
+					"Type": "NodeCodeBlockFenceOpenMarker",
+					"Data": "```"
+				},
+				{
+					"Type": "NodeCodeBlockFenceInfoMarker",
+					"CodeBlockInfo": "c3Fs"
+				},
+				{
+					"Type": "NodeCodeBlockCode",
+					"Data": "-- NOT 的優先順序高於 OR，請使用括號明確分組。\n-- 匹配包含 \"one\" 或者 \"two\" 的區塊，不匹配包含 \"three\" 的區塊\n'(one OR two) NOT three'\n\n-- 匹配包含 \"one\" 或者包含 \"two\" 且不包含 \"three\" 的區塊\n'one OR (two NOT three)'\n"
+				},
+				{
+					"Type": "NodeCodeBlockFenceCloseMarker",
+					"Data": "```"
+				}
+			]
+		},
+		{
+			"ID": "20220415232130-7a9cd6e",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20220415232130-7a9cd6e",
+				"updated": "20261128162557"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "使用空格分隔的多個短語預設使用 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "AND"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 連接，比如："
+				}
+			]
+		},
+		{
+			"ID": "20220415232130-mdy457p",
+			"Type": "NodeCodeBlock",
+			"IsFencedCodeBlock": true,
+			"Properties": {
+				"id": "20220415232130-mdy457p",
+				"updated": "20261128162557"
+			},
+			"Children": [
+				{
+					"Type": "NodeCodeBlockFenceOpenMarker",
+					"Data": "```"
+				},
+				{
+					"Type": "NodeCodeBlockFenceInfoMarker",
+					"CodeBlockInfo": "c3Fs"
+				},
+				{
+					"Type": "NodeCodeBlockCode",
+					"Data": "'one two three'         -- 'one AND two AND three'\n'three \"one two\"'       -- 'three AND \"one two\"'\n'one OR two three'      -- 'one OR two AND three'\n\n'(one OR two) three'    -- 語法錯誤！\n'func(one two)'         -- 語法錯誤！\n"
+				},
+				{
+					"Type": "NodeCodeBlockFenceCloseMarker",
+					"Data": "```"
+				}
+			]
+		},
+		{
+			"ID": "20261128161308-w6zd3gm",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128161308-w6zd3gm",
+				"updated": "20261128161308"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "參考：字串與短語規則"
+				}
+			],
+			"HeadingLevel": 2
 		},
 		{
 			"ID": "20220415232130-53umaqt",
 			"Type": "NodeParagraph",
 			"Properties": {
 				"id": "20220415232130-53umaqt",
-				"updated": "20220415232130"
+				"updated": "20261024161058"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "在使用查詢語法之前，我們先大致了解一下該語法的構成："
+					"Data": "查詢語法由以下三部分組成："
 				}
 			]
 		},
@@ -220,60 +459,27 @@
 									"Data": "查詢（Query）：由短語構成，多個查詢可通過 "
 								},
 								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "AND"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "AND"
 								},
 								{
 									"Type": "NodeText",
 									"Data": "、"
 								},
 								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "OR"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "OR"
 								},
 								{
 									"Type": "NodeText",
 									"Data": " 和 "
 								},
 								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "NOT"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "NOT"
 								},
 								{
 									"Type": "NodeText",
@@ -290,12 +496,12 @@
 			"Type": "NodeParagraph",
 			"Properties": {
 				"id": "20220415232130-rvoj3hc",
-				"updated": "20220415232130"
+				"updated": "20261128161308"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "下面我們分別介紹它們的細節。"
+					"Data": "需要處理引號、特殊字元或相鄰詞匹配時，查閱下方的字串與短語規則。"
 				}
 			]
 		},
@@ -305,7 +511,7 @@
 			"HeadingLevel": 2,
 			"Properties": {
 				"id": "20220415232130-9kj1wuk",
-				"updated": "20220415232130"
+				"updated": "20261024163828"
 			},
 			"Children": [
 				{
@@ -319,12 +525,12 @@
 			"Type": "NodeParagraph",
 			"Properties": {
 				"id": "20220415232130-vagd1i0",
-				"updated": "20220415232130"
+				"updated": "20261024161058"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "字符串可由兩種方式指定："
+					"Data": "字串有兩種寫法："
 				}
 			]
 		},
@@ -334,7 +540,7 @@
 			"ListData": {},
 			"Properties": {
 				"id": "20220415232130-yakp8k5",
-				"updated": "20220415232540"
+				"updated": "20261024163828"
 			},
 			"Children": [
 				{
@@ -346,7 +552,7 @@
 					},
 					"Properties": {
 						"id": "20220415232130-8hskkz0",
-						"updated": "20220415232130"
+						"updated": "20261024161058"
 					},
 					"Children": [
 						{
@@ -354,108 +560,35 @@
 							"Type": "NodeParagraph",
 							"Properties": {
 								"id": "20220415232130-0vqgg1n",
-								"updated": "20220415232130"
+								"updated": "20261024161058"
 							},
 							"Children": [
 								{
 									"Type": "NodeText",
-									"Data": "通過英文雙引號 "
+									"Data": "用半形雙引號 "
 								},
 								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "\""
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "\""
 								},
 								{
 									"Type": "NodeText",
-									"Data": " 包裹起來的字符。其中如果需要使用 "
+									"Data": " 包圍字串；字串中的雙引號寫成兩個連續的雙引號。例如，"
 								},
 								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "\""
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "\"foo\"\"bar\"\"\""
 								},
 								{
 									"Type": "NodeText",
-									"Data": " 本身，則可通過 SQL 風格轉義（再加一個"
+									"Data": " 表示 "
 								},
 								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "\""
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
-								},
-								{
-									"Type": "NodeText",
-									"Data": "），例如 "
-								},
-								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "\"foo\"\"bar\"\"\""
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
-								},
-								{
-									"Type": "NodeText",
-									"Data": " 將搜索命中 "
-								},
-								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "foo\"bar\""
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "foo\"bar\""
 								}
 							]
 						}
@@ -470,7 +603,7 @@
 					},
 					"Properties": {
 						"id": "20220415232130-bcu3zgh",
-						"updated": "20220415232540"
+						"updated": "20261024163828"
 					},
 					"Children": [
 						{
@@ -478,72 +611,39 @@
 							"Type": "NodeParagraph",
 							"Properties": {
 								"id": "20220415232130-uww9hbt",
-								"updated": "20220415232540"
+								"updated": "20261024163828"
 							},
 							"Children": [
 								{
 									"Type": "NodeText",
-									"Data": "由非 "
+									"Data": "不加引號的字串不能是保留字 "
 								},
 								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "AND"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "AND"
 								},
 								{
 									"Type": "NodeText",
 									"Data": "、"
 								},
 								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "OR"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "OR"
 								},
 								{
 									"Type": "NodeText",
-									"Data": " 和 "
+									"Data": "、"
 								},
 								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "NOT"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "NOT"
 								},
 								{
 									"Type": "NodeText",
-									"Data": " 字符組成，並且這些字符必須是："
+									"Data": "，且只能包含以下字元："
 								}
 							]
 						},
@@ -553,7 +653,7 @@
 							"ListData": {},
 							"Properties": {
 								"id": "20220415232130-wpjyda1",
-								"updated": "20220415232130"
+								"updated": "20261024163828"
 							},
 							"Children": [
 								{
@@ -578,7 +678,7 @@
 											"Children": [
 												{
 													"Type": "NodeText",
-													"Data": "所有非 ASCII 字符，或者"
+													"Data": "非 ASCII 字元，例如漢字"
 												}
 											]
 										}
@@ -606,27 +706,16 @@
 											"Children": [
 												{
 													"Type": "NodeText",
-													"Data": "屬於 52 個大小寫英文字符（"
+													"Data": "大小寫英文字母（"
 												},
 												{
-													"Type": "NodeCodeSpan",
-													"Data": "code",
-													"Children": [
-														{
-															"Type": "NodeCodeSpanOpenMarker"
-														},
-														{
-															"Type": "NodeCodeSpanContent",
-															"Data": "A-Za-z"
-														},
-														{
-															"Type": "NodeCodeSpanCloseMarker"
-														}
-													]
+													"Type": "NodeTextMark",
+													"TextMarkType": "code",
+													"TextMarkTextContent": "A-Za-z"
 												},
 												{
 													"Type": "NodeText",
-													"Data": "），或者"
+													"Data": "）"
 												}
 											]
 										}
@@ -654,27 +743,16 @@
 											"Children": [
 												{
 													"Type": "NodeText",
-													"Data": "屬於 10 個 ASCII 數字字符（"
+													"Data": "數字（"
 												},
 												{
-													"Type": "NodeCodeSpan",
-													"Data": "code",
-													"Children": [
-														{
-															"Type": "NodeCodeSpanOpenMarker"
-														},
-														{
-															"Type": "NodeCodeSpanContent",
-															"Data": "0-9"
-														},
-														{
-															"Type": "NodeCodeSpanCloseMarker"
-														}
-													]
+													"Type": "NodeTextMark",
+													"TextMarkType": "code",
+													"TextMarkTextContent": "0-9"
 												},
 												{
 													"Type": "NodeText",
-													"Data": "），或者"
+													"Data": "）"
 												}
 											]
 										}
@@ -702,27 +780,12 @@
 											"Children": [
 												{
 													"Type": "NodeText",
-													"Data": "是下劃線 "
+													"Data": "下劃線 "
 												},
 												{
-													"Type": "NodeCodeSpan",
-													"Data": "code",
-													"Children": [
-														{
-															"Type": "NodeCodeSpanOpenMarker"
-														},
-														{
-															"Type": "NodeCodeSpanContent",
-															"Data": "_"
-														},
-														{
-															"Type": "NodeCodeSpanCloseMarker"
-														}
-													]
-												},
-												{
-													"Type": "NodeText",
-													"Data": "，或者"
+													"Type": "NodeTextMark",
+													"TextMarkType": "code",
+													"TextMarkTextContent": "_"
 												}
 											]
 										}
@@ -737,7 +800,7 @@
 									},
 									"Properties": {
 										"id": "20220415232130-w7gxvjj",
-										"updated": "20220415232130"
+										"updated": "20261024163828"
 									},
 									"Children": [
 										{
@@ -745,12 +808,12 @@
 											"Type": "NodeParagraph",
 											"Properties": {
 												"id": "20220415232130-4y6q8k3",
-												"updated": "20220415232130"
+												"updated": "20261024163828"
 											},
 											"Children": [
 												{
 													"Type": "NodeText",
-													"Data": "是替換符（ASCII 26）"
+													"Data": "控制字元 U+001A（SUB）"
 												}
 											]
 										}
@@ -767,72 +830,30 @@
 			"Type": "NodeParagraph",
 			"Properties": {
 				"id": "20220415232130-epl1ak1",
-				"updated": "20220415232130"
+				"updated": "20261024163828"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "對於非上述的其他字符構成的字符串，必須使用 "
+					"Data": "要將包含空格、"
 				},
 				{
-					"Type": "NodeCodeSpan",
-					"Data": "code",
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "\""
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "-"
 				},
 				{
 					"Type": "NodeText",
-					"Data": " 包裹起來，比如包含了 "
+					"Data": " 等字元的內容作為字串使用，須用雙引號包圍。"
 				},
 				{
-					"Type": "NodeCodeSpan",
-					"Data": "code",
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "-"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "*"
 				},
 				{
 					"Type": "NodeText",
-					"Data": "、"
-				},
-				{
-					"Type": "NodeCodeSpan",
-					"Data": "code",
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "*"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker"
-						}
-					]
-				},
-				{
-					"Type": "NodeText",
-					"Data": " 等符號的字符串。"
+					"Data": " 等符號還可能具有查詢語法含義，使用時請區分字串與運算子。"
 				}
 			]
 		},
@@ -842,7 +863,7 @@
 			"HeadingLevel": 2,
 			"Properties": {
 				"id": "20220415232130-oob09dq",
-				"updated": "20220415232130"
+				"updated": "20261024161816"
 			},
 			"Children": [
 				{
@@ -856,474 +877,30 @@
 			"Type": "NodeParagraph",
 			"Properties": {
 				"id": "20220415232130-go31ixg",
-				"updated": "20220415232130"
+				"updated": "20261024161816"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "短語由字符串構成，可由 "
+					"Data": "要讓幾個詞按順序緊挨著出現，用 "
 				},
 				{
-					"Type": "NodeCodeSpan",
-					"Data": "code",
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "+"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "+"
 				},
 				{
 					"Type": "NodeText",
-					"Data": " 進行連接。一個短語是由一些記號（Token）有序構成，這些記號由用戶的輸入文本通過分詞器處理得到。思源使用的分詞器為了讓中文搜索好用（支持單字搜索），所以實現方式是按照字分詞的（"
+					"Data": " 把它們連成一個短語。只要求這些詞出現在同一個區塊裡，用 "
 				},
 				{
-					"Type": "NodeLink",
-					"Data": "span",
-					"Children": [
-						{
-							"Type": "NodeOpenBracket"
-						},
-						{
-							"Type": "NodeLinkText",
-							"Data": "分詞器代碼"
-						},
-						{
-							"Type": "NodeCloseBracket"
-						},
-						{
-							"Type": "NodeOpenParen"
-						},
-						{
-							"Type": "NodeLinkDest",
-							"Data": "https://github.com/siyuan-note/sqlite-fts5-siyuan-tokenizer"
-						},
-						{
-							"Type": "NodeCloseParen"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "AND"
 				},
 				{
 					"Type": "NodeText",
-					"Data": "），也就是說每個漢字或者英文字母都會被拆分為一個記號。這對 "
-				},
-				{
-					"Type": "NodeCodeSpan",
-					"Data": "code",
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "+"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker"
-						}
-					]
-				},
-				{
-					"Type": "NodeText",
-					"Data": " 連接會產生一些影響，所以如果不確定的話，建議不要使用 "
-				},
-				{
-					"Type": "NodeCodeSpan",
-					"Data": "code",
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "+"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker"
-						}
-					]
-				},
-				{
-					"Type": "NodeText",
-					"Data": " 組合多個短語。"
-				}
-			]
-		},
-		{
-			"ID": "20220415232130-6qdgw35",
-			"Type": "NodeHeading",
-			"HeadingLevel": 2,
-			"Properties": {
-				"id": "20220415232130-6qdgw35",
-				"updated": "20220415232130"
-			},
-			"Children": [
-				{
-					"Type": "NodeText",
-					"Data": "查詢"
-				}
-			]
-		},
-		{
-			"ID": "20220415232130-koepoda",
-			"Type": "NodeParagraph",
-			"Properties": {
-				"id": "20220415232130-koepoda",
-				"updated": "20220415232130"
-			},
-			"Children": [
-				{
-					"Type": "NodeText",
-					"Data": "查詢由多個短語構成，可通過操作符 "
-				},
-				{
-					"Type": "NodeCodeSpan",
-					"Data": "code",
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "AND"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker"
-						}
-					]
-				},
-				{
-					"Type": "NodeText",
-					"Data": "、"
-				},
-				{
-					"Type": "NodeCodeSpan",
-					"Data": "code",
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "OR"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker"
-						}
-					]
-				},
-				{
-					"Type": "NodeText",
-					"Data": " 和 "
-				},
-				{
-					"Type": "NodeCodeSpan",
-					"Data": "code",
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "NOT"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker"
-						}
-					]
-				},
-				{
-					"Type": "NodeText",
-					"Data": " 組合為新的查詢。"
-				}
-			]
-		},
-		{
-			"ID": "20220415233043-ic38ywg",
-			"Type": "NodeTable",
-			"TableAligns": [
-				0,
-				0
-			],
-			"Properties": {
-				"colgroup": "|",
-				"id": "20220415233043-ic38ywg",
-				"updated": "20220415233043"
-			},
-			"Children": [
-				{
-					"Type": "NodeTableHead",
-					"Data": "thead",
-					"Children": [
-						{
-							"Type": "NodeTableRow",
-							"Data": "tr",
-							"Children": [
-								{
-									"Type": "NodeTableCell",
-									"Data": "th",
-									"Children": [
-										{
-											"Type": "NodeText",
-											"Data": "操作符"
-										}
-									]
-								},
-								{
-									"Type": "NodeTableCell",
-									"Data": "th",
-									"Children": [
-										{
-											"Type": "NodeText",
-											"Data": "功能"
-										}
-									]
-								}
-							]
-						}
-					]
-				},
-				{
-					"Type": "NodeTableRow",
-					"Data": "tr",
-					"Children": [
-						{
-							"Type": "NodeTableCell",
-							"Data": "td",
-							"Children": [
-								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "\u003cquery1\u003e AND \u003cquery2\u003e"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
-								}
-							]
-						},
-						{
-							"Type": "NodeTableCell",
-							"Data": "td",
-							"Children": [
-								{
-									"Type": "NodeText",
-									"Data": "query1 和 query2 同時匹配"
-								}
-							]
-						}
-					]
-				},
-				{
-					"Type": "NodeTableRow",
-					"Data": "tr",
-					"Children": [
-						{
-							"Type": "NodeTableCell",
-							"Data": "td",
-							"Children": [
-								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "\u003cquery1\u003e OR \u003cquery2\u003e"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
-								}
-							]
-						},
-						{
-							"Type": "NodeTableCell",
-							"Data": "td",
-							"Children": [
-								{
-									"Type": "NodeText",
-									"Data": "query1 或者 query2 匹配"
-								}
-							]
-						}
-					]
-				},
-				{
-					"Type": "NodeTableRow",
-					"Data": "tr",
-					"Children": [
-						{
-							"Type": "NodeTableCell",
-							"Data": "td",
-							"Children": [
-								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "\u003cquery1\u003e NOT \u003cquery2\u003e"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
-								}
-							]
-						},
-						{
-							"Type": "NodeTableCell",
-							"Data": "td",
-							"Children": [
-								{
-									"Type": "NodeText",
-									"Data": "query1 匹配同時 query2 不匹配"
-								}
-							]
-						}
-					]
-				}
-			]
-		},
-		{
-			"ID": "20220415232130-365q5as",
-			"Type": "NodeParagraph",
-			"Properties": {
-				"id": "20220415232130-365q5as",
-				"updated": "20220415232130"
-			},
-			"Children": [
-				{
-					"Type": "NodeText",
-					"Data": "使用英文圓括號 "
-				},
-				{
-					"Type": "NodeCodeSpan",
-					"Data": "code",
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "()"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker"
-						}
-					]
-				},
-				{
-					"Type": "NodeText",
-					"Data": " 可以組合查詢的優先級，例如："
-				}
-			]
-		},
-		{
-			"ID": "20220415232130-8ymwyjm",
-			"Type": "NodeCodeBlock",
-			"IsFencedCodeBlock": true,
-			"Properties": {
-				"id": "20220415232130-8ymwyjm",
-				"updated": "20220502163553"
-			},
-			"Children": [
-				{
-					"Type": "NodeCodeBlockFenceOpenMarker",
-					"Data": "```"
-				},
-				{
-					"Type": "NodeCodeBlockFenceInfoMarker",
-					"CodeBlockInfo": "c3Fs"
-				},
-				{
-					"Type": "NodeCodeBlockCode",
-					"Data": "-- 匹配包含 \"one\" 或者 \"two\" 的塊，不匹配包含 \"three\" 的塊\n'one OR two NOT three'\n\n-- 匹配包含 \"one\" 或者包含 \"two\" 且不包含 \"three\" 的塊\n'one OR (two NOT three)'\n"
-				},
-				{
-					"Type": "NodeCodeBlockFenceCloseMarker",
-					"Data": "```"
-				}
-			]
-		},
-		{
-			"ID": "20220415232130-7a9cd6e",
-			"Type": "NodeParagraph",
-			"Properties": {
-				"id": "20220415232130-7a9cd6e",
-				"updated": "20220415232130"
-			},
-			"Children": [
-				{
-					"Type": "NodeText",
-					"Data": "使用空格分隔的多個短語默認使用 "
-				},
-				{
-					"Type": "NodeCodeSpan",
-					"Data": "code",
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "AND"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker"
-						}
-					]
-				},
-				{
-					"Type": "NodeText",
-					"Data": " 連接，比如："
-				}
-			]
-		},
-		{
-			"ID": "20220415232130-mdy457p",
-			"Type": "NodeCodeBlock",
-			"IsFencedCodeBlock": true,
-			"Properties": {
-				"id": "20220415232130-mdy457p",
-				"updated": "20220502163604"
-			},
-			"Children": [
-				{
-					"Type": "NodeCodeBlockFenceOpenMarker",
-					"Data": "```"
-				},
-				{
-					"Type": "NodeCodeBlockFenceInfoMarker",
-					"CodeBlockInfo": "c3Fs"
-				},
-				{
-					"Type": "NodeCodeBlockCode",
-					"Data": "'one two three'         -- 'one AND two AND three'\n'three \"one two\"'       -- 'three AND \"one two\"'\n'one OR two three'      -- 'one OR two AND three'\n\n'(one OR two) three'    -- 語法錯誤！\n'func(one two)'         -- 語法錯誤！\n"
-				},
-				{
-					"Type": "NodeCodeBlockFenceCloseMarker",
-					"Data": "```"
+					"Data": " 即可。"
 				}
 			]
 		},
@@ -1333,12 +910,12 @@
 			"HeadingLevel": 2,
 			"Properties": {
 				"id": "20220415232130-1juhjxd",
-				"updated": "20220415234759"
+				"updated": "20261128161308"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "技術實現"
+					"Data": "參考：SQL 與 FTS 查詢"
 				}
 			]
 		},
@@ -1355,34 +932,14 @@
 					"Data": "我們通過 "
 				},
 				{
-					"Type": "NodeLink",
-					"Data": "span",
-					"Children": [
-						{
-							"Type": "NodeOpenBracket"
-						},
-						{
-							"Type": "NodeLinkText",
-							"Data": "SQLite FTS5"
-						},
-						{
-							"Type": "NodeCloseBracket"
-						},
-						{
-							"Type": "NodeOpenParen"
-						},
-						{
-							"Type": "NodeLinkDest",
-							"Data": "https://www.sqlite.org/fts5.html"
-						},
-						{
-							"Type": "NodeCloseParen"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "a",
+					"TextMarkAHref": "https://www.sqlite.org/fts5.html",
+					"TextMarkTextContent": "SQLite FTS5"
 				},
 				{
 					"Type": "NodeText",
-					"Data": " 實現了全局搜索。"
+					"Data": " 實現了全域搜尋。"
 				}
 			]
 		},
@@ -1391,162 +948,57 @@
 			"Type": "NodeParagraph",
 			"Properties": {
 				"id": "20220415232130-kdii2n4",
-				"updated": "20220415232130"
+				"updated": "20261024161058"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "系統生成的查詢語句關鍵部分大致是 "
+					"Data": "搜尋屬性由 "
 				},
 				{
-					"Type": "NodeCodeSpan",
-					"Data": "code",
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "MATCH '{content name alias memo}:\" + query"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker"
-						}
-					]
-				},
-				{
-					"Type": "NodeText",
-					"Data": "，"
-				},
-				{
-					"Type": "NodeCodeSpan",
-					"Data": "code",
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "query"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker"
-						}
-					]
-				},
-				{
-					"Type": "NodeText",
-					"Data": " 即用戶輸入部分，對於"
-				},
-				{
-					"Type": "NodeLink",
-					"Data": "span",
-					"Children": [
-						{
-							"Type": "NodeOpenBracket"
-						},
-						{
-							"Type": "NodeLinkText",
-							"Data": "列過濾器"
-						},
-						{
-							"Type": "NodeCloseBracket"
-						},
-						{
-							"Type": "NodeOpenParen"
-						},
-						{
-							"Type": "NodeLinkDest",
-							"Data": "https://www.sqlite.org/fts5.html#fts5_column_filters"
-						},
-						{
-							"Type": "NodeCloseParen"
-						}
-					]
-				},
-				{
-					"Type": "NodeText",
-					"Data": " "
-				},
-				{
-					"Type": "NodeCodeSpan",
-					"Data": "code",
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "{content name alias memo}:"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker"
-						}
-					]
-				},
-				{
-					"Type": "NodeText",
-					"Data": " 是通過 "
-				},
-				{
-					"Type": "NodeKbd",
-					"Data": "kbd",
-					"Children": [
-						{
-							"Type": "NodeKbdOpenMarker"
-						},
-						{
-							"Type": "NodeText",
-							"Data": "設置"
-						},
-						{
-							"Type": "NodeKbdCloseMarker"
-						}
-					]
-				},
-				{
-					"Type": "NodeText",
-					"Data": " -"
-				},
-				{
-					"Type": "NodeKbd",
-					"Data": "kbd",
-					"Children": [
-						{
-							"Type": "NodeKbdOpenMarker"
-						},
-						{
-							"Type": "NodeText",
-							"Data": " 搜索"
-						},
-						{
-							"Type": "NodeKbdCloseMarker"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "設定"
 				},
 				{
 					"Type": "NodeText",
 					"Data": " - "
 				},
 				{
-					"Type": "NodeKbd",
-					"Data": "kbd",
-					"Children": [
-						{
-							"Type": "NodeKbdOpenMarker"
-						},
-						{
-							"Type": "NodeText",
-							"Data": "屬性"
-						},
-						{
-							"Type": "NodeKbdCloseMarker"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "搜尋"
 				},
 				{
 					"Type": "NodeText",
-					"Data": " 生成的。"
+					"Data": " 中的屬性選項決定。FTS5 使用欄位篩選指定範圍，例如 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "{content name alias memo}:foo"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 表示在正文、命名、別名和備註中搜尋 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "foo"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "。在 SQL 中，完整寫法如 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "SELECT * FROM blocks_fts WHERE blocks_fts MATCH '{content name alias memo}:foo'"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "。"
 				}
 			]
 		},
@@ -1555,12 +1007,12 @@
 			"Type": "NodeParagraph",
 			"Properties": {
 				"id": "20220415232130-ecl8s30",
-				"updated": "20220415232130"
+				"updated": "20260730184353"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "了解到這些以後，我們就可以通過查詢語法來實現查詢嵌入塊，這樣查詢性能會更好："
+					"Data": "下面的例子用全文索引查詢符合條件的區塊，並把結果嵌入目前文件。"
 				}
 			]
 		},
@@ -1600,239 +1052,17 @@
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "除此以外，API 也支持使用 FTS 查詢。"
+					"Data": "除此以外，API 也支援使用 FTS 查詢。"
 				}
 			]
 		},
 		{
-			"ID": "20220415232130-8ia0bhj",
-			"Type": "NodeHeading",
-			"HeadingLevel": 3,
-			"Properties": {
-				"id": "20220415232130-8ia0bhj",
-				"updated": "20220415232130"
-			},
-			"Children": [
-				{
-					"Type": "NodeText",
-					"Data": "大小寫敏感"
-				}
-			]
-		},
-		{
-			"ID": "20220415232130-xwpb33n",
+			"ID": "20260613193329-bossusf",
 			"Type": "NodeParagraph",
 			"Properties": {
-				"id": "20220415232130-xwpb33n",
-				"updated": "20220415232130"
-			},
-			"Children": [
-				{
-					"Type": "NodeText",
-					"Data": "如果開啟了 "
-				},
-				{
-					"Type": "NodeKbd",
-					"Data": "kbd",
-					"Children": [
-						{
-							"Type": "NodeKbdOpenMarker"
-						},
-						{
-							"Type": "NodeText",
-							"Data": "設置"
-						},
-						{
-							"Type": "NodeKbdCloseMarker"
-						}
-					]
-				},
-				{
-					"Type": "NodeText",
-					"Data": " - "
-				},
-				{
-					"Type": "NodeKbd",
-					"Data": "kbd",
-					"Children": [
-						{
-							"Type": "NodeKbdOpenMarker"
-						},
-						{
-							"Type": "NodeText",
-							"Data": "搜索"
-						},
-						{
-							"Type": "NodeKbdCloseMarker"
-						}
-					]
-				},
-				{
-					"Type": "NodeText",
-					"Data": " - "
-				},
-				{
-					"Type": "NodeKbd",
-					"Data": "kbd",
-					"Children": [
-						{
-							"Type": "NodeKbdOpenMarker"
-						},
-						{
-							"Type": "NodeText",
-							"Data": "區分大小寫"
-						},
-						{
-							"Type": "NodeKbdCloseMarker"
-						}
-					]
-				},
-				{
-					"Type": "NodeText",
-					"Data": " 選項，則搜索會區分大小寫，默認該選項是關閉的，即不區分大小寫。"
-				}
-			]
-		},
-		{
-			"ID": "20220415232130-z1fwurj",
-			"Type": "NodeParagraph",
-			"Properties": {
-				"id": "20220415232130-z1fwurj",
-				"updated": "20220415232130"
-			},
-			"Children": [
-				{
-					"Type": "NodeText",
-					"Data": "由於分詞器是區分大小寫的，所以我們構建了兩張虛擬表來分別索引："
-				}
-			]
-		},
-		{
-			"ID": "20220415232130-83f3pq6",
-			"Type": "NodeList",
-			"ListData": {},
-			"Properties": {
-				"id": "20220415232130-83f3pq6",
-				"updated": "20220415232130"
-			},
-			"Children": [
-				{
-					"ID": "20220415232130-fr8nexn",
-					"Type": "NodeListItem",
-					"ListData": {
-						"BulletChar": 42,
-						"Marker": "Kg=="
-					},
-					"Properties": {
-						"id": "20220415232130-fr8nexn",
-						"updated": "20220415232130"
-					},
-					"Children": [
-						{
-							"ID": "20220415232130-ivobyfz",
-							"Type": "NodeParagraph",
-							"Properties": {
-								"id": "20220415232130-ivobyfz",
-								"updated": "20220415232130"
-							},
-							"Children": [
-								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "blocks_fts"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
-								},
-								{
-									"Type": "NodeText",
-									"Data": "：按字符原樣分詞"
-								}
-							]
-						}
-					]
-				},
-				{
-					"ID": "20220415232130-1r29zfb",
-					"Type": "NodeListItem",
-					"ListData": {
-						"BulletChar": 42,
-						"Marker": "Kg=="
-					},
-					"Properties": {
-						"id": "20220415232130-1r29zfb",
-						"updated": "20220415232130"
-					},
-					"Children": [
-						{
-							"ID": "20220415232130-j4oaowk",
-							"Type": "NodeParagraph",
-							"Properties": {
-								"id": "20220415232130-j4oaowk",
-								"updated": "20220415232130"
-							},
-							"Children": [
-								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "blocks_fts_case_insensitive"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
-								},
-								{
-									"Type": "NodeText",
-									"Data": "：將英文字母轉換為小寫分詞"
-								}
-							]
-						}
-					]
-				}
-			]
-		},
-		{
-			"ID": "20220415232130-yjj7ba6",
-			"Type": "NodeParagraph",
-			"Properties": {
-				"id": "20220415232130-yjj7ba6",
-				"updated": "20220415232130"
-			},
-			"Children": [
-				{
-					"Type": "NodeText",
-					"Data": "這樣做的缺點是增加了磁盤空間佔用和降低了索引性能，但是目前暫時沒有更好的方案，所以只能先這樣了。另外，不支持 Unicode 大小寫折疊和變音符號，僅支持英文字母忽略大小寫。"
-				}
-			]
-		},
-		{
-			"ID": "20220415232130-t5o6exk",
-			"Type": "NodeParagraph",
-			"Properties": {
-				"id": "20220415232130-t5o6exk",
-				"updated": "20220415232130"
-			},
-			"Children": [
-				{
-					"Type": "NodeText",
-					"Data": "如果你有更好的實現方案，歡迎告訴我們，非常感謝。"
-				}
-			]
+				"id": "20260613193329-bossusf",
+				"updated": "20260613193329"
+			}
 		}
 	]
 }

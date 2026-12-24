@@ -1,0 +1,103 @@
+{
+	"ID": "20261122113000-7iyacyz",
+	"Spec": "2",
+	"Type": "NodeDocument",
+	"Properties": {
+		"icon": "1f451",
+		"id": "20261122113000-7iyacyz",
+		"title": "Привилегии подписки",
+		"type": "doc",
+		"updated": "20261217152720"
+	},
+	"Children": [
+		{
+			"ID": "20261122113000-uguzhmq",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20261122113000-uguzhmq",
+				"updated": "20261217152720"
+			},
+			"Children": [
+				{
+					"ID": "20261122113000-tdrsiiz",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20261122113000-tdrsiiz",
+						"updated": "20261217152720"
+					},
+					"Children": [
+						{
+							"ID": "20261122113000-777wjd8",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20261122113000-777wjd8",
+								"updated": "20261217152720"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "Годовая подписка на "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "block-ref",
+									"TextMarkBlockRefID": "20261122113000-zhko34v",
+									"TextMarkBlockRefSubtype": "s",
+									"TextMarkTextContent": "Облачные сервисы"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " даёт доступ к платным функциям на весь срок подписки"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20261122113000-0m9ehzh",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20261122113000-0m9ehzh",
+						"updated": "20261217152720"
+					},
+					"Children": [
+						{
+							"ID": "20261122113000-olt92bx",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20261122113000-olt92bx",
+								"updated": "20261217152720"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "Разовая покупка в разделе "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "block-ref",
+									"TextMarkBlockRefID": "20261122113000-elu1jwb",
+									"TextMarkBlockRefSubtype": "s",
+									"TextMarkTextContent": "Функциональные возможности"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " не включает облачные сервисы"
+								}
+							]
+						}
+					]
+				}
+			]
+		}
+	]
+}

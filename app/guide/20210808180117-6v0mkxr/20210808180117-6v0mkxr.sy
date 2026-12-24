@@ -1,0 +1,40 @@
+{
+	"ID": "20210808180117-6v0mkxr",
+	"Spec": "2",
+	"Type": "NodeDocument",
+	"Properties": {
+		"custom-hidden": "true",
+		"icon": "1f4d4",
+		"id": "20210808180117-6v0mkxr",
+		"title": "SiYuan User Guide",
+		"type": "doc",
+		"updated": "20261128160510"
+	},
+	"Children": [
+		{
+			"ID": "20260722113840-ab93cmj",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260722113840-ab93cmj",
+				"updated": "20261128160510"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Open "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20200923234011-ieuun1p",
+					"TextMarkBlockRefSubtype": "s",
+					"TextMarkTextContent": "Please Start Here"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " to write your first note or browse the guide by topic."
+				}
+			]
+		}
+	]
+}

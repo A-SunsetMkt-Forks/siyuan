@@ -1,19 +1,73 @@
 {
 	"ID": "20211226121322-9argcys",
+	"Spec": "2",
 	"Type": "NodeDocument",
 	"Properties": {
 		"id": "20211226121322-9argcys",
 		"title": "類型過濾",
-		"updated": "20220312005349"
+		"type": "doc",
+		"updated": "20261201155052"
 	},
 	"Children": [
+		{
+			"ID": "20260913020024-tbxobu2",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20260913020024-tbxobu2",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "搜尋類型篩選"
+				}
+			]
+		},
+		{
+			"ID": "20260913020024-1srsl3h",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260913020024-1srsl3h",
+				"updated": "20260913020024"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "若只想找有序清單裡的項目，請開啟 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "搜尋類型"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "，展開「清單項目區塊」，只勾選「有序」。清單區塊和清單項目區塊可分別設定，前者搜尋整份清單，後者搜尋個別項目。標題也能依層級篩選。"
+				}
+			]
+		},
+		{
+			"ID": "20260913020024-bdjjvg6",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260913020024-bdjjvg6",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "要搜尋整組類型，勾選群組名稱即可。要縮小範圍，展開群組，只勾選需要的子類型。取消最後一個子類型也會取消整組。"
+				}
+			]
+		},
 		{
 			"ID": "20211226121740-xjez6e9",
 			"Type": "NodeHeading",
 			"HeadingLevel": 2,
 			"Properties": {
 				"id": "20211226121740-xjez6e9",
-				"updated": "20211228134026"
+				"updated": "20261016111305"
 			},
 			"Children": [
 				{
@@ -21,20 +75,9 @@
 					"Data": "類型欄位 "
 				},
 				{
-					"Type": "NodeCodeSpan",
-					"Data": "code",
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "type"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "type"
 				}
 			]
 		},
@@ -44,7 +87,7 @@
 			"ListData": {},
 			"Properties": {
 				"id": "20211226121740-fx0gvyk",
-				"updated": "20220312005349"
+				"updated": "20261016111305"
 			},
 			"Children": [
 				{
@@ -55,35 +98,26 @@
 						"Marker": "Kg=="
 					},
 					"Properties": {
-						"id": "20211226121740-h1ic4rf"
+						"id": "20211226121740-h1ic4rf",
+						"updated": "20211226121740"
 					},
 					"Children": [
 						{
 							"ID": "20211226121740-dbve8mo",
 							"Type": "NodeParagraph",
 							"Properties": {
-								"id": "20211226121740-dbve8mo"
+								"id": "20211226121740-dbve8mo",
+								"updated": "20260730184353"
 							},
 							"Children": [
 								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "d"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "d"
 								},
 								{
 									"Type": "NodeText",
-									"Data": " 文檔塊（僅在文檔名上搜索，不會搜索文檔包含內容塊）"
+									"Data": " 文件區塊（只搜尋文件標題，不搜尋正文）"
 								}
 							]
 						}
@@ -97,35 +131,26 @@
 						"Marker": "Kg=="
 					},
 					"Properties": {
-						"id": "20211226121740-t4nslkk"
+						"id": "20211226121740-t4nslkk",
+						"updated": "20211226121740"
 					},
 					"Children": [
 						{
 							"ID": "20211226121740-meftvra",
 							"Type": "NodeParagraph",
 							"Properties": {
-								"id": "20211226121740-meftvra"
+								"id": "20211226121740-meftvra",
+								"updated": "20260730184353"
 							},
 							"Children": [
 								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "h"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "h"
 								},
 								{
 									"Type": "NodeText",
-									"Data": " 標題塊（僅在標題名上搜索，不會搜索標題塊下方內容塊）"
+									"Data": " 標題區塊（只搜尋標題本身，不搜尋下方內容）"
 								}
 							]
 						}
@@ -139,35 +164,62 @@
 						"Marker": "Kg=="
 					},
 					"Properties": {
-						"id": "20211226121740-6evsbcn"
+						"id": "20211226121740-6evsbcn",
+						"updated": "20211226121740"
 					},
 					"Children": [
 						{
 							"ID": "20211226121740-49ivksr",
 							"Type": "NodeParagraph",
 							"Properties": {
-								"id": "20211226121740-49ivksr"
+								"id": "20211226121740-49ivksr",
+								"updated": "20260730184353"
 							},
 							"Children": [
 								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "l"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "l"
 								},
 								{
 									"Type": "NodeText",
-									"Data": " 列表塊（包含有序列表塊、無序列表塊和任務列表塊）"
+									"Data": "​ "
+								},
+								{
+									"Type": "NodeText",
+									"Data": "列表"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "區塊（包含有序"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "列表"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "區塊、無序"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "列表"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "區塊和任務"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "列表"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "區塊）"
 								}
 							]
 						}
@@ -181,161 +233,38 @@
 						"Marker": "Kg=="
 					},
 					"Properties": {
-						"id": "20211226121740-ssqpbch"
+						"id": "20211226121740-ssqpbch",
+						"updated": "20211226121740"
 					},
 					"Children": [
 						{
 							"ID": "20211226121740-nf6x19l",
 							"Type": "NodeParagraph",
 							"Properties": {
-								"id": "20211226121740-nf6x19l"
+								"id": "20211226121740-nf6x19l",
+								"updated": "20260730184353"
 							},
 							"Children": [
 								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "i"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "i"
 								},
 								{
 									"Type": "NodeText",
-									"Data": " 列表項塊"
-								}
-							]
-						}
-					]
-				},
-				{
-					"ID": "20211226121740-qnbr73l",
-					"Type": "NodeListItem",
-					"ListData": {
-						"BulletChar": 42,
-						"Marker": "Kg=="
-					},
-					"Properties": {
-						"id": "20211226121740-qnbr73l"
-					},
-					"Children": [
-						{
-							"ID": "20211226121740-u2l1me0",
-							"Type": "NodeParagraph",
-							"Properties": {
-								"id": "20211226121740-u2l1me0"
-							},
-							"Children": [
-								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "c"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
+									"Data": "​ "
 								},
 								{
 									"Type": "NodeText",
-									"Data": " 代碼塊"
-								}
-							]
-						}
-					]
-				},
-				{
-					"ID": "20211226121740-orztzc5",
-					"Type": "NodeListItem",
-					"ListData": {
-						"BulletChar": 42,
-						"Marker": "Kg=="
-					},
-					"Properties": {
-						"id": "20211226121740-orztzc5"
-					},
-					"Children": [
-						{
-							"ID": "20211226121740-azxevdj",
-							"Type": "NodeParagraph",
-							"Properties": {
-								"id": "20211226121740-azxevdj"
-							},
-							"Children": [
-								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "m"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
+									"Data": "列表"
 								},
 								{
 									"Type": "NodeText",
-									"Data": " 數學公式塊"
-								}
-							]
-						}
-					]
-				},
-				{
-					"ID": "20211226121740-osrfyta",
-					"Type": "NodeListItem",
-					"ListData": {
-						"BulletChar": 42,
-						"Marker": "Kg=="
-					},
-					"Properties": {
-						"id": "20211226121740-osrfyta"
-					},
-					"Children": [
-						{
-							"ID": "20211226121740-6neb70l",
-							"Type": "NodeParagraph",
-							"Properties": {
-								"id": "20211226121740-6neb70l"
-							},
-							"Children": [
-								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "t"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
-								},
-								{
-									"Type": "NodeText",
-									"Data": " 表格塊"
+									"Data": "項區塊"
 								}
 							]
 						}
@@ -349,35 +278,67 @@
 						"Marker": "Kg=="
 					},
 					"Properties": {
-						"id": "20211226121740-0tr7085"
+						"id": "20211226121740-0tr7085",
+						"updated": "20211226121740"
 					},
 					"Children": [
 						{
 							"ID": "20211226121740-suub69r",
 							"Type": "NodeParagraph",
 							"Properties": {
-								"id": "20211226121740-suub69r"
+								"id": "20211226121740-suub69r",
+								"updated": "20260730184353"
 							},
 							"Children": [
 								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "b"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "b"
 								},
 								{
 									"Type": "NodeText",
-									"Data": " 引述塊"
+									"Data": "​ 引述區塊"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20251219205008-v1crfyp",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20251219205008-v1crfyp",
+						"updated": "20251219205013"
+					},
+					"Children": [
+						{
+							"ID": "20251219205008-arp4kby",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20251219205008-arp4kby",
+								"updated": "20260730184353"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "callout"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​ 提示區塊"
 								}
 							]
 						}
@@ -391,35 +352,30 @@
 						"Marker": "Kg=="
 					},
 					"Properties": {
-						"id": "20211226121740-a20offs"
+						"id": "20211226121740-a20offs",
+						"updated": "20211226121740"
 					},
 					"Children": [
 						{
 							"ID": "20211226121740-9lmfv4k",
 							"Type": "NodeParagraph",
 							"Properties": {
-								"id": "20211226121740-9lmfv4k"
+								"id": "20211226121740-9lmfv4k",
+								"updated": "20260730184353"
 							},
 							"Children": [
 								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "s"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "s"
 								},
 								{
 									"Type": "NodeText",
-									"Data": " 超級塊"
+									"Data": "​ 超級區塊"
 								}
 							]
 						}
@@ -433,35 +389,379 @@
 						"Marker": "Kg=="
 					},
 					"Properties": {
-						"id": "20211226121740-hu8trn2"
+						"id": "20211226121740-hu8trn2",
+						"updated": "20211226121740"
 					},
 					"Children": [
 						{
 							"ID": "20211226121740-nypce19",
 							"Type": "NodeParagraph",
 							"Properties": {
-								"id": "20211226121740-nypce19"
+								"id": "20211226121740-nypce19",
+								"updated": "20260730184353"
 							},
 							"Children": [
 								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "p"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "p"
 								},
 								{
 									"Type": "NodeText",
-									"Data": " 段落塊"
+									"Data": "​ 段落區塊"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20211226121740-qnbr73l",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20211226121740-qnbr73l",
+						"updated": "20211226121740"
+					},
+					"Children": [
+						{
+							"ID": "20211226121740-u2l1me0",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20211226121740-u2l1me0",
+								"updated": "20260730184353"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "c"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​ 程式碼區塊"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20211226121740-orztzc5",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20211226121740-orztzc5",
+						"updated": "20211226121740"
+					},
+					"Children": [
+						{
+							"ID": "20211226121740-azxevdj",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20211226121740-azxevdj",
+								"updated": "20260730184353"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "m"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​ 公式區塊"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20211226121740-osrfyta",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20211226121740-osrfyta",
+						"updated": "20211226121740"
+					},
+					"Children": [
+						{
+							"ID": "20211226121740-6neb70l",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20211226121740-6neb70l",
+								"updated": "20260730184353"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "t"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​ "
+								},
+								{
+									"Type": "NodeText",
+									"Data": "表格"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "區塊"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20240611172626-83lz0m4",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20240611172626-83lz0m4",
+						"updated": "20240611172626"
+					},
+					"Children": [
+						{
+							"ID": "20240611172626-pcm0pab",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20240611172626-pcm0pab",
+								"updated": "20260730184353"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "av"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​ 資料庫區塊"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20240611172626-v8d0u4q",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20240611172626-v8d0u4q",
+						"updated": "20240611172626"
+					},
+					"Children": [
+						{
+							"ID": "20240611172626-adsthbk",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20240611172626-adsthbk",
+								"updated": "20260730184353"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "query_embed"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​ 嵌入區塊"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20240611172626-fiddjn4",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20240611172626-fiddjn4",
+						"updated": "20240611172626"
+					},
+					"Children": [
+						{
+							"ID": "20240611172626-bblnxky",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20240611172626-bblnxky",
+								"updated": "20260730184353"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "video"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​ 影片區塊"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20240611172626-bc07gdz",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20240611172626-bc07gdz",
+						"updated": "20240611172626"
+					},
+					"Children": [
+						{
+							"ID": "20240611172626-vmt8003",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20240611172626-vmt8003",
+								"updated": "20260730184353"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "audio"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​ 音訊區塊"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20240611172626-iw1mgxf",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20240611172626-iw1mgxf",
+						"updated": "20240611172626"
+					},
+					"Children": [
+						{
+							"ID": "20240611172626-552yyp2",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20240611172626-552yyp2",
+								"updated": "20260730184353"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "widget"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​ 小"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "工具"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "區塊"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20240611172626-j86vxje",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20240611172626-j86vxje",
+						"updated": "20240611172626"
+					},
+					"Children": [
+						{
+							"ID": "20240611172626-z72h4sk",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20240611172626-z72h4sk",
+								"updated": "20260730184353"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "iframe"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​ IFrame 區塊"
 								}
 							]
 						}
@@ -484,28 +784,223 @@
 							"Type": "NodeParagraph",
 							"Properties": {
 								"id": "20220312005340-i91ik2c",
-								"updated": "20220312005349"
+								"updated": "20260730184353"
 							},
 							"Children": [
 								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "html"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "html"
 								},
 								{
 									"Type": "NodeText",
-									"Data": " HTML 塊"
+									"Data": "​ HTML 區塊"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20240611172816-tm5zlwd",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20240611172816-tm5zlwd",
+						"updated": "20240611172847"
+					},
+					"Children": [
+						{
+							"ID": "20240611172816-1tkkw9f",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20240611172816-1tkkw9f",
+								"updated": "20240611172847"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "tb"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​ 分隔線"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20261016111305-8hrrcfo",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20261016111305-8hrrcfo",
+						"updated": "20261016111305"
+					},
+					"Children": [
+						{
+							"ID": "20261016111305-c8y9fvb",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20261016111305-c8y9fvb",
+								"updated": "20261016111305"
+							},
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "mindmap"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " 心智圖區塊"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20261016111305-0pzpeyg",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20261016111305-0pzpeyg",
+						"updated": "20261016111305"
+					},
+					"Children": [
+						{
+							"ID": "20261016111305-1cxt4f4",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20261016111305-1cxt4f4",
+								"updated": "20261016111305"
+							},
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "mindmap_item"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " 心智圖項目區塊"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20261016111305-628mo2z",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20261016111305-628mo2z",
+						"updated": "20261016111305"
+					},
+					"Children": [
+						{
+							"ID": "20261016111305-18vdupg",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20261016111305-18vdupg",
+								"updated": "20261016111305"
+							},
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "tabs"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " 頁籤區塊"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20261016111305-z7zey42",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20261016111305-z7zey42",
+						"updated": "20261016111305"
+					},
+					"Children": [
+						{
+							"ID": "20261016111305-9d18kgq",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20261016111305-9d18kgq",
+								"updated": "20261016111305"
+							},
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "tab"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " 頁籤項目區塊"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20261016111305-xbzmr48",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20261016111305-xbzmr48",
+						"updated": "20261016111305"
+					},
+					"Children": [
+						{
+							"ID": "20261016111305-k40dlny",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20261016111305-k40dlny",
+								"updated": "20261016111305"
+							},
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "custom"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " 自訂區塊"
 								}
 							]
 						}
@@ -519,7 +1014,7 @@
 			"HeadingLevel": 2,
 			"Properties": {
 				"id": "20211226121740-yo2ibhk",
-				"updated": "20211228134235"
+				"updated": "20261016111305"
 			},
 			"Children": [
 				{
@@ -527,20 +1022,9 @@
 					"Data": "子類型欄位 "
 				},
 				{
-					"Type": "NodeCodeSpan",
-					"Data": "code",
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "subtype"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "subtype"
 				}
 			]
 		},
@@ -549,12 +1033,12 @@
 			"Type": "NodeParagraph",
 			"Properties": {
 				"id": "20211226121740-94kod5v",
-				"updated": "20211225235232"
+				"updated": "20261016111305"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "列表塊/列表項塊子類型："
+					"Data": "列表區塊、列表項區塊、心智圖區塊和心智圖項目區塊的子類型："
 				}
 			]
 		},
@@ -586,20 +1070,9 @@
 							},
 							"Children": [
 								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "o"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "o"
 								},
 								{
 									"Type": "NodeText",
@@ -628,20 +1101,9 @@
 							},
 							"Children": [
 								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "u"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "u"
 								},
 								{
 									"Type": "NodeText",
@@ -670,20 +1132,9 @@
 							},
 							"Children": [
 								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "t"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "t"
 								},
 								{
 									"Type": "NodeText",
@@ -700,12 +1151,12 @@
 			"Type": "NodeParagraph",
 			"Properties": {
 				"id": "20211226121740-mq7kn1n",
-				"updated": "20211225235232"
+				"updated": "20260730184353"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "標題塊子類型："
+					"Data": "標題區塊子類型："
 				}
 			]
 		},
@@ -726,35 +1177,30 @@
 						"Marker": "Kg=="
 					},
 					"Properties": {
-						"id": "20211226121740-po03in1"
+						"id": "20211226121740-po03in1",
+						"updated": "20211226121740"
 					},
 					"Children": [
 						{
 							"ID": "20211226121740-88sg8m8",
 							"Type": "NodeParagraph",
 							"Properties": {
-								"id": "20211226121740-88sg8m8"
+								"id": "20211226121740-88sg8m8",
+								"updated": "20211226121740"
 							},
 							"Children": [
 								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "h1"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "h1"
 								},
 								{
 									"Type": "NodeText",
-									"Data": "：一級"
+									"Data": "​：一級"
 								}
 							]
 						}
@@ -768,35 +1214,30 @@
 						"Marker": "Kg=="
 					},
 					"Properties": {
-						"id": "20211226121740-o6jbseo"
+						"id": "20211226121740-o6jbseo",
+						"updated": "20211226121740"
 					},
 					"Children": [
 						{
 							"ID": "20211226121740-xyjpvc0",
 							"Type": "NodeParagraph",
 							"Properties": {
-								"id": "20211226121740-xyjpvc0"
+								"id": "20211226121740-xyjpvc0",
+								"updated": "20211226121740"
 							},
 							"Children": [
 								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "h2"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "h2"
 								},
 								{
 									"Type": "NodeText",
-									"Data": "：二級"
+									"Data": "​：二級"
 								}
 							]
 						}
@@ -810,35 +1251,30 @@
 						"Marker": "Kg=="
 					},
 					"Properties": {
-						"id": "20211226121740-e2lju5m"
+						"id": "20211226121740-e2lju5m",
+						"updated": "20211226121740"
 					},
 					"Children": [
 						{
 							"ID": "20211226121740-aur0dl1",
 							"Type": "NodeParagraph",
 							"Properties": {
-								"id": "20211226121740-aur0dl1"
+								"id": "20211226121740-aur0dl1",
+								"updated": "20211226121740"
 							},
 							"Children": [
 								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "h3"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "h3"
 								},
 								{
 									"Type": "NodeText",
-									"Data": "：三級"
+									"Data": "​：三級"
 								}
 							]
 						}
@@ -852,35 +1288,30 @@
 						"Marker": "Kg=="
 					},
 					"Properties": {
-						"id": "20211226121740-copftb3"
+						"id": "20211226121740-copftb3",
+						"updated": "20211226121740"
 					},
 					"Children": [
 						{
 							"ID": "20211226121740-wyrtfn8",
 							"Type": "NodeParagraph",
 							"Properties": {
-								"id": "20211226121740-wyrtfn8"
+								"id": "20211226121740-wyrtfn8",
+								"updated": "20211226121740"
 							},
 							"Children": [
 								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "h4"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "h4"
 								},
 								{
 									"Type": "NodeText",
-									"Data": "：四級"
+									"Data": "​：四級"
 								}
 							]
 						}
@@ -894,35 +1325,30 @@
 						"Marker": "Kg=="
 					},
 					"Properties": {
-						"id": "20211226121740-k24to7h"
+						"id": "20211226121740-k24to7h",
+						"updated": "20211226121740"
 					},
 					"Children": [
 						{
 							"ID": "20211226121740-azcwcl7",
 							"Type": "NodeParagraph",
 							"Properties": {
-								"id": "20211226121740-azcwcl7"
+								"id": "20211226121740-azcwcl7",
+								"updated": "20211226121740"
 							},
 							"Children": [
 								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "h5"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "h5"
 								},
 								{
 									"Type": "NodeText",
-									"Data": "：五級"
+									"Data": "​：五級"
 								}
 							]
 						}
@@ -936,35 +1362,268 @@
 						"Marker": "Kg=="
 					},
 					"Properties": {
-						"id": "20211226121740-d4zdj4r"
+						"id": "20211226121740-d4zdj4r",
+						"updated": "20211226121740"
 					},
 					"Children": [
 						{
 							"ID": "20211226121740-ap5kbr3",
 							"Type": "NodeParagraph",
 							"Properties": {
-								"id": "20211226121740-ap5kbr3"
+								"id": "20211226121740-ap5kbr3",
+								"updated": "20211226121740"
 							},
 							"Children": [
 								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "h6"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "h6"
 								},
 								{
 									"Type": "NodeText",
-									"Data": "：六級"
+									"Data": "​：六級"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20251219205038-7oa91b6",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20251219205038-7oa91b6",
+				"updated": "20260730184353"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "提示區塊子類型："
+				}
+			]
+		},
+		{
+			"ID": "20251219205038-tltxnd2",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20251219205038-tltxnd2",
+				"updated": "20251219205038"
+			},
+			"Children": [
+				{
+					"ID": "20251219205038-k8vcqg5",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20251219205038-k8vcqg5",
+						"updated": "20251219205038"
+					},
+					"Children": [
+						{
+							"ID": "20251219205038-s82ep6e",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20251219205038-s82ep6e",
+								"updated": "20251219205038"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "NOTE"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20251219205038-puxomq3",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20251219205038-puxomq3",
+						"updated": "20251219205038"
+					},
+					"Children": [
+						{
+							"ID": "20251219205038-bsg5d2v",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20251219205038-bsg5d2v",
+								"updated": "20251219205038"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "TIP"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20251219205038-06xp5xn",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20251219205038-06xp5xn",
+						"updated": "20251219205038"
+					},
+					"Children": [
+						{
+							"ID": "20251219205038-1f94qc0",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20251219205038-1f94qc0",
+								"updated": "20251219205038"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "IMPORTANT"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20251219205038-up9j40f",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20251219205038-up9j40f",
+						"updated": "20251219205038"
+					},
+					"Children": [
+						{
+							"ID": "20251219205038-tlorjew",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20251219205038-tlorjew",
+								"updated": "20251219205038"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "WARNING"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20251219205038-7uc6add",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20251219205038-7uc6add",
+						"updated": "20251219205038"
+					},
+					"Children": [
+						{
+							"ID": "20251219205038-7kc0e72",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20251219205038-7kc0e72",
+								"updated": "20251219205038"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "CAUTION"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20251219205038-hs50zab",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20251219205038-hs50zab",
+						"updated": "20251219205038"
+					},
+					"Children": [
+						{
+							"ID": "20251219205038-891st4t",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20251219205038-891st4t",
+								"updated": "20251219205038"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "自訂類型"
 								}
 							]
 						}
@@ -977,12 +1636,12 @@
 			"Type": "NodeParagraph",
 			"Properties": {
 				"id": "20211226121740-pqby9jf",
-				"updated": "20211225235232"
+				"updated": "20260730184353"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "其他類型的內容塊沒有子類型。"
+					"Data": "其他類型的內容區塊沒有子類型。"
 				}
 			]
 		}

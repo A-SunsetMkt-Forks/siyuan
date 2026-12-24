@@ -1,0 +1,231 @@
+{
+	"ID": "20220105101227-n5zpr1a",
+	"Spec": "2",
+	"Type": "NodeDocument",
+	"Properties": {
+		"id": "20220105101227-n5zpr1a",
+		"title": "Limitations",
+		"type": "doc",
+		"updated": "20241010011042"
+	},
+	"Children": [
+		{
+			"ID": "20220105101254-dhwb8a1",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20220105101254-dhwb8a1",
+				"updated": "20241010011042"
+			},
+			"Children": [
+				{
+					"ID": "20220105101254-jmyydpw",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20220105101254-jmyydpw",
+						"updated": "20220722230453"
+					},
+					"Children": [
+						{
+							"ID": "20220105101254-gm1ctyf",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20220105101254-gm1ctyf",
+								"updated": "20220722230453"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "You can store up to 12 manually uploaded backup snapshots in the cloud"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20220105101254-hqgvkpw",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20220105101254-hqgvkpw",
+						"updated": "20220105101254"
+					},
+					"Children": [
+						{
+							"ID": "20220105101254-9uc9ujk",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20220105101254-9uc9ujk",
+								"updated": "20220105101254"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "Supports the creation of up to 7 cloud synchronization directories"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20220105101254-7efd0tf",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20220105101254-7efd0tf",
+						"updated": "20220105101254"
+					},
+					"Children": [
+						{
+							"ID": "20220105101254-2pos3yt",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20220105101254-2pos3yt",
+								"updated": "20220105101254"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "Cloud storage starts at 8 GB"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20241010010954-pclixbt",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20241010010954-pclixbt",
+						"updated": "20241010011042"
+					},
+					"Children": [
+						{
+							"ID": "20241010010955-t8t3map",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20241010010955-t8t3map",
+								"updated": "20241010010955"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "The cloud automatically removes unreferenced snapshots older than 30 days. It keeps the latest sync snapshot and backups you tagged and uploaded manually"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20220105101254-fvel6pz",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20220105101254-fvel6pz",
+						"updated": "20230526091044"
+					},
+					"Children": [
+						{
+							"ID": "20220105101254-523epu0",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20220105101254-523epu0",
+								"updated": "20220325115334"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "Cloud data is permanently deleted after your subscription expires. Download the backups you need and any assets still stored only in the cloud before expiry"
+								}
+							]
+						},
+						{
+							"ID": "20230526091044-hit1355",
+							"Type": "NodeList",
+							"ListData": {},
+							"Properties": {
+								"id": "20230526091044-hit1355",
+								"updated": "20230526091044"
+							},
+							"Children": [
+								{
+									"ID": "20230526091044-cw80vzc",
+									"Type": "NodeListItem",
+									"ListData": {
+										"BulletChar": 42,
+										"Marker": "Kg=="
+									},
+									"Properties": {
+										"id": "20230526091044-cw80vzc",
+										"updated": "20230526091044"
+									},
+									"Children": [
+										{
+											"ID": "20230526091044-sucdt8y",
+											"Type": "NodeParagraph",
+											"Properties": {
+												"id": "20230526091044-sucdt8y",
+												"updated": "20230526091044"
+											},
+											"Children": [
+												{
+													"Type": "NodeText",
+													"Data": "From 15 days before expiry until 2 days after, SiYuan shows a reminder each time you open the app"
+												}
+											]
+										}
+									]
+								},
+								{
+									"ID": "20230526091044-711agmy",
+									"Type": "NodeListItem",
+									"ListData": {
+										"BulletChar": 42,
+										"Marker": "Kg=="
+									},
+									"Properties": {
+										"id": "20230526091044-711agmy",
+										"updated": "20230526091133"
+									},
+									"Children": [
+										{
+											"ID": "20230526091044-p3wzf5n",
+											"Type": "NodeParagraph",
+											"Properties": {
+												"id": "20230526091044-p3wzf5n",
+												"updated": "20230526091133"
+											},
+											"Children": [
+												{
+													"Type": "NodeText",
+													"Data": "Data already saved on your devices is unaffected"
+												}
+											]
+										}
+									]
+								}
+							]
+						}
+					]
+				}
+			]
+		}
+	]
+}

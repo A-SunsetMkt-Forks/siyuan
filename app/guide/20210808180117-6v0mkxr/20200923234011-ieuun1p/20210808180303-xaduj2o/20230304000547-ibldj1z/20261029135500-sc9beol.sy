@@ -1,0 +1,563 @@
+{
+	"ID": "20261029135500-sc9beol",
+	"Spec": "2",
+	"Type": "NodeDocument",
+	"Properties": {
+		"id": "20261029135500-sc9beol",
+		"title": "Long-term memory",
+		"type": "doc",
+		"updated": "20261128151918"
+	},
+	"Children": [
+		{
+			"ID": "20261029135500-o6zwzu7",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261029135500-o6zwzu7",
+				"updated": "20261029135500"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Overview"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20261029135500-3w6vu14",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261029135500-3w6vu14",
+				"updated": "20261029135500"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Long-term memory lets the agent remember preferences and decisions across chats in the same workspace. For example, tell it once how you like your weekly reports structured. Memory keeps selected details, so it cannot serve as a backup of your chats or notes."
+				}
+			]
+		},
+		{
+			"ID": "20261029135500-pxo4q07",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261029135500-pxo4q07",
+				"updated": "20261128151248"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Costs and privacy"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20261029135500-hqao4c5",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261029135500-hqao4c5",
+				"updated": "20261128151248"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Memories are stored locally. Organizing them manually or automatically, generating the overview or translating it may send text, source material and existing memories to the selected provider. Your chat model may also receive relevant memories. These requests may incur charges. Check the provider’s data policy first. Encrypted notebooks are excluded from automatic collection, but anything you paste for the model to organize can still be sent. Leave out sensitive details."
+				}
+			]
+		},
+		{
+			"ID": "20261029135500-7kelad9",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261029135500-7kelad9",
+				"updated": "20261128151248"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Enable and configure"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20261029135500-1na7hjs",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261029135500-1na7hjs",
+				"updated": "20261031133741"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Enable a model in "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Settings"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Artificial Intelligence"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "API Provider"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ", then turn on "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Settings"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Artificial Intelligence"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Long-term memory"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ". Turning memory off stops collection, processing and use of memories while keeping existing records."
+				}
+			]
+		},
+		{
+			"ID": "20261029051700-5k5bwhb",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261029051700-5k5bwhb",
+				"updated": "20261128151227"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Choose a model for organizing memories and, if supported, its reasoning effort. Changing your chat model leaves these settings in place."
+				}
+			]
+		},
+		{
+			"ID": "20261029135500-iknqk8t",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261029135500-iknqk8t",
+				"updated": "20261128151248"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "What can the agent remember?"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20261029051700-o1lc8ft",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261029051700-o1lc8ft",
+				"updated": "20261128151248"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Automatic collection covers only messages you send successfully after you enable it. It skips AI replies, earlier chats and notes. To use a note as a source, ask explicitly and choose an unencrypted note you can access. Editing the note later can invalidate related memories without adding new ones."
+				}
+			]
+		},
+		{
+			"ID": "20261029135500-7s47asc",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261029135500-7s47asc",
+				"updated": "20261128151248"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Automatic organization first checks whether the entire message clearly expresses your own lasting preference, background or agreement. External articles, third-party statements, mixed personal/external material and uncertain authorship are skipped. To submit an explicit fact immediately, use Organize with model in the manager and review the result."
+				}
+			]
+		},
+		{
+			"ID": "20261029135900-gllgfcf",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261029135900-gllgfcf",
+				"updated": "20261128151227"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "External or mixed-source material may be skipped. Explicitly endorsed quotes of your own words can qualify, but unattributed pasted first-person text may still be misclassified. Preserve authorship and applicable conditions, and check the overview."
+				}
+			]
+		},
+		{
+			"ID": "20261029135500-w46deg2",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261029135500-w46deg2",
+				"updated": "20261128151248"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Manage and organize memory"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20261029051700-mlne86v",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261029051700-mlne86v",
+				"updated": "20261128151227"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Under Memory summary, enter what to add or correct and ask the model to organize it. Check the overview when processing finishes."
+				}
+			]
+		},
+		{
+			"ID": "20261029135500-4mkva7o",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261029135500-4mkva7o",
+				"updated": "20261030101455"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Only active memories that are currently usable can inform conversations; unconfirmed, disabled, expired or source-invalid records are excluded. The manager does not display a memory count, individual records or their internal categories."
+				}
+			]
+		},
+		{
+			"ID": "20261029135500-agntqax",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261029135500-agntqax",
+				"updated": "20261030113607"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "For example, enter “Start project reports with conclusions, followed by risks and next steps.” If that order is specific to the spring redesign, start with “For the spring redesign’s weekly report” so the preference applies only to that project."
+				}
+			]
+		},
+		{
+			"ID": "20261128151227-i0ahy0t",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128151227-i0ahy0t",
+				"updated": "20261128151227"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Forget specific content or clear memory"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20261029051700-2hw0xe9",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261029051700-2hw0xe9",
+				"updated": "20261128151227"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "To forget a specific memory, submit a separate direct request in Memory summary, for example “Forget my preference for starting project reports with conclusions.” Do not combine forgetting with additions. Quoted, ambiguous or clear-all requests do not authorize deletion. The selected model checks the target again, which may incur additional charges; review the result rather than assuming every request succeeds."
+				}
+			]
+		},
+		{
+			"ID": "20261128151227-xijmhbz",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128151227-xijmhbz",
+				"updated": "20261128151227"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Old backups may retain the original text, and withdrawal only protects another device after synchronization reaches it, so forgetting does not erase every historical backup."
+				}
+			]
+		},
+		{
+			"ID": "20261128151227-nexpdgt",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128151227-nexpdgt",
+				"updated": "20261128151227"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "If the request is unclear, an error appears in the upper-right corner. Specify which preference to forget and try again. Forgetting “start with conclusions” won’t create a “put conclusions last” rule or erase other preferences from the same source."
+				}
+			]
+		},
+		{
+			"ID": "20261128151227-8og21ml",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128151227-8og21ml",
+				"updated": "20261128151227"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Before syncing withdrawals, update all devices to a version supporting the current memory format. Older withdrawal markers retain their source restrictions; if they excluded an unrelated fact, explicitly submit that fact again instead of deleting the markers."
+				}
+			]
+		},
+		{
+			"ID": "20261031130026-rmaubcg",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261031130026-rmaubcg",
+				"updated": "20261031130026"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Open More in the upper-right corner of Memory summary and select Delete all memories and disable memory. After confirmation, long-term memory is disabled, running writes are stopped, and all current memory records and summaries are deleted. Original notes, conversations, historical backups and withdrawal markers are retained. This action does not call a model. If cleanup is incomplete, memory remains disabled and you can retry."
+				}
+			]
+		},
+		{
+			"ID": "20261128151227-ne9hp3d",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128151227-ne9hp3d",
+				"updated": "20261128151227"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Effects of sync and restoration"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20261029135500-lmw7mfc",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261029135500-lmw7mfc",
+				"updated": "20261128151248"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Canonical records live in data/storage/ai/memory/records/ within the current workspace, not in ordinary notebook documents. They sync with workspace data; other devices must finish syncing to receive the latest records, corrections and withdrawals. Conflicting files follow the ordinary sync version-selection rules and retain conflict history. Records with existing conflict markers remain excluded from memory use. Snapshot restoration rolls memories and withdrawal state back together with workspace data, so restoring a snapshot from before forgetting may make forgotten content available again."
+				}
+			]
+		},
+		{
+			"ID": "20261029135500-oj02bkz",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261029135500-oj02bkz",
+				"updated": "20261128151918"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Model organization tasks"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20261029051700-jksxqku",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261029051700-jksxqku",
+				"updated": "20261128151918"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Closing the manager leaves the task running until it finishes or times out. The manager checks for the result automatically. A failed status check won’t repeat a paid request. Resubmit only if the task can’t be recovered. If the model is unavailable, check its settings. The overview may still show the previous result."
+				}
+			]
+		},
+		{
+			"ID": "20261029135500-eyepamf",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261029135500-eyepamf",
+				"updated": "20261030063122"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Sources and reliability"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20261029135500-vpy6gbc",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261029135500-vpy6gbc",
+				"updated": "20261101151527"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Only active memories that pass source, scope and validity checks are used. Uncertain proposals are not automatically activated. Confirmed source changes or deletion mark affected memories for review. Temporary read failures only suspend the current use and preserve the record state; you do not need to add the memory again after access recovers. Inaccessible sources are not sent to the model, and an old overview cannot restore invalid content."
+				}
+			]
+		},
+		{
+			"ID": "20261128151227-0sb1mkw",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128151227-0sb1mkw",
+				"updated": "20261128151227"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Reference: records and overviews"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20261128151227-xt5goxh",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128151227-xt5goxh",
+				"updated": "20261128151227"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Disabling a memory through the API keeps the record and stops the agent from using it. When you ask the agent to forget a memory, SiYuan saves a withdrawal marker before removing the text."
+				}
+			]
+		},
+		{
+			"ID": "20261031130026-5dprj0g",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261031130026-5dprj0g",
+				"updated": "20261031130026"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Automatically suggested memories need a valid source and direct support in the original text before they can take effect. Suggestions without substantive updates expire after 30 days. This does not affect manual submissions, confirmed memories or active memories."
+				}
+			]
+		},
+		{
+			"ID": "20261029135500-nyu2063",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261029135500-nyu2063",
+				"updated": "20261128151248"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Local records, overviews and sync"
+				}
+			],
+			"HeadingLevel": 3
+		},
+		{
+			"ID": "20261029051700-qf51204",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261029051700-qf51204",
+				"updated": "20261030063122"
+			},
+			"Children": [
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "MEMORY.md"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " is a read-only overview of your background, preferences and other frequently used information. Before migrating older "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "USER.md"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " and "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "MEMORY.md"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " files, SiYuan backs them up. Only details that match current active memories carry over. Outdated text stays in the backup and is excluded from chats. Your saved memories remain available even if the overview fails to generate."
+				}
+			]
+		},
+		{
+			"ID": "20261029135500-n44lj73",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261029135500-n44lj73",
+				"updated": "20261030101455"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "The overview shows a selection of verified memories. Use the input below it to add or correct details. The model may translate the overview into your interface language without changing the records. Restarting can trigger another model request."
+				}
+			]
+		}
+	]
+}

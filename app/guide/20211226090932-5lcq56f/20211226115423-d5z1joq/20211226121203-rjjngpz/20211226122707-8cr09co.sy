@@ -1,58 +1,546 @@
 {
 	"ID": "20211226122707-8cr09co",
+	"Spec": "2",
 	"Type": "NodeDocument",
 	"Properties": {
 		"id": "20211226122707-8cr09co",
-		"title": "數據歷史",
-		"updated": "20220503204301"
+		"title": "資料歷史",
+		"type": "doc",
+		"updated": "20261217152626"
 	},
 	"Children": [
+		{
+			"ID": "20261128140431-pfklw19",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128140431-pfklw19",
+				"updated": "20261201174003"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "先確定要復原什麼"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20261201172039-ktmxswn",
+			"Type": "NodeTable",
+			"TableAligns": [
+				0,
+				0,
+				0
+			],
+			"Properties": {
+				"id": "20261201172039-ktmxswn",
+				"updated": "20261201174003"
+			},
+			"Children": [
+				{
+					"Type": "NodeTableHead",
+					"Data": "thead",
+					"Children": [
+						{
+							"Type": "NodeTableRow",
+							"Data": "tr",
+							"Children": [
+								{
+									"Type": "NodeTableCell",
+									"Data": "th",
+									"Children": [
+										{
+											"Type": "NodeText",
+											"Data": "想找回什麼"
+										}
+									]
+								},
+								{
+									"Type": "NodeTableCell",
+									"Data": "th",
+									"Children": [
+										{
+											"Type": "NodeText",
+											"Data": "從哪裡開始"
+										}
+									]
+								},
+								{
+									"Type": "NodeTableCell",
+									"Data": "th",
+									"Children": [
+										{
+											"Type": "NodeText",
+											"Data": "會改動什麼"
+										}
+									]
+								}
+							]
+						}
+					]
+				},
+				{
+					"Type": "NodeTableRow",
+					"Data": "tr",
+					"Children": [
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "一段文字"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "block-ref",
+									"TextMarkBlockRefID": "20261128140431-asj3k7z",
+									"TextMarkBlockRefSubtype": "s",
+									"TextMarkTextContent": "從歷史預覽複製"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "只在貼上的位置加入文字"
+								}
+							]
+						}
+					]
+				},
+				{
+					"Type": "NodeTableRow",
+					"Data": "tr",
+					"Children": [
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "一份文件或一個附件"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "block-ref",
+									"TextMarkBlockRefID": "20211226122720-u1qd8zw",
+									"TextMarkBlockRefSubtype": "s",
+									"TextMarkTextContent": "回復文件歷史"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "以所選版本取代對應檔案"
+								}
+							]
+						}
+					]
+				},
+				{
+					"Type": "NodeTableRow",
+					"Data": "tr",
+					"Children": [
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "某個時間點的多份資料"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "block-ref",
+									"TextMarkBlockRefID": "20220615120134-7prrwzx",
+									"TextMarkBlockRefSubtype": "s",
+									"TextMarkTextContent": "回復本機快照"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "整個快照範圍內的資料一起復原"
+								}
+							]
+						}
+					]
+				},
+				{
+					"Type": "NodeTableRow",
+					"Data": "tr",
+					"Children": [
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "只有雲端備份裡才有的內容"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "block-ref",
+									"TextMarkBlockRefID": "20220708102537-5rj2b7z",
+									"TextMarkBlockRefSubtype": "s",
+									"TextMarkTextContent": "下載標記快照"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "下載後可在本機查看，目前的筆記維持原樣"
+								}
+							]
+						}
+					]
+				},
+				{
+					"Type": "NodeTableRow",
+					"Data": "tr",
+					"Children": [
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "單一外掛程式或其資料"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "block-ref",
+									"TextMarkBlockRefID": "20261110190000-d3c48e6",
+									"TextMarkBlockRefSubtype": "s",
+									"TextMarkTextContent": "復原外掛快照"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "取代該外掛程式及其標準資料目錄"
+								}
+							]
+						}
+					]
+				},
+				{
+					"Type": "NodeTableRow",
+					"Data": "tr",
+					"Children": [
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "已刪除的加密筆記本"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "block-ref",
+									"TextMarkBlockRefID": "20260907120000-tw00031",
+									"TextMarkBlockRefSubtype": "s",
+									"TextMarkTextContent": "核對主密碼及金鑰備份"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "復原原筆記本及其中的加密內容"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20261128140431-asj3k7z",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128140431-asj3k7z",
+				"updated": "20261201172039"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "在 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "資料歷史"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "文件歷史"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 中依文件名稱找到舊版本，從預覽中複製需要的段落，貼上到目前文件。這樣可以保留後來的修改。"
+				}
+			]
+		},
+		{
+			"ID": "20261128140431-x3b32h4",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128140431-x3b32h4",
+				"updated": "20261201172039"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "如果預覽中沒有這段文字，試試較早的記錄。回復整份文件或整個快照前，請先另存想保留的新內容。"
+				}
+			]
+		},
+		{
+			"ID": "20261128140431-hchm8ps",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128140431-hchm8ps",
+				"updated": "20261128140431"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "恢復加密文件前，請先解鎖原筆記本。如果筆記本已被刪除，請先核對下文列出的主密碼和金鑰備份。恢復後，開啟文件和附件檢查內容。"
+				}
+			]
+		},
 		{
 			"ID": "20220501135134-xpy851g",
 			"Type": "NodeHeading",
 			"HeadingLevel": 2,
 			"Properties": {
 				"id": "20220501135134-xpy851g",
-				"updated": "20220501135134"
+				"updated": "20261016111431"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "概述"
+					"Data": "文件歷史和資料快照有什麼差別？"
 				}
 			]
 		},
 		{
-			"ID": "20220501135134-32jh3vi",
+			"ID": "20220615115939-cp3oszl",
 			"Type": "NodeParagraph",
 			"Properties": {
-				"id": "20220501135134-32jh3vi",
-				"updated": "20220502163408"
+				"id": "20220615115939-cp3oszl",
+				"updated": "20220615115939"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "數據歷史主要用於保證數據安全，即使發生誤操作也能通過歷史進行數據回滾。歷史數據統一保存在 "
-				},
+					"Data": "要找回一個檔案的舊版本，先查文件歷史。要把多個檔案一起還原到同一個時間點，可以回滾資料快照。"
+				}
+			]
+		},
+		{
+			"ID": "20220615115939-r7gtut8",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20220615115939-r7gtut8",
+				"updated": "20261016111431"
+			},
+			"Children": [
 				{
-					"Type": "NodeCodeSpan",
-					"Data": "code",
+					"ID": "20220615115939-7unbokt",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20220615115939-7unbokt",
+						"updated": "20261016111431"
+					},
 					"Children": [
 						{
-							"Type": "NodeCodeSpanOpenMarker"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "工作空間/history/"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker"
+							"ID": "20220615115939-8i4106r",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20220615115939-8i4106r",
+								"updated": "20261016111431"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "文件歷史儲存在 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "工作空間/history/"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "。一般筆記本的歷史是明文，加密筆記本的歷史仍然加密"
+								}
+							]
 						}
 					]
 				},
 				{
+					"ID": "20220615115939-oh1df2d",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20220615115939-oh1df2d",
+						"updated": "20261016111431"
+					},
+					"Children": [
+						{
+							"ID": "20220615115939-qpaond0",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20220615115939-qpaond0",
+								"updated": "20261016111431"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "資料快照經加密和壓縮後儲存在 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "工作空間/repo/"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "。請在思源中還原快照，不能直接把倉庫裡的單一檔案複製到 data 目錄"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20220615115939-1t2chgc",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20220615115939-1t2chgc",
+				"updated": "20220830225721"
+			},
+			"Children": [
+				{
 					"Type": "NodeText",
-					"Data": " 文件夾下，以下情況會自動生成歷史："
+					"Data": "資料快照除了用於本地資料歷史，還用於雲端"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20211226121438-xaafdo8",
+					"TextMarkBlockRefSubtype": "s",
+					"TextMarkTextContent": "資料同步"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "。"
+				}
+			]
+		},
+		{
+			"ID": "20220615120005-e50u8z7",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20220615120005-e50u8z7",
+				"updated": "20261217152626"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "文件歷史"
+				}
+			]
+		},
+		{
+			"ID": "20220615120005-zarefxu",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20220615120005-zarefxu",
+				"updated": "20261016112108"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "什麼時候會產生文件歷史？"
 				}
 			]
 		},
@@ -62,7 +550,7 @@
 			"ListData": {},
 			"Properties": {
 				"id": "20220501135134-p6jpw7s",
-				"updated": "20220501135220"
+				"updated": "20261016112108"
 			},
 			"Children": [
 				{
@@ -74,7 +562,7 @@
 					},
 					"Properties": {
 						"id": "20220501135134-8h6nsrg",
-						"updated": "20220501135220"
+						"updated": "20261016112108"
 					},
 					"Children": [
 						{
@@ -82,88 +570,57 @@
 							"Type": "NodeParagraph",
 							"Properties": {
 								"id": "20220501135134-wmi0mal",
-								"updated": "20220501135220"
+								"updated": "20261016112108"
 							},
 							"Children": [
 								{
 									"Type": "NodeText",
-									"Data": "每隔 10 分鐘會對這 10 分鐘內更新過的文檔生成歷史，間隔時間可通過 "
+									"Data": "預設每 10 分鐘儲存一次這段時間內變更過的檔案，歷史資料夾名稱以 "
 								},
 								{
-									"Type": "NodeKbd",
-									"Data": "kbd",
-									"Children": [
-										{
-											"Type": "NodeKbdOpenMarker"
-										},
-										{
-											"Type": "NodeText",
-											"Data": "設置"
-										},
-										{
-											"Type": "NodeKbdCloseMarker"
-										}
-									]
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "-update"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " 結尾。可在 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "設定"
 								},
 								{
 									"Type": "NodeText",
 									"Data": " - "
 								},
 								{
-									"Type": "NodeKbd",
-									"Data": "kbd",
-									"Children": [
-										{
-											"Type": "NodeKbdOpenMarker"
-										},
-										{
-											"Type": "NodeText",
-											"Data": "編輯器"
-										},
-										{
-											"Type": "NodeKbdCloseMarker"
-										}
-									]
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "文件"
 								},
 								{
 									"Type": "NodeText",
 									"Data": " - "
 								},
 								{
-									"Type": "NodeKbd",
-									"Data": "kbd",
-									"Children": [
-										{
-											"Type": "NodeKbdOpenMarker"
-										},
-										{
-											"Type": "NodeText",
-											"Data": "歷史生成間隔"
-										},
-										{
-											"Type": "NodeKbdCloseMarker"
-										}
-									]
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "檔案管理"
 								},
 								{
 									"Type": "NodeText",
-									"Data": " 進行調整，歷史文件夾後綴為 "
+									"Data": " - "
 								},
 								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "-update"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "歷史生成間隔"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " 中調整間隔"
 								}
 							]
 						}
@@ -191,23 +648,16 @@
 							"Children": [
 								{
 									"Type": "NodeText",
-									"Data": "雲端同步時，本地被雲端覆蓋的數據會生成歷史，歷史文件夾後綴為 "
+									"Data": "同步發生衝突時，思源會把未採用的檔案版本儲存在偵測到衝突的裝置上（"
 								},
 								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "-sync"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "-sync"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "）"
 								}
 							]
 						}
@@ -235,23 +685,16 @@
 							"Children": [
 								{
 									"Type": "NodeText",
-									"Data": "手動刪除筆記本、文檔和資源文件時會生成歷史，歷史文件夾後綴為 "
+									"Data": "刪除筆記本、文件或資源檔案時（"
 								},
 								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "-delete"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "-delete"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "）"
 								}
 							]
 						}
@@ -266,7 +709,7 @@
 					},
 					"Properties": {
 						"id": "20220501135134-6rj3k1e",
-						"updated": "20220501135201"
+						"updated": "20220830230824"
 					},
 					"Children": [
 						{
@@ -274,61 +717,28 @@
 							"Type": "NodeParagraph",
 							"Properties": {
 								"id": "20220501135134-zprlm40",
-								"updated": "20220501135201"
+								"updated": "20220830230824"
 							},
 							"Children": [
 								{
-									"Type": "NodeText",
-									"Data": "使用"
-								},
-								{
-									"Type": "NodeBlockRef",
-									"Data": "span",
-									"Children": [
-										{
-											"Type": "NodeOpenParen"
-										},
-										{
-											"Type": "NodeOpenParen"
-										},
-										{
-											"Type": "NodeBlockRefID",
-											"Data": "20211226123051-5250xg7"
-										},
-										{
-											"Type": "NodeBlockRefSpace"
-										},
-										{
-											"Type": "NodeBlockRefText",
-											"Data": "清理未引用資料"
-										},
-										{
-											"Type": "NodeCloseParen"
-										},
-										{
-											"Type": "NodeCloseParen"
-										}
-									]
+									"Type": "NodeTextMark",
+									"TextMarkType": "block-ref",
+									"TextMarkBlockRefID": "20211226123051-5250xg7",
+									"TextMarkBlockRefSubtype": "s",
+									"TextMarkTextContent": "清理未引用資料"
 								},
 								{
 									"Type": "NodeText",
-									"Data": "時會生成歷史，歷史文件夾後綴為 "
+									"Data": "時（"
 								},
 								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "-delete"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "-clean"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "）"
 								}
 							]
 						}
@@ -343,7 +753,7 @@
 					},
 					"Properties": {
 						"id": "20220501135134-6k05zq3",
-						"updated": "20220501135134"
+						"updated": "20230403114139"
 					},
 					"Children": [
 						{
@@ -351,7 +761,51 @@
 							"Type": "NodeParagraph",
 							"Properties": {
 								"id": "20220501135134-o33eejl",
-								"updated": "20220501135134"
+								"updated": "20230403114139"
+							},
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "block-ref",
+									"TextMarkBlockRefID": "20220628204420-ui79vkt",
+									"TextMarkBlockRefSubtype": "s",
+									"TextMarkTextContent": "最佳化排版"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "時（"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "-format"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "）"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20230403114032-wxsdrdw",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20230403114032-wxsdrdw",
+						"updated": "20230403114109"
+					},
+					"Children": [
+						{
+							"ID": "20230403114032-r5mnisa",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230403114032-r5mnisa",
+								"updated": "20230403114109"
 							},
 							"Children": [
 								{
@@ -359,40 +813,59 @@
 									"Data": "使用 "
 								},
 								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "中西文間插入空格"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "搜尋替換"
 								},
 								{
 									"Type": "NodeText",
-									"Data": " 功能時會生成歷史，歷史文件夾後綴為 "
+									"Data": " 時（"
 								},
 								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "-format"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "-replace"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "）"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20240402174257-jk88juq",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20240402174257-jk88juq",
+						"updated": "20240402174257"
+					},
+					"Children": [
+						{
+							"ID": "20240402174257-a7ei3il",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20240402174257-a7ei3il",
+								"updated": "20240402174257"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "在大綱面板中拖曳項目時（"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "-outline"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "）"
 								}
 							]
 						}
@@ -403,15 +876,15 @@
 		{
 			"ID": "20220501135134-b9ixet3",
 			"Type": "NodeHeading",
-			"HeadingLevel": 2,
+			"HeadingLevel": 3,
 			"Properties": {
 				"id": "20220501135134-b9ixet3",
-				"updated": "20220501135134"
+				"updated": "20261024163429"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "瀏覽歷史"
+					"Data": "瀏覽文件歷史"
 				}
 			]
 		},
@@ -421,7 +894,7 @@
 			"ListData": {},
 			"Properties": {
 				"id": "20220501135134-lh5drjl",
-				"updated": "20220503204301"
+				"updated": "20250115153515"
 			},
 			"Children": [
 				{
@@ -433,7 +906,7 @@
 					},
 					"Properties": {
 						"id": "20220501135134-nkzl4wl",
-						"updated": "20220503204301"
+						"updated": "20250115153515"
 					},
 					"Children": [
 						{
@@ -441,52 +914,53 @@
 							"Type": "NodeParagraph",
 							"Properties": {
 								"id": "20220501135134-n7t2zfn",
-								"updated": "20220503204301"
+								"updated": "20260720201253"
 							},
 							"Children": [
 								{
 									"Type": "NodeText",
-									"Data": "在頂部 "
+									"Data": "從工具列開啟 "
 								},
 								{
-									"Type": "NodeKbd",
-									"Data": "kbd",
-									"Children": [
-										{
-											"Type": "NodeKbdOpenMarker"
-										},
-										{
-											"Type": "NodeText",
-											"Data": "..."
-										},
-										{
-											"Type": "NodeKbdCloseMarker"
-										}
-									]
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "資料歷史"
 								},
 								{
 									"Type": "NodeText",
-									"Data": " 菜單或者 "
+									"Data": "，或按 "
 								},
 								{
-									"Type": "NodeKbd",
-									"Data": "kbd",
-									"Children": [
-										{
-											"Type": "NodeKbdOpenMarker"
-										},
-										{
-											"Type": "NodeText",
-											"Data": "Alt+H"
-										},
-										{
-											"Type": "NodeKbdCloseMarker"
-										}
-									]
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "Alt"
 								},
 								{
 									"Type": "NodeText",
-									"Data": " 可打開歷史，僅支持瀏覽最新的 32 次歷史"
+									"Data": "+"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "H"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "，再切換到 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "文件歷史"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "。如果看不到記錄，可以試試 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "重建歷史索引"
 								}
 							]
 						}
@@ -517,24 +991,13 @@
 									"Data": "在文件系統 "
 								},
 								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "工作空間/history/"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "工作空間/history/"
 								},
 								{
 									"Type": "NodeText",
-									"Data": " 文件夾下瀏覽"
+									"Data": " 資料夾下瀏覽"
 								}
 							]
 						}
@@ -543,17 +1006,30 @@
 			]
 		},
 		{
-			"ID": "20211226122720-u1qd8zw",
-			"Type": "NodeHeading",
-			"HeadingLevel": 2,
+			"ID": "20261109120000-hist01a",
+			"Type": "NodeParagraph",
 			"Properties": {
-				"id": "20211226122720-u1qd8zw",
-				"updated": "20220501134236"
+				"id": "20261109120000-hist01a"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "回滾（Rollback）"
+					"Data": "每個時間分組右側的數字表示符合目前條件的歷史記錄條數。展開分組，滾動到底部可載入更多記錄。"
+				}
+			]
+		},
+		{
+			"ID": "20211226122720-u1qd8zw",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20211226122720-u1qd8zw",
+				"updated": "20261217152626"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "通過文件歷史回復（Rollback）"
 				}
 			]
 		},
@@ -562,12 +1038,23 @@
 			"Type": "NodeParagraph",
 			"Properties": {
 				"id": "20211226122720-kwrhgnd",
-				"updated": "20211228141424"
+				"updated": "20261217152626"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "在歷史界面左側時間列表欄中，每一條歷史記錄後面都有一個撤銷按鈕，點擊以後將彈出確認對話視窗，如果確認回滾的話將使用歷史資料覆蓋現有資料。"
+					"Data": "回復會覆蓋目前檔案。請先另存要保留的新內容，再核對檔名和時間。能預覽的檔案請先預覽，確認無誤後點記錄右側的回復按鈕。檢視或回復加密文件時，原筆記本必須存在且已解鎖。如果原筆記本已刪除，還需要主密碼，以及相符的筆記本金鑰備份和全域金鑰備份，詳見"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkTextContent": "主密碼和金鑰備份",
+					"TextMarkBlockRefID": "20260907120000-tw00031",
+					"TextMarkBlockRefSubtype": "s"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "。"
 				}
 			]
 		},
@@ -576,12 +1063,21 @@
 			"Type": "NodeParagraph",
 			"Properties": {
 				"id": "20220501134148-pwadtx4",
-				"updated": "20220501134148"
+				"updated": "20261016111431"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "如果有非常多的文件需要回滾，建議手動在文件系統上複製。歷史文件夾的內部結構和 data 內部結構一致，比如："
+					"Data": "建議直接在思源裡回復。要手動復原多個檔案，先對照下面的例子，找出歷史檔案在 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "data"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 下對應的位置。不要把加密筆記本的檔案複製到一般筆記本裡。"
 				}
 			]
 		},
@@ -591,7 +1087,7 @@
 			"ListData": {},
 			"Properties": {
 				"id": "20220501134148-412jfs8",
-				"updated": "20220501134148"
+				"updated": "20220831210544"
 			},
 			"Children": [
 				{
@@ -619,40 +1115,18 @@
 									"Data": "筆記本刪除："
 								},
 								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "2022-05-01-091021-delete/20210808180117-czj9bvb/"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "2022-05-01-091021-delete/20210808180117-czj9bvb/"
 								},
 								{
 									"Type": "NodeText",
 									"Data": "，即 "
 								},
 								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "歷史生成日期-{操作}/{筆記本 ID}/"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "歷史生成日期-{操作}/{筆記本 ID}/"
 								}
 							]
 						}
@@ -680,43 +1154,21 @@
 							"Children": [
 								{
 									"Type": "NodeText",
-									"Data": "文檔刪除："
+									"Data": "文件刪除："
 								},
 								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "2022-05-01-091209-delete/20210808180117-czj9bvb/20200812220555-lj3enxa.sy"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "2022-05-01-091209-delete/20210808180117-czj9bvb/20200812220555-lj3enxa.sy"
 								},
 								{
 									"Type": "NodeText",
 									"Data": "，即 "
 								},
 								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "歷史生成日期-{操作}/{筆記本 ID}/{文檔路徑}"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "歷史生成日期-{操作}/{筆記本 ID}/{文檔路徑}"
 								}
 							]
 						}
@@ -731,7 +1183,7 @@
 					},
 					"Properties": {
 						"id": "20220501134148-kkctqa9",
-						"updated": "20220501134148"
+						"updated": "20220831210544"
 					},
 					"Children": [
 						{
@@ -739,48 +1191,26 @@
 							"Type": "NodeParagraph",
 							"Properties": {
 								"id": "20220501134148-ryie7sn",
-								"updated": "20220501134148"
+								"updated": "20220831210544"
 							},
 							"Children": [
 								{
 									"Type": "NodeText",
-									"Data": "資源文件刪除："
+									"Data": "資源檔案清理："
 								},
 								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "2022-05-01-095621-delete/assets/image-20220501091157-qccp87e.png"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "2022-05-01-095621-clean/assets/image-20220501091157-qccp87e.png"
 								},
 								{
 									"Type": "NodeText",
 									"Data": "，即 "
 								},
 								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "歷史生成日期-{操作}/assets/{資源文件名}"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "歷史生成日期-{操作}/assets/{資源文件名}"
 								}
 							]
 						}
@@ -798,7 +1228,7 @@
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "手動回滾操作步驟："
+					"Data": "手動回復會覆蓋目前位置的檔案。請按以下順序操作。"
 				}
 			]
 		},
@@ -810,7 +1240,7 @@
 			},
 			"Properties": {
 				"id": "20220501134148-72i6ahu",
-				"updated": "20220501134148"
+				"updated": "20261016111431"
 			},
 			"Children": [
 				{
@@ -824,7 +1254,7 @@
 					},
 					"Properties": {
 						"id": "20220501134148-x9vfl7n",
-						"updated": "20220501134148"
+						"updated": "20261016111431"
 					},
 					"Children": [
 						{
@@ -832,12 +1262,32 @@
 							"Type": "NodeParagraph",
 							"Properties": {
 								"id": "20220501134148-lkuf38f",
-								"updated": "20220501134148"
+								"updated": "20261016111431"
 							},
 							"Children": [
 								{
 									"Type": "NodeText",
-									"Data": "退出思源，然後全量複製備份一下整個工作空間，避免後續誤操作導致數據丟失"
+									"Data": "如果開啟了按需下載，先在"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "block-ref",
+									"TextMarkTextContent": "資源檔案下載",
+									"TextMarkBlockRefID": "20260905184908-43b5is5",
+									"TextMarkBlockRefSubtype": "s"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "中選擇 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "全部下載"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "，等待下載完成。正常結束思源，備份整個工作空間，包括設定、歷史、資料倉庫和加密筆記本的金鑰備份"
 								}
 							]
 						}
@@ -854,7 +1304,7 @@
 					},
 					"Properties": {
 						"id": "20220501134148-c7pkprg",
-						"updated": "20220501134148"
+						"updated": "20261016111431"
 					},
 					"Children": [
 						{
@@ -862,52 +1312,39 @@
 							"Type": "NodeParagraph",
 							"Properties": {
 								"id": "20220501134148-uuoffm8",
-								"updated": "20220501134148"
+								"updated": "20261016111431"
 							},
 							"Children": [
 								{
 									"Type": "NodeText",
-									"Data": "進入 "
+									"Data": "開啟 "
 								},
 								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "工作空間/history/"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "工作空間/history/"
 								},
 								{
 									"Type": "NodeText",
-									"Data": " 文件夾，將 "
+									"Data": "，從 "
 								},
 								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "歷史生成日期-{操作}"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "歷史生成日期-{操作}"
 								},
 								{
 									"Type": "NodeText",
-									"Data": " 文件夾下的數據直接複製到 data 文件夾進行覆蓋"
+									"Data": " 中只複製需要復原的檔案，放回 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "data"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " 下的原位置。保留原筆記本 ID、檔名和目錄結構。加密筆記本還需保留相符的金鑰"
 								}
 							]
 						}
@@ -924,7 +1361,7 @@
 					},
 					"Properties": {
 						"id": "20220501134148-tl7cuni",
-						"updated": "20220501134148"
+						"updated": "20261016111431"
 					},
 					"Children": [
 						{
@@ -932,16 +1369,1574 @@
 							"Type": "NodeParagraph",
 							"Properties": {
 								"id": "20220501134148-nq2ogsm",
-								"updated": "20220501134148"
+								"updated": "20261016111431"
 							},
 							"Children": [
 								{
 									"Type": "NodeText",
-									"Data": "重現啟動思源"
+									"Data": "啟動思源，解鎖復原的加密筆記本，手動重建索引並檢查復原後的文件和資源檔案"
 								}
 							]
 						}
 					]
+				}
+			]
+		},
+		{
+			"ID": "20220615120134-r88wlzt",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20220615120134-r88wlzt",
+				"updated": "20261016112108"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "清理文件歷史"
+				}
+			]
+		},
+		{
+			"ID": "20220615120134-9i9j08p",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20220615120134-9i9j08p",
+				"updated": "20261016112108"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "文件歷史預設保留 30 天，可在 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "設定"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "文件"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "檔案管理"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "歷史保留天數"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 中調整，超過期限的文件歷史會被自動刪除。"
+				}
+			]
+		},
+		{
+			"ID": "20220615120134-aiy219j",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20220615120134-aiy219j",
+				"updated": "20261016112108"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "如需刪除全部文件歷史，可在 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "設定"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "文件"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "檔案管理"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "刪除所有歷史"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 處點擊 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "清理"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "。也可先退出思源，再手動刪除 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "工作空間/history/"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 資料夾，隨後在 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "文件歷史"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 中重建歷史索引。不要刪除仍用於加密筆記本復原的歷史。"
+				}
+			]
+		},
+		{
+			"ID": "20220615120134-cdqs2gt",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20220615120134-cdqs2gt",
+				"updated": "20261211132203"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "資料快照"
+				}
+			]
+		},
+		{
+			"ID": "20220615120134-y8wnvbq",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20220615120134-y8wnvbq",
+				"updated": "20261211132203"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "初始化金鑰"
+				}
+			]
+		},
+		{
+			"ID": "20220615120134-8tlqarl",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20220615120134-8tlqarl",
+				"updated": "20261016111431"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "第一次使用資料快照前，需要在 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "設定"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "帳號與同步"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 中初始化 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "資料倉庫金鑰"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "。請妥善保存該倉庫金鑰；它與加密筆記本的主密碼、金鑰備份相互獨立。"
+				}
+			]
+		},
+		{
+			"ID": "20220722002508-sd5vbbt",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20220722002508-sd5vbbt",
+				"updated": "20220722002508"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "初始化金鑰有三種方式："
+				}
+			]
+		},
+		{
+			"ID": "20220722002508-jixu469",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20220722002508-jixu469",
+				"updated": "20220722002508"
+			},
+			"Children": [
+				{
+					"ID": "20220722002508-bxfg13s",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20220722002508-bxfg13s",
+						"updated": "20220722002508"
+					},
+					"Children": [
+						{
+							"ID": "20220722002508-q7wnooz",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20220722002508-q7wnooz",
+								"updated": "20220722002508"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "其他裝置上已有金鑰時，複製金鑰字串，在這裡選擇 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "匯入金鑰"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " 並貼上"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20220722002508-rfta23n",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20220722002508-rfta23n",
+						"updated": "20220722002508"
+					},
+					"Children": [
+						{
+							"ID": "20220722002508-jlajl9s",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20220722002508-jlajl9s",
+								"updated": "20220722002508"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "第一次使用時，可在一台裝置上選擇 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "自動生成金鑰"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "，其他裝置選擇 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "匯入金鑰"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20220722002508-p6exuz0",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20220722002508-p6exuz0",
+						"updated": "20220722002508"
+					},
+					"Children": [
+						{
+							"ID": "20220722002508-8pmkbbh",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20220722002508-8pmkbbh",
+								"updated": "20220722002508"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "選擇 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "通過密碼生成金鑰"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " 時，所有裝置都要輸入相同的密碼短語"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20220722002508-6e1thfk",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20220722002508-6e1thfk",
+				"updated": "20261211132203"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "要在多台裝置上同步或開啟同一份快照，請在每台裝置使用相同的資料倉庫金鑰。"
+				}
+			]
+		},
+		{
+			"ID": "20220615120134-165fbc0",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20220615120134-165fbc0",
+				"updated": "20261024203645"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "建立資料快照"
+				}
+			]
+		},
+		{
+			"ID": "20220615120134-rfk9khd",
+			"Type": "NodeList",
+			"ListData": {
+				"Typ": 1
+			},
+			"Properties": {
+				"id": "20220615120134-rfk9khd",
+				"updated": "20250115153525"
+			},
+			"Children": [
+				{
+					"ID": "20220615120134-1uthigi",
+					"Type": "NodeListItem",
+					"ListData": {
+						"Typ": 1,
+						"Delimiter": 46,
+						"Marker": "MS4=",
+						"Num": 1
+					},
+					"Properties": {
+						"id": "20220615120134-1uthigi",
+						"updated": "20250115153525"
+					},
+					"Children": [
+						{
+							"ID": "20220615120134-7n3iucn",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20220615120134-7n3iucn",
+								"updated": "20250115153525"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "從工具列開啟 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "資料歷史"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "，或按 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "Alt"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "+"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "H"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20220615120134-i7x9gbw",
+					"Type": "NodeListItem",
+					"ListData": {
+						"Typ": 1,
+						"Delimiter": 46,
+						"Marker": "Mi4=",
+						"Num": 2
+					},
+					"Properties": {
+						"id": "20220615120134-i7x9gbw",
+						"updated": "20220615120134"
+					},
+					"Children": [
+						{
+							"ID": "20220615120134-37n9cui",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20220615120134-37n9cui",
+								"updated": "20220615120134"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "切換到 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "資料快照"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20220615120134-ivxnjm5",
+					"Type": "NodeListItem",
+					"ListData": {
+						"Typ": 1,
+						"Delimiter": 46,
+						"Marker": "My4=",
+						"Num": 3
+					},
+					"Properties": {
+						"id": "20220615120134-ivxnjm5",
+						"updated": "20220615120216"
+					},
+					"Children": [
+						{
+							"ID": "20220615120134-qakb9rm",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20220615120134-qakb9rm",
+								"updated": "20220615120216"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "點擊 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "建立快照"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "，填寫 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "備註"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " 並確認"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20220615120134-iv1q02i",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20220615120134-iv1q02i",
+				"updated": "20261016111431"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "寫備註方便日後查詢，但不能防止快照被清理。要長期保留某個快照，請給它新增標記，並另做一份獨立備份。"
+				}
+			]
+		},
+		{
+			"ID": "20261024203645-v4jqas9",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261024203645-v4jqas9",
+				"updated": "20261024203645"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "如果用外部程式改過檔案，但大小和修改時間都沒變，可以在 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "資料歷史"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "資料快照"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "完整校驗"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 中填寫備註並確認。思源會逐一讀取快照範圍內的本機檔案，發現變化就建立快照。尚未下載的資源會沿用原版本。工作空間較大時，校驗可能需要一些時間。"
+				}
+			]
+		},
+		{
+			"ID": "20220615120134-kbof9pl",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20220615120134-kbof9pl",
+				"updated": "20260927191121"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "瀏覽資料快照"
+				}
+			]
+		},
+		{
+			"ID": "20220615120134-9c01krz",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20220615120134-9c01krz",
+				"updated": "20260914101605"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "在 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "資料歷史"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "資料快照"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 中可查看本機和雲端快照。要找手動標記過的版本，選擇 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "標記快照"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "。"
+				}
+			]
+		},
+		{
+			"ID": "20260914101605-nsequjs",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260914101605-nsequjs",
+				"updated": "20260914101605"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "預覽顯示的是建立快照時的文件標題和正文。退出批次管理後，可選兩個本機快照進行比較。"
+				}
+			]
+		},
+		{
+			"ID": "20260927191121-zbh8b1u",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260927191121-zbh8b1u",
+				"updated": "20260927191121"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "本機快照可按檔名或快照 ID 搜尋。輸入 ID 開頭的 7 到 40 位十六進位字元時，先比對 ID，找不到再按檔名搜尋。"
+				}
+			]
+		},
+		{
+			"ID": "20260914101605-jp3prni",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20260914101605-jp3prni",
+				"updated": "20260914102430"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "批次管理標記快照"
+				}
+			]
+		},
+		{
+			"ID": "20260914101605-mlq0e5q",
+			"Type": "NodeList",
+			"ListData": {
+				"Typ": 1
+			},
+			"Properties": {
+				"id": "20260914101605-mlq0e5q",
+				"updated": "20260914101605"
+			},
+			"Children": [
+				{
+					"ID": "20260914101605-jgxfy03",
+					"Type": "NodeListItem",
+					"ListData": {
+						"Typ": 1,
+						"Delimiter": 46,
+						"Marker": "MS4=",
+						"Num": 1
+					},
+					"Properties": {
+						"id": "20260914101605-jgxfy03",
+						"updated": "20260914101605"
+					},
+					"Children": [
+						{
+							"ID": "20260914101605-tzdifbu",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260914101605-tzdifbu",
+								"updated": "20260914101605"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "切換到 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "標記快照"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "，點擊 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "批次管理"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " 顯示覈取方塊"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20260914101605-9xozcmm",
+					"Type": "NodeListItem",
+					"ListData": {
+						"Typ": 1,
+						"Delimiter": 46,
+						"Marker": "Mi4=",
+						"Num": 2
+					},
+					"Properties": {
+						"id": "20260914101605-9xozcmm",
+						"updated": "20260914101605"
+					},
+					"Children": [
+						{
+							"ID": "20260914101605-6o35kdg",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260914101605-6o35kdg",
+								"updated": "20260914101605"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "分別勾選本機和雲端的標記。"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "全選"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " 只選取所在欄目前列出的標記"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20260914101605-pwxyajk",
+					"Type": "NodeListItem",
+					"ListData": {
+						"Typ": 1,
+						"Delimiter": 46,
+						"Marker": "My4=",
+						"Num": 3
+					},
+					"Properties": {
+						"id": "20260914101605-pwxyajk",
+						"updated": "20260914101605"
+					},
+					"Children": [
+						{
+							"ID": "20260914101605-u2xkplj",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260914101605-u2xkplj",
+								"updated": "20260914101605"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "點 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "刪除所選標記"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "，核對兩端的名稱和數量後確認。未勾選的同名標記會保留"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20260914101605-4tqcsko",
+					"Type": "NodeListItem",
+					"ListData": {
+						"Typ": 1,
+						"Delimiter": 46,
+						"Marker": "NC4=",
+						"Num": 4
+					},
+					"Properties": {
+						"id": "20260914101605-4tqcsko",
+						"updated": "20260914101605"
+					},
+					"Children": [
+						{
+							"ID": "20260914101605-dsqnv0d",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260914101605-dsqnv0d",
+								"updated": "20260914101605"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "未能確認刪除的標記會保持選取，可再點 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "刪除所選標記"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " 重試。點 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "取消選取"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " 清空選擇，點 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "完成管理"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " 離開批次管理"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20260914101605-sibwgix",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260914101605-sibwgix",
+				"updated": "20260914102430"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "刪除標記不會立即刪除快照資料，也不會自動清理資料倉庫。如需釋放空間，可另行清理本地資料倉庫；雲端手動清理僅適用於 S3、WebDAV 和本地檔案系統同步儲存。"
+				}
+			]
+		},
+		{
+			"ID": "20220615120134-7prrwzx",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20220615120134-7prrwzx",
+				"updated": "20261211131818"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "回復資料快照"
+				}
+			]
+		},
+		{
+			"ID": "20220615120134-s1wzrtu",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20220615120134-s1wzrtu",
+				"updated": "20261201172039"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "先另存要保留的新內容，再從本機快照清單開啟目標快照，核對時間和檔案內容。點 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "回復"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 並確認後，快照範圍內的目前資料會被覆蓋。不要直接把倉庫中的檔案複製到 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "data"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 目錄。"
+				}
+			]
+		},
+		{
+			"ID": "20261102161000-3461aef",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261102161000-3461aef",
+				"updated": "20261211131818"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "回復快照會暫停同步，並保留回復前的備份快照。完成後會顯示提示。若回復失敗後同步仍暫停，請先檢查文件與附件，再依提示恢復同步。"
+				}
+			]
+		},
+		{
+			"ID": "20220615120134-5vxnykd",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20220615120134-5vxnykd",
+				"updated": "20261016111710"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "清理資料快照"
+				}
+			]
+		},
+		{
+			"ID": "20261016111431-8gcdbb1",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261016111431-8gcdbb1",
+				"updated": "20261016111710"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "可以在 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "設定"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "帳號與同步"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "本機資料倉庫清理"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 調整本機快照的保留規則。預設保留最近 180 天的快照，過去的每一天最多保留 2 個。當天的快照以及有標記等引用的快照不會被自動清理。雲端備份另有規則。手動清理會刪除所有未被引用的快照，不受保留天數限制。"
+				}
+			]
+		},
+		{
+			"ID": "20230422102151-dz30xx1",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20230422102151-dz30xx1",
+				"updated": "20261016111431"
+			},
+			"Children": [
+				{
+					"ID": "20230422102151-cvrozwk",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20230422102151-cvrozwk",
+						"updated": "20261011203418"
+					},
+					"Children": [
+						{
+							"ID": "20230422102151-21jkic1",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230422102151-21jkic1",
+								"updated": "20261011203418"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "要手動清理，在 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "資料歷史"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "資料快照"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " 的本機欄點選 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "本機資料倉庫清理"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "，也可開啟 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "設定"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "帳號與同步"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "本機資料倉庫清理"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "。確認後，所有未被引用的快照和相關資料都會刪除。思源會保留以下有引用的快照"
+								}
+							]
+						},
+						{
+							"ID": "20230422102151-coegnkg",
+							"Type": "NodeList",
+							"ListData": {},
+							"Properties": {
+								"id": "20230422102151-coegnkg",
+								"updated": "20230422102151"
+							},
+							"Children": [
+								{
+									"ID": "20230422102151-tp5gphi",
+									"Type": "NodeListItem",
+									"ListData": {
+										"BulletChar": 42,
+										"Marker": "Kg=="
+									},
+									"Properties": {
+										"id": "20230422102151-tp5gphi",
+										"updated": "20230422102151"
+									},
+									"Children": [
+										{
+											"ID": "20230422102151-patjhoy",
+											"Type": "NodeParagraph",
+											"Properties": {
+												"id": "20230422102151-patjhoy",
+												"updated": "20230422102151"
+											},
+											"Children": [
+												{
+													"Type": "NodeText",
+													"Data": "latest 指向最新一個快照"
+												}
+											]
+										}
+									]
+								},
+								{
+									"ID": "20230422102151-juzvfzd",
+									"Type": "NodeListItem",
+									"ListData": {
+										"BulletChar": 42,
+										"Marker": "Kg=="
+									},
+									"Properties": {
+										"id": "20230422102151-juzvfzd",
+										"updated": "20230422102151"
+									},
+									"Children": [
+										{
+											"ID": "20230422102151-s1d7n8h",
+											"Type": "NodeParagraph",
+											"Properties": {
+												"id": "20230422102151-s1d7n8h",
+												"updated": "20230422102151"
+											},
+											"Children": [
+												{
+													"Type": "NodeText",
+													"Data": "tags/* 指向手動標記的快照"
+												}
+											]
+										}
+									]
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20260914101605-bh2qord",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260914101605-bh2qord",
+						"updated": "20260914102430"
+					},
+					"Children": [
+						{
+							"ID": "20260914101605-7pwe4mh",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260914101605-7pwe4mh",
+								"updated": "20260914102430"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "使用 S3、WebDAV 或本機檔案系統同步時，雲端欄的 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "清理雲端儲存"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " 會刪除雲端未被引用的快照和相關資料。請先暫停其他裝置的同步，保持網路穩定。思源官方雲端沒有這個選項"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20230422102151-m9pt89m",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20230422102151-m9pt89m",
+						"updated": "20261016111431"
+					},
+					"Children": [
+						{
+							"ID": "20230422102151-9b7anw1",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230422102151-9b7anw1",
+								"updated": "20261016111431"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "重設前，先在"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "block-ref",
+									"TextMarkTextContent": "資源檔案下載",
+									"TextMarkBlockRefID": "20260905184908-43b5is5",
+									"TextMarkBlockRefSubtype": "s"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "中選擇 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "全部下載"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "，等下載完成，儲存倉庫金鑰並備份整個工作空間。請用 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "設定"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "帳號與同步"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "重置資料倉庫"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " 重設，思源會檢查資源是否已全部下載。不要直接刪除 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "工作空間/repo/"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "，這樣會跳過檢查並遺失所有本機快照，包括已標記的快照"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20211226121454-8ay5lbb",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20211226121454-8ay5lbb",
+				"updated": "20260809232000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "忽略文件"
+				}
+			]
+		},
+		{
+			"ID": "20211226121454-03u8yy2",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20211226121454-03u8yy2",
+				"updated": "20260809160000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "本機快照會跳過 data 下的目錄連結，包括 Windows 目錄聯接。同步不會修改連結指向的檔案，其他裝置仍能存取此前同步的檔案。要排除其他檔案或資料夾，請編輯或新增 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "工作空間/data/.siyuan/syncignore"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "，每行寫一條相對於 data 目錄的路徑。路徑支援萬用字元。"
+				}
+			]
+		},
+		{
+			"ID": "20260809160000-e44dcb6",
+			"Type": "NodeCodeBlock",
+			"IsFencedCodeBlock": true,
+			"Properties": {
+				"id": "20260809160000-e44dcb6",
+				"updated": "20260809232000"
+			},
+			"Children": [
+				{
+					"Type": "NodeCodeBlockFenceOpenMarker",
+					"Data": "```",
+					"CodeBlockFenceLen": 3
+				},
+				{
+					"Type": "NodeCodeBlockFenceInfoMarker"
+				},
+				{
+					"Type": "NodeCodeBlockCode",
+					"Data": "20210808180117-6v0mkxr/**/*\nassets/*.pdf"
+				},
+				{
+					"Type": "NodeCodeBlockFenceCloseMarker",
+					"Data": "```",
+					"CodeBlockFenceLen": 3
+				}
+			]
+		},
+		{
+			"ID": "20211226121454-yx47k6p",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20211226121454-yx47k6p",
+				"updated": "20211226010158"
+			},
+			"Children": [
+				{
+					"ID": "20211226121454-ptlrqog",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20211226121454-ptlrqog"
+					},
+					"Children": [
+						{
+							"ID": "20211226121454-fhzab8c",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20211226121454-fhzab8c"
+							},
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "20210808180117-6v0mkxr/**/*"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " 會忽略 data/20210808180117-6v0mkxr 筆記本"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20211226121454-73oeoyd",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20211226121454-73oeoyd"
+					},
+					"Children": [
+						{
+							"ID": "20211226121454-x4g40uq",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20211226121454-x4g40uq"
+							},
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "assets/*.pdf"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "：忽略 data/assets/ 下的 PDF 文件"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20220807180409-9dx2tzy",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20220807180409-9dx2tzy",
+				"updated": "20220807180409"
+			},
+			"Children": [
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "tag",
+					"TextMarkTextContent": "注意"
+				}
+			]
+		},
+		{
+			"ID": "20220807180409-c8hxypa",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20220807180409-c8hxypa",
+				"updated": "20220807180409"
+			},
+			"Children": [
+				{
+					"ID": "20220807180409-15xx03b",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20220807180409-15xx03b",
+						"updated": "20220807180409"
+					},
+					"Children": [
+						{
+							"ID": "20220807180409-b973rr1",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20220807180409-b973rr1",
+								"updated": "20220807180409"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "快照會跳過符號連結和隱藏檔案"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20261110190000-d3c48e6",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261110190000-d3c48e6",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "外掛快照"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20261110190000-7ab2dfd",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261110190000-7ab2dfd",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "開啟 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "資料歷史"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "資料快照"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "外掛快照"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "，依顯示名稱或套件名稱尋找外掛。已解除安裝的外掛需要輸入完整套件名稱。選取快照後，分別查看外掛程式和資料，在面板中預覽要還原的檔案。"
+				}
+			]
+		},
+		{
+			"ID": "20261201155052-nb8zg8r",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261201155052-nb8zg8r",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "請先關閉其他用戶端。恢復時，思源會停用外掛並備份目前狀態，再替換外掛程式和標準資料目錄。這兩個目錄中未包含在快照裡的檔案會被刪除。其他目錄和共享設定保持不變。核對結果後，請手動啟用外掛。"
 				}
 			]
 		}

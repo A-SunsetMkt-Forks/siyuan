@@ -1,0 +1,990 @@
+{
+	"ID": "20261101145217-411811d",
+	"Spec": "2",
+	"Type": "NodeDocument",
+	"Properties": {
+		"id": "20261101145217-411811d",
+		"title": "獨立 Markdown 編輯器",
+		"type": "doc",
+		"updated": "20261211132203"
+	},
+	"Children": [
+		{
+			"ID": "20261101145217-7be9a0a",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20261101145217-7be9a0a",
+				"updated": "20261128140431"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "開啟與編輯"
+				}
+			]
+		},
+		{
+			"ID": "20261101145217-a964949",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261101145217-a964949",
+				"updated": "20261103211019"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "桌面版用 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "--markdown"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 參數啟動思源，即可單獨編輯 Markdown 檔案，無需開啟工作空間。要從檔案裡的區塊連結跳轉到思源筆記，請先開啟目標區塊所在的工作空間。"
+				}
+			]
+		},
+		{
+			"ID": "20261101153939-da9759e",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261101153939-da9759e",
+				"updated": "20261101153939"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "在 Android、iOS 或 HarmonyOS 的檔案管理員裡開啟 Markdown 檔案時，如果「開啟方式」裡有思源，就能用它直接編輯。有些應用程式只臨時授權，重新啟動後可能需要重新選擇檔案。"
+				}
+			]
+		},
+		{
+			"ID": "20261102172700-b0ka4sf",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261102172700-b0ka4sf",
+				"updated": "20261102172700"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "在本機工作空間裡，開啟 Markdown 資源連結的選單，選擇 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "打開"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "使用內建 Markdown 編輯器開啟"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "，就能直接修改原檔案。遠端工作空間、加密筆記本裡的資源和外部檔案連結沒有這個選項。"
+				}
+			]
+		},
+		{
+			"ID": "20261101145217-659797b",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261101145217-659797b",
+				"updated": "20261101145217"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "獨立編輯器直接讀寫 UTF-8 編碼的 .md 和 .markdown 檔案。檔案不會匯入筆記本，也不會轉成 .sy 文件，因此無法在工作空間裡搜尋、引用或同步。"
+				}
+			]
+		},
+		{
+			"ID": "20261101145217-1ce9e3f",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261101145217-1ce9e3f",
+				"updated": "20261125133044"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Windows 的「開啟方式」中可選擇思源，安裝時不會更改預設應用程式。桌面版可用 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "--markdown=\"檔案路徑.md\""
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 直接開啟檔案，也可把檔案拖入編輯器。"
+				}
+			]
+		},
+		{
+			"ID": "20261128140431-bki645d",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128140431-bki645d",
+				"updated": "20261128140431"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "在 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "更多"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "編輯模式"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 中選擇即時渲染、所見即所得或分割視窗預覽，在 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "更多"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "外觀"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 中調整顯示效果。切換模式不會儲存檔案，編輯內容時可能會重新排版 Markdown。"
+				}
+			]
+		},
+		{
+			"ID": "20261113111930-4ea3be3",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20261113111930-4ea3be3",
+				"updated": "20261113111930"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "尋找與取代"
+				}
+			]
+		},
+		{
+			"ID": "20261113111930-865b128",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261113111930-865b128",
+				"updated": "20261113111930"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "透過 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "更多"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "搜尋"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 開啟尋找面板，也可以按 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Ctrl+F"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "，macOS 使用 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Cmd+F"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "。"
+				}
+			]
+		},
+		{
+			"ID": "20261113111930-1ccb944",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261113111930-1ccb944",
+				"updated": "20261113111930"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "即時渲染和所見即所得模式只搜尋正文和程式碼區塊，比對範圍限於同一段落或儲存格。要尋找 Markdown 標記或連結位址，請切換到原始碼模式。"
+				}
+			]
+		},
+		{
+			"ID": "20261113111930-e9df6b9",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261113111930-e9df6b9",
+				"updated": "20261113111930"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "取代結果會自動儲存。「全部取代」可一次復原。"
+				}
+			]
+		},
+		{
+			"ID": "20261101171827-62b5f30",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20261101171827-62b5f30",
+				"updated": "20261128171300"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "瀏覽 Markdown 檔案"
+				}
+			]
+		},
+		{
+			"ID": "20261101171827-e5be116",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261101171827-e5be116",
+				"updated": "20261128171300"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "開啟 Markdown 檔案時，預設以它所在的目錄作為檔案樹根目錄。"
+				}
+			]
+		},
+		{
+			"ID": "20261101171827-1940643",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261101171827-1940643",
+				"updated": "20261105091714"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "預設按 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Alt+1"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "（macOS 為 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Control+1"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "）切換檔案樹。從工作空間開啟時沿用該工作空間的快速鍵。手機上若只授權了單一檔案，需另行授權資料夾才能瀏覽目錄。圖片預覽需單獨授權。"
+				}
+			]
+		},
+		{
+			"ID": "20261101171827-261349c",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261101171827-261349c",
+				"updated": "20261120092311"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "用 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "更多"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "開啟資料夾"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 切換檔案樹的根目錄，目前文件保持開啟。桌面版可透過 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "docs/next.md"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 這樣的相對連結開啟其他 Markdown 檔案。路徑從目前檔案所在的資料夾算起，目標必須在根目錄內。"
+				}
+			]
+		},
+		{
+			"ID": "20261101171827-ff0bfd2",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261101171827-ff0bfd2",
+				"updated": "20261101171827"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "重新命名、移動或刪除檔案，請使用系統檔案管理員。"
+				}
+			]
+		},
+		{
+			"ID": "20261101145217-6f04100",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20261101145217-6f04100",
+				"updated": "20261103224054"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "儲存與處理衝突"
+				}
+			]
+		},
+		{
+			"ID": "20261101145217-fee4d83",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261101145217-fee4d83",
+				"updated": "20261103224054"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "停止輸入後，編輯器會自動儲存可寫檔案。新文件需先用 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "更多"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "保存"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 選定儲存位置。"
+				}
+			]
+		},
+		{
+			"ID": "20261101153939-439a564",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261101153939-439a564",
+				"updated": "20261101174206"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "在手機上切換到其他應用程式前，建議先儲存重要修改。系統若強制結束思源，只能還原已寫入裝置的內容。雲端硬碟檔案由雲端硬碟服務同步。"
+				}
+			]
+		},
+		{
+			"ID": "20261101145217-5e12273",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261101145217-5e12273",
+				"updated": "20261101145217"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "其他應用程式也修改了檔案時，編輯器會暫停自動儲存。請先核對兩個版本，再決定重新載入、覆蓋或另存新檔。檔案被刪除或失去寫入權限時，也可以另存新檔。"
+				}
+			]
+		},
+		{
+			"ID": "20261101145217-2f159fb",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261101145217-2f159fb",
+				"updated": "20261101145217"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "另存到其他資料夾時，相對連結不會改寫，圖片等資源也不會隨檔案複製。請一併移動資源或調整連結。其他視窗正在編輯的檔案不能覆蓋。"
+				}
+			]
+		},
+		{
+			"ID": "20261101145217-a262f76",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261101145217-a262f76",
+				"updated": "20261101175356"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "儲存時會保留原有的 UTF-8 BOM 和選定的換行方式。如果檔案混用了幾種換行符，第一次修改時可能會統一。僅檢視檔案或切換編輯模式不會改寫原檔案。"
+				}
+			]
+		},
+		{
+			"ID": "20261101145217-4e9344c",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20261101145217-4e9344c",
+				"updated": "20261211132203"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "圖片與預覽"
+				}
+			]
+		},
+		{
+			"ID": "20261101145217-257c32d",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261101145217-257c32d",
+				"updated": "20261101145217"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "先儲存文件，再用 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "更多"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "插入圖片"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 選擇圖片和副本的儲存位置。副本須與文件在同一磁碟機下，不能覆蓋已有檔案。Android 上可能還需授權存取文件所在的資料夾。"
+				}
+			]
+		},
+		{
+			"ID": "20261101145217-ae29f9b",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261101145217-ae29f9b",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "本機圖片沒有顯示時，開啟 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "更多"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "授權資源目錄"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "。桌面端會列出圖片所在的資料夾，只勾選這次允許預覽的目錄。授權僅對這次編輯有效，先前略過的目錄也可在這裡重新選取。"
+				}
+			]
+		},
+		{
+			"ID": "20261201155052-s8838ts",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261201155052-s8838ts",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "在 Android 上，選取直接包含 Markdown 檔案的資料夾。編輯器可預覽該資料夾與子資料夾中支援的圖片。透過 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": ".."
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 指向上層資料夾的圖片無法預覽。"
+				}
+			]
+		},
+		{
+			"ID": "20261101145217-1550bce",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261101145217-1550bce",
+				"updated": "20261211132203"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "一般圖片使用 HTTP 或 HTTPS 連結時，編輯器可以直接顯示。Mermaid 和 Graphviz 圖表也可離線預覽，無法繪製時會顯示原始碼。點按一般網頁或電子郵件連結後，交由系統開啟。編輯器會封鎖指令碼、遠端圖表服務、影音及內嵌網頁。"
+				}
+			]
+		},
+		{
+			"ID": "20261101145217-40822f6",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20261101145217-40822f6",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "本機復原與隱私"
+				}
+			]
+		},
+		{
+			"ID": "20261101145217-59f49cb",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261101145217-59f49cb",
+				"updated": "20261101162448"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "關閉文件時若無法儲存，可保留草稿。下次從 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "更多"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "復原草稿"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 找回內容，還原草稿不會覆蓋原檔案。"
+				}
+			]
+		},
+		{
+			"ID": "20261101145217-98162d9",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261101145217-98162d9",
+				"updated": "20261103213209"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "草稿以明文儲存在本機的工作空間之外，不受加密筆記本保護，也不參與思源同步。桌面版備份可能包含草稿，行動版會將草稿排除在系統備份之外。原檔案的備份和同步由檔案提供方管理。"
+				}
+			]
+		},
+		{
+			"ID": "20261101145217-27cf85a",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261101145217-27cf85a",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "獨立編輯器可開啟及儲存不超過 8 MiB 的 UTF-8 檔案。超過 256 KiB 時，目前檔案會切換為原始碼模式並關閉預覽；縮小到此範圍後，可重新使用富文字模式。"
+				}
+			]
+		},
+		{
+			"ID": "20261201155052-gwh9i0u",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261201155052-gwh9i0u",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "復原草稿另有上限：每篇 16 MiB，合計 256 MiB，最多 1024 筆。草稿太大時，可先複製內容，或縮減至 8 MiB 以內再存回檔案。達到草稿上限時會收到提示，尚未復原的草稿會保留，也不會自動過期。"
+				}
+			]
+		},
+		{
+			"ID": "20261101154840-d0580b4",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261101154840-d0580b4",
+				"updated": "20261101154840"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "即使檔案不大，密集的表格或程式碼也可能讓預覽、切換模式和儲存變慢。"
+				}
+			]
+		},
+		{
+			"ID": "20261110151447-u3fuimz",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261110151447-u3fuimz",
+				"updated": "20261110151447"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "macOS 快速預覽"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20261110151447-uxy1k8v",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261110151447-uxy1k8v",
+				"updated": "20261110151447"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "在 Finder 中選取 Markdown 檔案，按空白鍵即可預覽。若安裝了多個快速預覽延伸功能，macOS 可能會選用其他延伸功能。"
+				}
+			]
+		},
+		{
+			"ID": "20261110151447-rd2rcks",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261110151447-rd2rcks",
+				"updated": "20261110151447"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "快速預覽支援 UTF-8 和帶 BOM 的 UTF-16，正文上限為 256 KiB。它只顯示有權存取的本機圖片，不載入遠端圖片，也不開啟外部連結。複雜的程式碼或公式可能顯示為純文字。"
+				}
+			]
+		},
+		{
+			"ID": "20261111120000-qlftw01",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261111120000-qlftw01",
+				"updated": "20261111120000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "快速預覽沿用獨立編輯器的字型。更換工作空間字型後，請開啟思源和獨立編輯器以更新預覽字型。"
+				}
+			]
+		},
+		{
+			"ID": "20261128140431-3wxdlvj",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128140431-3wxdlvj",
+				"updated": "20261128140431"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "外觀與字型參考"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20261128141055-9arqcxz",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128141055-9arqcxz",
+				"updated": "20261128141055"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "選擇設定來源"
+				}
+			],
+			"HeadingLevel": 3
+		},
+		{
+			"ID": "20261101145217-9c38084",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261101145217-9c38084",
+				"updated": "20261128141055"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "外觀模式、字級和字型預設使用獨立設定。若 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "更多"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "外觀"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 中有來源選項，也可以讓其中任意一項跟隨工作空間。"
+				}
+			]
+		},
+		{
+			"ID": "20261128141055-huo6uve",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128141055-huo6uve",
+				"updated": "20261128141055"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "來源或字型無法使用時"
+				}
+			],
+			"HeadingLevel": 3
+		},
+		{
+			"ID": "20261128141055-vwx97w1",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128141055-vwx97w1",
+				"updated": "20261128141055"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "如果無法存取選定的工作空間，編輯器會改用已儲存的獨立設定。恢復存取後，想繼續沿用工作空間的設定，需要重新選擇它。編輯器可以使用工作空間的自訂字型，但不會載入主題 CSS 或腳本。某種字型不可用時，會按順序嘗試清單中的下一種。"
+				}
+			]
+		},
+		{
+			"ID": "20261128141055-cl957gu",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128141055-cl957gu",
+				"updated": "20261128141055"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "字型與平台差異"
+				}
+			],
+			"HeadingLevel": 3
+		},
+		{
+			"ID": "20261128141055-n80c9ob",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128141055-n80c9ob",
+				"updated": "20261128141055"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "可分別為介面、編輯器和等寬文字設定字型的優先順序。手機上可用的字型和字重取決於系統和 WebView。"
+				}
+			]
+		},
+		{
+			"ID": "20261128091613-qv6bi30",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20261128091613-qv6bi30",
+				"updated": "20261128091613"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "編輯與導覽參考"
+				}
+			]
+		},
+		{
+			"ID": "20261101154840-d20d136",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261101154840-d20d136",
+				"updated": "20261128171615"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "檔案操作和顯示設定都在 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "更多"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 選單中。"
+				}
+			]
+		},
+		{
+			"ID": "20261106121753-d27f3f2",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261106121753-d27f3f2",
+				"updated": "20261128171615"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "輸入法一次確認的文字可以一次復原。"
+				}
+			]
+		},
+		{
+			"ID": "20261106132257-7ebfe57",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261106132257-7ebfe57",
+				"updated": "20261128171615"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "即時渲染和所見即所得模式中的程式碼區塊在編輯時也會顯示語法高亮。"
+				}
+			]
+		},
+		{
+			"ID": "20261105055849-8cb8671",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261105055849-8cb8671",
+				"updated": "20261128171615"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "大綱僅在即時渲染和所見即所得模式下可用。預設按 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Alt+2"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "（macOS 為 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Control+2"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "）切換大綱。"
+				}
+			]
+		}
+	]
+}

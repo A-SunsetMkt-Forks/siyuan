@@ -1,0 +1,339 @@
+{
+	"ID": "20260920123707-f5ggb0o",
+	"Spec": "2",
+	"Type": "NodeDocument",
+	"Properties": {
+		"id": "20260920123707-f5ggb0o",
+		"title": "決策模型",
+		"type": "doc",
+		"updated": "20261128151227"
+	},
+	"Children": [
+		{
+			"ID": "20260920122941-41jh42y",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20260920122941-41jh42y",
+				"updated": "20261023110951"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "概述"
+				}
+			]
+		},
+		{
+			"ID": "20260920122941-ihm3tk3",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260920122941-ihm3tk3",
+				"updated": "20261023110951"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "需要按同一標準給多篇筆記分類、篩選或評分時，可以讓智能體使用決策模型。例如，按研究問題篩選一批參考資料。可選服務有 TypeSafe System One（Jev）和 OpenAI Decisions API，無需設定嵌入模型或重排模型。"
+				}
+			]
+		},
+		{
+			"ID": "20260920123707-sgt2wba",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20260920123707-sgt2wba",
+				"updated": "20261128151248"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "內容與權限"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20260920122941-hyptw2z",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260920122941-hyptw2z",
+				"updated": "20261128151248"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "開啟功能不會傳送內容或產生費用。測試連線或使用決策工具時，思源才會向所選服務傳送請求，可能產生費用。是否需要確認取決於工具的權限設定。引用加密筆記本中的區塊時，需先解鎖並提供筆記本 ID。服務商能讀到你選取的原文。"
+				}
+			]
+		},
+		{
+			"ID": "20260920123707-z1tozow",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20260920123707-z1tozow",
+				"updated": "20261128151248"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "設定方式"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20260920122941-2h90hjs",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260920122941-2h90hjs",
+				"updated": "20261024161816"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "在 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "設定"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "人工智能"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "決策模型"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 中啟用決策模型，選擇提供商，填寫介面位址、API 金鑰、模型名稱和逾時時間。「儲存」只更新設定。「儲存並使用」還會讓新請求改用這家提供商。切換提供商會保留各自的設定和金鑰。"
+				}
+			]
+		},
+		{
+			"ID": "20261024164212-m99jfu0",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261024164212-m99jfu0",
+				"updated": "20261128151248"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "連線測試使用你剛填寫的設定和固定範例，不讀取筆記，也不會儲存設定或切換提供商。測試成功表示可以正常連線，評分是否可靠還需用實際資料核對。"
+				}
+			]
+		},
+		{
+			"ID": "20261128151227-vgvvcbg",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128151227-vgvvcbg",
+				"updated": "20261128151227"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "完成一次分類或評分"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20261128151227-pdect84",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128151227-pdect84",
+				"updated": "20261128151227"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "在智能體中引用一兩篇普通筆記，試著問「請用決策模型把這些筆記分成兩組，有明確下一步行動的放一組，其餘放另一組，分別說明理由。」對照原文檢查分類和理由。"
+				}
+			]
+		},
+		{
+			"ID": "20260920123707-nnwx8ao",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20260920123707-nnwx8ao",
+				"updated": "20261128151248"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "結果說明"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20260920122941-fl4ev86",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260920122941-fl4ev86",
+				"updated": "20261128151248"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "主模型負責理解問題、推理、選擇工具和組織回答。評分可能落在兩個等級之間，信心水準高也可能判斷有誤。切換提供商只影響新請求，已經開始的任務會繼續使用原來的設定。"
+				}
+			]
+		},
+		{
+			"ID": "20261024164212-kjtm6ip",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261024164212-kjtm6ip",
+				"updated": "20261128151227"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "思源會保留已完成的結果，單獨標出失敗和未處理的項目。出錯或拒答不會算作零分或否定答案，也不會自動重試或改用其他提供商。"
+				}
+			]
+		},
+		{
+			"ID": "20261128151227-8q4uujz",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128151227-8q4uujz",
+				"updated": "20261128151227"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "參考：服務設定、輸入上限與用量"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20261024161816-e7pugxf",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261024161816-e7pugxf",
+				"updated": "20261024161816"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "決策模型預設關閉。關閉後無法呼叫，已選的提供商和兩套設定、金鑰都會保留。TypeSafe 預設使用 https://api.typesafe.ai/v1/systemone 和 jev-latest，OpenAI 預設使用 https://api.openai.com/v1/decisions 和 gpt-6-luna。兩者預設逾時時間都是 30 秒。相容聊天介面的服務不一定支援 Decisions。"
+				}
+			]
+		},
+		{
+			"ID": "20261023110951-uz1wxrr",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261023110951-uz1wxrr",
+				"updated": "20261128151248"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "輸入與限制"
+				}
+			],
+			"HeadingLevel": 3
+		},
+		{
+			"ID": "20261023110951-ulm9t2o",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261023110951-ulm9t2o",
+				"updated": "20261023110951"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "OpenAI 支援文字、區塊、原生 JSON 資料和明確指定的圖片。請告訴智能體需要評估哪些圖片；圖片可作為共用證據，也可僅供某個問題使用。支援本機資源圖片（包括已解鎖加密筆記本中的圖片）和可公開存取的 HTTP(S) 圖片網址。Markdown 或 JSON 中的圖片連結不會自動附加。TypeSafe 仍僅接受文字和區塊。"
+				}
+			]
+		},
+		{
+			"ID": "20261023110951-zp62lq0",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261023110951-zp62lq0",
+				"updated": "20261023110951"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "每批可評估 1 到 32 個項目，按順序用同一組問題逐項評估。OpenAI 最多支援 400 個問題，共享資料和問題中的圖片合計不超過 128 張。TypeSafe 最多支援 32 個問題。原生 JSON 最多 256 KiB，巢狀不超過 32 層，最多 10,000 個值。包含圖片和問題的完整請求編碼後不能超過 1 MiB。如果超過限制，請減少資料或問題後重試，思源不會截斷原文。"
+				}
+			]
+		},
+		{
+			"ID": "20261128151227-smat9jm",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128151227-smat9jm",
+				"updated": "20261128151227"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "OpenAI 會自動快取至少包含 1,024 個詞元且內容完全相同的合格共用輸入前綴，問題內容不計入此門檻。傳回的快取讀取與寫入用量已包含在輸入詞元用量中，不應重複相加。快取寫入可能產生費用，也不保證每次都能重用。"
+				}
+			]
+		},
+		{
+			"ID": "20260920122941-5j2mjsr",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260920122941-5j2mjsr",
+				"updated": "20261007020517"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "服務與介面文件："
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "a",
+					"TextMarkAHref": "https://typesafe.ai/",
+					"TextMarkTextContent": "TypeSafe"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " / "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "a",
+					"TextMarkAHref": "https://docs.typesafe.ai/",
+					"TextMarkTextContent": "System One API"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " / "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "a",
+					"TextMarkAHref": "https://developers.openai.com/api/docs/guides/decisions",
+					"TextMarkTextContent": "OpenAI Decisions API"
+				}
+			]
+		}
+	]
+}

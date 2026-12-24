@@ -1,0 +1,559 @@
+{
+	"ID": "20261029135500-37lo555",
+	"Spec": "2",
+	"Type": "NodeDocument",
+	"Properties": {
+		"id": "20261029135500-37lo555",
+		"title": "長期記憶",
+		"type": "doc",
+		"updated": "20261128151918"
+	},
+	"Children": [
+		{
+			"ID": "20261029135500-m6rrjqw",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261029135500-m6rrjqw",
+				"updated": "20261029135500"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "概要"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20261029135500-q3157wi",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261029135500-q3157wi",
+				"updated": "20261029135500"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "長期記憶を有効にすると、同じワークスペースの別の会話でも、エージェントが好みや取り決めを引き継ぎます。たとえば、週報の構成を毎回指示する手間を省けます。記憶に残るのは一部の情報だけです。会話やノートのバックアップには使えません。"
+				}
+			]
+		},
+		{
+			"ID": "20261029135500-v4zgt67",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261029135500-v4zgt67",
+				"updated": "20261128151249"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "費用とプライバシー"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20261029135500-kccqdxp",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261029135500-kccqdxp",
+				"updated": "20261128151227"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "記憶は端末に保存されます。自動または手動での整理や概要の生成・翻訳の際、関連する文章、出典、既存の記憶が選択したモデルに送られることがあります。会話モデルにも関連する記憶が送られる場合があります。これらの処理には料金がかかることがあります。事前にプロバイダーのデータの取り扱いを確認してください。暗号化ノートブックは自動収集の対象外ですが、整理のために貼り付けた文章はモデルに送られます。外部に送信したくない情報は貼り付けないでください。"
+				}
+			]
+		},
+		{
+			"ID": "20261029135500-ud67pt9",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261029135500-ud67pt9",
+				"updated": "20261128151249"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "有効化と設定"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20261029135500-6a23icc",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261029135500-6a23icc",
+				"updated": "20261031133741"
+			},
+			"Children": [
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "設定"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "AI を呼び出す"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "API プロバイダー"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " でモデルを設定して有効にし、"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "設定"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "AI を呼び出す"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "長期記憶"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " をオンにします。オフにすると収集、整理、利用が止まり、既存の記録は残ります。"
+				}
+			]
+		},
+		{
+			"ID": "20261029051700-411n6e4",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261029051700-411n6e4",
+				"updated": "20261128151227"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "記憶の整理に使うモデルと、対応していれば推論の強度を選べます。会話モデルを切り替えても、この設定は変わりません。"
+				}
+			]
+		},
+		{
+			"ID": "20261029135500-nwwhvlq",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261029135500-nwwhvlq",
+				"updated": "20261128151249"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "どんな内容を記憶しますか？"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20261029051700-r7h2tty",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261029051700-r7h2tty",
+				"updated": "20261128151249"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "自動収集の対象は、有効にした後に送信に成功した自分のメッセージだけです。AI の回答、過去の会話、ノートは含まれません。ノートを使うには、アクセスできる暗号化されていないノートを明示して依頼します。後でノートを編集すると関連する記憶が無効になることがありますが、新しい記憶は自動で追加されません。"
+				}
+			]
+		},
+		{
+			"ID": "20261029135500-lv75084",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261029135500-lv75084",
+				"updated": "20261128151249"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "自動整理では、メッセージ全体がユーザー自身の継続的な好み、背景、取り決めを明確に表しているかを先に判断します。外部の記事、第三者の発言、本人と外部資料が混在する内容、帰属が不明なメッセージは全体をスキップします。明確な事実をすぐに登録したい場合は、管理画面の「モデルで整理」を使い、結果を確認してください。"
+				}
+			]
+		},
+		{
+			"ID": "20261029135900-wvmrksd",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261029135900-wvmrksd",
+				"updated": "20261128151227"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "外部や複数の出典が混在する資料は対象外になる場合があります。本人の言葉と明示的に認めた引用は対象になりますが、出典のない一人称の貼り付け文は誤判定される可能性があります。作者と適用条件を残し、概要を確認してください。"
+				}
+			]
+		},
+		{
+			"ID": "20261029135500-pbcnjf5",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261029135500-pbcnjf5",
+				"updated": "20261128151249"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "記憶の管理と整理"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20261029051700-y2qvicf",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261029051700-y2qvicf",
+				"updated": "20261128151227"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "「記憶の要約」に追加や訂正の内容を入力し、モデルで整理します。処理が終わったら概要で結果を確認してください。"
+				}
+			]
+		},
+		{
+			"ID": "20261029135500-zj4wy2g",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261029135500-zj4wy2g",
+				"updated": "20261030101455"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "会話で利用するのは、現在利用可能な有効な記憶だけです。未確認、無効、期限切れ、情報源が無効な記録は使用しません。管理画面には記憶の件数、個別の記録、内部分類を表示しません。"
+				}
+			]
+		},
+		{
+			"ID": "20261029135500-12g6q5x",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261029135500-12g6q5x",
+				"updated": "20261030113607"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "たとえば「プロジェクトの週報では、結論、リスク、次の作業の順に書く」と入力します。春のリニューアルだけに限る場合は、冒頭を「春のリニューアルの週報では」として、ほかの週報に適用されないようにします。"
+				}
+			]
+		},
+		{
+			"ID": "20261128151227-chgvtnw",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128151227-chgvtnw",
+				"updated": "20261128151227"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "特定の内容を忘れる・記憶を消去する"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20261029051700-agak2u2",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261029051700-agak2u2",
+				"updated": "20261128151227"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "特定の記憶を忘れるには、「記憶の要約」で「プロジェクトの週報を結論から始めるという私の好みを忘れて」のように、直接かつ明確な要求を単独で送信します。追加の要求と混在させないでください。引用、曖昧な要求、全件消去の要求は削除の許可にはなりません。選択したモデルが対象を再確認するため、追加料金が発生する場合があります。必ず結果を確認し、すべての要求が成功するとは考えないでください。"
+				}
+			]
+		},
+		{
+			"ID": "20261128151227-ln64qxe",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128151227-ln64qxe",
+				"updated": "20261128151227"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "古いバックアップには原文が残る場合があります。別の端末は撤回状態の同期後に保護されるため、忘却はすべての履歴バックアップの消去を意味しません。"
+				}
+			]
+		},
+		{
+			"ID": "20261128151227-4p7tb6g",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128151227-4p7tb6g",
+				"updated": "20261128151227"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "対象が曖昧だと右上にエラーが表示されます。どの内容を忘れるかを明示してから再試行してください。「結論を先に書く」を忘れても「結論を最後に書く」と記憶されたり、同じ出典のほかの取り決めが消えたりすることはありません。"
+				}
+			]
+		},
+		{
+			"ID": "20261128151227-zzvct66",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128151227-zzvct66",
+				"updated": "20261128151227"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "撤回情報を同期する前に、すべての端末を現在の記憶形式に対応するバージョンへ更新してください。古い撤回マーカーには従来の出典制限が残ります。無関係な事実が除外されている場合は、その事実を明示的に再送信し、撤回マーカーを削除しないでください。"
+				}
+			]
+		},
+		{
+			"ID": "20261031130026-m7qiugh",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261031130026-m7qiugh",
+				"updated": "20261031130026"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "記憶の要約の右上にあるその他メニューから「すべての記憶を削除して記憶機能を無効にする」を選択します。確認後、長期記憶を無効にして実行中の書き込みを停止し、現在のすべての記憶記録と要約を削除します。元のノート、会話、履歴バックアップ、撤回マーカーは保持されます。この操作ではモデルを呼び出しません。削除が完了しなくても記憶は無効のままで、再試行できます。"
+				}
+			]
+		},
+		{
+			"ID": "20261128151227-f1tyuia",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128151227-f1tyuia",
+				"updated": "20261128151227"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "同期と復元の影響"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20261029135500-10kn0ea",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261029135500-10kn0ea",
+				"updated": "20261128151249"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "正式な記録は、現在のワークスペースの data/storage/ai/memory/records/ に保存され、通常のノートブック文書ではありません。ワークスペースのデータとともに同期されます。別の端末で最新の記録、修正、撤回を利用するには同期の完了が必要です。ファイルの競合では通常の同期ルールに従ってバージョンを選択し、競合履歴を保持します。既存の競合マーカーがある記録は引き続き記憶として利用されません。スナップショットを復元すると、記憶と撤回状態もワークスペースのデータとともに戻ります。そのため、忘れる前のスナップショットを復元すると、忘れた内容が再び利用可能になる場合があります。"
+				}
+			]
+		},
+		{
+			"ID": "20261029135500-va8lf95",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261029135500-va8lf95",
+				"updated": "20261128151918"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "モデルによる整理タスク"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20261029051700-6iyzw5m",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261029051700-6iyzw5m",
+				"updated": "20261128151918"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "管理画面を閉じても、処理は完了またはタイムアウトまで続きます。結果は自動で確認されます。確認が一時的に失敗しても、有料の処理は再実行されません。タスクを復旧できない場合にだけ再送してください。モデルが使えないときは設定を確認してください。以前の概要が表示されたままの場合があります。"
+				}
+			]
+		},
+		{
+			"ID": "20261029135500-85jkjea",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261029135500-85jkjea",
+				"updated": "20261030063122"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "情報源と信頼性"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20261029135500-17ndxib",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261029135500-17ndxib",
+				"updated": "20261101151527"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "情報源、適用範囲、有効期間の検証を通過した有効な記憶だけが利用されます。不確かな提案が自動的に有効になることはありません。情報源の変更や削除が確認された場合、関連する記憶は再確認待ちになります。一時的な読み取り障害では今回の利用だけを中止し、記録の状態を保持するため、復旧後に記憶を登録し直す必要はありません。アクセスできない情報源はモデルに送信せず、古い概要から無効な内容を復活させることもありません。"
+				}
+			]
+		},
+		{
+			"ID": "20261128151227-a0brgxv",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128151227-a0brgxv",
+				"updated": "20261128151227"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "参考：記録と概要"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20261128151227-ce15vuu",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128151227-ce15vuu",
+				"updated": "20261128151227"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "API で記憶を無効にすると、記録は残りますが、エージェントは使わなくなります。記憶を忘れるよう依頼すると、SiYuan は撤回の印を残してから本文を削除します。"
+				}
+			]
+		},
+		{
+			"ID": "20261031130026-tzea2f1",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261031130026-tzea2f1",
+				"updated": "20261031130026"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "自動抽出された候補は、出典が有効で原文に明確な根拠がある場合にのみ有効になります。実質的な更新が 30 日間ない候補は削除されます。手動で登録した内容、確認済みの記憶、有効な記憶は対象外です。"
+				}
+			]
+		},
+		{
+			"ID": "20261029135500-48tnbxn",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261029135500-48tnbxn",
+				"updated": "20261128151249"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "ローカル記録・概要・同期"
+				}
+			],
+			"HeadingLevel": 3
+		},
+		{
+			"ID": "20261029051700-lkk4iyn",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261029051700-lkk4iyn",
+				"updated": "20261030063122"
+			},
+			"Children": [
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "MEMORY.md"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " は、背景や好み、よく使う情報をまとめた読み取り専用の概要です。旧版の "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "USER.md"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " と "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "MEMORY.md"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " は移行前にバックアップし、有効な記録と一致する内容だけを引き継ぎます。古い情報は復元用にのみ残り、会話には使われません。概要を生成できなくても、保存済みの記憶は残ります。"
+				}
+			]
+		},
+		{
+			"ID": "20261029135500-1h2ovqm",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261029135500-1h2ovqm",
+				"updated": "20261030101455"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "概要には確認済みの記憶の一部が表示されます。追加や訂正は下の入力欄で行います。モデルが画面の言語に合わせて概要を翻訳しても元の記録は変わりません。再起動後にモデルが再度呼び出されることがあります。"
+				}
+			]
+		}
+	]
+}

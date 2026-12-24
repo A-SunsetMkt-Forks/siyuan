@@ -1,0 +1,259 @@
+{
+	"ID": "20261122113000-8pl0wuu",
+	"Spec": "2",
+	"Type": "NodeDocument",
+	"Properties": {
+		"id": "20261122113000-8pl0wuu",
+		"title": "Ограничения",
+		"type": "doc",
+		"updated": "20261122113000"
+	},
+	"Children": [
+		{
+			"ID": "20261122113000-9hi9491",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20261122113000-9hi9491",
+				"updated": "20261122113000"
+			},
+			"Children": [
+				{
+					"ID": "20261122113000-0sdzwon",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20261122113000-0sdzwon",
+						"updated": "20261122113000"
+					},
+					"Children": [
+						{
+							"ID": "20261122113000-0x175e6",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20261122113000-0x175e6",
+								"updated": "20261122113000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "Поддерживается создание до 7 облачных каталогов синхронизации"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20261122113000-lm24x5x",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20261122113000-lm24x5x",
+						"updated": "20261122113000"
+					},
+					"Children": [
+						{
+							"ID": "20261122113000-gztppot",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20261122113000-gztppot",
+								"updated": "20261122113000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "В облаке можно хранить до 12 снимков, загруженных вручную для резервного копирования"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20261122113000-pn4ezu2",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20261122113000-pn4ezu2",
+						"updated": "20261122113000"
+					},
+					"Children": [
+						{
+							"ID": "20261122113000-i83xynx",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20261122113000-i83xynx",
+								"updated": "20261122113000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "Начальный объём облачного хранилища — 8 ГБ"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20261122113000-5cr5vjg",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20261122113000-5cr5vjg",
+						"updated": "20261122113000"
+					},
+					"Children": [
+						{
+							"ID": "20261122113000-5pqenho",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20261122113000-5pqenho",
+								"updated": "20261122113000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "Через 30 дней облако автоматически удаляет снимки, на которые больше нет ссылок. Последний снимок синхронизации и резервные копии, которые вы пометили и загрузили вручную, сохраняются"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20261122113000-5ebtowa",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20261122113000-5ebtowa",
+						"updated": "20261122113000"
+					},
+					"Children": [
+						{
+							"ID": "20261122113000-uutvjkr",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20261122113000-uutvjkr",
+								"updated": "20261122113000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "После окончания подписки данные в облаке удаляются безвозвратно. Заранее скачайте нужные резервные копии и файлы ресурсов, которые пока есть только в облаке"
+								}
+							]
+						},
+						{
+							"ID": "20261122113000-3h49mok",
+							"Type": "NodeList",
+							"ListData": {},
+							"Properties": {
+								"id": "20261122113000-3h49mok",
+								"updated": "20261122113000"
+							},
+							"Children": [
+								{
+									"ID": "20261122113000-prxb70f",
+									"Type": "NodeListItem",
+									"ListData": {
+										"BulletChar": 42,
+										"Marker": "Kg=="
+									},
+									"Properties": {
+										"id": "20261122113000-prxb70f",
+										"updated": "20261122113000"
+									},
+									"Children": [
+										{
+											"ID": "20261122113000-f9jdukm",
+											"Type": "NodeParagraph",
+											"Properties": {
+												"id": "20261122113000-f9jdukm",
+												"updated": "20261122113000"
+											},
+											"Children": [
+												{
+													"Type": "NodeText",
+													"Data": "За 15 дней до окончания подписки SiYuan начинает показывать напоминание при каждом запуске. Через 2 дня после окончания подписки напоминания прекращаются"
+												}
+											]
+										}
+									]
+								},
+								{
+									"ID": "20261122113000-kjucyzq",
+									"Type": "NodeListItem",
+									"ListData": {
+										"BulletChar": 42,
+										"Marker": "Kg=="
+									},
+									"Properties": {
+										"id": "20261122113000-kjucyzq",
+										"updated": "20261122113000"
+									},
+									"Children": [
+										{
+											"ID": "20261122113000-8n5o7jo",
+											"Type": "NodeParagraph",
+											"Properties": {
+												"id": "20261122113000-8n5o7jo",
+												"updated": "20261122113000"
+											},
+											"Children": [
+												{
+													"Type": "NodeText",
+													"Data": "За 1 день до окончания срока на привязанный к аккаунту телефон будет отправлено одно SMS-напоминание"
+												}
+											]
+										}
+									]
+								},
+								{
+									"ID": "20261122113000-fal15zg",
+									"Type": "NodeListItem",
+									"ListData": {
+										"BulletChar": 42,
+										"Marker": "Kg=="
+									},
+									"Properties": {
+										"id": "20261122113000-fal15zg",
+										"updated": "20261122113000"
+									},
+									"Children": [
+										{
+											"ID": "20261122113000-i9hgty9",
+											"Type": "NodeParagraph",
+											"Properties": {
+												"id": "20261122113000-i9hgty9",
+												"updated": "20261122113000"
+											},
+											"Children": [
+												{
+													"Type": "NodeText",
+													"Data": "Данные, уже сохранённые на устройстве, останутся на месте"
+												}
+											]
+										}
+									]
+								}
+							]
+						}
+					]
+				}
+			]
+		}
+	]
+}

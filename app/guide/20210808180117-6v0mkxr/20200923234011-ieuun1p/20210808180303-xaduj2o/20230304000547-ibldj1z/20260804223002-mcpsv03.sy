@@ -1,0 +1,486 @@
+{
+	"ID": "20260804223002-mcpsv03",
+	"Spec": "2",
+	"Type": "NodeDocument",
+	"Properties": {
+		"id": "20260804223002-mcpsv03",
+		"title": "MCP Service",
+		"type": "doc",
+		"updated": "20261128151227"
+	},
+	"Children": [
+		{
+			"ID": "20260804223101-mcpen01",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20260804223101-mcpen01",
+				"updated": "20260804230000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Overview"
+				}
+			]
+		},
+		{
+			"ID": "20260804223102-mcpen02",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260804223102-mcpen02",
+				"updated": "20260804230000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "To search, read or edit SiYuan notes from another app, connect the app as an MCP client to SiYuan’s built-in MCP server. To use another app’s tools from the SiYuan agent, add its external MCP server in the agent settings."
+				}
+			]
+		},
+		{
+			"ID": "20261211172003-eyuytbf",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261211172003-eyuytbf",
+				"updated": "20261211172000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "The flashcard tools list and inspect review sets, search cards, show statistics, and add, manage or soft-delete cards. Choose an existing review set when adding cards. Questions and answers are saved as plain-text blocks in the AI Flashcards notebook. The tool reports each card separately and reuses a forward card for exactly matching pairs added by the tool to the same set. Reuse the operation ID and inputs when retrying. Edit the source blocks to change a question or answer. Soft deletion preserves those blocks and the review history."
+				}
+			]
+		},
+		{
+			"ID": "20260804223110-mcpen10",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20260804223110-mcpen10",
+				"updated": "20261128151248"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Permissions and security"
+				}
+			]
+		},
+		{
+			"ID": "20260804223111-mcpen11",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260804223111-mcpen11",
+				"updated": "20261128151248"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "The MCP endpoint only accepts authenticated administrator access. The API token represents administrator access to the workspace. A connected client can read data and may modify or delete data, access workspace files, execute SQL, or trigger synchronization, so only connect trusted clients."
+				}
+			]
+		},
+		{
+			"ID": "20260804223112-mcpen12",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260804223112-mcpen12",
+				"updated": "20261128151248"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Read-only mode rejects MCP POST and DELETE requests, so tools cannot be used normally. Do not expose the SiYuan service port directly to an untrusted network. For remote access, use HTTPS, a reverse proxy, or a firewall, and replace the token immediately if it is exposed."
+				}
+			]
+		},
+		{
+			"ID": "20261128151227-3b4zuli",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128151227-3b4zuli",
+				"updated": "20261128151227"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Use API token or OAuth authentication, depending on your client. Both allow access to administrative tools."
+				}
+			]
+		},
+		{
+			"ID": "20260804223103-mcpen03",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20260804223103-mcpen03",
+				"updated": "20261128151227"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Connect with an API token"
+				}
+			]
+		},
+		{
+			"ID": "20260804223104-mcpen04",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260804223104-mcpen04",
+				"updated": "20260804230000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Make sure SiYuan is running and the MCP client can reach its network address. The service uses Streamable HTTP at the fixed endpoint "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "/mcp"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ". The default local address is usually "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "http://127.0.0.1:6806/mcp"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ". For a remote connection, replace the host and port with the reachable SiYuan address."
+				}
+			]
+		},
+		{
+			"ID": "20260804223105-mcpen05",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260804223105-mcpen05",
+				"updated": "20261024163013"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "View or set the API token in "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Settings"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Authentication"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Login and tokens"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "API token"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ", then set "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "Authorization: Token {Your API Token}"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " in the client request headers."
+				}
+			]
+		},
+		{
+			"ID": "20260804223106-mcpen06",
+			"Type": "NodeCodeBlock",
+			"IsFencedCodeBlock": true,
+			"CodeBlockFenceChar": 96,
+			"CodeBlockFenceLen": 3,
+			"CodeBlockOpenFence": "YGBg",
+			"CodeBlockInfo": "anNvbg==",
+			"CodeBlockCloseFence": "YGBg",
+			"Properties": {
+				"id": "20260804223106-mcpen06",
+				"updated": "20260804230000"
+			},
+			"Children": [
+				{
+					"Type": "NodeCodeBlockFenceOpenMarker",
+					"Data": "```",
+					"CodeBlockFenceLen": 3
+				},
+				{
+					"Type": "NodeCodeBlockFenceInfoMarker",
+					"CodeBlockInfo": "anNvbg=="
+				},
+				{
+					"Type": "NodeCodeBlockCode",
+					"Data": "{\n  \"mcpServers\": {\n    \"siyuan\": {\n      \"url\": \"http://127.0.0.1:6806/mcp\",\n      \"headers\": {\n        \"Authorization\": \"Token {Your API Token}\"\n      }\n    }\n  }\n}\n"
+				},
+				{
+					"Type": "NodeCodeBlockFenceCloseMarker",
+					"Data": "```",
+					"CodeBlockFenceLen": 3
+				}
+			]
+		},
+		{
+			"ID": "20260804223107-mcpen07",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260804223107-mcpen07",
+				"updated": "20260804230000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "This is a generic configuration example. Configuration file locations and field names vary among MCP clients, so follow the client documentation. The essential settings are the Streamable HTTP URL and the authentication header."
+				}
+			]
+		},
+		{
+			"ID": "20261128151227-jbqxho1",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128151227-jbqxho1",
+				"updated": "20261128151227"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "After connecting, check that the client lists SiYuan tools, then request a known note and verify its content and workspace. Do not use deletion or bulk writes as the first connection test."
+				}
+			]
+		},
+		{
+			"ID": "20260804223108-mcpen08",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20260804223108-mcpen08",
+				"updated": "20261102193936"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Tool capabilities"
+				}
+			]
+		},
+		{
+			"ID": "20260804223109-mcpen09",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260804223109-mcpen09",
+				"updated": "20261102193936"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "After connecting, the client dynamically discovers the available tools. Built-in tools cover search, documents, blocks, notebooks, databases, assets, history, import and export, synchronization, and more. The tool set may vary with the SiYuan version and runtime environment, so use the result discovered by the client. The file tool requires workspace-relative paths, such as temp/siyuan.log. Absolute paths, drive-prefixed paths and parent traversal outside the workspace are rejected; the same rule applies to both source and destination paths for rename and copy."
+				}
+			]
+		},
+		{
+			"ID": "20261210151500-mde3k8p",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261210151500-mde3k8p",
+				"updated": "20261210151500"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "When exporting Markdown with the export tool’s md action, set refMode to 3 to keep only the anchor text of block references. Set embedMode to 1 to render embedded blocks as blockquotes, and set yfm to false to omit YAML front matter. The defaults are in-document anchor links and footnotes for references to other documents, original embedded content, and YAML front matter."
+				}
+			]
+		},
+		{
+			"ID": "20261206093000-az5n3p2",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261206093000-az5n3p2",
+				"updated": "20261206093000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "The database tool can add a child item, change an existing item's parent, or move it to the root. Use database item IDs to specify the parent. In a nested table or list, a render request can expand specific parent items."
+				}
+			]
+		},
+		{
+			"ID": "20260926135700-qwphgrd",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20260926135700-qwphgrd",
+				"updated": "20261128151227"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Connect with OAuth"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20260926135700-3re293l",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260926135700-3re293l",
+				"updated": "20261128151248"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Authorization allows all MCP tools currently exposed by this workspace, including read, write, delete and administration capabilities. OAuth tokens work only on /mcp. Read-only mode and encrypted notebook locks still apply; authorization does not unlock notebooks. Existing API token connections continue to work."
+				}
+			]
+		},
+		{
+			"ID": "20260926135700-ob3m8qh",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260926135700-ob3m8qh",
+				"updated": "20261024163013"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "OAuth is off by default. Set a lock screen password or configure OIDC sign-in, then open "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Settings"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Artificial Intelligence"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "MCP server OAuth"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ". Enter the public HTTPS address without a path, such as https://note.example.com. The MCP endpoint is then https://note.example.com/mcp. Configure the reverse proxy to preserve the public Host and forward /.well-known/, /oauth/mcp/, /mcp and the login page."
+				}
+			]
+		},
+		{
+			"ID": "20260926135700-qek3gz7",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260926135700-qek3gz7",
+				"updated": "20260926135700"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Register a client using its name and the exact callback URL shown by the MCP client, such as ChatGPT. Save the client ID and secret immediately; the secret is displayed only once. Enter both in the client’s OAuth connection settings, connect to the MCP address, sign in to SiYuan and confirm authorization. Dynamic client registration is not supported."
+				}
+			]
+		},
+		{
+			"ID": "20260926135700-79q86ot",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260926135700-79q86ot",
+				"updated": "20261024164212"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Access tokens expire after one hour. Clients requesting offline_access receive rotating refresh tokens valid for up to thirty days from authorization. Removing a client revokes its tokens; Revoke all authorizations retains client registrations."
+				}
+			]
+		},
+		{
+			"ID": "20261024164212-jhxgkyz",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261024164212-jhxgkyz",
+				"updated": "20261024164212"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Disabling OAuth, changing the public origin or changing administrator authentication configuration revokes existing authorizations. The configuration and credential hashes are stored locally in conf/mcp-oauth.json; keep this file private and do not share it between workspaces."
+				}
+			]
+		},
+		{
+			"ID": "20260804223113-mcpen13",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260804223113-mcpen13",
+				"updated": "20261128151248"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "To operate SiYuan directly through HTTP endpoints, see "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20201227201751-gv0fpx2",
+					"TextMarkBlockRefSubtype": "s",
+					"TextMarkTextContent": "Kernel API"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ". To configure external MCP services for the SiYuan AI agent, see "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20260804171004-aiagt03",
+					"TextMarkBlockRefSubtype": "s",
+					"TextMarkTextContent": "AI Agent"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "."
+				}
+			]
+		}
+	]
+}

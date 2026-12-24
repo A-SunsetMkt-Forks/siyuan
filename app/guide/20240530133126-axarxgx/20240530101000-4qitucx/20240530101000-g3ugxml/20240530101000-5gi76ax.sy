@@ -1,0 +1,222 @@
+{
+	"ID": "20240530101000-5gi76ax",
+	"Spec": "2",
+	"Type": "NodeDocument",
+	"Properties": {
+		"ID": "20240530101000-hzwbghn",
+		"id": "20240530101000-5gi76ax",
+		"title": "ウィジェット",
+		"type": "doc",
+		"updated": "20261217152720"
+	},
+	"Children": [
+		{
+			"ID": "20240530101000-3ccwwa1",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"ID": "20240530101000-wih8sqk",
+				"id": "20240530101000-3ccwwa1",
+				"updated": "20261211132203"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "概要"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-6u5tdvq",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"ID": "20240530101000-mfbsor1",
+				"id": "20240530101000-6u5tdvq",
+				"updated": "20261211132203"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "ウィジェットはノートに挿入できる小さなツールで、ブロックとして表示されます。API を通じてデータの読み取りや変更ができます。"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-51f06sm",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"ID": "20240530101000-hw8mkkp",
+				"id": "20240530101000-51f06sm",
+				"updated": "20261128154408"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "使い方"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-r9kvt7c",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"ID": "20240530101000-fu57jks",
+				"id": "20240530101000-r9kvt7c",
+				"updated": "20261128154110"
+			},
+			"Children": [
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "設定"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "マーケットプレイス"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "ウィジェット"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " でウィジェットをインストールし、空の段落で "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "/"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " を入力して名前を検索します。"
+				}
+			]
+		},
+		{
+			"ID": "20261002002136-5fi5hoi",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261002002136-5fi5hoi",
+				"updated": "20261128154110"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "端または右下をドラッグすると、ウィジェットのサイズを変更できます。"
+				}
+			]
+		},
+		{
+			"ID": "20261128154110-4niknmp",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128154110-4niknmp",
+				"updated": "20261217152720"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "開発者向け参考"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20261128154110-8vnlacr",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128154110-8vnlacr",
+				"updated": "20261128154110"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "ウィジェットのファイルは workspace/data/widgets/ にインストールされます。SiYuan カーネルが配信し、エディター内の iframe に表示します。"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-67e53xx",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"ID": "20240530101000-0cc63jw",
+				"id": "20240530101000-67e53xx",
+				"updated": "20261217152720"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "ウィジェットはノート内で操作する小さなツールとして、文書と一緒に表示されます。アプリにメニュー項目やサイドパネルを追加する方法は"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20240530101000-8m2dowc",
+					"TextMarkBlockRefSubtype": "d",
+					"TextMarkTextContent": "プラグイン"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "をご覧ください。"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-v1ifwqn",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"ID": "20240530101000-s7dbm5x",
+				"id": "20240530101000-v1ifwqn",
+				"updated": "20261128154408"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "マーケットプレイスにウィジェットを公開する"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-655y9d4",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"ID": "20240530101000-rvdkvi7",
+				"id": "20240530101000-655y9d4",
+				"updated": "20260809232000"
+			},
+			"Children": [
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "a",
+					"TextMarkAHref": "https://github.com/siyuan-note/bazaar",
+					"TextMarkTextContent": "コミュニティマーケットプレイスのリポジトリ"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "を参照してください。"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-7d0tpqa",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"ID": "20240530101000-47a2kji",
+				"id": "20240530101000-7d0tpqa"
+			}
+		}
+	]
+}

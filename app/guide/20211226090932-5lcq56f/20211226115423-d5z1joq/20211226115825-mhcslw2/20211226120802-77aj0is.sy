@@ -1,10 +1,12 @@
 {
 	"ID": "20211226120802-77aj0is",
+	"Spec": "2",
 	"Type": "NodeDocument",
 	"Properties": {
 		"id": "20211226120802-77aj0is",
-		"title": "内容塊屬性",
-		"updated": "20211228141553"
+		"title": "內容區塊屬性",
+		"type": "doc",
+		"updated": "20261201155052"
 	},
 	"Children": [
 		{
@@ -13,7 +15,7 @@
 			"HeadingLevel": 2,
 			"Properties": {
 				"id": "20211226120833-vqd5cic",
-				"updated": "20211226000642"
+				"updated": "20261201155052"
 			},
 			"Children": [
 				{
@@ -27,12 +29,142 @@
 			"Type": "NodeParagraph",
 			"Properties": {
 				"id": "20211226120833-clw47h2",
-				"updated": "20211226000642"
+				"updated": "20261201155052"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "屬性以鍵值對（key-value）的形式存在，我們可以通過對內容塊設置屬性來豐富內容塊的內涵。屬性分為內置屬性和自定義屬性。"
+					"Data": "可以給內容區塊起名、加別名，也可以用自訂屬性記錄進度。每項屬性都有名稱和值，例如「進度」的值可以是 30。"
+				}
+			]
+		},
+		{
+			"ID": "20261128153026-2kib6as",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128153026-2kib6as",
+				"updated": "20261128153026"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "為一個區塊新增屬性"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20261128153026-6f96cfe",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128153026-6f96cfe",
+				"updated": "20261128153026"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "在 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "區塊標菜單"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "屬性"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 中填寫命名、別名或備註，正文保持不變。"
+				}
+			]
+		},
+		{
+			"ID": "20211226120833-347kbz5",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20211226120833-347kbz5",
+				"updated": "20261128153037"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "自定義屬性"
+				}
+			]
+		},
+		{
+			"ID": "20211226120833-a02rthr",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20211226120833-a02rthr",
+				"updated": "20261128153037"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "透過 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "區塊標菜單"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "屬性"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 設定自訂屬性。屬性名稱須以小寫英文字母開頭，可包含小寫英文字母、數字和連字號（-），例如 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "doing"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "、"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "day1"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "、"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "project-id"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "。輸入的大寫字母會自動轉為小寫。儲存後，思源會在屬性名稱前自動加上 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "custom-"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 前綴，以區別於內建屬性。"
 				}
 			]
 		},
@@ -42,12 +174,12 @@
 			"HeadingLevel": 2,
 			"Properties": {
 				"id": "20211226120833-wzobna4",
-				"updated": "20211226000642"
+				"updated": "20261024163828"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "內置屬性"
+					"Data": "內建屬性"
 				}
 			]
 		},
@@ -59,8 +191,9 @@
 				0
 			],
 			"Properties": {
+				"colgroup": "|",
 				"id": "20211226120833-5n4ui6o",
-				"updated": "20211226020123"
+				"updated": "20261012014859"
 			},
 			"Children": [
 				{
@@ -117,7 +250,7 @@
 							"Children": [
 								{
 									"Type": "NodeText",
-									"Data": "內容塊的命名"
+									"Data": "內容區塊的命名"
 								}
 							]
 						}
@@ -144,7 +277,7 @@
 							"Children": [
 								{
 									"Type": "NodeText",
-									"Data": "內容塊的別名"
+									"Data": "內容區塊的別名"
 								}
 							]
 						}
@@ -171,7 +304,7 @@
 							"Children": [
 								{
 									"Type": "NodeText",
-									"Data": "內容塊的備注"
+									"Data": "內容區塊的備註"
 								}
 							]
 						}
@@ -198,7 +331,7 @@
 							"Children": [
 								{
 									"Type": "NodeText",
-									"Data": "內容塊的書簽"
+									"Data": "內容區塊的書簽"
 								}
 							]
 						}
@@ -207,175 +340,98 @@
 			]
 		},
 		{
-			"ID": "20211226120833-347kbz5",
+			"ID": "20261012014537-rxy3yih",
 			"Type": "NodeHeading",
-			"HeadingLevel": 2,
 			"Properties": {
-				"id": "20211226120833-347kbz5",
-				"updated": "20211226000642"
+				"id": "20261012014537-rxy3yih",
+				"updated": "20261024163828"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "自定義屬性"
+					"Data": "編輯別名"
 				}
-			]
+			],
+			"HeadingLevel": 3
 		},
 		{
-			"ID": "20211226120833-a02rthr",
+			"ID": "20261012014537-90xrgx0",
 			"Type": "NodeParagraph",
 			"Properties": {
-				"id": "20211226120833-a02rthr",
-				"updated": "20211226000642"
+				"id": "20261012014537-90xrgx0",
+				"updated": "20261024163828"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "自定義屬性由用戶通過 "
-				},
-				{
-					"Type": "NodeCodeSpan",
-					"Data": "code",
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "塊標菜單"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker"
-						}
-					]
-				},
-				{
-					"Type": "NodeText",
-					"Data": " - "
-				},
-				{
-					"Type": "NodeCodeSpan",
-					"Data": "code",
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "屬性"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker"
-						}
-					]
-				},
-				{
-					"Type": "NodeText",
-					"Data": " 進行設置，屬性名僅允許使用英文字母和阿拉伯數字（例如 "
-				},
-				{
-					"Type": "NodeCodeSpan",
-					"Data": "code",
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "doing"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker"
-						}
-					]
-				},
-				{
-					"Type": "NodeText",
-					"Data": "、"
-				},
-				{
-					"Type": "NodeCodeSpan",
-					"Data": "code",
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": " 7days"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker"
-						}
-					]
-				},
-				{
-					"Type": "NodeText",
-					"Data": "）。設置後，思源會自動在屬性名前加上前綴 "
-				},
-				{
-					"Type": "NodeCodeSpan",
-					"Data": "code",
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "custom-"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker"
-						}
-					]
-				},
-				{
-					"Type": "NodeText",
-					"Data": "，以區分內置屬性和自定義屬性。"
+					"Data": "一次新增多個別名時，用英文逗號分隔。"
 				}
 			]
 		},
 		{
-			"ID": "20211226120833-16hxsdz",
-			"Type": "NodeHeading",
-			"HeadingLevel": 2,
-			"Properties": {
-				"id": "20211226120833-16hxsdz",
-				"updated": "20211226000642"
-			},
-			"Children": [
-				{
-					"Type": "NodeText",
-					"Data": "使用屬性"
-				}
-			]
-		},
-		{
-			"ID": "20211226120833-txlspf2",
+			"ID": "20261024163828-2hgk3un",
 			"Type": "NodeParagraph",
 			"Properties": {
-				"id": "20211226120833-txlspf2",
-				"updated": "20211228141553"
+				"id": "20261024163828-2hgk3un",
+				"updated": "20261024163828"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "屬性主要有兩個使用場景：根據屬性查詢內容塊和存儲小工具資料。"
+					"Data": "首尾空格和重複的別名會自動去掉。"
+				}
+			]
+		},
+		{
+			"ID": "20261128153026-0epmi9d",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128153026-0epmi9d",
+				"updated": "20261128153026"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "參考：別名儲存與排序"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20261024163828-km0u42c",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261024163828-km0u42c",
+				"updated": "20261024163828"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "電腦和手機上都可以拖曳別名排序，鬆手後自動儲存。拖曳時按 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Esc"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 可取消。"
 				}
 			]
 		},
 		{
 			"ID": "20211226120833-srr6kys",
 			"Type": "NodeHeading",
-			"HeadingLevel": 3,
+			"HeadingLevel": 2,
 			"Properties": {
 				"id": "20211226120833-srr6kys",
-				"updated": "20211226000642"
+				"updated": "20261128153026"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "根據屬性查詢內容塊"
+					"Data": "參考：依屬性查詢"
 				}
 			]
 		},
@@ -384,52 +440,30 @@
 			"Type": "NodeParagraph",
 			"Properties": {
 				"id": "20211226120833-t1kekw6",
-				"updated": "20211226000642"
+				"updated": "20260730184353"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "例如，當我們為內容塊設置了 "
+					"Data": "下面的 SQL 查詢會找出同時滿足 "
 				},
 				{
-					"Type": "NodeCodeSpan",
-					"Data": "code",
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "progress=30"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "progress=30"
 				},
 				{
 					"Type": "NodeText",
-					"Data": "、 "
+					"Data": " 和 "
 				},
 				{
-					"Type": "NodeCodeSpan",
-					"Data": "code",
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "priority=2"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "priority=2"
 				},
 				{
 					"Type": "NodeText",
-					"Data": " 屬性後，則可以通過 SQL 查詢出所有進度為 30、優先級為 2 的內容塊："
+					"Data": " 的內容區塊。"
 				}
 			]
 		},
@@ -461,35 +495,6 @@
 				{
 					"Type": "NodeCodeBlockFenceCloseMarker",
 					"Data": "```"
-				}
-			]
-		},
-		{
-			"ID": "20211226120833-6qo8iwk",
-			"Type": "NodeHeading",
-			"HeadingLevel": 3,
-			"Properties": {
-				"id": "20211226120833-6qo8iwk",
-				"updated": "20211228141304"
-			},
-			"Children": [
-				{
-					"Type": "NodeText",
-					"Data": "存儲小工具資料"
-				}
-			]
-		},
-		{
-			"ID": "20211226120833-1jgzrnn",
-			"Type": "NodeParagraph",
-			"Properties": {
-				"id": "20211226120833-1jgzrnn",
-				"updated": "20211226000803"
-			},
-			"Children": [
-				{
-					"Type": "NodeText",
-					"Data": "小工具可以通過接口來設置屬性，具體請參考開發文檔。"
 				}
 			]
 		}

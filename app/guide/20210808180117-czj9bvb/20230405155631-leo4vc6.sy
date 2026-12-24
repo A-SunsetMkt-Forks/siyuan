@@ -1,0 +1,670 @@
+{
+	"ID": "20230405155631-leo4vc6",
+	"Spec": "2",
+	"Type": "NodeDocument",
+	"Properties": {
+		"icon": "1f680",
+		"id": "20230405155631-leo4vc6",
+		"title": "性能优化",
+		"type": "doc",
+		"updated": "20261201155052"
+	},
+	"Children": [
+		{
+			"ID": "20230405155631-0xw341e",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20230405155631-0xw341e",
+				"updated": "20261128160511"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "概述"
+				}
+			]
+		},
+		{
+			"ID": "20230405155721-ljxfaat",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230405155721-ljxfaat",
+				"updated": "20261024161440"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "遇到卡顿时，先看看是整个应用都慢，还是只有搜索、编辑某篇文档或远程访问时才慢。"
+				}
+			]
+		},
+		{
+			"ID": "20261128160510-7cg8utk",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128160510-7cg8utk",
+				"updated": "20261128160510"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "每次只改一项设置，在同一篇文档里重复刚才的操作。没有改善就恢复原设置。"
+				}
+			]
+		},
+		{
+			"ID": "20230405171357-3f1dyix",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20230405171357-3f1dyix",
+				"updated": "20261128160511"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "启动或搜索慢"
+				}
+			]
+		},
+		{
+			"ID": "20230405164011-8ne0vie",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20230405164011-8ne0vie",
+				"updated": "20261024163429"
+			},
+			"Children": [
+				{
+					"ID": "20230405170328-57e3msy",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20230405170328-57e3msy",
+						"updated": "20230405170328"
+					},
+					"Children": [
+						{
+							"ID": "20230405170328-1l9e6jo",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230405170328-1l9e6jo",
+								"updated": "20230405171925"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "把很少用的文档和剪藏放在单独的笔记本里。不用时关闭这个笔记本，可以减少需要索引的内容"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20230405170332-ngntw8m",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20230405170332-ngntw8m",
+						"updated": "20230405172057"
+					},
+					"Children": [
+						{
+							"ID": "20230405170332-6ua0c94",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230405170332-6ua0c94",
+								"updated": "20230405172057"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "搜索慢时，可以调小 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "设置"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "搜索"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "搜索结果显示数"
+								}
+							]
+						},
+						{
+							"ID": "20230405170338-shctk9a",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230405170338-shctk9a",
+								"updated": "20230405170348"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "搜索超过 15 秒时，思源会提示减少显示的结果。用环境变量 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "SIYUAN_PERFORMANCE_TIMING"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " 可以调整提示时间，单位为毫秒，默认值为 15000"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20230405170348-hai4iv6",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20230405170348-hai4iv6"
+					},
+					"Children": [
+						{
+							"ID": "20230405170348-xnkii3v",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230405170348-xnkii3v",
+								"updated": "20230405170613"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "如果打开和保存文档也很慢，可以把工作空间放在固态硬盘上"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20230405171407-ltaakx8",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20230405171407-ltaakx8",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "编辑或粘贴时卡顿"
+				}
+			]
+		},
+		{
+			"ID": "20230405171539-llfg8mm",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20230405171539-llfg8mm",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"ID": "20230405170725-q5rqhcg",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20230405170725-q5rqhcg",
+						"updated": "20261201155052"
+					},
+					"Children": [
+						{
+							"ID": "20230405170725-tys4mfj",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230405170725-tys4mfj",
+								"updated": "20261201155052"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "长段落编辑起来卡顿时，在话题转换处按 Enter 另起一段。Shift+Enter 只在原段内换行，整段仍作为一个块处理"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20230405171028-7xg5r4d",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20230405171028-7xg5r4d",
+						"updated": "20240420104842"
+					},
+					"Children": [
+						{
+							"ID": "20230405171028-dbqll81",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230405171028-dbqll81",
+								"updated": "20240420104842"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "文档中有大量公式、代码或图表时，试着调小 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "设置"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "编辑器"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "行为"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "动态加载块数"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20230406155101-uk1h843",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20230406155101-uk1h843",
+						"updated": "20261024163429"
+					},
+					"Children": [
+						{
+							"ID": "20230406155101-n6ptkcm",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230406155101-n6ptkcm",
+								"updated": "20261024163429"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "只需要编辑其中一部分时，可以聚焦到相应的块"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20260916172814-5e0pyui",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260916172814-5e0pyui",
+						"updated": "20260916172814"
+					},
+					"Children": [
+						{
+							"ID": "20260916172814-s8fpf6v",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260916172814-s8fpf6v",
+								"updated": "20260916172814"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "桌面端的 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "设置"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "应用"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "常规"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "辅助功能支持"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " 默认关闭。使用读屏软件时请开启。这个设置对本机所有工作空间生效，修改后需要完全退出并重新启动思源。部分设备开启后，编辑或粘贴长文本会变慢"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20250825114421-fq73tbi",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20250825114421-fq73tbi",
+				"updated": "20261024161440"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "优化索引"
+				}
+			]
+		},
+		{
+			"ID": "20250825114436-jm8dekc",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20250825114436-jm8dekc",
+				"updated": "20261016191102"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "可以定期在 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "设置"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "应用"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "维护"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "优化索引"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 中优化索引。"
+				}
+			]
+		},
+		{
+			"ID": "20261128160510-9g09jtp",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128160510-9g09jtp",
+				"updated": "20261128160510"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "怎样判断卡顿的原因？"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20261128160510-q3982sb",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128160510-q3982sb",
+				"updated": "20261128160510"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "多篇文档都慢"
+				}
+			],
+			"HeadingLevel": 3
+		},
+		{
+			"ID": "20230405161606-12co6vz",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20230405161606-12co6vz",
+				"updated": "20261128160511"
+			},
+			"Children": [
+				{
+					"ID": "20230405165154-mwfival",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20230405165154-mwfival",
+						"updated": "20261024161440"
+					},
+					"Children": [
+						{
+							"ID": "20230405165154-d502q9w",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230405165154-d502q9w",
+								"updated": "20261024161440"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "留意设备的内存和处理器占用情况。打开、搜索和保存文档的速度还受块大小和内容结构影响，不能只看块的总数"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20230405165808-5wngzx8",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20230405165808-5wngzx8"
+					},
+					"Children": [
+						{
+							"ID": "20230405165808-3zntfkm",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230405165808-3zntfkm",
+								"updated": "20230405170039"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "通过 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "网络伺服"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " 访问时，可以在本机打开同一篇文档对比。如果只有远程访问慢，先检查网络连接"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20261128160510-o9ri6fj",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128160510-o9ri6fj",
+				"updated": "20261128160510"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "只有某篇文档慢"
+				}
+			],
+			"HeadingLevel": 3
+		},
+		{
+			"ID": "20230405171343-t3v7zis",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20230405171343-t3v7zis",
+				"updated": "20261128160511"
+			},
+			"Children": [
+				{
+					"ID": "20230405165219-ssntm64",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20230405165219-ssntm64",
+						"updated": "20231014100159"
+					},
+					"Children": [
+						{
+							"ID": "20230405165219-tu1gvvv",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230405165219-tu1gvvv",
+								"updated": "20231014100159"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "如果有很长的代码块，试着关闭行号显示"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20230405165226-j1zfdmb",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20230405165226-j1zfdmb",
+						"updated": "20231014100210"
+					},
+					"Children": [
+						{
+							"ID": "20230405165226-tc75whx",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230405165226-tc75whx",
+								"updated": "20231014100210"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "公式、图片和图表很多时，试着折叠暂时不看的章节，比较编辑是否更流畅"
+								}
+							]
+						}
+					]
+				}
+			]
+		}
+	]
+}

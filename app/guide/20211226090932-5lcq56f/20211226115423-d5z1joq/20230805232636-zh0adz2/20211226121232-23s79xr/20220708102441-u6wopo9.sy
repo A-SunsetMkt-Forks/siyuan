@@ -1,0 +1,452 @@
+{
+	"ID": "20220708102441-u6wopo9",
+	"Spec": "2",
+	"Type": "NodeDocument",
+	"Properties": {
+		"id": "20220708102441-u6wopo9",
+		"title": "資料備份",
+		"type": "doc",
+		"updated": "20261217152626"
+	},
+	"Children": [
+		{
+			"ID": "20220708102525-9u6agxx",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20220708102525-9u6agxx",
+				"updated": "20261211132203"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "概述"
+				}
+			]
+		},
+		{
+			"ID": "20220708102525-ndq4bzu",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20220708102525-ndq4bzu",
+				"updated": "20261211132203"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "想為某個時間點留一份備用副本，可以把當時的資料"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20220615120134-cdqs2gt",
+					"TextMarkBlockRefSubtype": "s",
+					"TextMarkTextContent": "快照"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "上傳到雲端。需要找回時，再將快照下載到裝置。"
+				}
+			]
+		},
+		{
+			"ID": "20220708102537-lsmjxx1",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20220708102537-lsmjxx1",
+				"updated": "20261217152626"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "備份到雲端"
+				}
+			]
+		},
+		{
+			"ID": "20220708102537-lutxvpc",
+			"Type": "NodeList",
+			"ListData": {
+				"Typ": 1
+			},
+			"Properties": {
+				"id": "20220708102537-lutxvpc",
+				"updated": "20261201173238"
+			},
+			"Children": [
+				{
+					"ID": "20220708102537-egoneeb",
+					"Type": "NodeListItem",
+					"ListData": {
+						"Typ": 1,
+						"Delimiter": 46,
+						"Marker": "MS4=",
+						"Num": 1
+					},
+					"Properties": {
+						"id": "20220708102537-egoneeb",
+						"updated": "20261128142011"
+					},
+					"Children": [
+						{
+							"ID": "20220708102537-26nu0a5",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20220708102537-26nu0a5",
+								"updated": "20261128142011"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "首次備份前，先"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "block-ref",
+									"TextMarkBlockRefID": "20220615120134-y8wnvbq",
+									"TextMarkBlockRefSubtype": "s",
+									"TextMarkTextContent": "初始化資料倉庫金鑰"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20220708102537-bj7rau1",
+					"Type": "NodeListItem",
+					"ListData": {
+						"Typ": 1,
+						"Delimiter": 46,
+						"Marker": "Mi4=",
+						"Num": 2
+					},
+					"Properties": {
+						"id": "20220708102537-bj7rau1",
+						"updated": "20260914101605"
+					},
+					"Children": [
+						{
+							"ID": "20220708102537-371bx14",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20220708102537-371bx14",
+								"updated": "20260914101605"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "在 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "資料歷史"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "資料快照"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " 的本機清單裡找到要備份的快照，選擇 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "標記快照"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "，填入便於辨認的名稱"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20220708102537-ak8i8tk",
+					"Type": "NodeListItem",
+					"ListData": {
+						"Typ": 1,
+						"Delimiter": 46,
+						"Marker": "My4=",
+						"Num": 3
+					},
+					"Properties": {
+						"id": "20220708102537-ak8i8tk",
+						"updated": "20260914101605"
+					},
+					"Children": [
+						{
+							"ID": "20220708102537-g1yyxhr",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20220708102537-g1yyxhr",
+								"updated": "20260914101605"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "切換到頂部的 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "標記快照"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "，在本機清單中找到剛標記的快照，選擇 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "上傳"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20220708102537-0brwezi",
+					"Type": "NodeListItem",
+					"ListData": {
+						"Typ": 1,
+						"Delimiter": 46,
+						"Marker": "NC4=",
+						"Num": 4
+					},
+					"Properties": {
+						"id": "20220708102537-0brwezi",
+						"updated": "20260914101605"
+					},
+					"Children": [
+						{
+							"ID": "20220708102537-4xk5q47",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20220708102537-4xk5q47",
+								"updated": "20260914101605"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "上傳完成後，在雲端清單中確認快照已出現。手機和較窄的視窗中，可用 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "本地快照"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " 和 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "雲端快照"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " 切換清單"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20260914101605-f18jtxf",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260914101605-f18jtxf",
+				"updated": "20261217152626"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "如需一次刪除多個備份標記，請參閱"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20260914101605-jp3prni",
+					"TextMarkBlockRefSubtype": "s",
+					"TextMarkTextContent": "批次管理標記快照"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "。"
+				}
+			]
+		},
+		{
+			"ID": "20220708102537-j2xycr8",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20220708102537-j2xycr8",
+				"updated": "20220708103020"
+			},
+			"Children": [
+				{
+					"ID": "20220708102537-w8khcax",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20220708102537-w8khcax",
+						"updated": "20220708103020"
+					},
+					"Children": [
+						{
+							"ID": "20220708102537-xdsgtjr",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20220708102537-xdsgtjr",
+								"updated": "20220708103020"
+							},
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "block-ref",
+									"TextMarkBlockRefID": "20211226121454-8ay5lbb",
+									"TextMarkBlockRefSubtype": "s",
+									"TextMarkTextContent": "忽略文件"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20220708102537-xw0riay",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20220708102537-xw0riay",
+						"updated": "20220708102537"
+					},
+					"Children": [
+						{
+							"ID": "20220708102537-02we8z4",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20220708102537-02we8z4",
+								"updated": "20220708102537"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "雲端最多支援儲存 12 個資料快照"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20220708102537-5rj2b7z",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20220708102537-5rj2b7z",
+				"updated": "20261217152626"
+			},
+			"HeadingLevel": 2,
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "從雲端取回備份"
+				}
+			]
+		},
+		{
+			"ID": "20261201173238-8udyqtw",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261201173238-8udyqtw",
+				"updated": "20261201173238"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "在 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "資料歷史"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "資料快照"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "標記快照"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 的雲端清單中找到要恢復的快照，選擇 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "下載"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "。下載後，先在本機清單中開啟快照，核對內容。"
+				}
+			]
+		},
+		{
+			"ID": "20220708102537-71k3bpk",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20220708102537-71k3bpk",
+				"updated": "20261217152626"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "下載不會改動目前的筆記。執行"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20220615120134-7prrwzx",
+					"TextMarkBlockRefSubtype": "s",
+					"TextMarkTextContent": "回復資料快照"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "才會用快照取代現有資料，請先另存要保留的內容。要復原已刪除的加密筆記本，還需備妥對應的主密碼、筆記本金鑰備份和全域金鑰備份。"
+				}
+			]
+		}
+	]
+}

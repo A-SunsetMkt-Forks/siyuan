@@ -1,10 +1,12 @@
 {
 	"ID": "20201004184819-nj8ibyg",
+	"Spec": "2",
 	"Type": "NodeDocument",
 	"Properties": {
 		"id": "20201004184819-nj8ibyg",
 		"title": "在浏览器上使用",
-		"type": "doc"
+		"type": "doc",
+		"updated": "20261217152626"
 	},
 	"Children": [
 		{
@@ -13,13 +15,9 @@
 			"HeadingLevel": 2,
 			"Properties": {
 				"id": "20210104090909-6pyfjgx",
-				"updated": "20210501194730"
+				"updated": "20261128145920"
 			},
 			"Children": [
-				{
-					"Type": "NodeHeadingC8hMarker",
-					"Data": "## "
-				},
 				{
 					"Type": "NodeText",
 					"Data": "浏览器用法"
@@ -27,197 +25,293 @@
 			]
 		},
 		{
-			"ID": "20210104090909-3fkdb8b",
-			"Type": "NodeParagraph",
+			"ID": "20261128145745-arqmkop",
+			"Type": "NodeHeading",
 			"Properties": {
-				"id": "20210104090909-3fkdb8b",
-				"updated": "20210302223612"
+				"id": "20261128145745-arqmkop",
+				"updated": "20261128145745"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "思源桌面端是基于 "
+					"Data": "在本机浏览器打开"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20221025092410-jsrv6gc",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20221025092410-jsrv6gc",
+				"updated": "20261016112115"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "在思源中选择 "
 				},
 				{
-					"Type": "NodeLink",
-					"Children": [
-						{
-							"Type": "NodeOpenBracket",
-							"Data": "["
-						},
-						{
-							"Type": "NodeLinkText",
-							"Data": "Electron"
-						},
-						{
-							"Type": "NodeCloseBracket",
-							"Data": "]"
-						},
-						{
-							"Type": "NodeOpenParen",
-							"Data": "("
-						},
-						{
-							"Type": "NodeLinkDest",
-							"Data": "https://www.electronjs.org"
-						},
-						{
-							"Type": "NodeCloseParen",
-							"Data": ")"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "设置"
 				},
 				{
 					"Type": "NodeText",
-					"Data": " 打包的独立应用，但这并不唯一的使用方式。只要启动思源内核后，就能在浏览器上直接使用了，支持移动端浏览器。"
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "鉴权"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "伺服"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "在浏览器上使用"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "打开浏览器"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "。请保留浏览器打开的完整地址，包括端口号。"
 				}
 			]
 		},
 		{
-			"ID": "20210104090909-z9210o7",
-			"Type": "NodeList",
-			"ListData": {
-				"Tight": true,
-				"BulletChar": 42,
-				"Padding": 2,
-				"Marker": "Kg==",
-				"Num": -1
-			},
+			"ID": "20261128145745-76qtf8s",
+			"Type": "NodeParagraph",
 			"Properties": {
-				"id": "20210104090909-z9210o7"
+				"id": "20261128145745-76qtf8s",
+				"updated": "20261128145745"
 			},
 			"Children": [
 				{
-					"ID": "20210104090909-5occty9",
-					"Type": "NodeListItem",
-					"Data": "*",
-					"ListData": {
-						"Tight": true,
-						"BulletChar": 42,
-						"Padding": 2,
-						"Marker": "Kg==",
-						"Num": -1
-					},
-					"Properties": {
-						"id": "20210104090909-5occty9"
-					},
-					"Children": [
-						{
-							"ID": "20210302223610-ngnee0k",
-							"Type": "NodeParagraph",
-							"Properties": {
-								"id": "20210302223610-ngnee0k"
-							},
-							"Children": [
-								{
-									"Type": "NodeText",
-									"Data": "桌面端网页版：使用体验几乎和 Electron 独立应用一致"
-								}
-							]
-						}
-					]
-				},
-				{
-					"ID": "20210104090909-ipt2k4r",
-					"Type": "NodeListItem",
-					"Data": "*",
-					"ListData": {
-						"Tight": true,
-						"BulletChar": 42,
-						"Padding": 2,
-						"Marker": "Kg==",
-						"Num": -1
-					},
-					"Properties": {
-						"id": "20210104090909-ipt2k4r"
-					},
-					"Children": [
-						{
-							"ID": "20210302223610-hnshr1s",
-							"Type": "NodeParagraph",
-							"Properties": {
-								"id": "20210302223610-hnshr1s"
-							},
-							"Children": [
-								{
-									"Type": "NodeText",
-									"Data": "移动端网页版：为移动端使用体验设计"
-								}
-							]
-						}
-					]
+					"Type": "NodeText",
+					"Data": "浏览器和应用打开的是同一个工作空间。使用浏览器时，请保持内核运行。关闭网页不会停止内核。"
 				}
 			]
 		},
 		{
-			"ID": "20210104090909-5ucwkfd",
-			"Type": "NodeParagraph",
+			"ID": "20210104090909-9x9sqe8",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
 			"Properties": {
-				"id": "20210104090909-5ucwkfd"
+				"id": "20210104090909-9x9sqe8",
+				"updated": "20261128145920"
 			},
 			"Children": [
 				{
-					"Type": "NodeText",
-					"Data": "访问 "
-				},
-				{
-					"Type": "NodeCodeSpan",
-					"CodeMarkerLen": 1,
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker",
-							"Data": "`"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "http://127.0.0.1:6806/"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker",
-							"Data": "`"
-						}
-					]
+					"Type": "NodeHeadingC8hMarker",
+					"Data": "### "
 				},
 				{
 					"Type": "NodeText",
-					"Data": " 后会自动根据浏览器版本切换桌面端或移动端。"
+					"Data": "锁屏密码"
 				}
 			]
 		},
 		{
-			"ID": "20210104090909-z2r76p3",
+			"ID": "20210104090909-20f2hvi",
 			"Type": "NodeParagraph",
 			"Properties": {
-				"id": "20210104090909-z2r76p3"
+				"id": "20210104090909-20f2hvi",
+				"updated": "20261128145920"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "如果需要在局域网内使用，将 "
+					"Data": "在 "
 				},
 				{
-					"Type": "NodeCodeSpan",
-					"CodeMarkerLen": 1,
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker",
-							"Data": "`"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "127.0.0.1"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker",
-							"Data": "`"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "设置"
 				},
 				{
 					"Type": "NodeText",
-					"Data": " 换成局域网 IP 地址即可。除了本地局域网使用，这里提供两个自助方案实现公网使用："
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "鉴权"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "登录与令牌"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "锁屏密码"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 中配置锁屏密码。留空表示不启用密码登录；正常的非本地访问仍需要密码或有效的 OIDC 配置。请先完成鉴权配置，再将内核开放给其他设备。更换锁屏密码会断开仍依赖旧密码的连接。锁屏或退出登录会使当前登录会话失效，同一会话的其他窗口也需要重新登录。"
 				}
 			]
+		},
+		{
+			"ID": "20261117222105-dfzwve3",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261117222105-dfzwve3",
+				"updated": "20261128145920"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "桌面端的 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "跟随系统锁屏"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 仅支持 Windows 和 macOS。Linux 请在锁定系统前，通过工作空间菜单中的 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "锁屏"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 手动锁定思源。"
+				}
+			]
+		},
+		{
+			"ID": "20261128145745-1p9h7ho",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128145745-1p9h7ho",
+				"updated": "20261128145745"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "在同一局域网的另一台设备打开"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20221025092746-xsahzmh",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20221025092746-xsahzmh",
+				"updated": "20261128145920"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "在同一局域网的其他设备访问前，先设置锁屏密码或有效的 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20260804190000-oidccn1",
+					"TextMarkBlockRefSubtype": "s",
+					"TextMarkTextContent": "OIDC 登录"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "，开启 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "设置"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "鉴权"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "伺服"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "网络伺服"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "，并在应用退出后重新打开思源。然后将地址中的 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "127.0.0.1"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 替换为内核所在电脑的局域网 IP，保留显示的端口，并在防火墙中允许该端口。"
+				}
+			]
+		},
+		{
+			"ID": "20261128145745-k3z27k5",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128145745-k3z27k5",
+				"updated": "20261217152626"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "公网部署与桌面客户端"
+				}
+			],
+			"HeadingLevel": 2
 		},
 		{
 			"ID": "20210104090909-dcl5tif",
@@ -257,7 +351,7 @@
 							"Children": [
 								{
 									"Type": "NodeText",
-									"Data": "通过“内网穿透”技术将本地内核服务发布在公网上（较为麻烦且不稳定，不推荐）"
+									"Data": "通过内网穿透访问本机的思源。连接可能不稳定，不推荐长期使用"
 								}
 							]
 						}
@@ -305,67 +399,120 @@
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "在着手前，请从了解"
+					"Data": "部署前，建议先了解"
 				},
 				{
-					"Type": "NodeLink",
-					"Children": [
-						{
-							"Type": "NodeOpenBracket",
-							"Data": "["
-						},
-						{
-							"Type": "NodeLinkText",
-							"Data": "思源笔记技术架构"
-						},
-						{
-							"Type": "NodeCloseBracket",
-							"Data": "]"
-						},
-						{
-							"Type": "NodeOpenParen",
-							"Data": "("
-						},
-						{
-							"Type": "NodeLinkDest",
-							"Data": "https://ld246.com/article/1619868273581#%E6%8A%80%E6%9C%AF%E6%9E%B6%E6%9E%84"
-						},
-						{
-							"Type": "NodeCloseParen",
-							"Data": ")"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "a",
+					"TextMarkAHref": "https://ld246.com/article/1619868273581#%E6%8A%80%E6%9C%AF%E6%9E%B6%E6%9E%84",
+					"TextMarkTextContent": "思源笔记技术架构"
 				},
 				{
 					"Type": "NodeText",
-					"Data": "开始。"
+					"Data": "。"
 				}
 			]
 		},
 		{
-			"ID": "20210104090909-9x9sqe8",
-			"Type": "NodeHeading",
-			"HeadingLevel": 3,
+			"ID": "20260903150000-l2tjvej",
+			"Type": "NodeParagraph",
 			"Properties": {
-				"id": "20210104090909-9x9sqe8"
+				"id": "20260903150000-l2tjvej",
+				"updated": "20260903150000"
 			},
 			"Children": [
 				{
-					"Type": "NodeHeadingC8hMarker",
-					"Data": "### "
+					"Type": "NodeText",
+					"Data": "如需使用桌面端连接远程内核，请参阅 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20260903150000-u4065fm",
+					"TextMarkBlockRefSubtype": "s",
+					"TextMarkTextContent": "连接远程内核"
 				},
 				{
 					"Type": "NodeText",
-					"Data": "访问鉴权"
+					"Data": "。"
 				}
 			]
 		},
 		{
-			"ID": "20210104090909-20f2hvi",
+			"ID": "20260804120001-oidclog",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20260804120001-oidclog",
+				"updated": "20261217152626"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "OIDC 登录"
+				}
+			]
+		},
+		{
+			"ID": "20260804190500-oidcrf1",
 			"Type": "NodeParagraph",
 			"Properties": {
-				"id": "20210104090909-20f2hvi",
-				"updated": "20210522214354"
+				"id": "20260804190500-oidcrf1",
+				"updated": "20261217152626"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "配置登录和排查问题的方法见"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20260804190000-oidccn1",
+					"TextMarkBlockRefSubtype": "s",
+					"TextMarkTextContent": "OIDC 登录"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "。"
+				}
+			]
+		},
+		{
+			"ID": "20261128145745-g6czqd3",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128145745-g6czqd3",
+				"updated": "20261128145745"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "参考：锁屏壁纸"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20261022093855-9wxe3u5",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261022093855-9wxe3u5",
+				"updated": "20261128145920"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "壁纸保存在当前工作空间，不参与笔记同步，也不包含在设置导出中。登录前任何能够访问认证页的人都能看到这张图片，请勿选择含敏感信息的图片。"
+				}
+			]
+		},
+		{
+			"ID": "20261022093855-t2z1xoy",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261022093855-t2z1xoy",
+				"updated": "20261024161816"
 			},
 			"Children": [
 				{
@@ -373,51 +520,65 @@
 					"Data": "在 "
 				},
 				{
-					"Type": "NodeKbd",
-					"Children": [
-						{
-							"Type": "NodeKbdOpenMarker"
-						},
-						{
-							"Type": "NodeText",
-							"Data": "设置"
-						},
-						{
-							"Type": "NodeKbdCloseMarker"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "设置"
 				},
 				{
 					"Type": "NodeText",
 					"Data": " - "
 				},
 				{
-					"Type": "NodeKbd",
-					"Children": [
-						{
-							"Type": "NodeKbdOpenMarker"
-						},
-						{
-							"Type": "NodeText",
-							"Data": "关于"
-						},
-						{
-							"Type": "NodeKbdCloseMarker"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "鉴权"
 				},
 				{
 					"Type": "NodeText",
-					"Data": " 中可配置浏览器访问鉴权密码，留空表示不启用鉴权。这在开放网络（比如办公场所和公网）会比较有用，只有鉴权通过后才能进入工作空间。"
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "登录与令牌"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "锁屏壁纸"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 中选择内置图片，或上传 JPEG、PNG、WebP 图片，大小不超过 10 MiB，像素不超过 1600 万。"
 				}
 			]
 		},
 		{
-			"ID": "20210117210851-87cdi7m",
+			"ID": "20261024161816-pf6xli4",
 			"Type": "NodeParagraph",
 			"Properties": {
-				"id": "20210117210851-87cdi7m"
-			}
+				"id": "20261024161816-pf6xli4",
+				"updated": "20261024161816"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "设置锁屏密码或启用 OIDC 登录后才会显示壁纸选项。在登录面板按 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Esc"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 可回到壁纸，已输入的密码和验证码仍会保留。"
+				}
+			]
 		}
 	]
 }

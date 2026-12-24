@@ -1,11 +1,12 @@
 {
 	"ID": "20201210233038-3xr19g5",
+	"Spec": "2",
 	"Type": "NodeDocument",
 	"Properties": {
 		"id": "20201210233038-3xr19g5",
 		"title": "Conversion of Document and Heading",
 		"type": "doc",
-		"updated": "20211223192545"
+		"updated": "20261128144007"
 	},
 	"Children": [
 		{
@@ -13,16 +14,13 @@
 			"Type": "NodeHeading",
 			"HeadingLevel": 2,
 			"Properties": {
-				"id": "20210104091550-oyzs64s"
+				"id": "20210104091550-oyzs64s",
+				"updated": "20261128144007"
 			},
 			"Children": [
 				{
-					"Type": "NodeHeadingC8hMarker",
-					"Data": "## "
-				},
-				{
 					"Type": "NodeText",
-					"Data": "Correspondence between Document and Heading"
+					"Data": "Merge or split documents"
 				}
 			]
 		},
@@ -30,12 +28,13 @@
 			"ID": "20210104091550-stqtr5k",
 			"Type": "NodeParagraph",
 			"Properties": {
-				"id": "20210104091550-stqtr5k"
+				"id": "20210104091550-stqtr5k",
+				"updated": "20261128144007"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "The heading block and the document block have a natural correspondence, because:"
+					"Data": "On desktop, you can drag a document into another one or turn part of a note into a separate document."
 				}
 			]
 		},
@@ -50,7 +49,8 @@
 				"Num": -1
 			},
 			"Properties": {
-				"id": "20210104091550-c9m7yo3"
+				"id": "20210104091550-c9m7yo3",
+				"updated": "20261128144607"
 			},
 			"Children": [
 				{
@@ -65,7 +65,8 @@
 						"Num": -1
 					},
 					"Properties": {
-						"id": "20210104091550-kfphjkv"
+						"id": "20210104091550-kfphjkv",
+						"updated": "20261128144607"
 					},
 					"Children": [
 						{
@@ -73,12 +74,12 @@
 							"Type": "NodeParagraph",
 							"Properties": {
 								"id": "20210302223904-ak8zul2",
-								"updated": "20210302223906"
+								"updated": "20261128144007"
 							},
 							"Children": [
 								{
 									"Type": "NodeText",
-									"Data": "Each document block has a name"
+									"Data": "Document to heading: merge a whole document into another document"
 								}
 							]
 						}
@@ -96,19 +97,21 @@
 						"Num": -1
 					},
 					"Properties": {
-						"id": "20210104091550-cod7uyo"
+						"id": "20210104091550-cod7uyo",
+						"updated": "20261128144607"
 					},
 					"Children": [
 						{
 							"ID": "20210302223904-3rbkt5r",
 							"Type": "NodeParagraph",
 							"Properties": {
-								"id": "20210302223904-3rbkt5r"
+								"id": "20210302223904-3rbkt5r",
+								"updated": "20261128144007"
 							},
 							"Children": [
 								{
 									"Type": "NodeText",
-									"Data": "Each heading block also has a name"
+									"Data": "Heading or list item to document: move content into a separate document"
 								}
 							]
 						}
@@ -125,7 +128,7 @@
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "So we can convert between the document block and the heading block. In addition, because the content block is referenced based on id, the conversion process will not break the existing reference relationship."
+					"Data": "Existing references still work after conversion."
 				}
 			]
 		},
@@ -134,7 +137,8 @@
 			"Type": "NodeHeading",
 			"HeadingLevel": 2,
 			"Properties": {
-				"id": "20210104091550-5sh49go"
+				"id": "20210104091550-5sh49go",
+				"updated": "20261128144607"
 			},
 			"Children": [
 				{
@@ -151,12 +155,22 @@
 			"ID": "20210104091550-rbetlgr",
 			"Type": "NodeParagraph",
 			"Properties": {
-				"id": "20210104091550-rbetlgr"
+				"id": "20210104091550-rbetlgr",
+				"updated": "20260426175843"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "In the doc tree, select the document that needs to be converted into a heading block, and then drag it to the position to be inserted in the editor tab. There are two situations here:"
+					"Data": "Hold "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Alt"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " and drag a document from the document panel into another document. Where you drop it determines its heading level."
 				}
 			]
 		},
@@ -202,7 +216,7 @@
 							"Children": [
 								{
 									"Type": "NodeText",
-									"Data": "Place the document block on the existing heading block, and the document block will be inserted below as the level node of the heading block"
+									"Data": "Drop on a heading to insert a heading of the same level just below it"
 								}
 							]
 						}
@@ -234,7 +248,7 @@
 							"Children": [
 								{
 									"Type": "NodeText",
-									"Data": "Place the document block on a non-heading block, and the document block will be inserted as a child node of the heading block to which the block belongs"
+									"Data": "Drop on the text under a heading to create a subheading one level below it"
 								}
 							]
 						}
@@ -265,7 +279,8 @@
 				"Num": -1
 			},
 			"Properties": {
-				"id": "20210104091550-zq0ph0f"
+				"id": "20210104091550-zq0ph0f",
+				"updated": "20261128144607"
 			},
 			"Children": [
 				{
@@ -309,19 +324,21 @@
 						"Num": -1
 					},
 					"Properties": {
-						"id": "20210104091550-hi3ky7o"
+						"id": "20210104091550-hi3ky7o",
+						"updated": "20240415092701"
 					},
 					"Children": [
 						{
 							"ID": "20210302223904-l78gsey",
 							"Type": "NodeParagraph",
 							"Properties": {
-								"id": "20210302223904-l78gsey"
+								"id": "20210302223904-l78gsey",
+								"updated": "20240415092701"
 							},
 							"Children": [
 								{
 									"Type": "NodeText",
-									"Data": "Logically, the document block is a first-level title, and the relative level will be changed according to the insertion position"
+									"Data": "SiYuan treats the original document title as level 1 when adjusting levels"
 								}
 							]
 						}
@@ -339,7 +356,8 @@
 						"Num": -1
 					},
 					"Properties": {
-						"id": "20210104091550-cumad9i"
+						"id": "20210104091550-cumad9i",
+						"updated": "20261128144607"
 					},
 					"Children": [
 						{
@@ -366,7 +384,8 @@
 								"Num": -1
 							},
 							"Properties": {
-								"id": "20210104091550-rbvitpg"
+								"id": "20210104091550-rbvitpg",
+								"updated": "20261128144607"
 							},
 							"Children": [
 								{
@@ -381,19 +400,21 @@
 										"Num": -1
 									},
 									"Properties": {
-										"id": "20210104091550-q8xxl8s"
+										"id": "20210104091550-q8xxl8s",
+										"updated": "20261128144607"
 									},
 									"Children": [
 										{
 											"ID": "20210302223904-z5rbkfi",
 											"Type": "NodeParagraph",
 											"Properties": {
-												"id": "20210302223904-z5rbkfi"
+												"id": "20210302223904-z5rbkfi",
+												"updated": "20261128144607"
 											},
 											"Children": [
 												{
 													"Type": "NodeText",
-													"Data": "For the above situation 1: For example, if the original document contains the first, second, and third level headings, and the insertion position is a second-level heading, the heading block after the document block conversion will be a second-level heading. Level 3 headings will become Level 2, 3, and 4 headings"
+													"Data": "Drop on a level 2 heading to make the document title a level 2 heading. Headings 1–3 in the document become levels 2–4"
 												}
 											]
 										}
@@ -423,7 +444,7 @@
 											"Children": [
 												{
 													"Type": "NodeText",
-													"Data": "For the second case above: For example, the original document contains headings of level 1, 2, and 3, and the insertion position is a paragraph block under a level 2 heading. The heading block after the conversion of the document block will be a level 3 heading. Level 1, 2, and 3 headings will become Level 3, 4, and 5 headings"
+													"Data": "Drop on a paragraph under that heading to make the title a level 3 heading. Headings 1–3 become levels 3–5"
 												}
 											]
 										}
@@ -440,13 +461,10 @@
 			"Type": "NodeHeading",
 			"HeadingLevel": 2,
 			"Properties": {
-				"id": "20210104091550-fualfrs"
+				"id": "20210104091550-fualfrs",
+				"updated": "20261016202856"
 			},
 			"Children": [
-				{
-					"Type": "NodeHeadingC8hMarker",
-					"Data": "## "
-				},
 				{
 					"Type": "NodeText",
 					"Data": "Convert Heading block to Document block"
@@ -454,144 +472,203 @@
 			]
 		},
 		{
-			"ID": "20210104091550-1pe70bg",
+			"ID": "20240415092450-yckmprz",
 			"Type": "NodeParagraph",
 			"Properties": {
-				"id": "20210104091550-1pe70bg"
+				"id": "20240415092450-yckmprz",
+				"updated": "20260426180032"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "In the editor tab, select the heading block to be converted, press and hold the heading block icon, and then drag it to the folder to be placed in the doc tree. If you need to place it on the notebook root folder, drag the heading block icon to the top notebook icon row."
+					"Data": "Drag the heading’s block icon to the document panel to turn the section into a separate document."
 				}
 			]
 		},
 		{
-			"ID": "20210104091550-atbf12t",
-			"Type": "NodeParagraph",
-			"Properties": {
-				"id": "20210104091550-atbf12t"
-			},
-			"Children": [
-				{
-					"Type": "NodeText",
-					"Data": "After the heading block is converted to a document block:"
-				}
-			]
-		},
-		{
-			"ID": "20210104091550-nsd8w2j",
+			"ID": "20240415092450-z9g5u00",
 			"Type": "NodeList",
-			"ListData": {
-				"BulletChar": 42,
-				"Padding": 2,
-				"Marker": "Kg==",
-				"Num": -1
-			},
+			"ListData": {},
 			"Properties": {
-				"id": "20210104091550-nsd8w2j"
+				"id": "20240415092450-z9g5u00",
+				"updated": "20261016202856"
 			},
 			"Children": [
 				{
-					"ID": "20210104091550-85231ks",
+					"ID": "20240415092511-wlz23no",
 					"Type": "NodeListItem",
-					"Data": "*",
 					"ListData": {
 						"BulletChar": 42,
-						"Padding": 2,
-						"Marker": "Kg==",
-						"Num": -1
+						"Marker": "Kg=="
 					},
 					"Properties": {
-						"id": "20210104091550-85231ks"
+						"id": "20240415092511-wlz23no",
+						"updated": "20240415092523"
 					},
 					"Children": [
 						{
-							"ID": "20210302223904-brosops",
+							"ID": "20240415092511-ek4fnkd",
 							"Type": "NodeParagraph",
 							"Properties": {
-								"id": "20210302223904-brosops"
+								"id": "20240415092511-ek4fnkd",
+								"updated": "20240415092523"
 							},
 							"Children": [
 								{
 									"Type": "NodeText",
-									"Data": "The heading name will become the document name"
+									"Data": "The heading name will become the document title"
 								}
 							]
 						}
 					]
 				},
 				{
-					"ID": "20210104091550-s2nrev0",
+					"ID": "20240415092513-f6xngjx",
 					"Type": "NodeListItem",
-					"Data": "*",
 					"ListData": {
-						"Tight": true,
 						"BulletChar": 42,
-						"Padding": 2,
-						"Marker": "Kg==",
-						"Num": -1
+						"Marker": "Kg=="
 					},
 					"Properties": {
-						"id": "20210104091550-s2nrev0"
+						"id": "20240415092513-f6xngjx",
+						"updated": "20261016202856"
 					},
 					"Children": [
 						{
-							"ID": "20210302223904-mleww72",
+							"ID": "20240415092513-gteta4u",
 							"Type": "NodeParagraph",
 							"Properties": {
-								"id": "20210302223904-mleww72"
+								"id": "20240415092513-gteta4u",
+								"updated": "20261016202856"
 							},
 							"Children": [
 								{
 									"Type": "NodeText",
-									"Data": "If there are subtitles under the original heading block, the largest level of these subtitles will be used as the first level of the new document, and the remaining subtitles will be adjusted according to the relative level"
+									"Data": "The outermost subheadings become level 2. Other levels shift with them, so levels 3, 4 and 5 would become 2, 3 and 4"
 								}
 							]
-						},
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20241018105907-fja873w",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20241018105907-fja873w",
+				"updated": "20260924013047"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Convert List Item block to Document block"
+				}
+			]
+		},
+		{
+			"ID": "20241018105907-kbn7z2a",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20241018105907-kbn7z2a",
+				"updated": "20260426180027"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Drag an individual list item’s block icon to the document panel to turn it and its children into a document."
+				}
+			]
+		},
+		{
+			"ID": "20241018105907-m783fzm",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20241018105907-m783fzm",
+				"updated": "20260924013047"
+			},
+			"Children": [
+				{
+					"ID": "20241018105907-grua5xf",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20241018105907-grua5xf",
+						"updated": "20241018105907"
+					},
+					"Children": [
 						{
-							"ID": "20210104091550-c8bmph5",
-							"Type": "NodeList",
-							"ListData": {
-								"Tight": true,
-								"BulletChar": 42,
-								"Padding": 2,
-								"Marker": "Kg==",
-								"Num": -1
-							},
+							"ID": "20241018105907-iempctf",
+							"Type": "NodeParagraph",
 							"Properties": {
-								"id": "20210104091550-c8bmph5"
+								"id": "20241018105907-iempctf",
+								"updated": "20241018105907"
 							},
 							"Children": [
 								{
-									"ID": "20210104091550-o45r6uw",
-									"Type": "NodeListItem",
-									"Data": "*",
-									"ListData": {
-										"Tight": true,
-										"BulletChar": 42,
-										"Padding": 2,
-										"Marker": "Kg==",
-										"Num": -1
-									},
-									"Properties": {
-										"id": "20210104091550-o45r6uw"
-									},
-									"Children": [
-										{
-											"ID": "20210302223904-62szx4g",
-											"Type": "NodeParagraph",
-											"Properties": {
-												"id": "20210302223904-62szx4g"
-											},
-											"Children": [
-												{
-													"Type": "NodeText",
-													"Data": "For example, the original heading block contains three, four, and five levels of subtitles, and these subtitles will be converted into one, two, and three levels after being converted into a document block"
-												}
-											]
-										}
-									]
+									"Type": "NodeText",
+									"Data": "The content of the first sub-block of the list item block will become the document title"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20241018105907-ayck4c3",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20241018105907-ayck4c3",
+						"updated": "20260924013047"
+					},
+					"Children": [
+						{
+							"ID": "20241018105907-xna1wua",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20241018105907-xna1wua",
+								"updated": "20260924013047"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "The document keeps the item and its children, including list type, markers, numbering, task status, attributes and folds"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20260924013047-vn7b5ul",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260924013047-vn7b5ul",
+						"updated": "20260924013047"
+					},
+					"Children": [
+						{
+							"ID": "20260924013047-bubmw08",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260924013047-bubmw08",
+								"updated": "20260924013047"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "References to the list item now open the new document. References to paragraphs and other blocks inside it still work"
 								}
 							]
 						}

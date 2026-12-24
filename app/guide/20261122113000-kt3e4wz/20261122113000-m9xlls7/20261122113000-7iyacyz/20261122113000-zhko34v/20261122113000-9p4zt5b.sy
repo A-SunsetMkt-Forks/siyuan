@@ -1,0 +1,456 @@
+{
+	"ID": "20261122113000-9p4zt5b",
+	"Spec": "2",
+	"Type": "NodeDocument",
+	"Properties": {
+		"id": "20261122113000-9p4zt5b",
+		"title": "Резервное копирование данных",
+		"type": "doc",
+		"updated": "20261217152720"
+	},
+	"Children": [
+		{
+			"ID": "20261122113000-lmd80hk",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20261122113000-lmd80hk",
+				"updated": "20261211132203"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Обзор"
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-xz251wv",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-xz251wv",
+				"updated": "20261211132203"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Чтобы сохранить копию данных на определённый момент, загрузите "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20261122113000-n08nhqf",
+					"TextMarkBlockRefSubtype": "s",
+					"TextMarkTextContent": "снимок"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " в облако. Когда он понадобится, скачайте его на устройство."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-u71zttg",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20261122113000-u71zttg",
+				"updated": "20261201173238"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Как сохранить копию в облаке"
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-jozitev",
+			"Type": "NodeList",
+			"ListData": {
+				"Typ": 1
+			},
+			"Properties": {
+				"id": "20261122113000-jozitev",
+				"updated": "20261201173238"
+			},
+			"Children": [
+				{
+					"ID": "20261122113000-hxsxba4",
+					"Type": "NodeListItem",
+					"ListData": {
+						"Typ": 1,
+						"Delimiter": 46,
+						"Marker": "MS4=",
+						"Num": 1
+					},
+					"Properties": {
+						"id": "20261122113000-hxsxba4",
+						"updated": "20261128142011"
+					},
+					"Children": [
+						{
+							"ID": "20261122113000-ebbg4yb",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20261122113000-ebbg4yb",
+								"updated": "20261128142011"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "Перед первым резервным копированием "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "block-ref",
+									"TextMarkBlockRefID": "20261122113000-k065dzo",
+									"TextMarkBlockRefSubtype": "s",
+									"TextMarkTextContent": "инициализируйте ключ репозитория данных"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20261122113000-smaqpm7",
+					"Type": "NodeListItem",
+					"ListData": {
+						"Typ": 1,
+						"Delimiter": 46,
+						"Marker": "Mi4=",
+						"Num": 2
+					},
+					"Properties": {
+						"id": "20261122113000-smaqpm7",
+						"updated": "20261122113000"
+					},
+					"Children": [
+						{
+							"ID": "20261122113000-m0sbv4u",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20261122113000-m0sbv4u",
+								"updated": "20261122113000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "Откройте "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "История данных"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "Снимок данных"
+								},
+								{
+									"Type": "NodeText",
+									"Data": ", найдите нужный снимок на вкладке локальных снимков, нажмите "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "Пометить снимок"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " и введите метку"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20261122113000-ae7ht3q",
+					"Type": "NodeListItem",
+					"ListData": {
+						"Typ": 1,
+						"Delimiter": 46,
+						"Marker": "My4=",
+						"Num": 3
+					},
+					"Properties": {
+						"id": "20261122113000-ae7ht3q",
+						"updated": "20261126150544"
+					},
+					"Children": [
+						{
+							"ID": "20261122113000-u9oyx3c",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20261122113000-u9oyx3c",
+								"updated": "20261126150544"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "Переключитесь на верхнюю вкладку "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "Помеченные снимки"
+								},
+								{
+									"Type": "NodeText",
+									"Data": ", найдите помеченный снимок на локальной вкладке и нажмите "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "Закачать"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20261122113000-x5in3os",
+					"Type": "NodeListItem",
+					"ListData": {
+						"Typ": 1,
+						"Delimiter": 46,
+						"Marker": "NC4=",
+						"Num": 4
+					},
+					"Properties": {
+						"id": "20261122113000-x5in3os",
+						"updated": "20261126172446"
+					},
+					"Children": [
+						{
+							"ID": "20261122113000-txtlceg",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20261122113000-txtlceg",
+								"updated": "20261126172446"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "После загрузки просмотрите резервный помеченный снимок на облачной вкладке; в узких окнах и на мобильных устройствах переключайтесь между списками через "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "Локальный снимок"
+								},
+								{
+									"Type": "NodeText",
+									"Data": ", "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "Облачный снимок"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-a51xn0y",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-a51xn0y",
+				"updated": "20261126150544"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Если нужно удалить часть меток резервных копий, см. "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20261122113000-5x0yqrx",
+					"TextMarkBlockRefSubtype": "s",
+					"TextMarkTextContent": "Пакетное управление помеченными снимками"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-12pyiow",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20261122113000-12pyiow",
+				"updated": "20261122113000"
+			},
+			"Children": [
+				{
+					"ID": "20261122113000-nokd4m8",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20261122113000-nokd4m8",
+						"updated": "20261122113000"
+					},
+					"Children": [
+						{
+							"ID": "20261122113000-t73vg0x",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20261122113000-t73vg0x",
+								"updated": "20261122113000"
+							},
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "block-ref",
+									"TextMarkBlockRefID": "20261122113000-0bkxtqb",
+									"TextMarkBlockRefSubtype": "s",
+									"TextMarkTextContent": "игнорируемые файлы"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20261122113000-bggyibp",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20261122113000-bggyibp",
+						"updated": "20261122113000"
+					},
+					"Children": [
+						{
+							"ID": "20261122113000-8ph8ije",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20261122113000-8ph8ije",
+								"updated": "20261122113000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "В облаке поддерживается хранение до 12 снимков данных"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-48l5kun",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261122113000-48l5kun",
+				"updated": "20261217152720"
+			},
+			"HeadingLevel": 2,
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Скачать резервную копию из облака"
+				}
+			]
+		},
+		{
+			"ID": "20261201173238-fqjg1cv",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261201173238-fqjg1cv",
+				"updated": "20261201173238"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Откройте "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "История данных"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Снимок данных"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " и переключитесь на "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Помеченные снимки"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ". Найдите нужную метку в облачном списке и нажмите "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Скачать"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " в её строке. После скачивания откройте снимок в локальном списке и проверьте содержимое."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-qzm63ca",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-qzm63ca",
+				"updated": "20261217152720"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Скачивание не меняет текущие заметки. При откате данные из снимка заменят текущие, поэтому заранее сохраните всё нужное отдельно. Подробности см. в разделе "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20261122113000-h9jdyuc",
+					"TextMarkBlockRefSubtype": "s",
+					"TextMarkTextContent": "откат снимка данных"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ". Для восстановления удалённого зашифрованного блокнота понадобятся соответствующий мастер-пароль и резервные копии ключа блокнота и глобального ключа."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-pk4ks0o",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-pk4ks0o",
+				"updated": "20261122113000"
+			}
+		}
+	]
+}

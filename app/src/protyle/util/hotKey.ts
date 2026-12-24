@@ -1,80 +1,61 @@
-import {isCtrl} from "./compatibility";
+import {matchShortcut} from "../../util/shortcut";
+import {isInIOS, isMac} from "./compatibility";
 import {Constants} from "../../constants";
+import {getKeymapBindings, IShortcutKeymap, visitKeymapItems} from "../../util/keymapBindings";
 
-// 是否匹配 ⇧⌘[] / ⌘[] / ⌥[] / ⌥⌘[] / ⇧Tab / []
-export const matchHotKey = (hotKey: string, event: KeyboardEvent) => {
-    if (hotKey === "") {
-        return false;
+// 是否匹配辅助键 ⌃⌥⇧⌘
+export const matchAuxiliaryHotKey = (hotKey: string | IShortcutKeymap, event: KeyboardEvent): boolean => {
+    if (typeof hotKey !== "string") {
+        return getKeymapBindings(hotKey).some(key => matchAuxiliaryHotKey(key, event));
     }
-
-    // []
-    if (hotKey.indexOf("⇧") === -1 && hotKey.indexOf("⌘") === -1 && hotKey.indexOf("⌥") === -1 && hotKey.indexOf("⌃") === -1) {
-        if (hotKey === "⇥") {
-            hotKey = "Tab";
+    if (hotKey.includes("⌃")) {
+        if (!event.ctrlKey) {
+            return false;
         }
-        if (!event.ctrlKey && !isCtrl(event) && !event.altKey && !event.shiftKey && event.code === hotKey) {
-            return true;
-        }
-        return false;
-    }
-
-    const hotKeys = hotKey.replace("Enter", Constants.ZWSP).split("");
-    if (hotKey.endsWith("↑") || hotKey.endsWith("↓") || hotKey.endsWith("→") || hotKey.endsWith("←") || hotKey.endsWith("Enter") || hotKey.endsWith("⇥")) {
-        hotKeys.forEach((item, index) => {
-            if (item === "↑") {
-                hotKeys[index] = "ArrowUp";
-            } else if (item === "↓") {
-                hotKeys[index] = "ArrowDown";
-            } else if (item === "←") {
-                hotKeys[index] = "ArrowLeft";
-            } else if (item === "→") {
-                hotKeys[index] = "ArrowRight";
-            } else if (item === "⇥") {
-                hotKeys[index] = "Tab";
-            } else if (item === Constants.ZWSP) {
-                hotKeys[index] = "Enter";
-            }
-        });
-    }
-
-    // 是否匹配 ⇧Tab/↑
-    if (hotKey.startsWith("⇧") && hotKeys.length === 2) {
-        if (!event.ctrlKey && !isCtrl(event) && !event.altKey && event.shiftKey && event.key === hotKeys[1]) {
-            return true;
-        }
-        return false;
-    }
-
-    if (hotKey.startsWith("⌥")) {
-        // 是否匹配 ⌥[] / ⌥⌘[]
-        const keyCode = hotKeys.length === 3 ? hotKeys[2] : hotKeys[1];
-        if ((hotKeys.length === 3 ? isCtrl(event) : !isCtrl(event)) && event.altKey && !event.shiftKey &&
-            (
-                event.code === (/^[0-9]$/.test(keyCode) ? "Digit" : "Key") + keyCode || event.code === keyCode ||
-                (event.code === "Period" && keyCode === ".") ||
-                (event.code === "BracketLeft" && keyCode === "[") || (event.code === "BracketRight" && keyCode === "]")
-            )) {
-            return true;
-        }
-        return false;
-    }
-
-    // 是否匹配 ⇧⌘[] / ⌘[]
-    const hasShift = hotKeys.length > 2 && (hotKeys[0] === "⇧");
-    let key = (hasShift ? hotKeys[2] : hotKeys[1]);
-    if (hasShift && !/Mac/.test(navigator.platform)) {
-        if (key === "-") {
-            key = "_";
-        } else if (key === "=") {
-            key = "+";
-        } else if (key === ".") {
-            key = ">";
+    } else {
+        if (isMac() ? event.ctrlKey : (hotKey.includes("⌘") ? !event.ctrlKey : event.ctrlKey)) {
+            return false;
         }
     }
-    if (isCtrl(event) && event.key.toLowerCase() === key.toLowerCase() && !event.altKey
-        && ((!hasShift && !event.shiftKey) || (hasShift && event.shiftKey))) {
-        return true;
+    if (hotKey.includes("⌥")) {
+        if (!event.altKey) {
+            return false;
+        }
+    } else {
+        if (event.altKey) {
+            return false;
+        }
     }
-    return false;
+    if (hotKey.includes("⇧")) {
+        if (!event.shiftKey) {
+            return false;
+        }
+    } else {
+        if (event.shiftKey) {
+            return false;
+        }
+    }
+    if (hotKey.includes("⌘")) {
+        if (isMac() ? !event.metaKey : !event.ctrlKey) {
+            return false;
+        }
+    } else {
+        if (isMac() ? event.metaKey : (hotKey.includes("⌃") ? !event.ctrlKey : event.ctrlKey)) {
+            return false;
+        }
+    }
+    return true;
 };
 
+export const matchHotKey = (hotKey: string | IShortcutKeymap, event: KeyboardEvent): boolean =>
+    matchShortcut(hotKey, event, {mac: isMac(), ios: Boolean(isInIOS()), keyCodes: Constants.KEYCODELIST});
+
+export const isIncludesHotKey = (hotKey: string) => {
+    let included = false;
+    visitKeymapItems(window.siyuan.config.keymap, item => {
+        if (getKeymapBindings(item).includes(hotKey)) {
+            included = true;
+        }
+    });
+    return included;
+};

@@ -1,0 +1,691 @@
+{
+	"ID": "20240530101000-flot1gj",
+	"Spec": "2",
+	"Type": "NodeDocument",
+	"Properties": {
+		"ID": "20240530101000-pqnkqvs",
+		"icon": "1f680",
+		"id": "20240530101000-flot1gj",
+		"title": "パフォーマンスの最適化",
+		"type": "doc",
+		"updated": "20261201155052"
+	},
+	"Children": [
+		{
+			"ID": "20240530101000-33iniao",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"ID": "20240530101000-rdwwuy5",
+				"id": "20240530101000-33iniao",
+				"updated": "20261128160511"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "概要"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-5lretw9",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"ID": "20240530101000-welsm8e",
+				"id": "20240530101000-5lretw9",
+				"updated": "20261024161440"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "アプリ全体が遅いのか、検索、特定のドキュメントの編集、リモート接続などの操作だけが遅いのかを確認します。"
+				}
+			]
+		},
+		{
+			"ID": "20261128160510-bgvqj87",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128160510-bgvqj87",
+				"updated": "20261128160510"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "設定は 1 つずつ変え、同じドキュメントで同じ操作を試します。改善しなければ設定を元に戻します。"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-1ht2qc6",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"ID": "20240530101000-l7shq15",
+				"id": "20240530101000-1ht2qc6",
+				"updated": "20261128160511"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "起動や検索が遅い"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-cbfx25d",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"ID": "20240530101000-wywh0hr",
+				"id": "20240530101000-cbfx25d",
+				"updated": "20261024163429"
+			},
+			"Children": [
+				{
+					"ID": "20240530101000-cni7wjf",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"ID": "20240530101000-e60zx1k",
+						"id": "20240530101000-cni7wjf",
+						"updated": "20240530101000"
+					},
+					"Children": [
+						{
+							"ID": "20240530101000-bjcpnqr",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"ID": "20240530101000-jqtukjc",
+								"id": "20240530101000-bjcpnqr",
+								"updated": "20240530101000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "使用頻度の低いドキュメントやクリップは別のノートブックにまとめ、使わないときは閉じてインデックスの対象を減らします"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20240530101000-i4rq9tg",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"ID": "20240530101000-t9e6fur",
+						"id": "20240530101000-i4rq9tg",
+						"updated": "20240530101000"
+					},
+					"Children": [
+						{
+							"ID": "20240530101000-zoubg2r",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"ID": "20240530101000-59u8q7j",
+								"id": "20240530101000-zoubg2r",
+								"updated": "20240530101000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "検索が遅い場合は "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "設定"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "検索"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "検索結果の表示件数"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " を減らします"
+								}
+							]
+						},
+						{
+							"ID": "20240530101000-2kiuo2w",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"ID": "20240530101000-s51ce29",
+								"id": "20240530101000-2kiuo2w",
+								"updated": "20240530101000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "検索に 15 秒以上かかると、表示件数を減らすよう案内が出ます。通知の基準は環境変数 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "SIYUAN_PERFORMANCE_TIMING"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " でミリ秒単位で指定できます。既定値は 15000 です"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20240530101000-9xtcdfr",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"ID": "20240530101000-5yap68v",
+						"id": "20240530101000-9xtcdfr",
+						"updated": "20240530101000"
+					},
+					"Children": [
+						{
+							"ID": "20240530101000-ev5s983",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"ID": "20240530101000-shoyfve",
+								"id": "20240530101000-ev5s983",
+								"updated": "20240530101000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "ドキュメントを開いたり保存したりするのにも時間がかかる場合は、ワークスペースを SSD に置く方法もあります"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-9doivgv",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"ID": "20240530101000-utjkzhs",
+				"id": "20240530101000-9doivgv",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "入力や貼り付けが遅い"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-1jefsa2",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"ID": "20240530101000-a31p89i",
+				"id": "20240530101000-1jefsa2",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"ID": "20240530101000-1bhwsgl",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"ID": "20240530101000-hc7uin5",
+						"id": "20240530101000-1bhwsgl",
+						"updated": "20261201155052"
+					},
+					"Children": [
+						{
+							"ID": "20240530101000-vtehvyh",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20240530101000-vtehvyh",
+								"updated": "20261201155052"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "長い段落で入力が遅くなったら、話題の切れ目で Enter を押して段落を分けてください。Shift+Enter は同じ段落内の改行なので、ブロックは分かれません"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20240530101000-sz3l374",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"ID": "20240530101000-ro0yi68",
+						"id": "20240530101000-sz3l374",
+						"updated": "20240530101000"
+					},
+					"Children": [
+						{
+							"ID": "20240530101000-ukg6f8y",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"ID": "20240530101000-u861ijh",
+								"id": "20240530101000-ukg6f8y",
+								"updated": "20240530101000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "数式、コード、グラフの多いドキュメントでは、"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "設定"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "エディタ"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "動作"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "動的に読み込まれるブロックの数"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " を減らしてみてください"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20240530101000-hnpa58k",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"ID": "20240530101000-qp9rpgz",
+						"id": "20240530101000-hnpa58k",
+						"updated": "20261024163429"
+					},
+					"Children": [
+						{
+							"ID": "20240530101000-8bqp0z2",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"ID": "20240530101000-3yt3nig",
+								"id": "20240530101000-8bqp0z2",
+								"updated": "20261024163429"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "ブロックにフォーカスして、エディタに同時に表示する内容を減らしてください"
+								}
+							]
+						},
+						{
+							"ID": "20261024163429-a80aqdi",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20261024163429-a80aqdi",
+								"updated": "20261024163429"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "デスクトップ版の "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "設定"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "アプリ"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "一般"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "アクセシビリティ対応"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " は既定でオフです。スクリーンリーダーを使う場合はオンにしてください。この設定は端末内のすべてのワークスペースに適用されます。変更後は SiYuan を完全に終了して再起動してください。環境によっては、オンにすると長文の編集や貼り付けが遅くなる場合があります"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20250825114907-tkuwv3h",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20250825114907-tkuwv3h",
+				"updated": "20261024161440"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "インデックスの最適化"
+				}
+			]
+		},
+		{
+			"ID": "20250825114907-av6973u",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20250825114907-av6973u",
+				"updated": "20261016191102"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "定期的に "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "設定"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "アプリ"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "メンテナンス"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "インデックスの最適化"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " を実行できます。"
+				}
+			]
+		},
+		{
+			"ID": "20261128160510-0zsaip4",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128160510-0zsaip4",
+				"updated": "20261128160510"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "遅さの原因を調べるには"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20261128160510-8nw01j8",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128160510-8nw01j8",
+				"updated": "20261128160510"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "複数のドキュメントが遅い"
+				}
+			],
+			"HeadingLevel": 3
+		},
+		{
+			"ID": "20240530101000-8cxvj0b",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"ID": "20240530101000-bls5xxg",
+				"id": "20240530101000-8cxvj0b",
+				"updated": "20261128160511"
+			},
+			"Children": [
+				{
+					"ID": "20240530101000-q7y9d0x",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"ID": "20240530101000-nj2xqr3",
+						"id": "20240530101000-q7y9d0x",
+						"updated": "20261024161440"
+					},
+					"Children": [
+						{
+							"ID": "20240530101000-g44ruta",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"ID": "20240530101000-agxgc7j",
+								"id": "20240530101000-g44ruta",
+								"updated": "20261024161440"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "メモリと CPU の使用状況を確認します。ドキュメントを開く速度や検索、保存の速度には、ブロック数に加えてブロックの大きさや構成も影響します"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20240530101000-5nssjko",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"ID": "20240530101000-2rwzjqj",
+						"id": "20240530101000-5nssjko",
+						"updated": "20240530101000"
+					},
+					"Children": [
+						{
+							"ID": "20240530101000-eeg8xdm",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"ID": "20240530101000-a4nens7",
+								"id": "20240530101000-eeg8xdm",
+								"updated": "20240530101000"
+							},
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "ネットワークサービス"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " を利用しているときは、同じドキュメントをローカルでも開いてみます。リモート接続時だけ遅ければ、まず通信状況を確認してください"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20261128160510-nor65j5",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128160510-nor65j5",
+				"updated": "20261128160510"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "特定のドキュメントだけが遅い"
+				}
+			],
+			"HeadingLevel": 3
+		},
+		{
+			"ID": "20240530101000-s0zwc5n",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"ID": "20240530101000-gudv8d6",
+				"id": "20240530101000-s0zwc5n",
+				"updated": "20261128160511"
+			},
+			"Children": [
+				{
+					"ID": "20240530101000-i1o28d1",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"ID": "20240530101000-cd8plbx",
+						"id": "20240530101000-i1o28d1",
+						"updated": "20240530101000"
+					},
+					"Children": [
+						{
+							"ID": "20240530101000-mwsz4xd",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"ID": "20240530101000-dnu5l3c",
+								"id": "20240530101000-mwsz4xd",
+								"updated": "20240530101000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "長いコードブロックがある場合は、行番号を非表示にしてみます"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20240530101000-zarkcr6",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"ID": "20240530101000-ozmjx95",
+						"id": "20240530101000-zarkcr6",
+						"updated": "20240530101000"
+					},
+					"Children": [
+						{
+							"ID": "20240530101000-4i9b3fh",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"ID": "20240530101000-cy48pvn",
+								"id": "20240530101000-4i9b3fh",
+								"updated": "20240530101000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "数式や画像、グラフが多ければ、いま必要のない部分を折りたたんで編集しやすくなるか試してください"
+								}
+							]
+						}
+					]
+				}
+			]
+		}
+	]
+}

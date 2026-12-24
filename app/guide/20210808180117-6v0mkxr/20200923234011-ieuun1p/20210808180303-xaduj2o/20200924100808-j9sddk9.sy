@@ -1,11 +1,12 @@
 {
 	"ID": "20200924100808-j9sddk9",
+	"Spec": "2",
 	"Type": "NodeDocument",
 	"Properties": {
 		"id": "20200924100808-j9sddk9",
 		"title": "Import and Export",
 		"type": "doc",
-		"updated": "20220511190015"
+		"updated": "20261201183747"
 	},
 	"Children": [
 		{
@@ -14,7 +15,7 @@
 			"HeadingLevel": 2,
 			"Properties": {
 				"id": "20220317223639-oaxmz7d",
-				"updated": "20220317223642"
+				"updated": "20261201183747"
 			},
 			"Children": [
 				{
@@ -24,12 +25,40 @@
 			]
 		},
 		{
+			"ID": "20261128144007-iraq1cs",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128144007-iraq1cs",
+				"updated": "20261128144007"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Choose a format for your goal: Markdown for bringing in general notes, .sy.zip for SiYuan documents with block attributes and assets, or Data for importing an existing Data export into the current workspace. Data can overwrite matching paths; read its precautions before importing."
+				}
+			]
+		},
+		{
+			"ID": "20261201183305-1h3kvdw",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261201183305-1h3kvdw",
+				"updated": "20261201183305"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "To transfer preferences, choose Import settings. You can cancel before confirming. Importing overwrites the current settings. Transfer themes, icons, plugins, plugin settings, and code snippets separately. After a successful import, reopen the app manually."
+				}
+			]
+		},
+		{
 			"ID": "20220511185728-as165rt",
 			"Type": "NodeHeading",
 			"HeadingLevel": 3,
 			"Properties": {
 				"id": "20220511185728-as165rt",
-				"updated": "20220511185730"
+				"updated": "20261128144607"
 			},
 			"Children": [
 				{
@@ -43,12 +72,12 @@
 			"Type": "NodeParagraph",
 			"Properties": {
 				"id": "20220317223639-vfe5e6w",
-				"updated": "20220511190015"
+				"updated": "20261128144007"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "SiYuan supports importing Markdown files. So if you need to import data from other note-taking software, please convert the data into Markdown files first."
+					"Data": "Open the target notebook or document menu in the document tree and choose a Markdown option under Import. Desktop local-file options accept a file or folder; Markdown .zip imports an archive. Keep images and other assets in their relative directories when preparing the files, rather than copying only the text files. Local assets must resolve inside the selected folder or, for a single-file import, inside the folder containing the Markdown file. After import, open the documents at the target location and check the text, images and links before disposing of the originals."
 				}
 			]
 		},
@@ -62,120 +91,131 @@
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "If the image syntax (local relative path) like "
+					"Data": "For example, given "
 				},
 				{
-					"Type": "NodeCodeSpan",
-					"Data": "code",
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "![foo](images/bar.png)"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "![foo](images/bar.png)"
 				},
 				{
 					"Type": "NodeText",
-					"Data": " is encountered during import, SiYuan will convert "
+					"Data": ", SiYuan adds "
 				},
 				{
-					"Type": "NodeCodeSpan",
-					"Data": "code",
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "images/bar.png"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "images/bar.png"
 				},
 				{
 					"Type": "NodeText",
-					"Data": " into "
+					"Data": " to the document’s "
 				},
 				{
-					"Type": "NodeBlockRef",
-					"Data": "span",
-					"Children": [
-						{
-							"Type": "NodeOpenParen"
-						},
-						{
-							"Type": "NodeOpenParen"
-						},
-						{
-							"Type": "NodeBlockRefID",
-							"Data": "20200924100744-br924ar"
-						},
-						{
-							"Type": "NodeBlockRefSpace"
-						},
-						{
-							"Type": "NodeBlockRefText",
-							"Data": "assets"
-						},
-						{
-							"Type": "NodeCloseParen"
-						},
-						{
-							"Type": "NodeCloseParen"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20200924100744-br924ar",
+					"TextMarkBlockRefSubtype": "s",
+					"TextMarkTextContent": "assets"
 				},
 				{
 					"Type": "NodeText",
-					"Data": ". But if it is "
+					"Data": ". It skips "
 				},
 				{
-					"Type": "NodeCodeSpan",
-					"Data": "code",
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": ".images/bar.png"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": ".images/bar.png"
 				},
 				{
 					"Type": "NodeText",
-					"Data": ", it will not be converted, because the path files starting with "
+					"Data": " because the folder name starts with "
 				},
 				{
-					"Type": "NodeCodeSpan",
-					"Data": "code",
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "."
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "."
 				},
 				{
 					"Type": "NodeText",
-					"Data": " are hidden files, SiYuan will not process them."
+					"Data": ", which marks it as hidden."
+				}
+			]
+		},
+		{
+			"ID": "20240426184519-mwc558q",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20240426184519-mwc558q",
+				"updated": "20261024163013"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "To import superscripts "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "^foo^"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ", subscripts "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "~foo~"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ", tags "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "#foo#"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " or inline math "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "$foo$"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ", first enable the corresponding options under "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Settings"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Editor"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Markdown Inline Syntax"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "."
 				}
 			]
 		},
@@ -185,7 +225,7 @@
 			"HeadingLevel": 3,
 			"Properties": {
 				"id": "20220511185726-nlnhhsh",
-				"updated": "20220511185726"
+				"updated": "20261201183747"
 			},
 			"Children": [
 				{
@@ -195,96 +235,66 @@
 			]
 		},
 		{
-			"ID": "20220511185726-fsg9r0c",
+			"ID": "20220511185726-1r88nxx",
 			"Type": "NodeParagraph",
 			"Properties": {
-				"id": "20220511185726-fsg9r0c",
-				"updated": "20220511185757"
+				"id": "20220511185726-1r88nxx",
+				"updated": "20261128144007"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "You can import and export data in "
+					"Data": "Back up the current workspace and keep the original archive. A Data archive contains only the data folder. Workspace settings, file history and the data repository are stored separately. Importing writes to the current workspace."
+				}
+			]
+		},
+		{
+			"ID": "20220511185726-fsg9r0c",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20220511185726-fsg9r0c",
+				"updated": "20261201183337"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "On desktop or mobile, open "
 				},
 				{
-					"Type": "NodeKbd",
-					"Data": "kbd",
-					"Children": [
-						{
-							"Type": "NodeKbdOpenMarker"
-						},
-						{
-							"Type": "NodeText",
-							"Data": "Settings"
-						},
-						{
-							"Type": "NodeKbdCloseMarker"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Settings"
 				},
 				{
 					"Type": "NodeText",
 					"Data": " - "
 				},
 				{
-					"Type": "NodeKbd",
-					"Data": "kbd",
-					"Children": [
-						{
-							"Type": "NodeKbdOpenMarker"
-						},
-						{
-							"Type": "NodeText",
-							"Data": "Export"
-						},
-						{
-							"Type": "NodeKbdCloseMarker"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "App"
 				},
 				{
 					"Type": "NodeText",
-					"Data": " on the desktop-end and "
+					"Data": " - "
 				},
 				{
-					"Type": "NodeKbd",
-					"Data": "kbd",
-					"Children": [
-						{
-							"Type": "NodeKbdOpenMarker"
-						},
-						{
-							"Type": "NodeText",
-							"Data": "About"
-						},
-						{
-							"Type": "NodeKbdCloseMarker"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Data"
 				},
 				{
 					"Type": "NodeText",
-					"Data": " on the right sidebar on the mobile-end. The export here will completely copy and pack the "
+					"Data": " - "
 				},
 				{
-					"Type": "NodeCodeSpan",
-					"Data": "code",
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "workspace/data/"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Import Data"
 				},
 				{
 					"Type": "NodeText",
-					"Data": " folder into a zip archive."
+					"Data": " and select the ZIP archive created by SiYuan’s Data export."
 				}
 			]
 		},
@@ -293,52 +303,30 @@
 			"Type": "NodeParagraph",
 			"Properties": {
 				"id": "20220511185726-02j5ggo",
-				"updated": "20220511185841"
+				"updated": "20261201183747"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "The "
+					"Data": "Use "
 				},
 				{
-					"Type": "NodeKbd",
-					"Data": "kbd",
-					"Children": [
-						{
-							"Type": "NodeKbdOpenMarker"
-						},
-						{
-							"Type": "NodeText",
-							"Data": "Import Data"
-						},
-						{
-							"Type": "NodeKbdCloseMarker"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Export Data"
 				},
 				{
 					"Type": "NodeText",
-					"Data": " function only supports processing the data archive exported in the above steps. The import is copied to the current "
+					"Data": " on the same page to package the entire "
 				},
 				{
-					"Type": "NodeCodeSpan",
-					"Data": "code",
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "workspace/data/"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "data/"
 				},
 				{
 					"Type": "NodeText",
-					"Data": " folder according to the file path in the archive:"
+					"Data": " folder. Before importing, check which files will be replaced."
 				}
 			]
 		},
@@ -348,7 +336,7 @@
 			"ListData": {},
 			"Properties": {
 				"id": "20220511185726-sx3r3js",
-				"updated": "20220511185920"
+				"updated": "20261128144607"
 			},
 			"Children": [
 				{
@@ -373,7 +361,7 @@
 							"Children": [
 								{
 									"Type": "NodeText",
-									"Data": "Duplicate files are overwritten"
+									"Data": "If you choose to overwrite, the version in the archive replaces the file at the same path"
 								}
 							]
 						}
@@ -401,7 +389,7 @@
 							"Children": [
 								{
 									"Type": "NodeText",
-									"Data": "Add files that do not exist"
+									"Data": "Files found only in the archive are added to the workspace"
 								}
 							]
 						}
@@ -416,7 +404,7 @@
 					},
 					"Properties": {
 						"id": "20220511185726-8ujetzq",
-						"updated": "20220511185920"
+						"updated": "20261128144607"
 					},
 					"Children": [
 						{
@@ -424,12 +412,12 @@
 							"Type": "NodeParagraph",
 							"Properties": {
 								"id": "20220511185726-d1r8ez6",
-								"updated": "20220511185920"
+								"updated": "20261128144007"
 							},
 							"Children": [
 								{
 									"Type": "NodeText",
-									"Data": "Do not do any processing for existing files"
+									"Data": "Files found only in the workspace are kept"
 								}
 							]
 						}
@@ -438,32 +426,157 @@
 			]
 		},
 		{
-			"ID": "20220511185726-1r88nxx",
+			"ID": "20261020220502-tsupjxf",
 			"Type": "NodeParagraph",
 			"Properties": {
-				"id": "20220511185726-1r88nxx",
-				"updated": "20220511185726"
+				"id": "20261020220502-tsupjxf",
+				"updated": "20261020225315"
 			},
 			"Children": [
 				{
-					"Type": "NodeTag",
-					"Data": "span",
-					"Children": [
-						{
-							"Type": "NodeTagOpenMarker"
-						},
-						{
-							"Type": "NodeText",
-							"Data": "Note"
-						},
-						{
-							"Type": "NodeTagCloseMarker"
-						}
-					]
+					"Type": "NodeText",
+					"Data": "Data.zip can update the current workspace without creating another workspace. The archive is analyzed before importing. If encrypted notebooks conflict, choose Skip conflicts (the default), Overwrite conflicts or Cancel. The result lists skipped notebook IDs before the interface reloads. Cancel is available before submission; the dialog cannot be canceled or closed while the import is being committed."
+				}
+			]
+		},
+		{
+			"ID": "20261020220502-v98hoer",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261020220502-v98hoer",
+				"updated": "20261024164212"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Importing encrypted content requires a compatible master password. A backup from before a password change can be read with compatible historical keys without reverting the current password. Notebooks with different encryption states or data keys cannot be merged directly."
+				}
+			]
+		},
+		{
+			"ID": "20261024164212-tqz2gh4",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261024164212-tqz2gh4",
+				"updated": "20261024164212"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Overwrite replaces matching paths and retains destination-only files; it does not propagate deletions. Imported encrypted notebooks remain locked until you unlock them again."
+				}
+			]
+		},
+		{
+			"ID": "20261201183337-6czzavm",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261201183337-6czzavm",
+				"updated": "20261201183337"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "After the interface reloads, open an imported document and one of its attachments to check the text and images. If you skipped conflicts, use the import results to see which notebooks kept their original contents."
+				}
+			]
+		},
+		{
+			"ID": "20261201183337-hvqkuzj",
+			"Type": "NodeHeading",
+			"HeadingLevel": 4,
+			"Properties": {
+				"id": "20261201183337-hvqkuzj",
+				"updated": "20261201183337"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "What if a Data import is interrupted?"
+				}
+			]
+		},
+		{
+			"ID": "20261020220502-9jmeu5c",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261020220502-9jmeu5c",
+				"updated": "20261024164212"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "The import verifies selected content before writing and can roll back a failed or interrupted commit. The original archive, replaced files and key material remain in the workspace’s conf/data-imports/ directory."
+				}
+			]
+		},
+		{
+			"ID": "20261024164212-i079vnj",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261024164212-i079vnj",
+				"updated": "20261024164212"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Keep these recovery files until you have verified the imported content and required history. If recovery fails, writes and sync remain paused until recovery succeeds. Unsubmitted preparations expire after 30 minutes and are reclaimed on startup or the next import; expired preparations can still be canceled. Committed recovery files remain available."
+				}
+			]
+		},
+		{
+			"ID": "20260614201131-zgav44f",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20260614201131-zgav44f",
+				"updated": "20260809232000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": ".sy.zip"
+				}
+			]
+		},
+		{
+			"ID": "20260614201131-kkxt385",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260614201131-kkxt385",
+				"updated": "20260809232000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "A "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": ".sy.zip"
 				},
 				{
 					"Type": "NodeText",
-					"Data": ": Please pay attention before use, to avoid existing data being overwritten and unrecoverable."
+					"Data": " file is SiYuan's native document format. Select the target notebook or document in the document tree, then use "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Import"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "SiYuan .sy.zip"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " to choose the archive. The imported document retains its content, included subdocuments, assets, and block attributes."
 				}
 			]
 		},
@@ -473,7 +586,7 @@
 			"HeadingLevel": 2,
 			"Properties": {
 				"id": "20220317223639-0fnf9vp",
-				"updated": "20220317223644"
+				"updated": "20261201155052"
 			},
 			"Children": [
 				{
@@ -483,17 +596,31 @@
 			]
 		},
 		{
+			"ID": "20261128144007-pyfmga9",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128144007-pyfmga9",
+				"updated": "20261128144007"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Choose PDF for reading, Markdown, HTML or Word for further work in other editors, or .sy.zip to transfer SiYuan documents with their block attributes. Open the exported file and check the content and assets. If you need child or related documents, check the scope options below before exporting."
+				}
+			]
+		},
+		{
 			"ID": "20220317223639-g5061h8",
 			"Type": "NodeHeading",
 			"HeadingLevel": 3,
 			"Properties": {
 				"id": "20220317223639-g5061h8",
-				"updated": "20220317223647"
+				"updated": "20261201155052"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "Edit content copy"
+					"Data": "Copy part of a document"
 				}
 			]
 		},
@@ -502,32 +629,12 @@
 			"Type": "NodeParagraph",
 			"Properties": {
 				"id": "20220317223639-hrd8l6o",
-				"updated": "20220317223639"
+				"updated": "20261201155052"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "After selecting the content, use the copy shortcut "
-				},
-				{
-					"Type": "NodeKbd",
-					"Data": "kbd",
-					"Children": [
-						{
-							"Type": "NodeKbdOpenMarker"
-						},
-						{
-							"Type": "NodeText",
-							"Data": "Ctrl+C"
-						},
-						{
-							"Type": "NodeKbdCloseMarker"
-						}
-					]
-				},
-				{
-					"Type": "NodeText",
-					"Data": ", and the clipboard is standard Markdown text."
+					"Data": "After copying text from a note, pasting it into a plain-text editor usually gives you Markdown. Rich-text apps can keep the formatting."
 				}
 			]
 		},
@@ -536,72 +643,30 @@
 			"Type": "NodeParagraph",
 			"Properties": {
 				"id": "20220317223639-w6wj4mq",
-				"updated": "20220317224518"
+				"updated": "20261201155052"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "If you need to copy HTML content, please switch to "
+					"Data": "To copy the exported layout, choose "
 				},
 				{
-					"Type": "NodeKbd",
-					"Data": "kbd",
-					"Children": [
-						{
-							"Type": "NodeKbdOpenMarker"
-						},
-						{
-							"Type": "NodeText",
-							"Data": "Export Preview"
-						},
-						{
-							"Type": "NodeKbdCloseMarker"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "︙"
 				},
 				{
 					"Type": "NodeText",
-					"Data": " from "
+					"Data": " - "
 				},
 				{
-					"Type": "NodeKbd",
-					"Data": "kbd",
-					"Children": [
-						{
-							"Type": "NodeKbdOpenMarker"
-						},
-						{
-							"Type": "NodeText",
-							"Data": "Toogle Mode"
-						},
-						{
-							"Type": "NodeKbdCloseMarker"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Switch to Export Preview mode"
 				},
 				{
 					"Type": "NodeText",
-					"Data": " in the "
-				},
-				{
-					"Type": "NodeKbd",
-					"Data": "kbd",
-					"Children": [
-						{
-							"Type": "NodeKbdOpenMarker"
-						},
-						{
-							"Type": "NodeText",
-							"Data": "..."
-						},
-						{
-							"Type": "NodeKbdCloseMarker"
-						}
-					]
-				},
-				{
-					"Type": "NodeText",
-					"Data": " menu in the upper right corner of the editor tab before copying."
+					"Data": " at the top right of the editor. Copy the passage from the preview."
 				}
 			]
 		},
@@ -611,7 +676,7 @@
 			"HeadingLevel": 3,
 			"Properties": {
 				"id": "20220317223639-8217o1r",
-				"updated": "20220317223639"
+				"updated": "20261128144607"
 			},
 			"Children": [
 				{
@@ -625,72 +690,39 @@
 			"Type": "NodeParagraph",
 			"Properties": {
 				"id": "20220317223639-otxjla4",
-				"updated": "20220317224527"
+				"updated": "20260426175834"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "After selecting the document on the document tree, right-click and select "
+					"Data": "Right-click a document in the document tree and choose "
 				},
 				{
-					"Type": "NodeKbd",
-					"Data": "kbd",
-					"Children": [
-						{
-							"Type": "NodeKbdOpenMarker"
-						},
-						{
-							"Type": "NodeText",
-							"Data": "Export"
-						},
-						{
-							"Type": "NodeKbdCloseMarker"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Export"
 				},
 				{
 					"Type": "NodeText",
-					"Data": " or select "
+					"Data": ", or open "
 				},
 				{
-					"Type": "NodeKbd",
-					"Data": "kbd",
-					"Children": [
-						{
-							"Type": "NodeKbdOpenMarker"
-						},
-						{
-							"Type": "NodeText",
-							"Data": "Export"
-						},
-						{
-							"Type": "NodeKbdCloseMarker"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "︙"
 				},
 				{
 					"Type": "NodeText",
-					"Data": " from the "
+					"Data": " - "
 				},
 				{
-					"Type": "NodeKbd",
-					"Data": "kbd",
-					"Children": [
-						{
-							"Type": "NodeKbdOpenMarker"
-						},
-						{
-							"Type": "NodeText",
-							"Data": "..."
-						},
-						{
-							"Type": "NodeKbdCloseMarker"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Export"
 				},
 				{
 					"Type": "NodeText",
-					"Data": " menu in the upper right corner of the editor tab:"
+					"Data": " at the top right of the editor. Then choose a format."
 				}
 			]
 		},
@@ -700,7 +732,7 @@
 			"ListData": {},
 			"Properties": {
 				"id": "20220317223639-vhdy88m",
-				"updated": "20220317224017"
+				"updated": "20261128144607"
 			},
 			"Children": [
 				{
@@ -711,7 +743,8 @@
 						"Marker": "Kg=="
 					},
 					"Properties": {
-						"id": "20220317223639-du4a7d2"
+						"id": "20220317223639-du4a7d2",
+						"updated": "20261128144607"
 					},
 					"Children": [
 						{
@@ -738,14 +771,16 @@
 						"Marker": "Kg=="
 					},
 					"Properties": {
-						"id": "20220317224009-wqfhw3y"
+						"id": "20220317224009-wqfhw3y",
+						"updated": "20220317224009"
 					},
 					"Children": [
 						{
 							"ID": "20220317224009-khgfqoe",
 							"Type": "NodeParagraph",
 							"Properties": {
-								"id": "20220317224009-khgfqoe"
+								"id": "20220317224009-khgfqoe",
+								"updated": "20220317224009"
 							},
 							"Children": [
 								{
@@ -764,7 +799,8 @@
 						"Marker": "Kg=="
 					},
 					"Properties": {
-						"id": "20220317223639-kqjyqge"
+						"id": "20220317223639-kqjyqge",
+						"updated": "20220317223639"
 					},
 					"Children": [
 						{
@@ -810,6 +846,215 @@
 							]
 						}
 					]
+				},
+				{
+					"ID": "20260614201147-eesmuaj",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260614201147-eesmuaj",
+						"updated": "20260614201147"
+					},
+					"Children": [
+						{
+							"ID": "20260614201147-378bp5u",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260614201147-378bp5u",
+								"updated": "20260614201147"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": ".sy.zip"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20260614201156-jt25t7h",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260614201156-jt25t7h",
+				"updated": "20260809232000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "The "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": ".sy.zip"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " format preserves document content, assets, and block attributes. Whether subdocuments and related documents are included depends on the corresponding options in "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Settings"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Export"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "."
+				}
+			]
+		},
+		{
+			"ID": "20261128144007-tw78l65",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128144007-tw78l65",
+				"updated": "20261128144007"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Reference: export layout options"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20261108001000-45919c5",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261108001000-45919c5",
+				"updated": "20261128144607"
+			},
+			"Children": [
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Settings"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Export"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " controls whether Markdown copies and exports include automatic heading numbers. “Include automatic heading numbers in Markdown exports” is disabled by default, omitting numbers from Markdown output without changing the document or editor settings. Turn it on to preserve numbering when the document has heading numbering enabled. Copying uses this saved preference directly without a numbering prompt. Other export formats are unaffected."
+				}
+			]
+		},
+		{
+			"ID": "20261015174914-f8d6sn4",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261015174914-f8d6sn4",
+				"updated": "20261015174914"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "When exporting an image, turn off the cover option to omit the cover but keep images in the body. This also applies to Copy as PNG."
+				}
+			]
+		},
+		{
+			"ID": "20261016200946-x83csqx",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261016200946-x83csqx",
+				"updated": "20261016200946"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "PDF export remembers its cover setting separately. Change it in the PDF preview on desktop or in print settings on mobile."
+				}
+			]
+		},
+		{
+			"ID": "20261118183342-p6h9v2m",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261118183342-p6h9v2m",
+				"updated": "20261118183342"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "In the desktop PDF export preview, enable "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Paged"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " and select levels under "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Start headings on a new page"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ". When "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Merge subdocuments"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " is enabled, a subdocument starts on a new page if its title matches a selected level, even when the previous document ends with a heading. Consecutive headings in the same document stay together if there is no body content between them."
+				}
+			]
+		},
+		{
+			"ID": "20261111230000-n53cyhw",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261111230000-n53cyhw",
+				"updated": "20261111230000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "For each PDF export, you can choose how block references and block hyperlinks are exported in the desktop preview window or mobile print settings. The initial selection follows the global export settings. Choosing Just anchor text keeps reference labels without including the referenced content. Changes apply only to this export and do not change the global settings; the desktop preview refreshes when you change the selection."
+				}
+			]
+		},
+		{
+			"ID": "20261104002100-drlmzre",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261104002100-drlmzre",
+				"updated": "20261104002100"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Desktop PDF export remembers whether you included the document title last time."
 				}
 			]
 		},
@@ -823,47 +1068,68 @@
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "There are some options in "
+					"Data": "For more layout options, see "
 				},
 				{
-					"Type": "NodeKbd",
-					"Data": "kbd",
-					"Children": [
-						{
-							"Type": "NodeKbdOpenMarker"
-						},
-						{
-							"Type": "NodeText",
-							"Data": "Settings"
-						},
-						{
-							"Type": "NodeKbdCloseMarker"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Settings"
 				},
 				{
 					"Type": "NodeText",
 					"Data": " - "
 				},
 				{
-					"Type": "NodeKbd",
-					"Data": "kbd",
-					"Children": [
-						{
-							"Type": "NodeKbdOpenMarker"
-						},
-						{
-							"Type": "NodeText",
-							"Data": "Export"
-						},
-						{
-							"Type": "NodeKbdCloseMarker"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Export"
 				},
 				{
 					"Type": "NodeText",
-					"Data": " to configure export processing, please refer to the prompt information on this interface for details."
+					"Data": ". Open the exported file to check the text, images and links."
+				}
+			]
+		},
+		{
+			"ID": "20261128144007-0hh37x1",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128144007-0hh37x1",
+				"updated": "20261128144007"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Reference: Markdown conversion rules"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20261002211013-n0y2i86",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261002211013-n0y2i86",
+				"updated": "20261128144607"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "When importing Markdown, footnote definitions such as [^note]: become separate numbered list items, and references such as [^note] become superscript block references. Click a reference to open its definition, and use the definition’s backlinks to return to the referring blocks."
+				}
+			]
+		},
+		{
+			"ID": "20261024164212-a5zbefj",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261024164212-a5zbefj",
+				"updated": "20261128144607"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Multiple paragraphs in a definition stay in the same list item. Undefined footnotes do not become block references. Code examples and escaped footnote syntax remain literal text."
 				}
 			]
 		}

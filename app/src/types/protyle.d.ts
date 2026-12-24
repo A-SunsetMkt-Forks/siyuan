@@ -1,25 +1,3 @@
-declare const echarts: {
-    init(element: HTMLElement, theme?: string, options?: { width: number }): IEChart;
-    dispose(element: Element): void;
-};
-
-declare const hljs: {
-    highlight(text: string, options: { language?: string, ignoreIllegals: boolean }): { value: string };
-    getLanguage(text: string): { name: string };
-};
-
-interface IEChart {
-    setOption(option: any): void;
-
-    getZr(): any;
-
-    on(name: string, event: (e: any) => void): any;
-
-    containPixel(name: string, position: number[]): any;
-
-    resize(): void;
-}
-
 interface ILuteNode {
     TokensStr: () => string;
     __internal_object__: {
@@ -30,7 +8,43 @@ interface ILuteNode {
     };
 }
 
+type THintSource = "search" | "av" | "hint";
+
+type TTurnIntoOne =
+    "BlocksMergeSuperBlock"
+    | "Blocks2ULs"
+    | "Blocks2OLs"
+    | "Blocks2TLs"
+    | "Blocks2Blockquote"
+    | "Blocks2Callout"
+
+type TTurnIntoOneSub = "row" | "col"
+
+type TTurnInto = "Blocks2Ps" | "Blocks2Hs"
+
+type TEditorMode = "preview" | "wysiwyg"
+
 type ILuteRenderCallback = (node: ILuteNode, entering: boolean) => [string, number];
+
+type TProtyleAction = "cb-get-append" | // 向下滚动加载
+    "cb-get-before" | // 向上滚动加载
+    "cb-get-unchangeid" | // 上下滚动，定位时不修改 blockid
+    "cb-get-hl" | // 高亮
+    "cb-get-focus" | // 光标定位
+    "cb-get-focusfirst" | // 动态定位到第一个块
+    "cb-get-setid" | // 无折叠大纲点击 重置 blockid
+    "cb-get-outline" | // 大纲点击
+    "cb-get-all" | // 获取所有块
+    "cb-get-backlink" | // 悬浮窗为传递型需展示上下文
+    "cb-get-unundo" | // 不需要记录历史
+    "cb-get-scroll" | // 滚动到指定位置，用于直接打开文档，必有 rootID
+    "cb-get-search" | // 使用搜索打开搜索
+    "cb-get-context" | // 包含上下文
+    "cb-get-rootscroll" | // 如果为 rootID 就滚动到指定位置，必有 rootID
+    "cb-get-html" | // 直接渲染，不需要再 /api/block/getDocInfo，否则搜索表格无法定位
+    "cb-get-history" | // 历史渲染
+    "cb-get-opennew" | // 编辑器只读后新建文件需为临时解锁状态 & https://github.com/siyuan-note/siyuan/issues/12197
+    "cb-get-av-no-create"  // 属性视图不自动创建
 
 /** @link https://ld246.com/article/1588412297062 */
 interface ILuteRender {
@@ -104,11 +118,79 @@ interface ILuteRender {
     renderBackslashContent?: ILuteRenderCallback;
 }
 
+interface IBreadcrumb {
+    id: string,
+    name: string,
+    documentTitle?: string,
+    type: string,
+    subType: string,
+    children: IBreadcrumb[],
+    hasChildren?: boolean
+}
+
 interface ILuteOptions extends IMarkdownConfig {
     emojis: IObject;
     emojiSite: string;
-    headingAnchor: boolean;
+    headingAnchor?: boolean;
     lazyLoadImage?: string;
+}
+
+declare class Viz {
+    public static instance(): Promise<Viz>;
+
+    renderSVGElement: (code: string) => SVGElement;
+}
+
+declare class Viewer {
+    public viewer: HTMLElement;
+    public destroyed: boolean;
+    public image: HTMLImageElement;
+    public viewed: boolean;
+    public toolbar: HTMLElement;
+    public initialImageData: {ratio: number};
+
+    constructor(element: Element, options: {
+        title: [number, (image: HTMLImageElement, imageData: IObject) => string],
+        button: boolean,
+        className?: string,
+        initialViewIndex?: number,
+        magnifier?: boolean,
+        navigation?: boolean,
+        rotateOnTouch?: boolean,
+        rotateOnGesture?: boolean,
+        transition: boolean,
+        hidden: () => void,
+        ready?: (this: HTMLElement, event: CustomEvent) => void,
+        view?: (this: HTMLElement, event: CustomEvent<{index: number, image: HTMLImageElement}>) => void,
+        viewed?: (this: HTMLElement, event: CustomEvent) => void,
+        zoom?: (this: HTMLElement, event: CustomEvent<{oldRatio: number, originalEvent: MouseEvent | TouchEvent | null}>) => void,
+        toolbar: {
+            zoomIn: boolean,
+            zoomOut: boolean,
+            oneToOne: boolean,
+            reset: boolean,
+            prev: boolean,
+            play: boolean,
+            next: boolean,
+            rotateLeft: boolean,
+            rotateRight: boolean,
+            flipHorizontal: boolean,
+            flipVertical: boolean,
+            copy?: () => void,
+            copyFile?: () => void,
+            close?: () => void
+        }
+    })
+
+    public destroy(): void
+
+    public show(): void
+
+    public hide(): void
+
+    public reset(): void
+
+    public zoomTo(ratio: number, showTooltip: boolean, origin: {x: number, y: number}): void
 }
 
 declare class Lute {
@@ -120,8 +202,6 @@ declare class Lute {
 
     public static New(): Lute;
 
-    public static EChartsMindmapStr(text: string): string;
-
     public static NewNodeID(): string;
 
     public static Sanitize(html: string): string;
@@ -132,11 +212,25 @@ declare class Lute {
 
     public static GetHeadingID(node: ILuteNode): string;
 
+    public static BlockDOM2Content(html: string): string;
+
     private constructor();
+
+    public BlockDOM2Content(text: string): string;
+
+    public BlockDOM2EscapeMarkerContent(text: string): string;
+
+    public SetSpin(enable: boolean): void;
+
+    public SetTextMark(enable: boolean): void;
+
+    public SetHTMLTag2TextMark(enable: boolean): void;
 
     public SetHeadingID(enable: boolean): void;
 
     public SetProtyleMarkNetImg(enable: boolean): void;
+
+    public SetSpellcheck(enable: boolean): void;
 
     public SetFileAnnotationRef(enable: boolean): void;
 
@@ -152,19 +246,38 @@ declare class Lute {
 
     public SetKramdownIAL(enable: boolean): void;
 
-    public BlockDOM2StdMd(html: string): string;
+    public BlockDOM2Md(html: string): string;
 
-    public SetGitConflict(enable: boolean): void;
+    public BlockDOM2StdMd(html: string): string;
 
     public SetSuperBlock(enable: boolean): void;
 
+    public SetCallout(enable: boolean): void;
+
+    public SetTabs(enable: boolean): void;
+
+    public SetCustomBlock(enable: boolean): void;
+
     public SetTag(enable: boolean): void;
+
+    public SetInlineMath(enable: boolean): void;
+    public SetLatexMath(enable: boolean): void;
+
+    public SetGFMStrikethrough(enable: boolean): void;
+
+    public SetGFMStrikethrough1(enable: boolean): void;
+
+    public SetFullWidthStrikethrough(enable: boolean): void;
 
     public SetMark(enable: boolean): void;
 
     public SetSub(enable: boolean): void;
 
     public SetSup(enable: boolean): void;
+
+    public SetInlineAsterisk(enable: boolean): void;
+
+    public SetInlineUnderscore(enable: boolean): void;
 
     public SetBlockRef(enable: boolean): void;
 
@@ -184,25 +297,52 @@ declare class Lute {
 
     public SetFootnotes(enable: boolean): void;
 
-    public SetLinkRef(enalbe: boolean): void;
+    public SetLinkRef(enable: boolean): void;
 
     public SetEmojiSite(emojiSite: string): void;
 
     public PutEmojis(emojis: IObject): void;
 
-    public BlockDOM2Md(html: string): string;
-
     public SpinBlockDOM(html: string): string;
+    public SpinInlineBlockDOM(html: string): string;
 
     public Md2BlockDOM(html: string): string;
+
+    public Md2BlockDOMWithAutoLink(html: string): string;
+
+    public InlineMd2BlockDOM(markdown: string): string;
 
     public SetProtyleWYSIWYG(wysiwyg: boolean): void;
 
     public MarkdownStr(name: string, md: string): string;
 
-    public IsValidLinkDest(text: string): boolean;
+    public ProtylePreviewStr(name: string, md: string): string;
+
+    public GetLinkDest(text: string): string;
 
     public BlockDOM2InlineBlockDOM(html: string): string;
+
+    public BlockDOM2HTML(html: string): string;
+
+    public BlockDOM2RichHTML(html: string): string;
+
+    public CancelListRecursively(html: string): string;
+
+    public ConvertListType(html: string, targetType: "u" | "o" | "t"): string;
+
+    public HTML2Md(html: string): string;
+
+    public HTML2BlockDOM(html: string): string;
+
+    public SetUnorderedListMarker(marker: string): void;
+
+    public SetDataTask(marker: boolean): void;
+
+    public SetExportNormalizeTaskListMarker(marker: boolean): void;
+
+    public SetArbitraryTaskListItemMarker(marker: boolean): void;
+
+    public SetEnsureListItemParagraph(enable: boolean): void;
 }
 
 declare const webkitAudioContext: {
@@ -225,7 +365,7 @@ interface IUpload {
     /** 跨站点访问控制。默认值: false */
     withCredentials?: boolean;
     /** 请求头设置 */
-    headers?: IObject;
+    headers?: Record<string, string>;
     /** 额外请求参数 */
     extraData?: { [key: string]: string | Blob };
     /** 上传字段名。默认值：file[] */
@@ -246,31 +386,48 @@ interface IUpload {
     /** 校验，成功时返回 true 否则返回错误信息 */
     validate?(files: File[]): string | boolean;
 
-    /** 自定义上传，当发生错误时返回错误信息 */
-    handler?(files: File[]): string | null;
+    /** 自定义上传，返回 Promise 时将在其完成后报告上传结果，发生错误时返回错误信息，默认 120 秒超时并中止 signal */
+    handler?(files: File[], options?: { signal: AbortSignal }): string | null | PromiseLike<string | null>;
 
     /** 对服务端返回的数据进行转换，以满足内置的数据结构 */
     format?(files: File[], responseText: string): string;
 
-    /** 将上传的文件处理后再返回  */
+    /** 将上传的文件逐项处理后再返回；返回项必须保持原有逻辑顺序 */
     file?(files: File[]): File[];
 
     /** 图片地址上传后的回调  */
     linkToImgCallback?(responseText: string): void;
 }
 
+interface IScrollAttr {
+    rootId: string,
+    startId?: string,
+    endId?: string
+    scrollTop?: number,
+    focusId?: string,
+    focusStart?: number
+    focusEnd?: number
+    zoomInId?: string
+}
+
 /** @link https://ld246.com/article/1549638745630#options-toolbar */
 interface IMenuItem {
     /** 唯一标示 */
     name: string;
-    /** svg 图标 */
-    icon?: string;
     /** 提示 */
     tip?: string;
+    /** 语言 key */
+    lang?: string;
+    /** svg 图标 */
+    icon?: string;
     /** 快捷键 */
     hotkey?: string;
-    /** 插入编辑器中的后缀 */
+    /** 提示的位置 */
     tipPosition?: string;
+    /** 是否在精简版中显示。默认值：false */
+    showInLite?: boolean;
+
+    click?(protyle: import("../protyle").Protyle): void;
 }
 
 /** @link https://ld246.com/article/1549638745630#options-preview-markdown */
@@ -314,15 +471,17 @@ interface IPreviewActionCustom {
 }
 
 interface IHintData {
+    id?: string;
     html: string;
     value: string;
-    filter?: string[]
+    filter?: string[];
+    focus?: boolean;
 }
 
 interface IHintExtend {
     key: string;
 
-    hint?(value: string, protyle: IProtyle): IHintData[];
+    hint?(value: string, protyle: IProtyle, source: THintSource): IHintData[];
 }
 
 /** @link https://ld246.com/article/1549638745630#options-hint */
@@ -338,30 +497,44 @@ interface IHint {
 }
 
 /** @link https://ld246.com/article/1549638745630#options */
-interface IOptions {
-    action?: string[],
+interface IProtyleOptions {
+    databaseAttr?: boolean,
+    history?: {
+        created?: string
+        snapshot?: string
+    },
+    backlinkData?: {
+        referenceBlockID?: string,
+        id?: string,
+        revision?: string,
+        blockPaths: IBreadcrumb[],
+        dom: string
+        expand: boolean
+    }[],
+    action?: TProtyleAction[],
+    scrollPosition?: ScrollLogicalPosition,
+    scrollAttr?: IScrollAttr,
     mode?: TEditorMode,
-    blockId: string
-    hasContext?: boolean
+    blockId?: string
+    rootId?: string
+    notebookId?: string
+    originalRefBlockIDs?: Record<string, string>
     key?: string
-    defId?: string
+    defIds?: string[]
     render?: {
         background?: boolean
         title?: boolean
+        titleShowTop?: boolean
         gutter?: boolean
         scroll?: boolean
+        breadcrumb?: boolean
         breadcrumbDocName?: boolean
-        breadcrumbContext?: boolean
+        hideTitleOnZoom?: boolean
     }
     /** 内部调试时使用 */
     _lutePath?: string;
-    /** 是否显示日志。默认值: false */
-    debugger?: boolean;
     /** 是否启用打字机模式。默认值: false */
     typewriterMode?: boolean;
-    /** 多语言。默认值: 'zh_CN' */
-    lang?: string;
-    /** @link https://ld246.com/article/1549638745630#options-toolbar */
     toolbar?: Array<string | IMenuItem>;
     /** @link https://ld246.com/article/1549638745630#options-preview */
     preview?: IPreview;
@@ -373,24 +546,75 @@ interface IOptions {
     classes?: {
         preview?: string;
     };
+    click?: {
+        /** 点击末尾是否阻止插入新块 */
+        preventInsetEmptyBlock?: boolean
+    }
+
+    handleEmptyContent?(): void
 
     /** 编辑器异步渲染完成后的回调方法 */
-    after?(protyle: import("../protyle/index").default): void;
+    after?(protyle: import("../protyle").Protyle): void;
+
+    /** 精简版本 */
+    lite?: boolean;
 }
 
+interface ITrackedRangeHandle {
+    readonly id: string;
+}
+
+interface ITrackRangeOptions {
+    /** 用于在插件卸载时自动释放句柄 */
+    owner: import("../plugin").Plugin;
+    /** 同一位置插入新内容时，锚点保留在新内容之前还是之后，默认为 before */
+    affinity?: "before" | "after";
+}
+
+type TTrackedRangeResult = {
+    status: "resolved";
+    range: Range;
+} | {
+    status: "invalid";
+};
+
 interface IProtyle {
-    transactionTime: number,
+    highlight: {
+        mark: Highlight
+        markHL: Highlight
+        ranges: Range[]
+        rangeIndex: number
+        styleElement: HTMLStyleElement
+    }
+    getInstance: () => import("../protyle").Protyle,
+    trackRange: (range: Range, options: ITrackRangeOptions) => ITrackedRangeHandle,
+    resolveTrackedRange: (handle: ITrackedRangeHandle) => TTrackedRangeResult,
+    releaseTrackedRange: (handle: ITrackedRangeHandle) => void,
+    observerLoad?: ResizeObserver,
+    observer?: ResizeObserver,
+    app: import("../index").App,
     id: string,
+    query?: {
+        key: string,
+        method: number
+        types: Config.IUILayoutTabSearchConfigTypes
+        subTypes: Config.IUILayoutTabSearchConfigSubTypes
+    },
     block: {
         id?: string,
+        scroll?: boolean
         parentID?: string,
         parent2ID?: string,
         rootID?: string,
         showAll?: boolean
         mode?: number
         blockCount?: number
+        action?: TProtyleAction[]
+        headingNumbers?: Record<string, string>
+        headingNumberLevels?: Record<string, string>
     },
     disabled: boolean,
+    lite?: boolean,
     selectElement?: HTMLElement,
     ws?: import("../layout/Model").Model,
     notebookId?: string
@@ -402,14 +626,15 @@ interface IProtyle {
     gutter?: import("../protyle/gutter").Gutter,
     breadcrumb?: import("../protyle/breadcrumb").Breadcrumb,
     title?: import("../protyle/header/Title").Title,
-    background?: import("../protyle/header/background").Background,
+    background?: import("../protyle/header/Background").Background,
+    databaseAttributePanel?: import("../protyle/render/av/attributePanel").AVAttributePanel,
     contentElement?: HTMLElement,
-    options: IOptions;
+    options: IProtyleOptions;
     lute?: Lute;
     toolbar?: import("../protyle/toolbar").Toolbar,
     preview?: import("../protyle/preview").Preview;
     hint?: import("../protyle/hint").Hint;
     upload?: import("../protyle/upload").Upload;
-    undo?: import("../protyle/undo").Undo;
+    undo?: import("../protyle/undo").IUndo;
     wysiwyg?: import("../protyle/wysiwyg").WYSIWYG
 }

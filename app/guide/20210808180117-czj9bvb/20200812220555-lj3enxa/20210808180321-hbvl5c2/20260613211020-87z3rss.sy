@@ -1,0 +1,376 @@
+{
+	"ID": "20260613211020-87z3rss",
+	"Spec": "2",
+	"Type": "NodeDocument",
+	"Properties": {
+		"id": "20260613211020-87z3rss",
+		"title": "内容统计",
+		"type": "doc",
+		"updated": "20261201183337"
+	},
+	"Children": [
+		{
+			"ID": "20260613211910-dnwtgp6",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20260613211910-dnwtgp6",
+				"updated": "20260809232000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "概述"
+				}
+			]
+		},
+		{
+			"ID": "20260613211910-hlp90d0",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260613211910-hlp90d0",
+				"updated": "20260809232000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "桌面端可以查看整篇文档的字数，也可以只统计选中的文字或块。"
+				}
+			]
+		},
+		{
+			"ID": "20260613211910-vwfhr05",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20260613211910-vwfhr05",
+				"updated": "20260613211910"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "状态栏统计"
+				}
+			]
+		},
+		{
+			"ID": "20260613211910-fas3aje",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260613211910-fas3aje",
+				"updated": "20260613211910"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "编辑器底部的状态栏默认显示文档的"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "strong",
+					"TextMarkTextContent": "字符"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "数、"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "strong",
+					"TextMarkTextContent": "字"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "数以及链接、图片、引用和块的数量。选中文字或多个块时，只统计选中的内容。"
+				}
+			]
+		},
+		{
+			"ID": "20260613211910-4ymndg5",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20260613211910-4ymndg5",
+				"updated": "20260803160439"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "文档详情统计"
+				}
+			]
+		},
+		{
+			"ID": "20260613211910-oilvssw",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260613211910-oilvssw",
+				"updated": "20260803160439"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "要查看完整统计，打开文档标题右侧的 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "︙"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 菜单。"
+				}
+			]
+		},
+		{
+			"ID": "20260613211910-hehof5u",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20260613211910-hehof5u",
+				"updated": "20261201183337"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "统计项说明"
+				}
+			]
+		},
+		{
+			"ID": "20261201183337-vq41fqg",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261201183337-vq41fqg",
+				"updated": "20261201183337"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "例如，"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "思源 PDF"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 有 5 个字符，字数为 3。「思」和「源」各算一个字，PDF 算一个词，空格不计。"
+				}
+			]
+		},
+		{
+			"ID": "20260613211910-saj0fin",
+			"Type": "NodeTable",
+			"TableAligns": [
+				0,
+				0
+			],
+			"Properties": {
+				"colgroup": "|",
+				"id": "20260613211910-saj0fin",
+				"updated": "20261128171300"
+			},
+			"Children": [
+				{
+					"Type": "NodeTableHead",
+					"Data": "thead",
+					"Children": [
+						{
+							"Type": "NodeTableRow",
+							"Data": "tr",
+							"Children": [
+								{
+									"Type": "NodeTableCell",
+									"Data": "th",
+									"Children": [
+										{
+											"Type": "NodeText",
+											"Data": "统计项"
+										}
+									]
+								},
+								{
+									"Type": "NodeTableCell",
+									"Data": "th",
+									"Children": [
+										{
+											"Type": "NodeText",
+											"Data": "说明"
+										}
+									]
+								}
+							]
+						}
+					]
+				},
+				{
+					"Type": "NodeTableRow",
+					"Data": "tr",
+					"Children": [
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "字符"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "汉字、字母、数字和标点等各按一个 Unicode 字符计算，不计空格和换行等空白字符"
+								}
+							]
+						}
+					]
+				},
+				{
+					"Type": "NodeTableRow",
+					"Data": "tr",
+					"Children": [
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "字"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "连续的非空白 ASCII 字符算一个词，其他非空白字符各算一个词"
+								}
+							]
+						}
+					]
+				},
+				{
+					"Type": "NodeTableRow",
+					"Data": "tr",
+					"Children": [
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "链接数"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "当前文档中包含的超链接总数"
+								}
+							]
+						}
+					]
+				},
+				{
+					"Type": "NodeTableRow",
+					"Data": "tr",
+					"Children": [
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "图片数"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "当前文档中包含的图片总数"
+								}
+							]
+						}
+					]
+				},
+				{
+					"Type": "NodeTableRow",
+					"Data": "tr",
+					"Children": [
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "引用数"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "当前文档中包含的块引用总数"
+								}
+							]
+						}
+					]
+				},
+				{
+					"Type": "NodeTableRow",
+					"Data": "tr",
+					"Children": [
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "块数"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "当前文档中包含的内容块总数"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20260613211912-hxxvpat",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260613211912-hxxvpat",
+				"updated": "20260613211912"
+			}
+		}
+	]
+}

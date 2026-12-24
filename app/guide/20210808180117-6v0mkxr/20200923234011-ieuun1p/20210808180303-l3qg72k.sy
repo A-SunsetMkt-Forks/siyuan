@@ -1,20 +1,918 @@
 {
 	"ID": "20210808180303-l3qg72k",
+	"Spec": "2",
 	"Type": "NodeDocument",
 	"Properties": {
 		"icon": "1f50d",
 		"id": "20210808180303-l3qg72k",
 		"title": "Advanced search",
-		"updated": "20210808180303"
+		"type": "doc",
+		"updated": "20261203143030"
 	},
 	"Children": [
 		{
-			"ID": "20210808180303-1dj9ymv",
+			"ID": "20261128140431-vsb6coz",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128140431-vsb6coz",
+				"updated": "20261128140431"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Find a passage first"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20261128140431-gqmcawn",
 			"Type": "NodeParagraph",
 			"Properties": {
-				"id": "20210808180303-1dj9ymv",
-				"updated": "20210808180303"
-			}
+				"id": "20261128140431-gqmcawn",
+				"updated": "20261128140431"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Open global search with "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Ctrl+P"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " ("
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Cmd+P"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " on macOS). On mobile, tap the search icon."
+				}
+			]
+		},
+		{
+			"ID": "20261128140431-2lriidr",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128140431-2lriidr",
+				"updated": "20261128140431"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "To search the current document, press "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Ctrl+F"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " ("
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Cmd+F"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " on macOS). For text inside attachments, choose Search asset content."
+				}
+			]
+		},
+		{
+			"ID": "20261128140431-sthp1oo",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128140431-sthp1oo",
+				"updated": "20261128140431"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Check the search scope before using Replace all. It also affects matches on other pages."
+				}
+			]
+		},
+		{
+			"ID": "20260613193423-e3tpcuq",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20260613193423-e3tpcuq",
+				"updated": "20261024161058"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Choosing a search method"
+				}
+			]
+		},
+		{
+			"ID": "20260613193423-ahdqtz9",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260613193423-ahdqtz9",
+				"updated": "20261024161058"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "If you remember the words, use keyword search. Use query syntax to combine conditions, a regular expression to match a pattern or SQL to query the index directly. If you remember the idea but not the wording, build a semantic index and use semantic search."
+				}
+			]
+		},
+		{
+			"ID": "20261130093000-avmshen",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261130093000-avmshen",
+				"updated": "20261130093000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "When you search for a single keyword in content blocks with grouping off, matching mirrors of the same database take up one result. Select Other mirrors to see the matching documents, then select a document to open its database block."
+				}
+			]
+		},
+		{
+			"ID": "20260929000700-l9atr7g",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20260929000700-l9atr7g",
+				"updated": "20261024164212"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Mind map search"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20260929000700-fx8kb8s",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260929000700-fx8kb8s",
+				"updated": "20261024164212"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "To find a whole map by the text of a node, select Mind map block under Search type in global search. For reference and embed suggestions, use "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Settings"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Search"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "."
+				}
+			]
+		},
+		{
+			"ID": "20261024164212-hffoeea",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261024164212-hffoeea",
+				"updated": "20261024164212"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "To find individual branches, enable Mind map item block. By default only whole maps are included."
+				}
+			]
+		},
+		{
+			"ID": "20260613193423-4fjlvrg",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20260613193423-4fjlvrg",
+				"updated": "20261203143030"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Case sensitivity"
+				}
+			]
+		},
+		{
+			"ID": "20260613193423-qw5e4r0",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260613193423-qw5e4r0",
+				"updated": "20261203143030"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "By default, searching for "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "Hello"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " and "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "hello"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " gives the same results. To distinguish them, enable "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Settings"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Search"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Case Sensitive"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " and wait for the index to rebuild. Regular expressions control their own case sensitivity. For example, "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "(?i)hello"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " matches "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "Hello"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "."
+				}
+			]
+		},
+		{
+			"ID": "20260613193423-1oey891",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20260613193423-1oey891",
+				"updated": "20261024163013"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Simplified and traditional Chinese"
+				}
+			]
+		},
+		{
+			"ID": "20260613193423-f3tgfru",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260613193423-f3tgfru",
+				"updated": "20261024163013"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "By default, searching for 经济 does not find 經濟. To match both forms, turn off "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Settings"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Search"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Distinguish Simplified/Traditional Chinese"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " and wait for the index to rebuild."
+				}
+			]
+		},
+		{
+			"ID": "20260613193423-ws0z1u9",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20260613193423-ws0z1u9",
+				"updated": "20261024163828"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Replace"
+				}
+			]
+		},
+		{
+			"ID": "20260613193423-cq5kwkr",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260613193423-cq5kwkr",
+				"updated": "20260613193423"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "If a project changes its name, you can find the old name in your notes and replace some or all occurrences."
+				}
+			]
+		},
+		{
+			"ID": "20260613193423-6o0q64d",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20260613193423-6o0q64d",
+				"updated": "20261010225402"
+			},
+			"Children": [
+				{
+					"ID": "20260613193423-3lwdirc",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260613193423-3lwdirc",
+						"updated": "20260809232000"
+					},
+					"Children": [
+						{
+							"ID": "20260613193423-8b9pf9i",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260613193423-8b9pf9i",
+								"updated": "20260809232000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "Press "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "Ctrl"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "+"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "P"
+								},
+								{
+									"Type": "NodeText",
+									"Data": ", search for the old name, then click the replace icon and enter the new name"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20260613193423-rzx5n7z",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260613193423-rzx5n7z",
+						"updated": "20260613193423"
+					},
+					"Children": [
+						{
+							"ID": "20260613193423-dzmd0tb",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260613193423-dzmd0tb",
+								"updated": "20260613193423"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "Check which matches you want to replace"
+								}
+							]
+						},
+						{
+							"ID": "20260613193423-5n4eflq",
+							"Type": "NodeList",
+							"ListData": {},
+							"Properties": {
+								"id": "20260613193423-5n4eflq",
+								"updated": "20260613193423"
+							},
+							"Children": [
+								{
+									"ID": "20260613193423-2jnykws",
+									"Type": "NodeListItem",
+									"ListData": {
+										"BulletChar": 42,
+										"Marker": "Kg=="
+									},
+									"Properties": {
+										"id": "20260613193423-2jnykws",
+										"updated": "20260613193423"
+									},
+									"Children": [
+										{
+											"ID": "20260613193423-d16yt1t",
+											"Type": "NodeParagraph",
+											"Properties": {
+												"id": "20260613193423-d16yt1t",
+												"updated": "20260613193423"
+											},
+											"Children": [
+												{
+													"Type": "NodeText",
+													"Data": "To change one match, select it and choose “↵ Replace”"
+												}
+											]
+										}
+									]
+								},
+								{
+									"ID": "20260613193423-khlop5q",
+									"Type": "NodeListItem",
+									"ListData": {
+										"BulletChar": 42,
+										"Marker": "Kg=="
+									},
+									"Properties": {
+										"id": "20260613193423-khlop5q",
+										"updated": "20260613193423"
+									},
+									"Children": [
+										{
+											"ID": "20260613193423-tw68eeg",
+											"Type": "NodeParagraph",
+											"Properties": {
+												"id": "20260613193423-tw68eeg",
+												"updated": "20260613193423"
+											},
+											"Children": [
+												{
+													"Type": "NodeText",
+													"Data": "“Replace All” changes every match in the current results"
+												}
+											]
+										}
+									]
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20260613193423-jtdrurt",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260613193423-jtdrurt",
+						"updated": "20260613193423"
+					},
+					"Children": [
+						{
+							"ID": "20260613193423-6bvw8be",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260613193423-6bvw8be",
+								"updated": "20260613193423"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "Use the replacement filter to choose whether to change the text, block names, aliases or memos"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20260613193423-9tqsg45",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20260613193423-9tqsg45",
+						"updated": "20261010225402"
+					},
+					"Children": [
+						{
+							"ID": "20260613193423-0whdff2",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20260613193423-0whdff2",
+								"updated": "20261010225402"
+							},
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "strong",
+									"TextMarkTextContent": "Note"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " — You cannot undo a global replacement with "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "Ctrl"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "+"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "Z"
+								},
+								{
+									"Type": "NodeText",
+									"Data": ". SiYuan saves a version first, so you can restore it from Data history. If a document changes or is deleted before it can be saved, replacement stops and leaves that document as it is. Earlier replacements already saved remain in effect. Check the results before trying again"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20240508004303-nqo982y",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20240508004303-nqo982y",
+				"updated": "20240508004303"
+			},
+			"Children": [
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20220415232231-pqcizol",
+					"TextMarkBlockRefSubtype": "d",
+					"TextMarkTextContent": "Query syntax"
+				}
+			]
+		},
+		{
+			"ID": "20240508004303-cfhkbkf",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20240508004303-cfhkbkf",
+				"updated": "20261024163828"
+			},
+			"Children": [
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20201222100339-i5hzcph",
+					"TextMarkBlockRefSubtype": "d",
+					"TextMarkTextContent": "SQL index tables"
+				}
+			]
+		},
+		{
+			"ID": "20240508004303-ybxo9fy",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20240508004303-ybxo9fy",
+				"updated": "20240508004303"
+			},
+			"Children": [
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20201222100222-q47d64s",
+					"TextMarkBlockRefSubtype": "d",
+					"TextMarkTextContent": "Type filtering"
+				}
+			]
+		},
+		{
+			"ID": "20240508004303-is7baf3",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20240508004303-is7baf3",
+				"updated": "20240508004303"
+			},
+			"Children": [
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20240119211017-1vbbt95",
+					"TextMarkBlockRefSubtype": "d",
+					"TextMarkTextContent": "Ignore indexing"
+				}
+			]
+		},
+		{
+			"ID": "20240508004303-axo1h8z",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20240508004303-axo1h8z",
+				"updated": "20240508004303"
+			},
+			"Children": [
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20240119212048-0huuevw",
+					"TextMarkBlockRefSubtype": "d",
+					"TextMarkTextContent": "Ignore search"
+				}
+			]
+		},
+		{
+			"ID": "20261128142554-lxxt1q2",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128142554-lxxt1q2",
+				"updated": "20261128142554"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Filters, sorting and grouping"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20261009182324-t1r641c",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261009182324-t1r641c",
+				"updated": "20261128142554"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Available options by search method"
+				}
+			],
+			"HeadingLevel": 3
+		},
+		{
+			"ID": "20261009182324-1ulhib3",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261009182324-1ulhib3",
+				"updated": "20261128144607"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Keyword and query syntax searches support block-type, notebook and document-path filters, including child documents, as well as sorting, grouping and replacement. Content-order sorting is available only when grouping by document. An exact block ID follows the same notebook, document-path, block-type, subtype and ignore filters. Multi-keyword searches in keyword mode match %, _ and backslashes literally. Grouping by document organizes only the current page and keeps the pagination unit of the selected search method; with block-based pagination, matches from one document can span several pages."
+				}
+			]
+		},
+		{
+			"ID": "20261114162405-28b48a6",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261114162405-28b48a6",
+				"updated": "20261128144607"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "When grouping by document, open "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "More"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Grouped results"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " and choose "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Expand by default"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " or "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Collapse by default"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "."
+				}
+			]
+		},
+		{
+			"ID": "20261118224805-tz4wptt",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261118224805-tz4wptt",
+				"updated": "20261128144607"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "If the first highlighted match would be cut off in a single-line search result, the list shortens the text before it to bring the match into view."
+				}
+			]
+		},
+		{
+			"ID": "20261009182324-49vls9t",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261009182324-49vls9t",
+				"updated": "20261128144607"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Regular expression search supports the same filters, grouping and replacement, plus type, creation-time and update-time sorting. Relevance sorting is unavailable; content-order sorting applies only within document groups."
+				}
+			]
+		},
+		{
+			"ID": "20261009182324-5ryxgkw",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261009182324-5ryxgkw",
+				"updated": "20261128144607"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "SQL search uses the filters and result order written in the SQL statement. The panel's block-type and path filters, including the current-document scope and child-document option, do not apply. Replacement is unavailable. Grouping by document remains available; in grouped results, type, creation-time, update-time and content-order sorting remain available, but relevance sorting does not apply."
+				}
+			]
+		},
+		{
+			"ID": "20261010113646-apg2y00",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261010113646-apg2y00",
+				"updated": "20261128144607"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Search needs all block columns, for example "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "SELECT b.* FROM blocks b"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ". For a few columns or a summary, use the agent’s "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "sql.query"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ". You can paste multiline SQL or press "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Enter"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " for a new line. Keep the line break after a "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "--"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " comment so the next line runs. Other search modes turn line breaks into spaces."
+				}
+			]
+		},
+		{
+			"ID": "20261009182324-seagl6e",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261009182324-seagl6e",
+				"updated": "20261128144607"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Semantic search supports block-type, notebook and document-path filters, including child documents. Results follow semantic relevance; panel sorting, grouping and replacement are unavailable."
+				}
+			]
+		},
+		{
+			"ID": "20261009182324-87b7poz",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261009182324-87b7poz",
+				"updated": "20261128144607"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Saved searches include the sort and grouping options. On mobile, open the More menu to save or reset a search."
+				}
+			]
 		}
 	]
 }

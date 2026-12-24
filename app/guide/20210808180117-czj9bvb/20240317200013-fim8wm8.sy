@@ -1,0 +1,667 @@
+{
+	"ID": "20240317200013-fim8wm8",
+	"Spec": "2",
+	"Type": "NodeDocument",
+	"Properties": {
+		"icon": "1f9d1-200d-1f4bb",
+		"id": "20240317200013-fim8wm8",
+		"title": "扩展开发",
+		"type": "doc",
+		"updated": "20261201155052"
+	},
+	"Children": [
+		{
+			"ID": "20240317200016-xvywk4p",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20240317200016-xvywk4p",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"ID": "20240317200558-4v1hex5",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20240317200558-4v1hex5",
+						"updated": "20261201155052"
+					},
+					"Children": [
+						{
+							"ID": "20240317200558-gwf2uwd",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20240317200558-gwf2uwd",
+								"updated": "20261201155052"
+							},
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "block-ref",
+									"TextMarkBlockRefID": "20200922102318-oz84yu3",
+									"TextMarkBlockRefSubtype": "s",
+									"TextMarkTextContent": "主题"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "示例项目："
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "a",
+									"TextMarkAHref": "https://github.com/siyuan-note/theme-sample",
+									"TextMarkTextContent": "siyuan-note/theme-sample"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20240317200705-tk4ayhp",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20240317200705-tk4ayhp",
+						"updated": "20261201155052"
+					},
+					"Children": [
+						{
+							"ID": "20240317200705-q5dnsn1",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20240317200705-q5dnsn1",
+								"updated": "20261201155052"
+							},
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "block-ref",
+									"TextMarkBlockRefID": "20200922101913-d5yitmq",
+									"TextMarkBlockRefSubtype": "s",
+									"TextMarkTextContent": "图标"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "示例项目："
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "a",
+									"TextMarkAHref": "https://github.com/siyuan-note/icon-sample",
+									"TextMarkTextContent": "siyuan-note/icon-sample"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20240317200724-tsalfh6",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20240317200724-tsalfh6",
+						"updated": "20261201155052"
+					},
+					"Children": [
+						{
+							"ID": "20240317200724-b2jtxr5",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20240317200724-b2jtxr5",
+								"updated": "20261201155052"
+							},
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "block-ref",
+									"TextMarkBlockRefID": "20210824201257-cy7icrc",
+									"TextMarkBlockRefSubtype": "s",
+									"TextMarkTextContent": "挂件"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "示例项目："
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "a",
+									"TextMarkAHref": "https://github.com/siyuan-note/widget-sample",
+									"TextMarkTextContent": "siyuan-note/widget-sample"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20240317200744-xhlofif",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20240317200744-xhlofif",
+						"updated": "20261201155052"
+					},
+					"Children": [
+						{
+							"ID": "20240317200744-9x0xxvl",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20240317200744-9x0xxvl",
+								"updated": "20261201155052"
+							},
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "block-ref",
+									"TextMarkBlockRefID": "20230506210010-houyyvy",
+									"TextMarkBlockRefSubtype": "s",
+									"TextMarkTextContent": "插件"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "示例项目："
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "a",
+									"TextMarkAHref": "https://github.com/siyuan-note/plugin-sample",
+									"TextMarkTextContent": "siyuan-note/plugin-sample"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20240317200746-2zoowq8",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20240317200746-2zoowq8",
+						"updated": "20261201155052"
+					},
+					"Children": [
+						{
+							"ID": "20240317200746-v3zvzqi",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20240317200746-v3zvzqi",
+								"updated": "20261201155052"
+							},
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "block-ref",
+									"TextMarkBlockRefID": "20201204181006-7bkppue",
+									"TextMarkBlockRefSubtype": "s",
+									"TextMarkTextContent": "模板"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "示例项目："
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "a",
+									"TextMarkAHref": "https://github.com/siyuan-note/template-sample",
+									"TextMarkTextContent": "siyuan-note/template-sample"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20240317201413-gnqg9wp",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20240317201413-gnqg9wp",
+						"updated": "20261201155052"
+					},
+					"Children": [
+						{
+							"ID": "20240317201413-0l5jsoe",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20240317201413-0l5jsoe",
+								"updated": "20261201155052"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "集市仓库："
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "a",
+									"TextMarkAHref": "https://github.com/siyuan-note/bazaar",
+									"TextMarkTextContent": "siyuan-note/bazaar"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20240317201610-467kw9x",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20240317201610-467kw9x",
+				"updated": "20240317201707"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "​"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "tag",
+					"TextMarkTextContent": "注意"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "​："
+				}
+			]
+		},
+		{
+			"ID": "20240317201708-e6uwpl2",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20240317201708-e6uwpl2",
+				"updated": "20261016202635"
+			},
+			"Children": [
+				{
+					"ID": "20240317201708-mfe7y9d",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20240317201708-mfe7y9d",
+						"updated": "20261016191102"
+					},
+					"Children": [
+						{
+							"ID": "20240317201810-kb9f6qe",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20240317201810-kb9f6qe",
+								"updated": "20261016191102"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "插件和外部扩展读写 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "data"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " 目录时，请用内核的 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "/api/file/*"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " 接口，例如 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "/api/file/getFile"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "。"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "strong",
+									"TextMarkTextContent": "不要直接使用"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "strong code",
+									"TextMarkTextContent": "fs"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " 或其他 Electron、Node.js 文件接口，以免同步时丢失数据、损坏云端副本。内核的原始文件接口也无法读写"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "block-ref",
+									"TextMarkBlockRefID": "20260907120000-crycn01",
+									"TextMarkBlockRefSubtype": "d",
+									"TextMarkTextContent": "加密笔记本"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "中的文件。请先解锁笔记本，再使用文档、内容块或资源接口"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20240317201924-6yrpv38",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20240317201924-6yrpv38",
+						"updated": "20261016202635"
+					},
+					"Children": [
+						{
+							"ID": "20240317201924-j85082w",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20240317201924-j85082w",
+								"updated": "20261016202635"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "思源根据文档属性 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "custom-dailynote-yyyymmdd"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " 识别日记"
+								}
+							]
+						},
+						{
+							"ID": "20240317201924-ljq7w3h",
+							"Type": "NodeBlockquote",
+							"Properties": {
+								"id": "20240317201924-ljq7w3h",
+								"updated": "20261016202635"
+							},
+							"Children": [
+								{
+									"Type": "NodeBlockquoteMarker",
+									"Data": ">"
+								}
+							]
+						},
+						{
+							"ID": "20240317201924-9m1bcso",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20240317201924-9m1bcso",
+								"updated": "20240317201924"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "例如，2026 年 5 月 4 日的日记使用属性 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "custom-dailynote-20260504"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "，值为 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "20260504"
+								}
+							]
+						},
+						{
+							"ID": "20240317201924-cl20fvv",
+							"Type": "NodeList",
+							"ListData": {},
+							"Properties": {
+								"id": "20240317201924-cl20fvv",
+								"updated": "20240317202200"
+							},
+							"Children": [
+								{
+									"ID": "20240317201924-bxsu2r5",
+									"Type": "NodeListItem",
+									"ListData": {
+										"BulletChar": 42,
+										"Marker": "Kg=="
+									},
+									"Properties": {
+										"id": "20240317201924-bxsu2r5",
+										"updated": "20240317202201"
+									},
+									"Children": [
+										{
+											"ID": "20240317201924-f0mjd17",
+											"Type": "NodeParagraph",
+											"Properties": {
+												"id": "20240317201924-f0mjd17",
+												"updated": "20240317202201"
+											},
+											"Children": [
+												{
+													"Type": "NodeText",
+													"Data": "用 "
+												},
+												{
+													"Type": "NodeTextMark",
+													"TextMarkType": "code",
+													"TextMarkTextContent": "/api/filetree/createDailyNote"
+												},
+												{
+													"Type": "NodeText",
+													"Data": " 创建日记时，思源自动添加这个属性"
+												}
+											]
+										}
+									]
+								},
+								{
+									"ID": "20240317201924-0gnnmqf",
+									"Type": "NodeListItem",
+									"ListData": {
+										"BulletChar": 42,
+										"Marker": "Kg=="
+									},
+									"Properties": {
+										"id": "20240317201924-0gnnmqf",
+										"updated": "20240317202200"
+									},
+									"Children": [
+										{
+											"ID": "20240317201924-qul097o",
+											"Type": "NodeParagraph",
+											"Properties": {
+												"id": "20240317201924-qul097o",
+												"updated": "20240317202200"
+											},
+											"Children": [
+												{
+													"Type": "NodeText",
+													"Data": "用 "
+												},
+												{
+													"Type": "NodeTextMark",
+													"TextMarkType": "code",
+													"TextMarkTextContent": "createDocWithMd"
+												},
+												{
+													"Type": "NodeText",
+													"Data": " 等通用接口创建日记时，请自行添加这个属性"
+												}
+											]
+										}
+									]
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20261209090000-sh2191h",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261209090000-sh2191h",
+				"updated": "20261209090000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "插件的移动端底部抽屉"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20261209090000-sh2191p",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261209090000-sh2191p",
+				"updated": "20261209090000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "要在移动端用底部抽屉显示自定义内容，从 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "siyuan"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 导入 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "openMobileSheetDialog"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "。确认框和输入框可以在 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "confirm"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 或 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "openInputDialog"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 的选项中传入 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "mobileSheet: true"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "。桌面端仍显示普通对话框。直接调用 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "new Dialog(...)"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 不会启用抽屉。"
+				}
+			]
+		},
+		{
+			"ID": "20261128154354-3yxp25o",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128154354-3yxp25o",
+				"updated": "20261128154354"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "移动主题参考"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20261107234500-gpvukun",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261107234500-gpvukun",
+				"updated": "20261128154408"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "当键盘工具栏与底部菜单或对话框抽屉同时显示时，可以用 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "#keyboardToolbar.keyboard--sheet-open"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 设置工具栏样式。应用隐藏工具栏或关闭所有抽屉后会移除这个类。主题用这个类改变样式不会影响应用对显示状态的判断。"
+				}
+			]
+		}
+	]
+}

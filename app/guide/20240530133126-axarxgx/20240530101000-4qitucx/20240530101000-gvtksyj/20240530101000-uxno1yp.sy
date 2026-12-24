@@ -1,0 +1,1364 @@
+{
+	"ID": "20240530101000-uxno1yp",
+	"Spec": "2",
+	"Type": "NodeDocument",
+	"Properties": {
+		"ID": "20240530101000-gnt7pgy",
+		"id": "20240530101000-uxno1yp",
+		"title": "コンテンツブロックの参照",
+		"type": "doc",
+		"updated": "20261201183337"
+	},
+	"Children": [
+		{
+			"ID": "20240530101000-ggy8jav",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"ID": "20240530101000-3mutq27",
+				"id": "20240530101000-ggy8jav",
+				"updated": "20261201183337"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "概要"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-l17d6vk",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"ID": "20240530101000-dfzn09m",
+				"id": "20240530101000-l17d6vk",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "たとえば、プロジェクト計画に議事録の決定事項への参照を挿入すると、いつでも元の文章に戻れます。クリックできる文字列をアンカーテキストと呼びます。デスクトップでは、そこにポインターを合わせると参照先をプレビューできます。"
+				}
+			]
+		},
+		{
+			"ID": "20261201155052-0hca8ya",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261201155052-0hca8ya",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "折りたたみで隠れているブロックは、そこだけにフォーカスして表示します。折りたたんでも見えている見出し、リスト項目、項目の先頭段落には、文書内のその位置に移動します。"
+				}
+			]
+		},
+		{
+			"ID": "20261024163828-8mhlmac",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261024163828-8mhlmac",
+				"updated": "20261201183337"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "参照の挿入"
+				}
+			],
+			"HeadingLevel": 3
+		},
+		{
+			"ID": "20261024163828-rxliabj",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261024163828-rxliabj",
+				"updated": "20261201183337"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "プロジェクト計画に "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "(("
+				},
+				{
+					"Type": "NodeText",
+					"Data": " と決定事項の一部を入力し、候補から該当する段落を選びます。"
+				}
+			]
+		},
+		{
+			"ID": "20261128142011-0ra8nlb",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128142011-0ra8nlb",
+				"updated": "20261128142011"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "議事録を編集しても、参照先は同じ段落のままです。"
+				}
+			]
+		},
+		{
+			"ID": "20261024163828-bjdywve",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261024163828-bjdywve",
+				"updated": "20261024163828"
+			},
+			"Children": [
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "tag",
+					"TextMarkTextContent": "コンテンツブロック/参照"
+				}
+			]
+		},
+		{
+			"ID": "20261024163828-k0wtv5i",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261024163828-k0wtv5i",
+				"updated": "20261024163828"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "ドキュメントの作成と参照"
+				}
+			],
+			"HeadingLevel": 3
+		},
+		{
+			"ID": "20260927091603-uttae8i",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260927091603-uttae8i",
+				"updated": "20261024161816"
+			},
+			"Children": [
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "(("
+				},
+				{
+					"Type": "NodeText",
+					"Data": " または "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "[["
+				},
+				{
+					"Type": "NodeText",
+					"Data": " に続けてタイトルを入力し、"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "保存先を選択してドキュメントを作成"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " でノートブックか親文書を指定します。文書が作成され、参照が挿入されます。保存先の指定は今回だけ有効です。"
+				}
+			]
+		},
+		{
+			"ID": "20261024161816-3ay8ok6",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261024161816-3ay8ok6",
+				"updated": "20261024161816"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "データベースの項目に文書を関連付けるときも、この方法で新規作成できます。文書が作成されるまでは元の関連付けが保たれます。"
+				}
+			]
+		},
+		{
+			"ID": "20261123123905-urvdebh",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261123123905-urvdebh",
+				"updated": "20261128041434"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "削除または切り取り前の確認"
+				}
+			],
+			"HeadingLevel": 3
+		},
+		{
+			"ID": "20261123123905-mxv3173",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261123123905-mxv3173",
+				"updated": "20261128041434"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "エディタの設定で「削除または切り取り前にブロック参照を確認」をオンにすると、参照先やデータベースに紐付いたブロックの削除・切り取り前に警告が出ます。確認中にキャンセルすると操作も中止されます。既定ではオフです。"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-avpxozm",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"ID": "20240530101000-at31i2r",
+				"id": "20240530101000-avpxozm",
+				"updated": "20261024163828"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "参照リンクの方向"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-87trl0a",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"ID": "20240530101000-166c48u",
+				"id": "20240530101000-87trl0a",
+				"updated": "20240530101000"
+			},
+			"Children": [
+				{
+					"ID": "20240530101000-67ewvk5",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"ID": "20240530101000-cynf8im",
+						"id": "20240530101000-67ewvk5",
+						"updated": "20240530101000"
+					},
+					"Children": [
+						{
+							"ID": "20240530101000-6i4ynp5",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"ID": "20240530101000-dq4uyy9",
+								"id": "20240530101000-6i4ynp5",
+								"updated": "20240530101000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "プロジェクト計画から議事録への参照は、計画の側から見ると"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "strong",
+									"TextMarkTextContent": "フォワードリンク"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20240530101000-jnvf630",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"ID": "20240530101000-ktp2rly",
+						"id": "20240530101000-jnvf630",
+						"updated": "20240530101000"
+					},
+					"Children": [
+						{
+							"ID": "20240530101000-0s0t1a2",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"ID": "20240530101000-54vb5ht",
+								"id": "20240530101000-0s0t1a2",
+								"updated": "20240530101000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "同じ参照を議事録の側から見ると、プロジェクト計画からの"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "strong",
+									"TextMarkTextContent": "バックリンク"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-zxan094",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"ID": "20240530101000-g3aca9j",
+				"id": "20240530101000-zxan094",
+				"updated": "20261024163828"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "関連するノートを調べるには、次の二つの方法があります。"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-hs9esji",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"ID": "20240530101000-2vj79h7",
+				"id": "20240530101000-hs9esji",
+				"updated": "20240530101000"
+			},
+			"Children": [
+				{
+					"ID": "20240530101000-cjtu4xy",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"ID": "20240530101000-ye2vyid",
+						"id": "20240530101000-cjtu4xy",
+						"updated": "20240530101000"
+					},
+					"Children": [
+						{
+							"ID": "20240530101000-11295rb",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"ID": "20240530101000-nxtxky4",
+								"id": "20240530101000-11295rb",
+								"updated": "20240530101000"
+							},
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "block-ref strong",
+									"TextMarkBlockRefID": "20240530101000-0ljj6fo",
+									"TextMarkBlockRefSubtype": "s",
+									"TextMarkTextContent": "グラフパネル"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "でブロック同士のつながりと方向を見る"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20240530101000-qsb9lno",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"ID": "20240530101000-upk0ox6",
+						"id": "20240530101000-qsb9lno",
+						"updated": "20240530101000"
+					},
+					"Children": [
+						{
+							"ID": "20240530101000-di54jcn",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"ID": "20240530101000-gsov81q",
+								"id": "20240530101000-di54jcn",
+								"updated": "20240530101000"
+							},
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "block-ref strong",
+									"TextMarkBlockRefID": "20240530101000-mclq02e",
+									"TextMarkBlockRefSubtype": "s",
+									"TextMarkTextContent": "バックリンクパネル"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "で現在のブロックを参照している箇所を一覧する"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-k5rp4xa",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"ID": "20240530101000-j9s9jy7",
+				"id": "20240530101000-k5rp4xa",
+				"updated": "20261024163013"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "アンカーテキスト"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-xxnblmf",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"ID": "20240530101000-6ierqnl",
+				"id": "20240530101000-xxnblmf",
+				"updated": "20240530101000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "参照先を編集したときに表示が変わるかどうかは、アンカーテキストの種類で決まります。"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-1g2xgik",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"ID": "20240530101000-8aawvbp",
+				"id": "20240530101000-1g2xgik",
+				"updated": "20261024163013"
+			},
+			"Children": [
+				{
+					"ID": "20240530101000-zpo6wdv",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"ID": "20240530101000-fip9cqf",
+						"id": "20240530101000-zpo6wdv",
+						"updated": "20240530101000"
+					},
+					"Children": [
+						{
+							"ID": "20240530101000-e1ekf9q",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"ID": "20240530101000-g8xuibz",
+								"id": "20240530101000-e1ekf9q",
+								"updated": "20240530101000"
+							},
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "strong",
+									"TextMarkTextContent": "静的アンカーテキスト"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "には指定した文字がそのまま表示される"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20240530101000-wv6tqfe",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"ID": "20240530101000-rtfyrw5",
+						"id": "20240530101000-wv6tqfe",
+						"updated": "20261024163013"
+					},
+					"Children": [
+						{
+							"ID": "20240530101000-o9hcbto",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"ID": "20240530101000-icz4tux",
+								"id": "20240530101000-o9hcbto",
+								"updated": "20261024163013"
+							},
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "strong",
+									"TextMarkTextContent": "動的アンカーテキスト"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "は参照先の内容に合わせて変わる。"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "設定"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "エディタ"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "ブロック参照の動的アンカーテキストの最大長"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " で上限を "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "5120"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " 文字まで指定できる"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-b56njfd",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"ID": "20240530101000-bj1zx1v",
+				"id": "20240530101000-b56njfd",
+				"updated": "20240530101000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "挿入済みの参照も変更できます。"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-bomwod6",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"ID": "20240530101000-olu13rn",
+				"id": "20240530101000-bomwod6",
+				"updated": "20240530101000"
+			},
+			"Children": [
+				{
+					"ID": "20240530101000-h4tjz0l",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"ID": "20240530101000-dqfg0h0",
+						"id": "20240530101000-h4tjz0l",
+						"updated": "20240530101000"
+					},
+					"Children": [
+						{
+							"ID": "20240530101000-32yh8rc",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"ID": "20240530101000-wta3ree",
+								"id": "20240530101000-32yh8rc",
+								"updated": "20240530101000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "参照の文字を直接編集すると静的になる"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20240530101000-vksu8vb",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"ID": "20240530101000-zeo1vuc",
+						"id": "20240530101000-vksu8vb",
+						"updated": "20240530101000"
+					},
+					"Children": [
+						{
+							"ID": "20240530101000-tzesmnu",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"ID": "20240530101000-w5ouyet",
+								"id": "20240530101000-tzesmnu",
+								"updated": "20240530101000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "参照を右クリックし、メニューから固定の文字を指定することもできる"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20240530101000-27i2yss",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"ID": "20240530101000-3imy3fi",
+						"id": "20240530101000-27i2yss",
+						"updated": "20240530101000"
+					},
+					"Children": [
+						{
+							"ID": "20240530101000-yralx3j",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"ID": "20240530101000-87fqalk",
+								"id": "20240530101000-yralx3j",
+								"updated": "20240530101000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "参照先の変更を再び反映するには、右クリックメニューでアンカーテキストを空にする"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-gq8t787",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"ID": "20240530101000-kb45yae",
+				"id": "20240530101000-gq8t787",
+				"updated": "20240530101000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "​"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "(("
+				},
+				{
+					"Type": "NodeText",
+					"Data": "​ によるブロック検索の結果リスト:"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-xyetie0",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"ID": "20240530101000-h0tinst",
+				"id": "20240530101000-xyetie0",
+				"updated": "20250115145444"
+			},
+			"Children": [
+				{
+					"ID": "20240530101000-3f0hj25",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"ID": "20240530101000-egtzvuc",
+						"id": "20240530101000-3f0hj25",
+						"updated": "20240530101000"
+					},
+					"Children": [
+						{
+							"ID": "20240530101000-sxtrak5",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"ID": "20240530101000-fy43wng",
+								"id": "20240530101000-sxtrak5",
+								"updated": "20240530101000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "Enter"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​ または "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "クリック"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​ で動的アンカーテキストに設定されます"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20240530101000-rtu2oun",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"ID": "20240530101000-wje8t7e",
+						"id": "20240530101000-rtu2oun",
+						"updated": "20250115145444"
+					},
+					"Children": [
+						{
+							"ID": "20240530101000-gufqr40",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20240530101000-gufqr40",
+								"updated": "20250115145444"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "Ctrl"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​+"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "Enter"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​ または "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "Ctrl"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​+"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "クリック"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​ で静的アンカーテキストに設定されます"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20261128142011-bdb3cho",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128142011-bdb3cho",
+				"updated": "20261128142011"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "参照の設定と構文"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20261024163828-9lzz6r7",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261024163828-9lzz6r7",
+				"updated": "20261128144608"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "自動で閉じる括弧と補完"
+				}
+			],
+			"HeadingLevel": 3
+		},
+		{
+			"ID": "20261014130425-0xqno1c",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261014130425-0xqno1c",
+				"updated": "20261128144608"
+			},
+			"Children": [
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "設定"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "エディタ"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "双方向リンク"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "[[ または 【【 を自動で閉じる"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " をオンにすると、[[ または 【【 の後ろに閉じ括弧が補われます。既定ではオフです。"
+				}
+			]
+		},
+		{
+			"ID": "20261024164212-6vyazgj",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261024164212-6vyazgj",
+				"updated": "20261128144608"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "閉じ括弧を2回入力すると閉じ括弧を飛び越えて参照を確定します。Enter で候補を選択した場合も閉じ括弧が置き換えられます。空の [[]] または 【【】】 内で Backspace を押すと括弧全体が削除されます。"
+				}
+			]
+		},
+		{
+			"ID": "20261014130425-xs624bu",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261014130425-xs624bu",
+				"updated": "20261128144608"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "]] または 】】 を入力すると、タイトルの完全一致、大文字と小文字を区別しない一致、該当するデイリーノートの順に探します。見つからなければ参照用の既定の場所に文書を作成します。インラインコード、コードブロック、インライン数式では動作しません。"
+				}
+			]
+		},
+		{
+			"ID": "20261022133332-0jxmx6d",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20261022133332-0jxmx6d",
+				"updated": "20261128142011"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "データベースのフィールドでバックリンクを絞り込む"
+				}
+			]
+		},
+		{
+			"ID": "20261022133332-do55tkp",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261022133332-do55tkp",
+				"updated": "20261128144608"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "サイドバーまたは文書下部のバックリンクパネルで "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "バックリンク元を絞り込む"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "データベースのフィールド"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " を開きます。データベースを選ぶと、そこに紐付いた参照元だけが表示されます。"
+				}
+			]
+		},
+		{
+			"ID": "20261024164212-bvzggba",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261024164212-bvzggba",
+				"updated": "20261128144608"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "さらにフィールドの条件で絞り込めます。データベースのビューやメンションには影響しません。"
+				}
+			]
+		},
+		{
+			"ID": "20261022133332-68vgkre",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261022133332-68vgkre",
+				"updated": "20261128144608"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "データベースのメニューで "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "リセット"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " を選択すると、データベースの条件だけを解除できます。他の参照元フィルタは保持されます。"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-ycwkmzo",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"ID": "20240530101000-mhi5yzq",
+				"id": "20240530101000-ycwkmzo",
+				"updated": "20261128142011"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "フィルタ"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-trz1fni",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"ID": "20240530101000-7gm83g3",
+				"id": "20240530101000-trz1fni",
+				"updated": "20261024163013"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": ""
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "設定"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "エディタ"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " で "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "ドキュメント名のみを検索"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "​ を有効にすると:"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-29nodpc",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"ID": "20240530101000-yvxuky7",
+				"id": "20240530101000-29nodpc",
+				"updated": "20240530101000"
+			},
+			"Children": [
+				{
+					"ID": "20240530101000-ymu17af",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"ID": "20240530101000-c64r7uc",
+						"id": "20240530101000-ymu17af",
+						"updated": "20240530101000"
+					},
+					"Children": [
+						{
+							"ID": "20240530101000-szugcpe",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"ID": "20240530101000-5z2419f",
+								"id": "20240530101000-szugcpe",
+								"updated": "20240530101000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "(("
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​ を使用すると"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "block-ref",
+									"TextMarkBlockRefID": "20240530101000-35bbvcx",
+									"TextMarkBlockRefSubtype": "s",
+									"TextMarkTextContent": "すべての種類のブロック"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "を検索します"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20240530101000-fhj3qzp",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"ID": "20240530101000-6ivrvdy",
+						"id": "20240530101000-fhj3qzp",
+						"updated": "20240530101000"
+					},
+					"Children": [
+						{
+							"ID": "20240530101000-71np5tv",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"ID": "20240530101000-nw5ykpq",
+								"id": "20240530101000-71np5tv",
+								"updated": "20240530101000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "[["
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​ を使用すると"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "block-ref",
+									"TextMarkBlockRefID": "20240530101000-gtx9sbs",
+									"TextMarkBlockRefSubtype": "s",
+									"TextMarkTextContent": "ドキュメントブロック"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "のみを検索します"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-hczvgbx",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"ID": "20240530101000-jzo2uyn",
+				"id": "20240530101000-hczvgbx",
+				"updated": "20261128142011"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "構文"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-550q2np",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"ID": "20240530101000-tyi7ddi",
+				"id": "20240530101000-550q2np",
+				"updated": "20240530101000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "​"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "(("
+				},
+				{
+					"Type": "NodeText",
+					"Data": "​ を使って参照するブロックを検索する以外にも、"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "((id &quot;アンカーテキスト&quot;))"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "​ という構文で直接ブロックを参照できます:"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-crsm76x",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"ID": "20240530101000-fpxglls",
+				"id": "20240530101000-crsm76x",
+				"updated": "20240530101000"
+			},
+			"Children": [
+				{
+					"ID": "20240530101000-4ujlxnf",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"ID": "20240530101000-rwb6zze",
+						"id": "20240530101000-4ujlxnf",
+						"updated": "20240530101000"
+					},
+					"Children": [
+						{
+							"ID": "20240530101000-lv04gan",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"ID": "20240530101000-xhrhtxv",
+								"id": "20240530101000-lv04gan",
+								"updated": "20240530101000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "静的なアンカーテキストは二重引用符 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "&quot;"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " で囲む"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20240530101000-jfaek6m",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"ID": "20240530101000-u47eoor",
+						"id": "20240530101000-jfaek6m",
+						"updated": "20240530101000"
+					},
+					"Children": [
+						{
+							"ID": "20240530101000-r76t5ed",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"ID": "20240530101000-bw1nrwh",
+								"id": "20240530101000-r76t5ed",
+								"updated": "20240530101000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "動的なアンカーテキストは一重引用符 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "'"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " で囲む。インデックスの再構築時に自動更新される"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-9i72maf",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"ID": "20240530101000-a8qlooq",
+				"id": "20240530101000-9i72maf",
+				"updated": "20240530101000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "この構文は外部ツールや API で使います。エディタでは "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "(("
+				},
+				{
+					"Type": "NodeText",
+					"Data": " で検索できます。"
+				}
+			]
+		},
+		{
+			"ID": "20240530101000-wy5bmdm",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"ID": "20240530101000-y7be6xd",
+				"id": "20240530101000-wy5bmdm"
+			}
+		}
+	]
+}

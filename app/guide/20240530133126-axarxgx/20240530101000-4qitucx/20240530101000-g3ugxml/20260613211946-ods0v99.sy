@@ -1,0 +1,376 @@
+{
+	"ID": "20260613211946-ods0v99",
+	"Spec": "2",
+	"Type": "NodeDocument",
+	"Properties": {
+		"id": "20260613211946-ods0v99",
+		"title": "コンテンツ統計",
+		"type": "doc",
+		"updated": "20261201183337"
+	},
+	"Children": [
+		{
+			"ID": "20260613212017-hxtimtq",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20260613212017-hxtimtq",
+				"updated": "20260809232000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "概要"
+				}
+			]
+		},
+		{
+			"ID": "20260613212017-iyml10t",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260613212017-iyml10t",
+				"updated": "20260809232000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "デスクトップでは、ドキュメントを開くと、エディタ下部のステータスバーとドキュメント詳細メニューで統計情報を確認できます。"
+				}
+			]
+		},
+		{
+			"ID": "20260613212017-4f7aqex",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20260613212017-4f7aqex",
+				"updated": "20260613212017"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "ステータスバー統計"
+				}
+			]
+		},
+		{
+			"ID": "20260613212017-nvocn34",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260613212017-nvocn34",
+				"updated": "20260613212017"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "エディタ下部のステータスバーには、"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "strong",
+					"TextMarkTextContent": "文字"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "数と"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "strong",
+					"TextMarkTextContent": "単語"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "数のほか、リンク、画像、参照、ブロックの数が表示されます。テキストや複数のブロックを選ぶと、その範囲だけが集計されます。"
+				}
+			]
+		},
+		{
+			"ID": "20260613212017-6xc2pah",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20260613212017-6xc2pah",
+				"updated": "20260803160439"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "ドキュメント詳細統計"
+				}
+			]
+		},
+		{
+			"ID": "20260613212017-hiyv7rq",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260613212017-hiyv7rq",
+				"updated": "20260803160439"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "ドキュメントタイトル右側の "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "︙"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "​ ボタンをクリックすると、ポップアップメニューで完全な統計情報を確認できます。"
+				}
+			]
+		},
+		{
+			"ID": "20260613212017-1aa4lai",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20260613212017-1aa4lai",
+				"updated": "20261201183337"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "統計項目の説明"
+				}
+			]
+		},
+		{
+			"ID": "20261201183337-19nun0s",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261201183337-19nun0s",
+				"updated": "20261201183337"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "例えば "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "思源 PDF"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " は 5 文字、3 語です。「思」と「源」はそれぞれ 1 語、PDF はまとめて 1 語と数え、空白は数えません。"
+				}
+			]
+		},
+		{
+			"ID": "20260613212017-qjcmlo1",
+			"Type": "NodeTable",
+			"TableAligns": [
+				0,
+				0
+			],
+			"Properties": {
+				"colgroup": "|",
+				"id": "20260613212017-qjcmlo1",
+				"updated": "20261128171300"
+			},
+			"Children": [
+				{
+					"Type": "NodeTableHead",
+					"Data": "thead",
+					"Children": [
+						{
+							"Type": "NodeTableRow",
+							"Data": "tr",
+							"Children": [
+								{
+									"Type": "NodeTableCell",
+									"Data": "th",
+									"Children": [
+										{
+											"Type": "NodeText",
+											"Data": "項目"
+										}
+									]
+								},
+								{
+									"Type": "NodeTableCell",
+									"Data": "th",
+									"Children": [
+										{
+											"Type": "NodeText",
+											"Data": "説明"
+										}
+									]
+								}
+							]
+						}
+					]
+				},
+				{
+					"Type": "NodeTableRow",
+					"Data": "tr",
+					"Children": [
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "文字"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "ドキュメントの集計対象テキストに含まれる Unicode 文字数。漢字、英字、数字、句読点を含み、スペースや改行などの空白文字は含まない"
+								}
+							]
+						}
+					]
+				},
+				{
+					"Type": "NodeTableRow",
+					"Data": "tr",
+					"Children": [
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "単語"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "単語数：連続する ASCII 文字は 1 語、ASCII 以外の文字は 1 文字ずつ 1 語として数えます。空白で区切ります"
+								}
+							]
+						}
+					]
+				},
+				{
+					"Type": "NodeTableRow",
+					"Data": "tr",
+					"Children": [
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "リンク"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "ドキュメント内のハイパーリンクの総数"
+								}
+							]
+						}
+					]
+				},
+				{
+					"Type": "NodeTableRow",
+					"Data": "tr",
+					"Children": [
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "画像"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "ドキュメント内の画像の総数"
+								}
+							]
+						}
+					]
+				},
+				{
+					"Type": "NodeTableRow",
+					"Data": "tr",
+					"Children": [
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "参照"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "ドキュメント内のブロック参照の総数"
+								}
+							]
+						}
+					]
+				},
+				{
+					"Type": "NodeTableRow",
+					"Data": "tr",
+					"Children": [
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "ブロック"
+								}
+							]
+						},
+						{
+							"Type": "NodeTableCell",
+							"Data": "td",
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "ドキュメント内のコンテンツブロックの総数"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20260613212017-op0fjq4",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260613212017-op0fjq4",
+				"updated": "20260613212017"
+			}
+		}
+	]
+}

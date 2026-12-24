@@ -1,0 +1,744 @@
+{
+	"ID": "20261122113000-kngxm6u",
+	"Spec": "2",
+	"Type": "NodeDocument",
+	"Properties": {
+		"id": "20261122113000-kngxm6u",
+		"title": "Навигация по блокам контента",
+		"type": "doc",
+		"updated": "20261128151639"
+	},
+	"Children": [
+		{
+			"ID": "20261122113000-g9r3i1f",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20261122113000-g9r3i1f",
+				"updated": "20261122113000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Ссылка"
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-zxxhq18",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-zxxhq18",
+				"updated": "20261122113000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "В заметку можно добавить ссылку на сайт или на другой блок в SiYuan."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-5352oqb",
+			"Type": "NodeList",
+			"ListData": {
+				"Tight": true,
+				"BulletChar": 42,
+				"Padding": 2,
+				"Marker": "Kg==",
+				"Num": -1
+			},
+			"Properties": {
+				"id": "20261122113000-5352oqb",
+				"updated": "20261122113000"
+			},
+			"Children": [
+				{
+					"ID": "20261122113000-c55k2wk",
+					"Type": "NodeListItem",
+					"Data": "*",
+					"ListData": {
+						"Tight": true,
+						"BulletChar": 42,
+						"Padding": 2,
+						"Marker": "Kg==",
+						"Num": -1
+					},
+					"Properties": {
+						"id": "20261122113000-c55k2wk",
+						"updated": "20261122113000"
+					},
+					"Children": [
+						{
+							"ID": "20261122113000-6cs5ri9",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20261122113000-6cs5ri9",
+								"updated": "20261122113000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "Ссылки на веб-страницы обычно открываются в браузере"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20261122113000-utbgs2p",
+					"Type": "NodeListItem",
+					"Data": "*",
+					"ListData": {
+						"Tight": true,
+						"BulletChar": 42,
+						"Padding": 2,
+						"Marker": "Kg==",
+						"Num": -1
+					},
+					"Properties": {
+						"id": "20261122113000-utbgs2p",
+						"updated": "20261122113000"
+					},
+					"Children": [
+						{
+							"ID": "20261122113000-xqr2qfu",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20261122113000-xqr2qfu",
+								"updated": "20261122113000"
+							},
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "block-ref",
+									"TextMarkBlockRefID": "20261122113000-369mcst",
+									"TextMarkBlockRefSubtype": "s",
+									"TextMarkTextContent": "Ссылки"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " на блоки ведут к исходному фрагменту, а обратные ссылки в нём — к вашей заметке"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-lqrsah1",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20261122113000-lqrsah1",
+				"updated": "20261128151655"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Фокус"
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-4u7wt1q",
+			"Type": "NodeList",
+			"ListData": {
+				"Tight": true,
+				"BulletChar": 42,
+				"Padding": 2,
+				"Marker": "Kg==",
+				"Num": -1
+			},
+			"Properties": {
+				"id": "20261122113000-4u7wt1q",
+				"updated": "20261128151655"
+			},
+			"Children": [
+				{
+					"ID": "20261122113000-q58ll90",
+					"Type": "NodeListItem",
+					"Data": "*",
+					"ListData": {
+						"Tight": true,
+						"BulletChar": 42,
+						"Padding": 2,
+						"Marker": "Kg==",
+						"Num": -1
+					},
+					"Properties": {
+						"id": "20261122113000-q58ll90",
+						"updated": "20261128151655"
+					},
+					"Children": [
+						{
+							"ID": "20261122113000-mxfpfw5",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20261122113000-mxfpfw5",
+								"updated": "20261128151639"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "Чтобы видеть только один блок, выберите фокусировку в его меню. Для встроенного содержимого путь заканчивается на блоке вставки. Можно сфокусироваться на нём или открыть исходный документ"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20261122113000-i43kj4g",
+					"Type": "NodeListItem",
+					"Data": "*",
+					"ListData": {
+						"Tight": true,
+						"BulletChar": 42,
+						"Padding": 2,
+						"Marker": "Kg==",
+						"Num": -1
+					},
+					"Properties": {
+						"id": "20261122113000-i43kj4g",
+						"updated": "20261122113000"
+					},
+					"Children": [
+						{
+							"ID": "20261122113000-c0ngd9z",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20261122113000-c0ngd9z",
+								"updated": "20261122113000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "Путь вверху редактора называют цепочкой навигации. Выберите заголовок или название документа, чтобы вернуться к нему"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-57e80yf",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20261122113000-57e80yf",
+				"updated": "20261128151655"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Глобальная навигационная цепочка"
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-47wgbv1",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-47wgbv1",
+				"updated": "20261128151639"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Включите "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Глобальная навигационная цепочка"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " в "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Настройки"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Редактор"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Поведение"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ", чтобы перед текущим документом и путём блока показывались блокнот и родительские документы. По умолчанию настройка выключена. Верхняя цепочка на компьютере и её меню на мобильном устройстве показывают одну и ту же иерархию."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-yj13sym",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-yj13sym",
+				"updated": "20261128151639"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "На компьютере щелчок по родительскому документу открывает его, а стрелка рядом позволяет выбрать дочерний. На мобильном устройстве нажатие сначала показывает дочерние документы; выберите «Открыть», чтобы открыть самого родителя. Документ без дочерних открывается сразу."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-eprn71x",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20261122113000-eprn71x",
+				"updated": "20261122113000"
+			},
+			"Children": [
+				{
+					"Type": "NodeHeadingC8hMarker",
+					"Data": "## "
+				},
+				{
+					"Type": "NodeText",
+					"Data": "Граф"
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-cs380xt",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-cs380xt",
+				"updated": "20261122113000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Граф документа показывает, на какие блоки ссылается текущий документ и какие блоки ссылаются на него. Общий граф показывает связи между блоками во всех блокнотах."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-dut4qpv",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-dut4qpv",
+				"updated": "20261122113000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Нажмите на узел, чтобы открыть соответствующий блок; удерживайте "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "Ctrl"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " (в macOS — "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "Command"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ") при нажатии для открытия всплывающего предпросмотра."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-ng4nveh",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20261122113000-ng4nveh",
+				"updated": "20261128151655"
+			},
+			"Children": [
+				{
+					"Type": "NodeHeadingC8hMarker",
+					"Data": "## "
+				},
+				{
+					"Type": "NodeText",
+					"Data": "Обратные ссылки"
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-plj8opw",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-plj8opw",
+				"updated": "20261122113000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Панель обратных ссылок показывает, где ссылаются на содержимое документа или упоминают его. Чтобы учитывать дочерние блоки, включите "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Настройки"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Редактор"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Двусторонние ссылки"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Включать ли дочерние блоки в обратные ссылки"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-aanghrf",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20261122113000-aanghrf",
+				"updated": "20261122113000"
+			},
+			"Children": [
+				{
+					"Type": "NodeHeadingC8hMarker",
+					"Data": "### "
+				},
+				{
+					"Type": "NodeText",
+					"Data": "Ссылка"
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-bei8eme",
+			"Type": "NodeList",
+			"ListData": {
+				"Tight": true,
+				"BulletChar": 42,
+				"Padding": 2,
+				"Marker": "Kg==",
+				"Num": -1
+			},
+			"Properties": {
+				"id": "20261122113000-bei8eme",
+				"updated": "20261122113000"
+			},
+			"Children": [
+				{
+					"ID": "20261122113000-lx0rkg2",
+					"Type": "NodeListItem",
+					"Data": "*",
+					"ListData": {
+						"Tight": true,
+						"BulletChar": 42,
+						"Padding": 2,
+						"Marker": "Kg==",
+						"Num": -1
+					},
+					"Properties": {
+						"id": "20261122113000-lx0rkg2",
+						"updated": "20261122113000"
+					},
+					"Children": [
+						{
+							"ID": "20261122113000-5764g0w",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20261122113000-5764g0w",
+								"updated": "20261122113000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "Наведите курсор на исходный документ или маркер блока в списке обратных ссылок для предпросмотра"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20261122113000-v6t31q2",
+					"Type": "NodeListItem",
+					"Data": "*",
+					"ListData": {
+						"Tight": true,
+						"BulletChar": 42,
+						"Padding": 2,
+						"Marker": "Kg==",
+						"Num": -1
+					},
+					"Properties": {
+						"id": "20261122113000-v6t31q2",
+						"updated": "20261122113000"
+					},
+					"Children": [
+						{
+							"ID": "20261122113000-8xneead",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20261122113000-8xneead",
+								"updated": "20261122113000"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "Нажмите на исходный документ, чтобы раскрыть контекст, затем нажмите на блок ссылки для перехода"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-fq58vb6",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261122113000-fq58vb6",
+				"updated": "20261128151655"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Фильтрация и сворачивание"
+				}
+			],
+			"HeadingLevel": 3
+		},
+		{
+			"ID": "20261122113000-8qtd92x",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-8qtd92x",
+				"updated": "20261122113000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "В нижней или боковой панели обратных ссылок откройте "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Фильтровать источники обратных ссылок"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ", чтобы отфильтровать источники или свернуть элементы по типу блока."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-hnkn9o3",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-hnkn9o3",
+				"updated": "20261128151639"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Фильтры по дневнику и блокноту, исключение обратных ссылок из текущего документа и исключение ссылок действуют временно и только в открытой панели."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-ec0i4b1",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-ec0i4b1",
+				"updated": "20261128151639"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Для каждого документа SiYuan отдельно запоминает сворачивание по типу блока в боковой и нижней панелях. У обратных ссылок отдельного блока своя настройка."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-xheyk4j",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20261122113000-xheyk4j",
+				"updated": "20261128151655"
+			},
+			"Children": [
+				{
+					"Type": "NodeHeadingC8hMarker",
+					"Data": "### "
+				},
+				{
+					"Type": "NodeText",
+					"Data": "Упоминания"
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-n35gucr",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-n35gucr",
+				"updated": "20261126195848"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "В разделе упоминаний можно найти заметки, где встречается название документа, даже если ссылки на него нет. В разделе "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Настройки"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Поиск"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Источники ключевых слов для упоминаний в обратных ссылках"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " можно также выбрать имена блоков, псевдонимы и текст ссылок в качестве поисковых слов."
+				}
+			]
+		},
+		{
+			"ID": "20261122113000-z3fsx6j",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122113000-z3fsx6j",
+				"updated": "20261128151639"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Поиск идёт по заголовкам и тексту других документов, включая полужирный текст, курсив и текст гиперссылок. Код, формулы, диаграммы и текст ссылок на блоки пропускаются. Для поиска по именам и псевдонимам документов включите соответствующие атрибуты в настройках поиска."
+				}
+			]
+		},
+		{
+			"ID": "20261128151639-2jbuflm",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128151639-2jbuflm",
+				"updated": "20261128151639"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Справка: значки пути"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20261128151639-lhj4ht6",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128151639-lhj4ht6",
+				"updated": "20261128151639"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "В разделе "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Настройки"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Редактор"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " - "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Поведение"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " включите "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "kbd",
+					"TextMarkTextContent": "Скрывать значки цепочки навигации"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ", чтобы скрыть значки у пунктов с текстом. Стрелки и значки без текста останутся. На компьютере по-прежнему можно навести указатель для предпросмотра."
+				}
+			]
+		}
+	]
+}

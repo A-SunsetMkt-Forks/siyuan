@@ -1,0 +1,924 @@
+{
+	"ID": "20230106104821-9nfphwm",
+	"Spec": "2",
+	"Type": "NodeDocument",
+	"Properties": {
+		"id": "20230106104821-9nfphwm",
+		"title": "Workspace",
+		"type": "doc",
+		"updated": "20261211132203"
+	},
+	"Children": [
+		{
+			"ID": "20230106105213-sccf0w7",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20230106105213-sccf0w7",
+				"updated": "20261211132203"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Overview"
+				}
+			]
+		},
+		{
+			"ID": "20230106105213-918yzws",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230106105213-918yzws",
+				"updated": "20261211132203"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "A workspace is the folder where SiYuan keeps your notes, along with their attachments, history, and settings."
+				}
+			]
+		},
+		{
+			"ID": "20261128144423-gnlcz65",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128144423-gnlcz65",
+				"updated": "20261128144423"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Use separate workspaces when you need separate data, history and settings. To organize material within the same collection, start with notebooks and documents. Switching workspaces does not move content from one workspace to another."
+				}
+			]
+		},
+		{
+			"ID": "20230106105213-siz30b7",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20230106105213-siz30b7",
+				"updated": "20230106105213"
+			},
+			"Children": [
+				{
+					"ID": "20230106105213-5m8namj",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20230106105213-5m8namj",
+						"updated": "20230106105213"
+					},
+					"Children": [
+						{
+							"ID": "20230106105213-qqgifiv",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230106105213-qqgifiv",
+								"updated": "20230106105213"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "Each workspace has its own folder. Switching workspaces leaves your notes where they are"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20230106105213-9vw40fa",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20230106105213-9vw40fa",
+						"updated": "20230106105213"
+					},
+					"Children": [
+						{
+							"ID": "20230106105213-6tebdot",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230106105213-6tebdot",
+								"updated": "20230106105213"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "Only one kernel can use a workspace at a time"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20230109113955-ja8w7gp",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20230109113955-ja8w7gp",
+				"updated": "20261128144607"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Switch workspace"
+				}
+			]
+		},
+		{
+			"ID": "20230109113955-471odxk",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20230109113955-471odxk",
+				"updated": "20261128144607"
+			},
+			"Children": [
+				{
+					"ID": "20230109113955-4p8sitz",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20230109113955-4p8sitz",
+						"updated": "20261128144607"
+					},
+					"Children": [
+						{
+							"ID": "20230109113955-25acju9",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230109113955-25acju9",
+								"updated": "20230109114014"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "On the desktop, multiple workspaces can be opened in the drop-down menu on the left side of the top bar"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20230109113955-gi1ao5j",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20230109113955-gi1ao5j",
+						"updated": "20261016112115"
+					},
+					"Children": [
+						{
+							"ID": "20230109113955-hpw3tsz",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230109113955-hpw3tsz",
+								"updated": "20261016112115"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "On mobile, choose a workspace in "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "More"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "Workspaces"
+								},
+								{
+									"Type": "NodeText",
+									"Data": ". Use "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "Manage"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " to create, open or remove a workspace"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20261128144423-lvxzdyx",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261128144423-lvxzdyx",
+				"updated": "20261128144423"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "On mobile, reopen SiYuan after confirming the switch to enter the selected workspace."
+				}
+			]
+		},
+		{
+			"ID": "20261021005120-4o8r7y2",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20261021005120-4o8r7y2",
+				"updated": "20261021005205"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Rename a workspace"
+				}
+			]
+		},
+		{
+			"ID": "20261021005120-l2mj91t",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261021005120-l2mj91t",
+				"updated": "20261021005205"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "On desktop, a workspace takes its name from its folder. Exit SiYuan before renaming the folder in your file manager. Rename the entire workspace folder; there is no need to empty it or migrate its data."
+				}
+			]
+		},
+		{
+			"ID": "20261021005120-e8orm2e",
+			"Type": "NodeList",
+			"ListData": {
+				"Typ": 1,
+				"Tight": true,
+				"Start": 1,
+				"Delimiter": 46
+			},
+			"Properties": {
+				"id": "20261021005120-e8orm2e",
+				"updated": "20261021005205"
+			},
+			"Children": [
+				{
+					"ID": "20261021005120-h5bpf7f",
+					"Type": "NodeListItem",
+					"ListData": {
+						"Typ": 1,
+						"Tight": true,
+						"Start": 1,
+						"Delimiter": 46,
+						"Padding": 3,
+						"Marker": "MS4=",
+						"Num": 1
+					},
+					"Properties": {
+						"id": "20261021005120-h5bpf7f",
+						"updated": "20261021005205"
+					},
+					"Children": [
+						{
+							"ID": "20261021005120-ihrmwfx",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20261021005120-ihrmwfx",
+								"updated": "20261021005205"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "Find the workspace under "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "Workspaces"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " in the menu on the left side of the top bar, then select "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "Show in Folder"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " to locate its folder"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20261021005120-xsa1nie",
+					"Type": "NodeListItem",
+					"ListData": {
+						"Typ": 1,
+						"Tight": true,
+						"Start": 1,
+						"Delimiter": 46,
+						"Padding": 3,
+						"Marker": "Mi4=",
+						"Num": 2
+					},
+					"Properties": {
+						"id": "20261021005120-xsa1nie",
+						"updated": "20261021005205"
+					},
+					"Children": [
+						{
+							"ID": "20261021005120-09shsyp",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20261021005120-09shsyp",
+								"updated": "20261021005205"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "Use "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "Exit Application"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " in the menu on the left side of the top bar to exit SiYuan safely, and wait for the corresponding kernel process to exit"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20261021005120-fmeb43q",
+					"Type": "NodeListItem",
+					"ListData": {
+						"Typ": 1,
+						"Tight": true,
+						"Start": 1,
+						"Delimiter": 46,
+						"Padding": 3,
+						"Marker": "My4=",
+						"Num": 3
+					},
+					"Properties": {
+						"id": "20261021005120-fmeb43q",
+						"updated": "20261021005205"
+					},
+					"Children": [
+						{
+							"ID": "20261021005120-xzs03hm",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20261021005120-xzs03hm",
+								"updated": "20261021005205"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "Rename the workspace folder in your file manager, keeping all files and subfolders inside it"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20261021005120-tdkml3m",
+					"Type": "NodeListItem",
+					"ListData": {
+						"Typ": 1,
+						"Tight": true,
+						"Start": 1,
+						"Delimiter": 46,
+						"Padding": 3,
+						"Marker": "NC4=",
+						"Num": 4
+					},
+					"Properties": {
+						"id": "20261021005120-tdkml3m",
+						"updated": "20261021005205"
+					},
+					"Children": [
+						{
+							"ID": "20261021005120-unow0f9",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20261021005120-unow0f9",
+								"updated": "20261021005205"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "Restart SiYuan and select the renamed folder in the workspace selection window; if another workspace is already open, select the folder through "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "Workspaces"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " - "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "New / Open"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " in the menu on the left side of the top bar"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20261021005120-ubeq0rp",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261021005120-ubeq0rp",
+				"updated": "20261021005205"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Closing a window or opening another workspace does not necessarily close the original workspace. If you specify a workspace with the "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "--workspace"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " parameter, update the path in your startup command or shortcut to the renamed folder's path before restarting."
+				}
+			]
+		},
+		{
+			"ID": "20261128144423-jldp2bc",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128144423-jldp2bc",
+				"updated": "20261128144423"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "When exit stops responding"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20261105180144-g4e87db",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261105180144-g4e87db",
+				"updated": "20261128144423"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "If a desktop window remains unresponsive during exit, a system dialog offers to keep waiting or confirm exit. Exiting may lose edits that have not reached the kernel. The window closes only after the local kernel accepts a normal exit; otherwise it stays open for retry. Closing a remote connection does not stop the remote kernel. Responsive windows follow the normal save, confirmation and sync process."
+				}
+			]
+		},
+		{
+			"ID": "20261128144423-087352r",
+			"Type": "NodeHeading",
+			"Properties": {
+				"id": "20261128144423-087352r",
+				"updated": "20261128144423"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Reference: workspace launch shortcuts"
+				}
+			],
+			"HeadingLevel": 2
+		},
+		{
+			"ID": "20230109113955-f2iskk4",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230109113955-f2iskk4",
+				"updated": "20261128144607"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "For quick access, create a shortcut for each workspace and add "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "--workspace=&quot;Absolute-path-of-the-workspace&quot;"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " or "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "--workspace &quot;Absolute-path-of-the-workspace&quot;"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ". On Windows, open the shortcut’s properties. At the end of the Target field, add a space followed by the argument, for example "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "--workspace=&quot;F:\\SiYuan&quot;"
+				},
+				{
+					"Type": "NodeText",
+					"Data": ". You can also set the kernel port with "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "--port=12345"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "."
+				}
+			]
+		},
+		{
+			"ID": "20230106105213-0cv5aqm",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20230106105213-0cv5aqm",
+				"updated": "20261128144423"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Reference: workspace folders"
+				}
+			]
+		},
+		{
+			"ID": "20230106105213-jyvy6yn",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20230106105213-jyvy6yn",
+				"updated": "20230106105213"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "A workspace contains the following files and folders."
+				}
+			]
+		},
+		{
+			"ID": "20230106105213-oikeqw9",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20230106105213-oikeqw9",
+				"updated": "20230106105328"
+			},
+			"Children": [
+				{
+					"ID": "20230106105213-sz2e9h3",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20230106105213-sz2e9h3",
+						"updated": "20230106105213"
+					},
+					"Children": [
+						{
+							"ID": "20230106105213-s7j6pqa",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230106105213-s7j6pqa",
+								"updated": "20230106105213"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "conf"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​ is used to save the workspace configuration"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20230106105213-5f7kqvw",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20230106105213-5f7kqvw",
+						"updated": "20230106105213"
+					},
+					"Children": [
+						{
+							"ID": "20230106105213-wdrdex5",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230106105213-wdrdex5",
+								"updated": "20230106105213"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "corrupted"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​ is used to save corrupted data files"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20230106105213-jfpgsj9",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20230106105213-jfpgsj9",
+						"updated": "20230106105328"
+					},
+					"Children": [
+						{
+							"ID": "20230106105213-69l6mj5",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230106105213-69l6mj5",
+								"updated": "20230106105328"
+							},
+							"Children": [
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "data"
+								},
+								{
+									"Type": "NodeText",
+									"Data": " stores your notes and attachments. See the "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "block-ref",
+									"TextMarkBlockRefID": "20210428222603-moih9fe",
+									"TextMarkBlockRefSubtype": "s",
+									"TextMarkTextContent": "data folder structure"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20230106105213-k855fmm",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20230106105213-k855fmm",
+						"updated": "20230106105213"
+					},
+					"Children": [
+						{
+							"ID": "20230106105213-3uynd2z",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230106105213-3uynd2z",
+								"updated": "20230106105213"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "history"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​ is used to save file history"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20230106105213-dy92yl4",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20230106105213-dy92yl4",
+						"updated": "20230106105213"
+					},
+					"Children": [
+						{
+							"ID": "20230106105213-euyn7zl",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230106105213-euyn7zl",
+								"updated": "20230106105213"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "repo"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​ is used to save data warehouse data"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20230106105213-mz5yqgi",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20230106105213-mz5yqgi",
+						"updated": "20230106105213"
+					},
+					"Children": [
+						{
+							"ID": "20230106105213-wojh72i",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230106105213-wojh72i",
+								"updated": "20230106105213"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "temp"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​ is used to save temporary files needed at runtime"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20230106105213-fq2o88m",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20230106105213-fq2o88m",
+						"updated": "20230106105213"
+					},
+					"Children": [
+						{
+							"ID": "20230106105213-biscnbm",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20230106105213-biscnbm",
+								"updated": "20230106105213"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": ".lock"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​ This file will be created after the kernel process starts to lock the workspace"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20260917190844-1yo0d58",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20260917190844-1yo0d58",
+				"updated": "20260918195936"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Third-party themes are stored in data/themes/ and icon packages in data/icons/; both participate in data sync and snapshots. Each device keeps its appearance selection in its local conf/conf.json. Built-in appearance resources are not synced. Upgrade migration moves the original directories into data and removes the source copies."
+				}
+			]
+		},
+		{
+			"ID": "20261030093418-4q0cq29",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261030093418-4q0cq29",
+				"updated": "20261030093418"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "If an unfinished transaction conflicts with files that have since changed, moved, or been deleted, startup automatically keeps the current files and rebuilds the affected indexes. Deleted documents are not recreated. The original recovery records are retained in "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "conf/document-source-recovery/"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " for troubleshooting; no manual cleanup or confirmation is required. File access errors, unsupported formats, and authentication failures remain errors and preserve the original data."
+				}
+			]
+		}
+	]
+}

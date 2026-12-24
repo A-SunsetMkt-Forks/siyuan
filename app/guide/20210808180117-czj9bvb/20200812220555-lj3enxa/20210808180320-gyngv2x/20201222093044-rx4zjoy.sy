@@ -1,19 +1,139 @@
 {
 	"ID": "20201222093044-rx4zjoy",
+	"Spec": "2",
 	"Type": "NodeDocument",
 	"Properties": {
 		"id": "20201222093044-rx4zjoy",
-		"title": "数据库表",
+		"title": "SQL 索引表",
 		"type": "doc",
-		"updated": "20220427104619"
+		"updated": "20261201155052"
 	},
 	"Children": [
+		{
+			"ID": "20201224120447-bx9fwlf",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20201224120447-bx9fwlf",
+				"updated": "20260809232000"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "用 SQL 可以查询内容块（"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "blocks"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "）、行级元素（"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "spans"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "）、资源文件引用（"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "assets"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "）、块属性（"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "attributes"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "）、块引用（"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "refs"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "）和文件注解引用（"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "file_annotation_refs"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "）。下表列出了最常用的 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "blocks"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 表的字段。"
+				}
+			]
+		},
+		{
+			"ID": "20261201155052-5f4nsnq",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261201155052-5f4nsnq",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "例如，要看最近修改的五篇文档，在全局搜索中选择 SQL，输入 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "SELECT * FROM blocks WHERE type = 'd' ORDER BY updated DESC LIMIT 5"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "。其中 "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "type = 'd'"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 只选文档，"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "updated"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " 是下表中的更新时间。"
+				}
+			]
+		},
 		{
 			"ID": "20201117103851-l9cahuc",
 			"Type": "NodeHeading",
 			"HeadingLevel": 2,
 			"Properties": {
-				"id": "20201117103851-l9cahuc"
+				"id": "20201117103851-l9cahuc",
+				"updated": "20261016111305"
 			},
 			"Children": [
 				{
@@ -21,40 +141,13 @@
 					"Data": "## "
 				},
 				{
-					"Type": "NodeCodeSpan",
-					"CodeMarkerLen": 1,
-					"Children": [
-						{
-							"Type": "NodeCodeSpanOpenMarker",
-							"Data": "`"
-						},
-						{
-							"Type": "NodeCodeSpanContent",
-							"Data": "blocks"
-						},
-						{
-							"Type": "NodeCodeSpanCloseMarker",
-							"Data": "`"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "blocks"
 				},
 				{
 					"Type": "NodeText",
 					"Data": " 表"
-				}
-			]
-		},
-		{
-			"ID": "20201224120447-bx9fwlf",
-			"Type": "NodeParagraph",
-			"Properties": {
-				"id": "20201224120447-bx9fwlf",
-				"updated": "20210302223329"
-			},
-			"Children": [
-				{
-					"Type": "NodeText",
-					"Data": "该表用于存储内容块数据。"
 				}
 			]
 		},
@@ -68,7 +161,7 @@
 			"Properties": {
 				"colgroup": "|",
 				"id": "20201224120447-cs6ur9x",
-				"updated": "20220419111004"
+				"updated": "20261016111305"
 			},
 			"Children": [
 				{
@@ -206,7 +299,7 @@
 							"Children": [
 								{
 									"Type": "NodeText",
-									"Data": "content 的 SHA256 校验和"
+									"Data": "用于识别块及相关上下文变化的短哈希，不是 content 的完整 SHA256 校验和"
 								}
 							]
 						}
@@ -475,24 +568,17 @@
 							"Data": "td",
 							"Children": [
 								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "fcontent"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
+									"Type": "NodeText",
+									"Data": "​字符数：叶子块取自身 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "content"
 								},
 								{
 									"Type": "NodeText",
-									"Data": " 长度"
+									"Data": "​，容器块取首个叶子块内容，文档块取标题"
 								}
 							]
 						}
@@ -518,37 +604,11 @@
 							"Data": "td",
 							"Children": [
 								{
-									"Type": "NodeText",
-									"Data": "内容块类型，参考"
-								},
-								{
-									"Type": "NodeBlockRef",
-									"Data": "span",
-									"Children": [
-										{
-											"Type": "NodeOpenParen"
-										},
-										{
-											"Type": "NodeOpenParen"
-										},
-										{
-											"Type": "NodeBlockRefID",
-											"Data": "20210210103523-ombf290"
-										},
-										{
-											"Type": "NodeBlockRefSpace"
-										},
-										{
-											"Type": "NodeBlockRefText",
-											"Data": "这里"
-										},
-										{
-											"Type": "NodeCloseParen"
-										},
-										{
-											"Type": "NodeCloseParen"
-										}
-									]
+									"Type": "NodeTextMark",
+									"TextMarkType": "block-ref",
+									"TextMarkBlockRefID": "20210210103523-ombf290",
+									"TextMarkBlockRefSubtype": "s",
+									"TextMarkTextContent": "内容块类型及取值"
 								}
 							]
 						}
@@ -574,37 +634,11 @@
 							"Data": "td",
 							"Children": [
 								{
-									"Type": "NodeText",
-									"Data": "内容块子类型，参考"
-								},
-								{
-									"Type": "NodeBlockRef",
-									"Data": "span",
-									"Children": [
-										{
-											"Type": "NodeOpenParen"
-										},
-										{
-											"Type": "NodeOpenParen"
-										},
-										{
-											"Type": "NodeBlockRefID",
-											"Data": "20210210103411-tcbcjja"
-										},
-										{
-											"Type": "NodeBlockRefSpace"
-										},
-										{
-											"Type": "NodeBlockRefText",
-											"Data": "这里"
-										},
-										{
-											"Type": "NodeCloseParen"
-										},
-										{
-											"Type": "NodeCloseParen"
-										}
-									]
+									"Type": "NodeTextMark",
+									"TextMarkType": "block-ref",
+									"TextMarkBlockRefID": "20210210103411-tcbcjja",
+									"TextMarkBlockRefSubtype": "s",
+									"TextMarkTextContent": "内容块子类型及取值"
 								}
 							]
 						}
@@ -634,20 +668,13 @@
 									"Data": "内联属性列表，形如 "
 								},
 								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "{: name=\"value\"}"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "{: name=&quot;value&quot;}"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​"
 								}
 							]
 						}
@@ -701,7 +728,16 @@
 							"Children": [
 								{
 									"Type": "NodeText",
-									"Data": "创建时间"
+									"Data": "创建时间，例如 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "20221013202001"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​"
 								}
 							]
 						}
@@ -728,7 +764,16 @@
 							"Children": [
 								{
 									"Type": "NodeText",
-									"Data": "更新时间"
+									"Data": "更新时间，例如 "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "20221013202001"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "​"
 								}
 							]
 						}
@@ -741,7 +786,8 @@
 			"Type": "NodeHeading",
 			"HeadingLevel": 2,
 			"Properties": {
-				"id": "20201224120447-lezmdb3"
+				"id": "20201224120447-lezmdb3",
+				"updated": "20251219204456"
 			},
 			"Children": [
 				{
@@ -765,7 +811,7 @@
 			},
 			"Properties": {
 				"id": "20201224120447-ij3ivd5",
-				"updated": "20220427104619"
+				"updated": "20251219204456"
 			},
 			"Children": [
 				{
@@ -793,87 +839,39 @@
 							"Children": [
 								{
 									"Type": "NodeText",
-									"Data": "如果不指定 "
+									"Data": "未指定 "
 								},
 								{
-									"Type": "NodeCodeSpan",
-									"Data": "code",
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "LIMIT"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker"
-										}
-									]
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "LIMIT"
 								},
 								{
 									"Type": "NodeText",
-									"Data": "，则最多只返回前 64 条结果，可以在 "
+									"Data": " 时，默认最多返回 64 条结果。要调整上限，打开 "
 								},
 								{
-									"Type": "NodeKbd",
-									"Data": "kbd",
-									"Children": [
-										{
-											"Type": "NodeKbdOpenMarker"
-										},
-										{
-											"Type": "NodeText",
-											"Data": "设置"
-										},
-										{
-											"Type": "NodeKbdCloseMarker"
-										}
-									]
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "设置"
 								},
 								{
 									"Type": "NodeText",
 									"Data": " - "
 								},
 								{
-									"Type": "NodeKbd",
-									"Data": "kbd",
-									"Children": [
-										{
-											"Type": "NodeKbdOpenMarker"
-										},
-										{
-											"Type": "NodeText",
-											"Data": "搜索"
-										},
-										{
-											"Type": "NodeKbdCloseMarker"
-										}
-									]
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "搜索"
 								},
 								{
 									"Type": "NodeText",
 									"Data": " - "
 								},
 								{
-									"Type": "NodeKbd",
-									"Data": "kbd",
-									"Children": [
-										{
-											"Type": "NodeKbdOpenMarker"
-										},
-										{
-											"Type": "NodeText",
-											"Data": "搜索结果显示数"
-										},
-										{
-											"Type": "NodeKbdCloseMarker"
-										}
-									]
-								},
-								{
-									"Type": "NodeText",
-									"Data": " 进行调整"
+									"Type": "NodeTextMark",
+									"TextMarkType": "kbd",
+									"TextMarkTextContent": "搜索结果显示数"
 								}
 							]
 						}
@@ -892,37 +890,29 @@
 					},
 					"Properties": {
 						"id": "20210112160050-sd8nvwk",
-						"updated": "20220312005741"
+						"updated": "20251219204456"
 					},
 					"Children": [
 						{
 							"ID": "20210210103236-4q63z1f",
 							"Type": "NodeParagraph",
 							"Properties": {
-								"id": "20210210103236-4q63z1f"
+								"id": "20210210103236-4q63z1f",
+								"updated": "20210210103236"
 							},
 							"Children": [
 								{
-									"Type": "NodeCodeSpan",
-									"CodeMarkerLen": 1,
-									"Children": [
-										{
-											"Type": "NodeCodeSpanOpenMarker",
-											"Data": "`"
-										},
-										{
-											"Type": "NodeCodeSpanContent",
-											"Data": "sort"
-										},
-										{
-											"Type": "NodeCodeSpanCloseMarker",
-											"Data": "`"
-										}
-									]
+									"Type": "NodeText",
+									"Data": "​"
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "code",
+									"TextMarkTextContent": "sort"
 								},
 								{
 									"Type": "NodeText",
-									"Data": " 字段"
+									"Data": "​ 字段"
 								}
 							]
 						},
@@ -932,51 +922,9 @@
 							"ListData": {},
 							"Properties": {
 								"id": "20210112160059-bc0lg2b",
-								"updated": "20220312005741"
+								"updated": "20251219204456"
 							},
 							"Children": [
-								{
-									"ID": "20210112160058-9fxe2cs",
-									"Type": "NodeListItem",
-									"ListData": {
-										"BulletChar": 42,
-										"Marker": "Kg=="
-									},
-									"Properties": {
-										"id": "20210112160058-9fxe2cs"
-									},
-									"Children": [
-										{
-											"ID": "20210210103236-i2foidw",
-											"Type": "NodeParagraph",
-											"Properties": {
-												"id": "20210210103236-i2foidw"
-											},
-											"Children": [
-												{
-													"Type": "NodeText",
-													"Data": "文档块："
-												},
-												{
-													"Type": "NodeCodeSpan",
-													"Data": "code",
-													"Children": [
-														{
-															"Type": "NodeCodeSpanOpenMarker"
-														},
-														{
-															"Type": "NodeCodeSpanContent",
-															"Data": "0"
-														},
-														{
-															"Type": "NodeCodeSpanCloseMarker"
-														}
-													]
-												}
-											]
-										}
-									]
-								},
 								{
 									"ID": "20210112160120-74nf28j",
 									"Type": "NodeListItem",
@@ -985,14 +933,16 @@
 										"Marker": "Kg=="
 									},
 									"Properties": {
-										"id": "20210112160120-74nf28j"
+										"id": "20210112160120-74nf28j",
+										"updated": "20210112160120"
 									},
 									"Children": [
 										{
 											"ID": "20210210103236-f9jdxfd",
 											"Type": "NodeParagraph",
 											"Properties": {
-												"id": "20210210103236-f9jdxfd"
+												"id": "20210210103236-f9jdxfd",
+												"updated": "20210210103236"
 											},
 											"Children": [
 												{
@@ -1000,20 +950,13 @@
 													"Data": "标题块："
 												},
 												{
-													"Type": "NodeCodeSpan",
-													"Data": "code",
-													"Children": [
-														{
-															"Type": "NodeCodeSpanOpenMarker"
-														},
-														{
-															"Type": "NodeCodeSpanContent",
-															"Data": "5"
-														},
-														{
-															"Type": "NodeCodeSpanCloseMarker"
-														}
-													]
+													"Type": "NodeTextMark",
+													"TextMarkType": "code",
+													"TextMarkTextContent": "5"
+												},
+												{
+													"Type": "NodeText",
+													"Data": "​"
 												}
 											]
 										}
@@ -1041,23 +984,20 @@
 											"Children": [
 												{
 													"Type": "NodeText",
-													"Data": "段落块："
+													"Data": "段落块"
 												},
 												{
-													"Type": "NodeCodeSpan",
-													"Data": "code",
-													"Children": [
-														{
-															"Type": "NodeCodeSpanOpenMarker"
-														},
-														{
-															"Type": "NodeCodeSpanContent",
-															"Data": "10"
-														},
-														{
-															"Type": "NodeCodeSpanCloseMarker"
-														}
-													]
+													"Type": "NodeText",
+													"Data": "："
+												},
+												{
+													"Type": "NodeTextMark",
+													"TextMarkType": "code",
+													"TextMarkTextContent": "10"
+												},
+												{
+													"Type": "NodeText",
+													"Data": "​"
 												}
 											]
 										}
@@ -1088,20 +1028,13 @@
 													"Data": "代码块："
 												},
 												{
-													"Type": "NodeCodeSpan",
-													"Data": "code",
-													"Children": [
-														{
-															"Type": "NodeCodeSpanOpenMarker"
-														},
-														{
-															"Type": "NodeCodeSpanContent",
-															"Data": "10"
-														},
-														{
-															"Type": "NodeCodeSpanCloseMarker"
-														}
-													]
+													"Type": "NodeTextMark",
+													"TextMarkType": "code",
+													"TextMarkTextContent": "10"
+												},
+												{
+													"Type": "NodeText",
+													"Data": "​"
 												}
 											]
 										}
@@ -1132,20 +1065,13 @@
 													"Data": "数学公式块："
 												},
 												{
-													"Type": "NodeCodeSpan",
-													"Data": "code",
-													"Children": [
-														{
-															"Type": "NodeCodeSpanOpenMarker"
-														},
-														{
-															"Type": "NodeCodeSpanContent",
-															"Data": "10"
-														},
-														{
-															"Type": "NodeCodeSpanCloseMarker"
-														}
-													]
+													"Type": "NodeTextMark",
+													"TextMarkType": "code",
+													"TextMarkTextContent": "10"
+												},
+												{
+													"Type": "NodeText",
+													"Data": "​"
 												}
 											]
 										}
@@ -1173,23 +1099,20 @@
 											"Children": [
 												{
 													"Type": "NodeText",
-													"Data": "表格块："
+													"Data": "表格"
 												},
 												{
-													"Type": "NodeCodeSpan",
-													"Data": "code",
-													"Children": [
-														{
-															"Type": "NodeCodeSpanOpenMarker"
-														},
-														{
-															"Type": "NodeCodeSpanContent",
-															"Data": "10"
-														},
-														{
-															"Type": "NodeCodeSpanCloseMarker"
-														}
-													]
+													"Type": "NodeText",
+													"Data": "块："
+												},
+												{
+													"Type": "NodeTextMark",
+													"TextMarkType": "code",
+													"TextMarkTextContent": "10"
+												},
+												{
+													"Type": "NodeText",
+													"Data": "​"
 												}
 											]
 										}
@@ -1220,20 +1143,13 @@
 													"Data": "HTML 块："
 												},
 												{
-													"Type": "NodeCodeSpan",
-													"Data": "code",
-													"Children": [
-														{
-															"Type": "NodeCodeSpanOpenMarker"
-														},
-														{
-															"Type": "NodeCodeSpanContent",
-															"Data": "10"
-														},
-														{
-															"Type": "NodeCodeSpanCloseMarker"
-														}
-													]
+													"Type": "NodeTextMark",
+													"TextMarkType": "code",
+													"TextMarkTextContent": "10"
+												},
+												{
+													"Type": "NodeText",
+													"Data": "​"
 												}
 											]
 										}
@@ -1261,23 +1177,20 @@
 											"Children": [
 												{
 													"Type": "NodeText",
-													"Data": "列表块："
+													"Data": "列表"
 												},
 												{
-													"Type": "NodeCodeSpan",
-													"Data": "code",
-													"Children": [
-														{
-															"Type": "NodeCodeSpanOpenMarker"
-														},
-														{
-															"Type": "NodeCodeSpanContent",
-															"Data": "20"
-														},
-														{
-															"Type": "NodeCodeSpanCloseMarker"
-														}
-													]
+													"Type": "NodeText",
+													"Data": "块："
+												},
+												{
+													"Type": "NodeTextMark",
+													"TextMarkType": "code",
+													"TextMarkTextContent": "20"
+												},
+												{
+													"Type": "NodeText",
+													"Data": "​"
 												}
 											]
 										}
@@ -1305,23 +1218,20 @@
 											"Children": [
 												{
 													"Type": "NodeText",
-													"Data": "列表项块："
+													"Data": "列表项"
 												},
 												{
-													"Type": "NodeCodeSpan",
-													"Data": "code",
-													"Children": [
-														{
-															"Type": "NodeCodeSpanOpenMarker"
-														},
-														{
-															"Type": "NodeCodeSpanContent",
-															"Data": "20"
-														},
-														{
-															"Type": "NodeCodeSpanCloseMarker"
-														}
-													]
+													"Type": "NodeText",
+													"Data": "块："
+												},
+												{
+													"Type": "NodeTextMark",
+													"TextMarkType": "code",
+													"TextMarkTextContent": "20"
+												},
+												{
+													"Type": "NodeText",
+													"Data": "​"
 												}
 											]
 										}
@@ -1352,20 +1262,50 @@
 													"Data": "引述块："
 												},
 												{
-													"Type": "NodeCodeSpan",
-													"Data": "code",
-													"Children": [
-														{
-															"Type": "NodeCodeSpanOpenMarker"
-														},
-														{
-															"Type": "NodeCodeSpanContent",
-															"Data": "20"
-														},
-														{
-															"Type": "NodeCodeSpanCloseMarker"
-														}
-													]
+													"Type": "NodeTextMark",
+													"TextMarkType": "code",
+													"TextMarkTextContent": "20"
+												},
+												{
+													"Type": "NodeText",
+													"Data": "​"
+												}
+											]
+										}
+									]
+								},
+								{
+									"ID": "20251219204451-t3z9s74",
+									"Type": "NodeListItem",
+									"ListData": {
+										"BulletChar": 42,
+										"Marker": "Kg=="
+									},
+									"Properties": {
+										"id": "20251219204451-t3z9s74",
+										"updated": "20251219204456"
+									},
+									"Children": [
+										{
+											"ID": "20251219204451-o4aqe01",
+											"Type": "NodeParagraph",
+											"Properties": {
+												"id": "20251219204451-o4aqe01",
+												"updated": "20251219204456"
+											},
+											"Children": [
+												{
+													"Type": "NodeText",
+													"Data": "提示块："
+												},
+												{
+													"Type": "NodeTextMark",
+													"TextMarkType": "code",
+													"TextMarkTextContent": "20"
+												},
+												{
+													"Type": "NodeText",
+													"Data": "​"
 												}
 											]
 										}
@@ -1396,20 +1336,87 @@
 													"Data": "超级块："
 												},
 												{
-													"Type": "NodeCodeSpan",
-													"Data": "code",
-													"Children": [
-														{
-															"Type": "NodeCodeSpanOpenMarker"
-														},
-														{
-															"Type": "NodeCodeSpanContent",
-															"Data": "30"
-														},
-														{
-															"Type": "NodeCodeSpanCloseMarker"
-														}
-													]
+													"Type": "NodeTextMark",
+													"TextMarkType": "code",
+													"TextMarkTextContent": "30"
+												},
+												{
+													"Type": "NodeText",
+													"Data": "​"
+												}
+											]
+										}
+									]
+								},
+								{
+									"ID": "20241024000912-uo2zwia",
+									"Type": "NodeListItem",
+									"ListData": {
+										"BulletChar": 42,
+										"Marker": "Kg=="
+									},
+									"Properties": {
+										"id": "20241024000912-uo2zwia",
+										"updated": "20241024000912"
+									},
+									"Children": [
+										{
+											"ID": "20241024000912-xai3l1p",
+											"Type": "NodeParagraph",
+											"Properties": {
+												"id": "20241024000912-xai3l1p",
+												"updated": "20241024000917"
+											},
+											"Children": [
+												{
+													"Type": "NodeText",
+													"Data": "数据库块："
+												},
+												{
+													"Type": "NodeTextMark",
+													"TextMarkType": "code",
+													"TextMarkTextContent": "30"
+												},
+												{
+													"Type": "NodeText",
+													"Data": "​"
+												}
+											]
+										}
+									]
+								},
+								{
+									"ID": "20241024000917-3vhxi15",
+									"Type": "NodeListItem",
+									"ListData": {
+										"BulletChar": 42,
+										"Marker": "Kg=="
+									},
+									"Properties": {
+										"id": "20241024000917-3vhxi15",
+										"updated": "20241024010538"
+									},
+									"Children": [
+										{
+											"ID": "20241024000917-xs7tchv",
+											"Type": "NodeParagraph",
+											"Properties": {
+												"id": "20241024000917-xs7tchv",
+												"updated": "20241024010538"
+											},
+											"Children": [
+												{
+													"Type": "NodeText",
+													"Data": "文档块："
+												},
+												{
+													"Type": "NodeTextMark",
+													"TextMarkType": "code",
+													"TextMarkTextContent": "0"
+												},
+												{
+													"Type": "NodeText",
+													"Data": "​"
 												}
 											]
 										}

@@ -1,24 +1,167 @@
 {
 	"ID": "20211226115825-mhcslw2",
+	"Spec": "2",
 	"Type": "NodeDocument",
 	"Properties": {
 		"icon": "1f36b",
 		"id": "20211226115825-mhcslw2",
-		"title": "內容塊",
-		"updated": "20211226120052"
+		"title": "內容區塊",
+		"type": "doc",
+		"updated": "20261217152626"
 	},
 	"Children": [
 		{
-			"ID": "20211226115825-cy05qlm",
+			"ID": "20261201155337-12bootx",
 			"Type": "NodeParagraph",
 			"Properties": {
-				"id": "20211226115825-cy05qlm",
-				"updated": "20211226115839"
+				"id": "20261201155337-12bootx",
+				"updated": "20261217152626"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "內容塊"
+					"Data": "想從一篇筆記跳到另一篇的某個段落，請看"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20211226120247-63nd8y5",
+					"TextMarkBlockRefSubtype": "d",
+					"TextMarkTextContent": "引用內容區塊"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "。想把不同文件裡的任務或摘錄放在一起看，請看"
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20211226120508-yzh70eh",
+					"TextMarkBlockRefSubtype": "d",
+					"TextMarkTextContent": "嵌入內容區塊"
+				},
+				{
+					"Type": "NodeText",
+					"Data": "。"
+				}
+			]
+		},
+		{
+			"ID": "20240508002615-rrw1hp6",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20240508002615-rrw1hp6",
+				"updated": "20260730184353"
+			},
+			"Children": [
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20211226120055-9mityht",
+					"TextMarkBlockRefSubtype": "d",
+					"TextMarkTextContent": "什麼是內容區塊"
+				}
+			]
+		},
+		{
+			"ID": "20240508002615-hyjmlq2",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20240508002615-hyjmlq2",
+				"updated": "20260730184353"
+			},
+			"Children": [
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20211226120147-ib6yy3i",
+					"TextMarkBlockRefSubtype": "d",
+					"TextMarkTextContent": "內容區塊類型"
+				}
+			]
+		},
+		{
+			"ID": "20240508002615-ko8mxy7",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20240508002615-ko8mxy7",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20211226120247-63nd8y5",
+					"TextMarkBlockRefSubtype": "d",
+					"TextMarkTextContent": "引用內容區塊"
+				}
+			]
+		},
+		{
+			"ID": "20240508002615-chkzlm4",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20240508002615-chkzlm4",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20211226120349-rbkmozu",
+					"TextMarkBlockRefSubtype": "d",
+					"TextMarkTextContent": "在內容區塊中遨遊"
+				}
+			]
+		},
+		{
+			"ID": "20240508002615-ev6zjy7",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20240508002615-ev6zjy7",
+				"updated": "20260730184353"
+			},
+			"Children": [
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20211226120422-bkzsd2e",
+					"TextMarkBlockRefSubtype": "d",
+					"TextMarkTextContent": "文件區塊和標題區塊的轉換"
+				}
+			]
+		},
+		{
+			"ID": "20240508002615-myu7mey",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20240508002615-myu7mey",
+				"updated": "20260730184353"
+			},
+			"Children": [
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20211226120508-yzh70eh",
+					"TextMarkBlockRefSubtype": "d",
+					"TextMarkTextContent": "嵌入內容區塊"
+				}
+			]
+		},
+		{
+			"ID": "20240508002615-xr86o0l",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20240508002615-xr86o0l",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20211226120802-77aj0is",
+					"TextMarkBlockRefSubtype": "d",
+					"TextMarkTextContent": "內容區塊屬性"
 				}
 			]
 		},

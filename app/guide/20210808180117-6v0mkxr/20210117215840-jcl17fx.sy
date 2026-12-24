@@ -1,12 +1,13 @@
 {
 	"ID": "20210117215840-jcl17fx",
+	"Spec": "2",
 	"Type": "NodeDocument",
 	"Properties": {
 		"icon": "1f50f",
 		"id": "20210117215840-jcl17fx",
 		"title": "Data Security",
 		"type": "doc",
-		"updated": "20220111133319"
+		"updated": "20261211132203"
 	},
 	"Children": [
 		{
@@ -15,7 +16,7 @@
 			"HeadingLevel": 2,
 			"Properties": {
 				"id": "20210721113914-ncefrsq",
-				"updated": "20210721113914"
+				"updated": "20261211132203"
 			},
 			"Children": [
 				{
@@ -29,12 +30,12 @@
 			"Type": "NodeParagraph",
 			"Properties": {
 				"id": "20210721113914-myj5bf9",
-				"updated": "20210721113914"
+				"updated": "20261024161440"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "Data security is mainly divided into two aspects:"
+					"Data": "Start with two questions about your notes."
 				}
 			]
 		},
@@ -44,7 +45,7 @@
 			"ListData": {},
 			"Properties": {
 				"id": "20210721113914-eyp2qea",
-				"updated": "20210721113914"
+				"updated": "20261024161440"
 			},
 			"Children": [
 				{
@@ -55,19 +56,32 @@
 						"Marker": "Kg=="
 					},
 					"Properties": {
-						"id": "20210721113914-l3m6qaz"
+						"id": "20210721113914-l3m6qaz",
+						"updated": "20230422123335"
 					},
 					"Children": [
 						{
 							"ID": "20210721113914-tv2xupw",
 							"Type": "NodeParagraph",
 							"Properties": {
-								"id": "20210721113914-tv2xupw"
+								"id": "20210721113914-tv2xupw",
+								"updated": "20230422123335"
 							},
 							"Children": [
 								{
 									"Type": "NodeText",
-									"Data": "Availability: no data loss, no conflict, keep the data complete and consistent"
+									"Data": "If you delete a note by mistake or a device fails, where can you "
+								},
+								{
+									"Type": "NodeTextMark",
+									"TextMarkType": "block-ref",
+									"TextMarkBlockRefID": "20230422120504-ns837kr",
+									"TextMarkBlockRefSubtype": "s",
+									"TextMarkTextContent": "recover your data"
+								},
+								{
+									"Type": "NodeText",
+									"Data": "?"
 								}
 							]
 						}
@@ -81,37 +95,25 @@
 						"Marker": "Kg=="
 					},
 					"Properties": {
-						"id": "20210721113914-4n8h1s2"
+						"id": "20210721113914-4n8h1s2",
+						"updated": "20261024161440"
 					},
 					"Children": [
 						{
 							"ID": "20210721113914-rly8yqn",
 							"Type": "NodeParagraph",
 							"Properties": {
-								"id": "20210721113914-rly8yqn"
+								"id": "20210721113914-rly8yqn",
+								"updated": "20261024161440"
 							},
 							"Children": [
 								{
 									"Type": "NodeText",
-									"Data": "Confidentiality: data will not be leaked or tampered with"
+									"Data": "Who can read or change your notes?"
 								}
 							]
 						}
 					]
-				}
-			]
-		},
-		{
-			"ID": "20210721113914-rmgqqcr",
-			"Type": "NodeParagraph",
-			"Properties": {
-				"id": "20210721113914-rmgqqcr",
-				"updated": "20210721114140"
-			},
-			"Children": [
-				{
-					"Type": "NodeText",
-					"Data": "SiYuan supports both of these aspects. The following is an explanation about data security."
 				}
 			]
 		},
@@ -121,12 +123,12 @@
 			"HeadingLevel": 2,
 			"Properties": {
 				"id": "20210721113914-z3cmj85",
-				"updated": "20210721113914"
+				"updated": "20261016111431"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "Plaintext storage"
+					"Data": "Local storage in ordinary notebooks"
 				}
 			]
 		},
@@ -135,75 +137,33 @@
 			"Type": "NodeParagraph",
 			"Properties": {
 				"id": "20210721113914-3zwi0oa",
-				"updated": "20210721114144"
+				"updated": "20261016111431"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "SiYuan uses plaintext to store data on the local file system, which means:"
+					"Data": "Regular notebooks store documents and assets in plain text on your device. Anyone with read access, including other software, can read them. A disk failure can take your notes and any backups on the same disk with it."
 				}
 			]
 		},
 		{
-			"ID": "20210721113914-cpc36qq",
-			"Type": "NodeList",
-			"ListData": {},
+			"ID": "20261016111431-s2z8kvc",
+			"Type": "NodeParagraph",
 			"Properties": {
-				"id": "20210721113914-cpc36qq",
-				"updated": "20210721113914"
+				"id": "20261016111431-s2z8kvc",
+				"updated": "20261016111431"
 			},
 			"Children": [
 				{
-					"ID": "20210721113914-9g01tnu",
-					"Type": "NodeListItem",
-					"ListData": {
-						"BulletChar": 42,
-						"Marker": "Kg=="
-					},
-					"Properties": {
-						"id": "20210721113914-9g01tnu"
-					},
-					"Children": [
-						{
-							"ID": "20210721113914-bkvbciw",
-							"Type": "NodeParagraph",
-							"Properties": {
-								"id": "20210721113914-bkvbciw"
-							},
-							"Children": [
-								{
-									"Type": "NodeText",
-									"Data": "Anyone or software who can use the operating system can read the data in it"
-								}
-							]
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkTextContent": "Encrypted notebooks",
+					"TextMarkBlockRefID": "20260907120000-cryen01",
+					"TextMarkBlockRefSubtype": "s"
 				},
 				{
-					"ID": "20210721113914-diinbpv",
-					"Type": "NodeListItem",
-					"ListData": {
-						"BulletChar": 42,
-						"Marker": "Kg=="
-					},
-					"Properties": {
-						"id": "20210721113914-diinbpv"
-					},
-					"Children": [
-						{
-							"ID": "20210721113914-s8qsqi2",
-							"Type": "NodeParagraph",
-							"Properties": {
-								"id": "20210721113914-s8qsqi2"
-							},
-							"Children": [
-								{
-									"Type": "NodeText",
-									"Data": "The availability of data depends on the availability of hardware disks and operating systems"
-								}
-							]
-						}
-					]
+					"Type": "NodeText",
+					"Data": " encrypt stored documents, assets, database definitions, and indexes. This protection covers only the notebook. After unlocking, readable copies may remain in memory or temporary files. Protect clipboard contents, exported files, and visible metadata separately."
 				}
 			]
 		},
@@ -213,7 +173,7 @@
 			"HeadingLevel": 2,
 			"Properties": {
 				"id": "20210721113914-ccvr8nz",
-				"updated": "20210721113914"
+				"updated": "20261016111431"
 			},
 			"Children": [
 				{
@@ -227,45 +187,32 @@
 			"Type": "NodeParagraph",
 			"Properties": {
 				"id": "20210721113914-knx9uy7",
-				"updated": "20220111133319"
+				"updated": "20261016111431"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "SiYuan cloud backup and synchronization use "
+					"Data": "SiYuan cloud sync uses "
 				},
 				{
-					"Type": "NodeBlockRef",
-					"Data": "span",
-					"Children": [
-						{
-							"Type": "NodeOpenParen"
-						},
-						{
-							"Type": "NodeOpenParen"
-						},
-						{
-							"Type": "NodeBlockRefID",
-							"Data": "20210721112229-fp97j3c"
-						},
-						{
-							"Type": "NodeBlockRefSpace"
-						},
-						{
-							"Type": "NodeBlockRefText",
-							"Data": "end-to-end encryption"
-						},
-						{
-							"Type": "NodeCloseParen"
-						},
-						{
-							"Type": "NodeCloseParen"
-						}
-					]
+					"Type": "NodeTextMark",
+					"TextMarkType": "block-ref",
+					"TextMarkBlockRefID": "20210721112229-fp97j3c",
+					"TextMarkBlockRefSubtype": "s",
+					"TextMarkTextContent": "End-to-end Encryption"
 				},
 				{
 					"Type": "NodeText",
-					"Data": ", the password is stored locally with a built-in key encryption, any third party other than the user cannot get the plaintext in the cloud data."
+					"Data": " for data snapshots. The data repository key is saved locally in "
+				},
+				{
+					"Type": "NodeTextMark",
+					"TextMarkType": "code",
+					"TextMarkTextContent": "workspace/conf/conf.json"
+				},
+				{
+					"Type": "NodeText",
+					"Data": " as Base64-encoded configuration data; Base64 is not encryption. Protect the workspace configuration and the device. This repository key is separate from the encrypted-notebook master password and key backups, and cannot replace them."
 				}
 			]
 		},
@@ -275,12 +222,12 @@
 			"HeadingLevel": 2,
 			"Properties": {
 				"id": "20210721113914-yk8x9s1",
-				"updated": "20210721113914"
+				"updated": "20261016111431"
 			},
 			"Children": [
 				{
 					"Type": "NodeText",
-					"Data": "Suggest"
+					"Data": "How should I store backups and keys?"
 				}
 			]
 		},
@@ -290,7 +237,7 @@
 			"ListData": {},
 			"Properties": {
 				"id": "20210721113914-m1bcp7i",
-				"updated": "20210721113914"
+				"updated": "20261016111431"
 			},
 			"Children": [
 				{
@@ -301,19 +248,21 @@
 						"Marker": "Kg=="
 					},
 					"Properties": {
-						"id": "20210721113914-fg1idfp"
+						"id": "20210721113914-fg1idfp",
+						"updated": "20261016111431"
 					},
 					"Children": [
 						{
 							"ID": "20210721113914-rmfboog",
 							"Type": "NodeParagraph",
 							"Properties": {
-								"id": "20210721113914-rmfboog"
+								"id": "20210721113914-rmfboog",
+								"updated": "20261016111431"
 							},
 							"Children": [
 								{
 									"Type": "NodeText",
-									"Data": "Regularly back up data to the cloud and offline devices at the same time"
+									"Data": "Keep at least three copies on two types of storage, with one copy off-site"
 								}
 							]
 						}
@@ -339,11 +288,346 @@
 							"Children": [
 								{
 									"Type": "NodeText",
-									"Data": "It is recommended to use special software, equipment or offline storage for important passwords, keys or core secrets"
+									"Data": "Keep important passwords and keys in a password manager or store them offline"
 								}
 							]
 						}
 					]
+				}
+			]
+		},
+		{
+			"ID": "20220626214041-sz90qpf",
+			"Type": "NodeHeading",
+			"HeadingLevel": 2,
+			"Properties": {
+				"id": "20220626214041-sz90qpf",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Protecting data during sync"
+				}
+			]
+		},
+		{
+			"ID": "20261122184916-xfdt1vk",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20261122184916-xfdt1vk",
+				"updated": "20261122184916"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Use a trusted WebDAV service over HTTPS. Plain HTTP cannot verify the server’s identity or protect the data in transit from changes. A tampered sync list could cause local notes to be deleted."
+				}
+			]
+		},
+		{
+			"ID": "20220626214041-mu28gc4",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20220626214041-mu28gc4",
+				"updated": "20261016111431"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "What does encryption depend on?"
+				}
+			]
+		},
+		{
+			"ID": "20220626214041-susd3su",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20220626214041-susd3su",
+				"updated": "20261016111431"
+			},
+			"Children": [
+				{
+					"ID": "20220626214041-r7wqevv",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20220626214041-r7wqevv",
+						"updated": "20261016111431"
+					},
+					"Children": [
+						{
+							"ID": "20220626214041-0ji5vg8",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20220626214041-0ji5vg8",
+								"updated": "20261016111431"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "You trust the device and operating system that store the original notes and keys"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20220626214041-walongz",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20220626214041-walongz",
+						"updated": "20220626214041"
+					},
+					"Children": [
+						{
+							"ID": "20220626214041-qmyo4ov",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20220626214041-qmyo4ov",
+								"updated": "20220626214041"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "Only you and the people you authorize have access to the key"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20220626214041-r0gnkdl",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20220626214041-r0gnkdl",
+						"updated": "20220626214041"
+					},
+					"Children": [
+						{
+							"ID": "20220626214041-rtbhm04",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20220626214041-rtbhm04",
+								"updated": "20220626214041"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "To restore from the cloud, the stored copy must still be intact and available"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20220626214041-w7h0sju",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20220626214041-w7h0sju",
+						"updated": "20220626214041"
+					},
+					"Children": [
+						{
+							"ID": "20220626214041-2s2zb0n",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20220626214041-2s2zb0n",
+								"updated": "20220626214041"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "The AES-GCM cipher remains secure and no one has guessed or cracked your key"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20220626214041-ku1495e",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20220626214041-ku1495e",
+				"updated": "20220626214041"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Can someone read or alter encrypted cloud data?"
+				}
+			]
+		},
+		{
+			"ID": "20220626214041-pmwe9u7",
+			"Type": "NodeList",
+			"ListData": {},
+			"Properties": {
+				"id": "20220626214041-pmwe9u7",
+				"updated": "20220626214041"
+			},
+			"Children": [
+				{
+					"ID": "20220626214041-dcrtsao",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20220626214041-dcrtsao",
+						"updated": "20220626214041"
+					},
+					"Children": [
+						{
+							"ID": "20220626214041-1ozs7g3",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20220626214041-1ozs7g3",
+								"updated": "20220626214041"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "Reading the contents of a note requires the correct repository key"
+								}
+							]
+						}
+					]
+				},
+				{
+					"ID": "20220626214041-n2epubs",
+					"Type": "NodeListItem",
+					"ListData": {
+						"BulletChar": 42,
+						"Marker": "Kg=="
+					},
+					"Properties": {
+						"id": "20220626214041-n2epubs",
+						"updated": "20220626214041"
+					},
+					"Children": [
+						{
+							"ID": "20220626214041-ofy8fcf",
+							"Type": "NodeParagraph",
+							"Properties": {
+								"id": "20220626214041-ofy8fcf",
+								"updated": "20220626214041"
+							},
+							"Children": [
+								{
+									"Type": "NodeText",
+									"Data": "If someone alters the encrypted contents, decryption fails"
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "20220626214041-2i5mpyi",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20220626214041-2i5mpyi",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "What information can still be visible?"
+				}
+			]
+		},
+		{
+			"ID": "20220626214041-hxlxq6f",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20220626214041-hxlxq6f",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Someone with read access can copy encrypted cloud files. Indexes and network traffic may reveal how much data you store or transfer. Reading the notes themselves still requires the key."
+				}
+			]
+		},
+		{
+			"ID": "20220626214041-m3wwddi",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20220626214041-m3wwddi",
+				"updated": "20220626214041"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "An intercepted connection may expose your user ID. Interference with the transfer can also damage the data and prevent sync from completing."
+				}
+			]
+		},
+		{
+			"ID": "20220626214041-eikbmi8",
+			"Type": "NodeHeading",
+			"HeadingLevel": 3,
+			"Properties": {
+				"id": "20220626214041-eikbmi8",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "If someone controls the device or deletes the cloud copy"
+				}
+			]
+		},
+		{
+			"ID": "20220626214041-844aaoz",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20220626214041-844aaoz",
+				"updated": "20261201155052"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Someone who takes control of your device may be able to read your notes, obtain the keys, and change or delete your local data."
+				}
+			]
+		},
+		{
+			"ID": "20220626214041-9sz5qad",
+			"Type": "NodeParagraph",
+			"Properties": {
+				"id": "20220626214041-9sz5qad",
+				"updated": "20220626214710"
+			},
+			"Children": [
+				{
+					"Type": "NodeText",
+					"Data": "Someone with write access to the cloud can also change or delete the cloud copy. Keep an independent backup on another device or storage medium."
 				}
 			]
 		}
